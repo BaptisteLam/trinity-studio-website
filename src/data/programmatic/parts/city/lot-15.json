@@ -1,0 +1,310 @@
+[
+  {
+    "slug": "albi",
+    "digitalEcosystem": "Le numérique albigeois s'appuie d'abord sur ses établissements d'enseignement supérieur : IMT Mines Albi-Carmaux, école d'ingénieurs du réseau de l'Institut Mines-Télécom dont les laboratoires travaillent sur les procédés et les matériaux, et l'Institut national universitaire Champollion, qui forme notamment en informatique. La métropole toulousaine, à environ une heure de route, concentre l'essentiel des éditeurs et des ESN régionales ; les entreprises du Tarn s'y fournissent souvent en compétences pointues tout en gardant leurs équipes métier sur place.",
+    "employers": [
+      { "name": "Préfecture du Tarn", "sector": "Administration de l'État" },
+      { "name": "Centre hospitalier d'Albi", "sector": "Santé" },
+      { "name": "IMT Mines Albi-Carmaux", "sector": "Enseignement supérieur et recherche" },
+      { "name": "Institut national universitaire Champollion", "sector": "Enseignement supérieur" },
+      { "name": "Verrerie ouvrière d'Albi (groupe Verallia)", "sector": "Industrie verrière" }
+    ],
+    "fabric": "Albi, préfecture du Tarn, combine un poids important de l'emploi public (administration, hôpital, enseignement supérieur) avec une industrie historique incarnée par la Verrerie ouvrière, qui produit des bouteilles en verre. Le classement de la cité épiscopale au patrimoine mondial de l'UNESCO en 2010 a renforcé l'économie touristique et commerciale du centre-ville. Le reste du tissu se compose surtout de PME de services, d'artisans et de sous-traitants liés à l'aire toulousaine.",
+    "talentPool": "Les profils techniques se recrutent auprès d'IMT Mines Albi-Carmaux (génie des procédés, matériaux, génie industriel) et de l'INU Champollion, qui propose des licences et masters dont l'informatique. Les développeurs expérimentés sont plus rares localement et se trouvent principalement à Toulouse.",
+    "industries": [
+      {
+        "industry": "hotellerie-tourisme",
+        "strength": "forte",
+        "hook": "La cité épiscopale, avec la cathédrale Sainte-Cécile et le palais de la Berbie qui abrite le musée Toulouse-Lautrec, attire des visiteurs toute l'année. Hébergeurs, guides et restaurateurs gèrent une fréquentation très saisonnière : réservations de groupes, billetterie couplée et plannings d'équipes variables sont les premiers besoins applicatifs.",
+        "entities": ["Cité épiscopale d'Albi", "Cathédrale Sainte-Cécile", "Musée Toulouse-Lautrec"]
+      },
+      {
+        "industry": "education-formation",
+        "strength": "moyenne",
+        "hook": "Deux établissements structurent l'enseignement supérieur albigeois : une grande école d'ingénieurs et un institut universitaire pluridisciplinaire. Leurs laboratoires, plateformes techniques et relations entreprises génèrent des besoins de suivi de contrats de recherche, de stages et d'alternance que les outils universitaires nationaux couvrent mal.",
+        "entities": ["IMT Mines Albi-Carmaux", "Institut national universitaire Champollion"]
+      }
+    ],
+    "costFactor": 0.93,
+    "collaboration": "Pour une PME albigeoise, Trinity Studio pilote le projet à distance depuis Paris et prévoit un déplacement dans le Tarn pour le cadrage initial et la recette, les points hebdomadaires se tenant en visioconférence avec démonstration de l'incrément livré.",
+    "verified": false
+  },
+  {
+    "slug": "carcassonne",
+    "digitalEcosystem": "Carcassonne ne dispose pas d'un grand campus numérique propre : l'offre de formation supérieure y reste limitée à quelques antennes et BTS, et les compétences applicatives avancées se trouvent surtout à Toulouse et Montpellier, chacune à environ une heure d'autoroute. Les projets informatiques locaux concernent principalement les collectivités, les établissements de santé et les acteurs du tourisme, qui travaillent fréquemment avec des prestataires régionaux ou parisiens intervenant à distance.",
+    "employers": [
+      { "name": "Préfecture de l'Aude", "sector": "Administration de l'État" },
+      { "name": "Centre hospitalier de Carcassonne", "sector": "Santé" },
+      { "name": "Conseil départemental de l'Aude", "sector": "Collectivité territoriale" },
+      { "name": "Ville de Carcassonne", "sector": "Collectivité territoriale" }
+    ],
+    "fabric": "Préfecture de l'Aude, Carcassonne vit d'un socle administratif et hospitalier et d'une économie touristique dominée par la Cité médiévale, inscrite au patrimoine mondial de l'UNESCO, et par le passage du canal du Midi. Le commerce, la restauration et l'hébergement pèsent lourd dans l'emploi privé, avec de nombreuses très petites entreprises. La viticulture audoise irrigue aussi l'arrière-pays, où négociants et caves traitent avec une clientèle en partie étrangère.",
+    "talentPool": "Le bassin forme peu de développeurs localement : les recrutements techniques visent des profils issus des universités et écoles de Toulouse ou de Montpellier, ou des salariés en télétravail partiel. Les compétences métier, en revanche, sont solides dans le tourisme et la fonction publique.",
+    "industries": [
+      {
+        "industry": "hotellerie-tourisme",
+        "strength": "forte",
+        "hook": "La Cité de Carcassonne, fortifiée et classée par l'UNESCO, concentre des flux touristiques très denses en été ; le canal du Midi ajoute une clientèle fluviale. Hôtels, locations et commerces intra-muros doivent gérer surréservation, clientèle internationale multilingue et pics d'activité courts, ce qui pèse sur les outils de réservation et de planning.",
+        "entities": ["Cité de Carcassonne", "Canal du Midi", "Aéroport de Carcassonne"]
+      },
+      {
+        "industry": "secteur-public",
+        "strength": "moyenne",
+        "hook": "Comme chef-lieu, Carcassonne regroupe préfecture, services départementaux et centre hospitalier. Ces employeurs publics lancent des marchés informatiques encadrés par le code de la commande publique, avec des exigences d'hébergement, de RGPD et d'accessibilité qui orientent le choix entre progiciel et développement spécifique.",
+        "entities": ["Préfecture de l'Aude", "Conseil départemental de l'Aude", "Centre hospitalier de Carcassonne"]
+      }
+    ],
+    "costFactor": 0.9,
+    "collaboration": "Les entreprises carcassonnaises travaillent avec Trinity Studio en mode distant : ateliers en visio, maquettes partagées, et une venue dans l'Aude lorsque l'observation des équipes sur le terrain, en pleine saison par exemple, change la conception.",
+    "verified": false
+  },
+  {
+    "slug": "sete",
+    "digitalEcosystem": "Sète n'accueille pas de technopôle numérique majeur ; son écosystème s'adosse à la métropole de Montpellier, distante d'une trentaine de kilomètres, où se trouvent l'Université de Montpellier, les écoles d'ingénieurs et la plupart des éditeurs de la région. Localement, la recherche marine est représentée par la station Ifremer de Sète, et les projets numériques des entreprises portent souvent sur la traçabilité des produits de la mer et l'activité portuaire.",
+    "employers": [
+      { "name": "Port de Sète - Port Sud de France", "sector": "Transport maritime et logistique" },
+      { "name": "Sète Agglopôle Méditerranée", "sector": "Collectivité territoriale" },
+      { "name": "Ville de Sète", "sector": "Collectivité territoriale" },
+      { "name": "Station Ifremer de Sète", "sector": "Recherche marine" }
+    ],
+    "fabric": "L'économie sétoise tourne autour de la mer : un port de commerce qui traite vracs, animaux vivants et lignes de ferries vers le Maroc, un port de pêche doté d'une criée, et la conchyliculture de l'étang de Thau, célèbre pour ses huîtres. Le tourisme balnéaire et culturel complète ce socle. Les entreprises sont majoritairement des PME et des exploitations familiales, avec peu de sièges de grands groupes.",
+    "talentPool": "Les étudiants et jeunes diplômés en informatique viennent surtout de Montpellier, accessible en train régional. À Sète même, le vivier relève davantage des métiers portuaires, de la pêche et de la conchyliculture que du développement d’applications web.",
+    "industries": [
+      {
+        "industry": "logistique-transport",
+        "strength": "forte",
+        "hook": "Le port de Sète, géré par la Région Occitanie sous le nom de Port Sud de France, combine vracs agricoles, export de bétail vivant et ferries vers le Maroc. Transitaires et manutentionnaires jonglent avec déclarations douanières, escales et contraintes vétérinaires, des flux rarement couverts par un TMS standard.",
+        "entities": ["Port Sud de France", "Région Occitanie"]
+      },
+      {
+        "industry": "agroalimentaire",
+        "strength": "moyenne",
+        "hook": "Autour de l'étang de Thau, les conchyliculteurs élèvent huîtres et moules sur tables, tandis que la criée de Sète commercialise le poisson débarqué. Traçabilité par lot, classement sanitaire des zones de production et ventes aux enchères imposent des outils capables d'enregistrer chaque mouvement de marchandise.",
+        "entities": ["Étang de Thau", "Criée de Sète"]
+      }
+    ],
+    "costFactor": 0.92,
+    "collaboration": "Trinity Studio suit les projets sétois depuis Paris par sessions vidéo régulières ; un déplacement sur le port ou au bord de l'étang est prévu quand il faut comprendre un flux physique avant de le modéliser dans l’outil.",
+    "verified": false
+  },
+  {
+    "slug": "castres",
+    "digitalEcosystem": "Castres possède un atout rare pour une ville de sa taille : l'école d'ingénieurs ISIS, rattachée à l'INU Champollion, spécialisée en informatique appliquée à la santé. Un IUT de l'université toulousaine complète l'offre technique. Cette orientation e-santé fait écho à la présence historique du groupe pharmaceutique Pierre Fabre, né à Castres, et donne au bassin Castres-Mazamet une coloration numérique tournée vers les données de santé.",
+    "employers": [
+      { "name": "Groupe Pierre Fabre", "sector": "Pharmacie et dermo-cosmétique" },
+      { "name": "Centre hospitalier intercommunal Castres-Mazamet", "sector": "Santé" },
+      { "name": "École d'ingénieurs ISIS (INU Champollion)", "sector": "Enseignement supérieur" },
+      { "name": "Sous-préfecture de Castres", "sector": "Administration de l'État" }
+    ],
+    "fabric": "Sous-préfecture du Tarn, Castres forme avec Mazamet un bassin industriel marqué par l'histoire textile et lainière, dont le délainage mazamétain. Le groupe Pierre Fabre, fondé par un pharmacien castrais, y demeure l'employeur privé emblématique. Autour gravitent des PME industrielles, des sous-traitants et des entreprises de services. Le club de rugby du Castres Olympique contribue à la notoriété de la ville bien au-delà de sa taille.",
+    "talentPool": "ISIS forme des ingénieurs en systèmes d'information de santé, profils recherchés pour les projets de dossier patient ou d'interopérabilité. L'IUT local apporte des techniciens ; les développeurs seniors se recrutent plutôt à Toulouse, à un peu plus d'une heure.",
+    "industries": [
+      {
+        "industry": "pharma-biotech",
+        "strength": "forte",
+        "hook": "Le groupe Pierre Fabre, créé à Castres, reste profondément ancré dans le Tarn avec des activités pharmaceutiques et dermo-cosmétiques. Ses fournisseurs et prestataires locaux doivent composer avec les exigences qualité du secteur : traçabilité documentaire, validation des systèmes informatisés et audits réguliers.",
+        "entities": ["Groupe Pierre Fabre", "École d'ingénieurs ISIS"]
+      },
+      {
+        "industry": "sante-cliniques",
+        "strength": "moyenne",
+        "hook": "Le centre hospitalier intercommunal Castres-Mazamet dessert l'ensemble du sud du Tarn, et l'école ISIS forme sur place aux systèmes d'information de santé. Cette proximité favorise les projets d'outils métier hospitaliers, où l'interopérabilité et l'hébergement de données de santé certifié HDS sont des prérequis.",
+        "entities": ["Centre hospitalier intercommunal Castres-Mazamet", "École d'ingénieurs ISIS"]
+      }
+    ],
+    "costFactor": 0.9,
+    "collaboration": "Avec les entreprises du bassin castrais, Trinity Studio fonctionne en équipe distante : sprint de deux semaines, revue en visio, et présence physique pour l'atelier de lancement puis pour la formation des utilisateurs clés.",
+    "verified": false
+  },
+  {
+    "slug": "tarbes",
+    "digitalEcosystem": "L'enseignement technique supérieur de Tarbes repose sur son école d'ingénieurs publique, historiquement connue comme l'ENIT, et sur l'IUT de Tarbes, rattaché à l'université toulousaine. Ces établissements alimentent les bureaux d'études des industriels de l'agglomération, notamment dans l'aéronautique et le ferroviaire. Les éditeurs et ESN de taille significative restent concentrés à Toulouse et Pau, ce qui conduit beaucoup d'entreprises bigourdanes à combiner compétences internes et prestataires distants.",
+    "employers": [
+      { "name": "Préfecture des Hautes-Pyrénées", "sector": "Administration de l'État" },
+      { "name": "Alstom (site de Tarbes)", "sector": "Construction ferroviaire" },
+      { "name": "Daher (site de Tarbes)", "sector": "Construction aéronautique" },
+      { "name": "Centre hospitalier de Bigorre", "sector": "Santé" },
+      { "name": "IUT de Tarbes", "sector": "Enseignement supérieur" }
+    ],
+    "fabric": "Préfecture des Hautes-Pyrénées, Tarbes conserve une identité industrielle forte : Daher y assemble les avions TBM près de l'aéroport Tarbes-Lourdes-Pyrénées, et Alstom y produit des équipements de traction ferroviaire. Autour de ces donneurs d'ordres s'est constitué un réseau de sous-traitants mécaniques et électriques. La proximité de Lourdes et des stations pyrénéennes apporte une économie touristique complémentaire, tandis que l'emploi public reste important.",
+    "talentPool": "L'école d'ingénieurs de Tarbes forme en génie mécanique, génie industriel et génie électrique ; l'IUT fournit techniciens et licences professionnelles. Les profils purement applicatifs sont moins nombreux, ce qui renforce l'intérêt des équipes de développement à distance.",
+    "industries": [
+      {
+        "industry": "industrie-manufacturing",
+        "strength": "forte",
+        "hook": "Daher produit à Tarbes les avions d'affaires monomoteurs TBM et Alstom y fabrique des composants de traction ferroviaire. Ces programmes imposent aux sous-traitants locaux une gestion rigoureuse des nomenclatures, des non-conformités et de la traçabilité par numéro de série, souvent mal couverte par un ERP générique.",
+        "entities": ["Daher", "Alstom", "Aéroport Tarbes-Lourdes-Pyrénées"]
+      },
+      {
+        "industry": "hotellerie-tourisme",
+        "strength": "moyenne",
+        "hook": "L'aéroport Tarbes-Lourdes-Pyrénées accueille des vols liés aux pèlerinages vers les sanctuaires de Lourdes, à une vingtaine de kilomètres. Hébergeurs et voyagistes gèrent des groupes importants, souvent étrangers, avec des besoins de réservation par blocs et de coordination des transferts.",
+        "entities": ["Sanctuaires Notre-Dame de Lourdes", "Aéroport Tarbes-Lourdes-Pyrénées"]
+      }
+    ],
+    "costFactor": 0.9,
+    "collaboration": "Trinity Studio travaille avec les industriels tarbais depuis Paris, en visio et sur un dépôt partagé, et se rend dans les Hautes-Pyrénées pour observer l'atelier ou le bureau d'études quand le processus de production structure l’outil.",
+    "verified": false
+  },
+  {
+    "slug": "nantes",
+    "digitalEcosystem": "Nantes est labellisée French Tech et figure parmi les places numériques les plus actives hors Île-de-France. La Nantes Digital Week rassemble chaque année conférences et événements tech, et l'île de Nantes accueille le quartier de la création. Côté formation, École Centrale de Nantes, IMT Atlantique, Polytech Nantes et Epitech alimentent le marché. Plusieurs éditeurs SaaS reconnus y ont été fondés, dont iAdvize, Lengow et Akeneo, ce qui entretient une forte culture produit.",
+    "employers": [
+      { "name": "CHU de Nantes", "sector": "Santé" },
+      { "name": "Nantes Université", "sector": "Enseignement supérieur et recherche" },
+      { "name": "Airbus (site de Nantes, Bouguenais)", "sector": "Construction aéronautique" },
+      { "name": "Préfecture de la Loire-Atlantique", "sector": "Administration de l'État" },
+      { "name": "Nantes Métropole", "sector": "Collectivité territoriale" }
+    ],
+    "fabric": "Capitale régionale des Pays de la Loire, Nantes associe une base industrielle solide, portée par l'aéronautique à Bouguenais et la recherche technologique de l'IRT Jules Verne, à un secteur tertiaire étendu : services aux entreprises, assurance, numérique et santé. La métropole compte une densité élevée de start-up et d'éditeurs d’applications, ainsi que de nombreuses ETI régionales. La concurrence pour recruter des développeurs y est réelle.",
+    "talentPool": "Nantes Université, École Centrale de Nantes, IMT Atlantique, Polytech Nantes et Epitech forment chaque année des ingénieurs et développeurs. Le vivier est large mais très sollicité par les éditeurs SaaS locaux, ce qui tire les salaires vers le haut.",
+    "industries": [
+      {
+        "industry": "editeurs-logiciel",
+        "strength": "forte",
+        "hook": "iAdvize, Lengow et Akeneo ont montré qu'un éditeur SaaS international peut naître à Nantes. Ce tissu produit élève les attentes des PME locales en matière d'ergonomie et d'API ouvertes, et crée une concurrence directe pour les profils de développeurs expérimentés.",
+        "entities": ["iAdvize", "Lengow", "Akeneo"]
+      },
+      {
+        "industry": "industrie-manufacturing",
+        "strength": "forte",
+        "hook": "Le site Airbus de Bouguenais produit des éléments de structure en composites, et l'IRT Jules Verne y mène de la recherche sur la fabrication avancée. La chaîne de sous-traitance qui en découle exige gestion des configurations, traçabilité matière et suivi qualité aux standards aéronautiques.",
+        "entities": ["Airbus Nantes", "IRT Jules Verne", "École Centrale de Nantes"]
+      },
+      {
+        "industry": "sante-cliniques",
+        "strength": "moyenne",
+        "hook": "Le CHU de Nantes et l'Institut de cancérologie de l'Ouest forment un pôle de soins et de recherche clinique de premier plan dans l'Ouest. Les projets d’application web associés touchent aux essais cliniques, aux parcours patients et à l'hébergement de données de santé certifié.",
+        "entities": ["CHU de Nantes", "Institut de cancérologie de l'Ouest"]
+      }
+    ],
+    "costFactor": 1.03,
+    "collaboration": "Nantes est à deux heures de Paris en TGV : Trinity Studio y organise facilement les ateliers de conception en présentiel, puis poursuit le développement à distance avec démonstrations régulières, sans prétendre à une implantation nantaise.",
+    "verified": false
+  },
+  {
+    "slug": "angers",
+    "digitalEcosystem": "Angers a misé sur l'électronique et les objets connectés : la Cité de l'objet connecté y accompagne le prototypage et l'industrialisation de produits IoT. L'ESEO, école d'ingénieurs en électronique et informatique, et l'Université d'Angers fournissent les compétences techniques, tandis que l'ESSCA apporte des profils de gestion. Le pôle de compétitivité Vegepolys Valley, consacré au végétal, relie recherche agronomique et entreprises, ce qui ouvre des usages numériques spécifiques à l'horticulture et aux semences.",
+    "employers": [
+      { "name": "CHU d'Angers", "sector": "Santé" },
+      { "name": "Université d'Angers", "sector": "Enseignement supérieur et recherche" },
+      { "name": "Scania (usine d'Angers)", "sector": "Construction de poids lourds" },
+      { "name": "Préfecture de Maine-et-Loire", "sector": "Administration de l'État" },
+      { "name": "Cointreau (Rémy Cointreau)", "sector": "Spiritueux" }
+    ],
+    "fabric": "Préfecture de Maine-et-Loire, Angers présente une économie diversifiée : filière végétale et horticole structurée autour de Vegepolys Valley, industrie avec l'usine d'assemblage de camions Scania, électronique et objets connectés, et un tertiaire public important autour du CHU et de l'université. La maison Cointreau est implantée dans l'agglomération. Le tissu compte de nombreuses PME industrielles et agricoles, ainsi que des entreprises de services en croissance.",
+    "talentPool": "L'ESEO forme des ingénieurs en électronique, outil embarqué et informatique ; l'Université d'Angers et l'Institut Agro, sur son campus angevin, complètent avec des profils scientifiques et agronomiques. Les compétences mixtes électronique-informatique y sont plus accessibles qu'ailleurs.",
+    "industries": [
+      {
+        "industry": "agroalimentaire",
+        "strength": "forte",
+        "hook": "Le végétal spécialisé est la signature angevine : Vegepolys Valley fédère semenciers, horticulteurs et laboratoires, et l'Institut Agro y forme les ingénieurs du secteur. Les entreprises doivent gérer variétés, lots de semences et certifications phytosanitaires, avec des cycles de culture qui imposent un modèle de données propre.",
+        "entities": ["Vegepolys Valley", "Institut Agro (campus d'Angers)", "Cointreau"]
+      },
+      {
+        "industry": "industrie-manufacturing",
+        "strength": "moyenne",
+        "hook": "Scania assemble des camions dans son usine angevine, et la Cité de l'objet connecté aide les industriels à passer du prototype électronique à la petite série. Ces activités demandent des outils reliant nomenclatures, tests de production et remontées de données d'objets déployés.",
+        "entities": ["Scania", "Cité de l'objet connecté", "ESEO"]
+      },
+      {
+        "industry": "sante-cliniques",
+        "strength": "moyenne",
+        "hook": "Le CHU d'Angers et le site angevin de l'Institut de cancérologie de l'Ouest assurent l'offre de soins de recours pour le Maine-et-Loire. Les projets numériques y portent sur la coordination ville-hôpital, les plannings de blocs et l'échange sécurisé de données avec les établissements voisins.",
+        "entities": ["CHU d'Angers", "Institut de cancérologie de l'Ouest (site d'Angers)"]
+      }
+    ],
+    "costFactor": 0.96,
+    "collaboration": "À un peu plus d'une heure trente de Paris en TGV, Angers se prête bien à des ateliers réguliers sur site ; entre deux visites, Trinity Studio développe à distance et partage une version de recette que les équipes angevines testent au fil de l'eau.",
+    "verified": false
+  },
+  {
+    "slug": "le-mans",
+    "digitalEcosystem": "L'écosystème technique manceau se structure autour de Le Mans Université et de son école d'ingénieurs ENSIM, reconnue pour l'acoustique, les capteurs et l'informatique. Le Laboratoire d'acoustique de l'Université du Mans fait de la ville une référence nationale dans ce domaine. La proximité de Paris, à moins d'une heure en TGV, permet aux entreprises sarthoises de solliciter aussi des compétences franciliennes, tandis que le siège de MMA entretient une demande locale en systèmes d'information.",
+    "employers": [
+      { "name": "MMA (groupe Covéa)", "sector": "Assurance" },
+      { "name": "Renault (usine du Mans)", "sector": "Industrie automobile" },
+      { "name": "Centre hospitalier du Mans", "sector": "Santé" },
+      { "name": "Le Mans Université", "sector": "Enseignement supérieur et recherche" },
+      { "name": "Automobile Club de l'Ouest", "sector": "Sport automobile et événementiel" }
+    ],
+    "fabric": "Préfecture de la Sarthe, Le Mans est marquée par deux piliers : l'assurance, avec le siège historique des Mutuelles du Mans Assurances aujourd'hui intégrées au groupe Covéa, et l'automobile, entre l'usine Renault et l'univers des 24 Heures du Mans organisées par l'Automobile Club de l'Ouest. S'y ajoutent l'agroalimentaire sarthois, la logistique profitant d'un nœud autoroutier et ferroviaire, et un réseau dense de PME industrielles.",
+    "talentPool": "Le Mans Université et l'ENSIM forment des ingénieurs en informatique, acoustique et vibrations. Le vivier est complété par des professionnels des systèmes d'information issus du secteur de l'assurance, habitués aux grands projets de gestion.",
+    "industries": [
+      {
+        "industry": "finance-assurance",
+        "strength": "forte",
+        "hook": "MMA, née au Mans et membre du groupe Covéa, y conserve une présence majeure. Courtiers, agents généraux et prestataires de gestion de sinistres gravitent autour de ce pôle ; leurs outils doivent dialoguer avec les extranets assureurs et respecter les obligations de conseil de la DDA.",
+        "entities": ["MMA", "Covéa"]
+      },
+      {
+        "industry": "automobile-mobilite",
+        "strength": "forte",
+        "hook": "Le circuit des 24 Heures, l'Automobile Club de l'Ouest et l'usine Renault du Mans ancrent l'automobile dans l'identité sarthoise. Préparateurs, équipementiers et organisateurs d'événements ont des besoins pointus : gestion d'accréditations, suivi de pièces sérialisées et télémétrie.",
+        "entities": ["Automobile Club de l'Ouest", "Circuit des 24 Heures du Mans", "Renault (usine du Mans)"]
+      }
+    ],
+    "costFactor": 0.96,
+    "collaboration": "Moins d'une heure de TGV sépare Paris du Mans : les équipes de Trinity Studio peuvent venir pour une demi-journée d'atelier sans nuitée, le reste du projet se déroulant à distance avec un rituel de démonstration toutes les deux semaines.",
+    "verified": false
+  },
+  {
+    "slug": "saint-nazaire",
+    "digitalEcosystem": "Le numérique nazairien est avant tout industriel : jumeaux numériques de navires, outils de planification de chantiers et systèmes qualité pour l'aéronautique. L'IUT de Saint-Nazaire, rattaché à Nantes Université, et le campus universitaire de Heinlex forment techniciens et ingénieurs. La métropole nantaise, à une cinquantaine de kilomètres, fournit l'essentiel des éditeurs et des développeurs ; les donneurs d'ordres locaux imposent à leurs sous-traitants des standards numériques exigeants.",
+    "employers": [
+      { "name": "Chantiers de l'Atlantique", "sector": "Construction navale" },
+      { "name": "Airbus (site de Saint-Nazaire)", "sector": "Construction aéronautique" },
+      { "name": "MAN Energy Solutions (Saint-Nazaire)", "sector": "Moteurs et énergie" },
+      { "name": "Grand Port Maritime de Nantes Saint-Nazaire", "sector": "Transport maritime et logistique" },
+      { "name": "Centre hospitalier de Saint-Nazaire", "sector": "Santé" }
+    ],
+    "fabric": "Saint-Nazaire est l'un des bassins industriels les plus concentrés de l'Ouest : les Chantiers de l'Atlantique y construisent de grands paquebots, Airbus y assemble et équipe des tronçons de fuselage, et MAN Energy Solutions y produit des moteurs. L'estuaire accueille aussi le Grand Port Maritime et le terminal méthanier de Montoir-de-Bretagne. Des centaines de sous-traitants en tuyauterie, électricité, aménagement et mécanique dépendent de ces donneurs d'ordres.",
+    "talentPool": "L'IUT de Saint-Nazaire et les formations du campus de Heinlex apportent techniciens et ingénieurs en génie industriel et génie civil. Les métiers de production dominent le bassin ; les développeurs se recrutent surtout à Nantes.",
+    "industries": [
+      {
+        "industry": "industrie-manufacturing",
+        "strength": "forte",
+        "hook": "Un paquebot des Chantiers de l'Atlantique mobilise des centaines d'entreprises sous-traitantes, et Airbus Saint-Nazaire impose ses propres exigences aéronautiques. Pour un sous-traitant, suivre heures par bloc ou par tronçon, gérer les avenants et produire la documentation qualité demande des outils conçus pour ce rythme.",
+        "entities": ["Chantiers de l'Atlantique", "Airbus Saint-Nazaire", "MAN Energy Solutions"]
+      },
+      {
+        "industry": "energie-environnement",
+        "strength": "moyenne",
+        "hook": "Le parc éolien en mer de Saint-Nazaire, premier parc commercial français en service, et le terminal méthanier de Montoir-de-Bretagne placent l'estuaire au cœur de la transition énergétique. La maintenance offshore exige planification tenant compte de la météo, suivi d'interventions et traçabilité des pièces.",
+        "entities": ["Parc éolien en mer de Saint-Nazaire", "Terminal méthanier de Montoir-de-Bretagne"]
+      },
+      {
+        "industry": "logistique-transport",
+        "strength": "moyenne",
+        "hook": "Le Grand Port Maritime de Nantes Saint-Nazaire traite vracs énergétiques, conteneurs et flux industriels liés aux chantiers et à l'aéronautique. Transitaires et logisticiens de l'estuaire coordonnent escales, douane et acheminements hors gabarit, d'où des besoins d'intégration avec les systèmes portuaires.",
+        "entities": ["Grand Port Maritime de Nantes Saint-Nazaire", "Terminal de Montoir-de-Bretagne"]
+      }
+    ],
+    "costFactor": 0.95,
+    "collaboration": "Trinity Studio accompagne les sous-traitants nazairiens à distance et se déplace dans l'estuaire pour les ateliers qui exigent de voir l'atelier, le quai ou le bureau méthodes, afin que l’outil colle aux contraintes réelles de production.",
+    "verified": false
+  },
+  {
+    "slug": "cholet",
+    "digitalEcosystem": "Cholet ne possède pas d'écosystème numérique d'envergure : quelques formations post-bac techniques existent localement, mais les écoles d'ingénieurs et les éditeurs se trouvent à Angers, Nantes ou Le Mans. Les projets informatiques des entreprises choletaises sont pour l'essentiel portés par des industriels qui cherchent à moderniser leur gestion de production, leurs relations avec la grande distribution ou leurs outils commerciaux, en s'appuyant sur des prestataires régionaux ou distants.",
+    "employers": [
+      { "name": "Michelin (usine de Cholet)", "sector": "Industrie pneumatique" },
+      { "name": "Centre hospitalier de Cholet", "sector": "Santé" },
+      { "name": "Agglomération du Choletais", "sector": "Collectivité territoriale" },
+      { "name": "Sous-préfecture de Cholet", "sector": "Administration de l'État" }
+    ],
+    "fabric": "Sous-préfecture de Maine-et-Loire, Cholet est un bassin industriel dense, héritier d'une longue tradition textile dont témoigne le mouchoir rouge de Cholet et d'une filière de la mode et de la chaussure. L'usine Michelin reste l'un des principaux employeurs. Le Choletais compte de nombreuses PME familiales, industrielles ou agroalimentaires, souvent exportatrices.",
+    "talentPool": "Le vivier local est surtout composé d'opérateurs, techniciens et cadres de production. Les développeurs sont recrutés à Angers ou Nantes, chacune à environ une heure ; le télétravail partiel facilite l'accès à ces profils.",
+    "industries": [
+      {
+        "industry": "industrie-manufacturing",
+        "strength": "forte",
+        "hook": "L'usine Michelin de Cholet côtoie un tissu de PME héritières du textile et de l'habillement, dont le Musée du Textile et de la Mode rappelle l'importance. Ces industriels combinent petites séries, collections saisonnières et exigences de réactivité qui rendent les outils de planification et de gestion des tailles déterminants.",
+        "entities": ["Michelin (usine de Cholet)", "Musée du Textile et de la Mode de Cholet"]
+      }
+    ],
+    "costFactor": 0.9,
+    "collaboration": "Les industriels du Choletais collaborent avec Trinity Studio à distance, avec un point hebdomadaire en visio ; l'équipe vient à Cholet pour cartographier les flux de l'atelier au démarrage et accompagner la mise en production.",
+    "verified": false
+  }
+]

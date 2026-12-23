@@ -1,0 +1,191 @@
+[
+ {
+  "slug": "application-cobol",
+  "name": "une application Cobol",
+  "kind": "application-vieillissante",
+  "signals": "Certaines PME et ETI font encore tourner une application Cobol, sur un mini-ordinateur ou un serveur émulé, pour la facturation, la paie, les stocks ou la gestion de contrats. Elle est fiable et connaît toutes les règles de l'entreprise, mais les développeurs qui la maîtrisent partent à la retraite, l'interface en mode texte rebute les nouveaux collaborateurs et chaque évolution devient un pari.",
+  "problems": [
+   "Les développeurs qui connaissent le code partent à la retraite et il devient très difficile de trouver une relève.",
+   "L'interface en mode texte rebute les nouveaux collaborateurs et allonge nettement leur temps de formation au quotidien.",
+   "Les échanges avec les outils modernes passent par des fichiers plats et des traitements de nuit fragiles à maintenir.",
+   "Le matériel ou l'émulateur qui fait tourner l'application devient coûteux à maintenir et difficile à faire évoluer."
+  ],
+  "steps": [
+   {
+    "title": "Cartographier l'application existante",
+    "text": "Recenser les programmes, les fichiers, les traitements de nuit et les échanges, puis identifier avec les utilisateurs les fonctions vraiment utilisées et les règles métier qu'elles portent encore aujourd'hui."
+   },
+   {
+    "title": "Extraire les règles métier",
+    "text": "Lire le code avec les derniers experts disponibles pour documenter les calculs, les contrôles et les cas particuliers, afin de ne perdre aucune règle lors de la réécriture de l'application."
+   },
+   {
+    "title": "Reconstruire par modules",
+    "text": "Développer une application web moderne module par module, en commençant par le plus utilisé, avec des écrans clairs, des droits par rôle et des échanges par API avec les autres outils."
+   },
+   {
+    "title": "Reprendre et comparer",
+    "text": "Convertir les fichiers de données vers une base moderne, puis faire tourner l'ancien et le nouveau système en parallèle sur une période pour comparer les résultats ligne par ligne."
+   },
+   {
+    "title": "Basculer et archiver",
+    "text": "Basculer module par module une fois les résultats identiques, former les équipes, puis archiver l'ancien système en lecture pour les recherches et les obligations de conservation."
+   }
+  ],
+  "dataExtraction": "Les fichiers Cobol, séquentiels ou indexés, se convertissent à partir de leurs descriptions d'enregistrements. Les formats numériques particuliers sont décodés, puis chaque fichier est contrôlé par des totaux avant et après la conversion.",
+  "risks": [
+   "Réécrire sans documenter les règles métier fait disparaître des calculs que personne ne savait encore expliquer.",
+   "Basculer tout le système d'un coup, sans période en parallèle, expose l'entreprise à des écarts difficiles à corriger.",
+   "Attendre le départ du dernier expert pour lancer le projet prive l'équipe de la mémoire du code existant."
+  ],
+  "effortWeeks": {
+   "min": 8,
+   "max": 20
+  },
+  "relatedSolutions": [
+   "erp-sur-mesure",
+   "application-gestion-metier",
+   "application-facturation"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il tout réécrire d'un coup ?",
+    "a": "Non. La reconstruction se fait module par module, avec une période en parallèle pour chacun, ce qui limite les risques et permet de mesurer les gains au fur et à mesure du projet."
+   },
+   {
+    "q": "Comment ne perdre aucune règle métier ?",
+    "a": "Les règles sont extraites du code avec les experts encore disponibles, documentées, puis vérifiées en comparant les résultats de l'ancien et du nouveau système sur les mêmes données réelles."
+   },
+   {
+    "q": "Combien coûte ce type de projet ?",
+    "a": "Chaque module est chiffré à prix ferme, plafonné à 20 000 € par lot. Un premier module se livre généralement en deux à cinq mois selon le volume de règles et de données."
+   }
+  ]
+ },
+ {
+  "slug": "google-apps-script",
+  "name": "des scripts Google Apps Script",
+  "kind": "no-code-limite",
+  "signals": "Beaucoup d'équipes ont automatisé leurs tableurs Google Sheets avec Apps Script : envoi d'e-mails, génération de documents, calculs, synchronisations. Au début, c'est rapide, gratuit et cela rend de vrais services aux équipes. Avec le temps, les scripts se multiplient, atteignent les quotas d'exécution, échouent sans prévenir, et une seule personne sait encore comment ils fonctionnent et dans quel ordre.",
+  "problems": [
+   "Les scripts atteignent les quotas d'exécution et échouent sans alerte, ce qui laisse des traitements à moitié faits.",
+   "Une seule personne comprend le code, souvent sans documentation, ce qui rend chaque correction risquée et lente.",
+   "Les tableurs servent de base de données et ralentissent à mesure que les lignes et les formules s'accumulent.",
+   "Les droits d'accès reposent sur le partage des fichiers, sans contrôle fin de qui peut lire ou modifier quoi."
+  ],
+  "steps": [
+   {
+    "title": "Inventorier les scripts",
+    "text": "Recenser les scripts, leurs déclencheurs, les tableurs et les documents qu'ils touchent, et noter les échecs récents pour repérer les automatisations critiques à reconstruire en priorité."
+   },
+   {
+    "title": "Décrire les processus",
+    "text": "Avec les utilisateurs, décrire les étapes que les scripts automatisent, les règles de calcul et les notifications attendues, afin de concevoir un processus clair plutôt qu'une copie du code."
+   },
+   {
+    "title": "Construire une application fiable",
+    "text": "Développer une application web avec une vraie base de données, des droits par rôle, des tâches planifiées surveillées et des alertes en cas d'échec, reliée à Google Workspace pour la connexion."
+   },
+   {
+    "title": "Reprendre les données",
+    "text": "Exporter les tableurs, nettoyer les doublons et les formats incohérents, puis charger les données dans la base en conservant l'historique utile et les liens vers les documents déjà générés."
+   },
+   {
+    "title": "Basculer et désactiver",
+    "text": "Former les utilisateurs, basculer processus par processus, vérifier les premiers envois et documents générés, puis désactiver les déclencheurs des anciens scripts pour éviter les doublons."
+   }
+  ],
+  "dataExtraction": "Les données vivent dans les tableurs Google Sheets, exportables directement ou lisibles par l'API. Le code des scripts est relu pour en extraire les règles, les déclencheurs et les documents produits.",
+  "risks": [
+   "Laisser un ancien déclencheur actif après la bascule envoie des e-mails ou des documents en double.",
+   "Reproduire la logique des scripts sans la revoir transfère les contournements dans la nouvelle application.",
+   "Oublier un script peu visible supprime un traitement dont une équipe dépendait sans le savoir."
+  ],
+  "effortWeeks": {
+   "min": 3,
+   "max": 8
+  },
+  "relatedSolutions": [
+   "outil-automatisation-metier",
+   "application-metier",
+   "dashboard-bi"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il quitter Google Workspace ?",
+    "a": "Non. La connexion, Gmail et Drive restent en place. Seuls les traitements devenus fragiles sont reconstruits dans une application fiable, reliée à Google Workspace pour les comptes et les fichiers."
+   },
+   {
+    "q": "Les automatisations seront-elles surveillées ?",
+    "a": "Oui. Chaque tâche planifiée est journalisée, et une alerte part en cas d'échec, ce qui évite de découvrir un traitement manquant plusieurs jours après qu'il aurait dû s'exécuter."
+   },
+   {
+    "q": "Combien de temps faut-il ?",
+    "a": "Un premier processus, avec sa base de données, ses écrans et ses automatisations, se livre en trois à huit semaines selon le nombre de scripts et de tableurs concernés, à prix ferme."
+   }
+  ]
+ },
+ {
+  "slug": "quickbooks-limite",
+  "name": "un QuickBooks limité",
+  "kind": "saas-limite",
+  "signals": "QuickBooks sert de base de facturation et de comptabilité à beaucoup de petites entreprises, notamment celles qui travaillent à l'international. Quand l'activité grandit, il manque des devis élaborés, un suivi de stocks ou de projets propre au métier, des validations internes et un espace client. Les équipes complètent alors avec des tableurs et ressaisissent les factures.",
+  "problems": [
+   "Les devis élaborés, avec options et calculs propres au métier, se préparent dans des tableurs avant d'être recopiés.",
+   "Le suivi des stocks, des projets ou des interventions reste trop sommaire pour piloter l'activité au quotidien.",
+   "Les validations internes et les droits par rôle manquent quand l'équipe commerciale et administrative s'agrandit.",
+   "Les clients n'ont pas d'espace pour retrouver leurs devis, factures et documents sans demander par e-mail."
+  ],
+  "steps": [
+   {
+    "title": "Recenser les contournements",
+    "text": "Lister les tableurs, ressaisies et échanges d'e-mails qui complètent QuickBooks, puis estimer le temps qu'ils prennent chaque semaine pour fixer les priorités du projet de manière objective."
+   },
+   {
+    "title": "Garder la comptabilité si elle convient",
+    "text": "Décider si QuickBooks reste l'outil comptable, relié à la nouvelle application, ou si la comptabilité passe dans un autre outil adapté au marché français de l'entreprise."
+   },
+   {
+    "title": "Construire l'application métier",
+    "text": "Développer devis, commandes, projets ou stocks et un espace client, avec vos calculs, vos étapes de validation et des écrans adaptés à chaque rôle de l'équipe."
+   },
+   {
+    "title": "Relier et reprendre",
+    "text": "Reprendre clients, articles et historique des factures, puis relier l'application à la comptabilité par API pour que chaque facture soit saisie une seule fois et rapprochée automatiquement."
+   },
+   {
+    "title": "Basculer et vérifier",
+    "text": "Former l'équipe, basculer en début de période, contrôler les premières factures et les rapprochements, puis supprimer les tableurs devenus inutiles une fois les données vérifiées."
+   }
+  ],
+  "dataExtraction": "QuickBooks exporte clients, articles, factures et paiements en tableur, et son API donne accès aux données détaillées. Les pièces sont reprises avec leur numérotation et contrôlées par des totaux par période.",
+  "risks": [
+   "Changer la numérotation des factures en cours d'exercice pose un problème de conformité et de suivi.",
+   "Une synchronisation mal conçue crée des doublons de clients ou de factures dans la comptabilité.",
+   "Garder les tableurs en parallèle après la bascule recrée les ressaisies que le projet devait supprimer."
+  ],
+  "effortWeeks": {
+   "min": 4,
+   "max": 9
+  },
+  "relatedSolutions": [
+   "application-facturation",
+   "application-gestion-commerciale",
+   "portail-client-b2b"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on garder QuickBooks pour la comptabilité ?",
+    "a": "Oui. L'application métier peut envoyer ses factures et paiements vers QuickBooks par API, ou vers un autre outil comptable si l'entreprise préfère changer d'outil en même temps."
+   },
+   {
+    "q": "La facture électronique est-elle prise en compte ?",
+    "a": "Oui. L'application produit des factures aux formats attendus et peut se relier à une plateforme agréée, ce qui prépare l'entreprise aux obligations françaises de facturation électronique."
+   },
+   {
+    "q": "Les clients auront-ils un espace dédié ?",
+    "a": "Oui. Un portail leur permet de consulter leurs devis, de les accepter en ligne, de retrouver leurs factures et de régler en ligne, sans échanges d'e-mails pour chaque demande."
+   }
+  ]
+ }
+]

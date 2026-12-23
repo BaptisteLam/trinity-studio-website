@@ -1,0 +1,191 @@
+[
+ {
+  "slug": "divalto",
+  "name": "Divalto",
+  "kind": "erp-rigide",
+  "signals": "Divalto équipe de nombreuses PME et ETI industrielles et de négoce en France. L'ERP couvre bien la gestion commerciale, les achats, les stocks et la production, mais les processus propres à l'entreprise passent par des développements spécifiques coûteux, les montées de version deviennent des projets à part entière et les équipes terrain ou les clients n'ont pas d'accès simple aux informations dont ils ont besoin.",
+  "problems": [
+   "Chaque adaptation de l'ERP passe par l'intégrateur, coûte cher et complique les montées de version suivantes.",
+   "Les équipes terrain, les commerciaux et les clients n'ont pas d'accès simple et mobile aux informations utiles de l'ERP.",
+   "Les processus particuliers de l'entreprise sont gérés dans des tableurs à côté de l'ERP, avec des ressaisies et des écarts.",
+   "Les écrans sont denses et pensés pour les utilisateurs experts, ce qui ralentit la formation et l'adoption par les autres services."
+  ],
+  "steps": [
+   {
+    "title": "Identifier les vrais irritants",
+    "text": "Recenser les processus gérés hors de l'ERP, les développements spécifiques, les ressaisies et les besoins des équipes terrain, des commerciaux et des clients qui ne trouvent pas leur place dans l'outil actuel."
+   },
+   {
+    "title": "Garder le cœur de l'ERP",
+    "text": "Dans la plupart des cas, Divalto reste le socle pour la comptabilité, les stocks et la production. Les besoins particuliers sont traités par des applications reliées plutôt que par de nouveaux spécifiques."
+   },
+   {
+    "title": "Construire les applications autour",
+    "text": "Développer les applications dont les équipes ont besoin, comme un portail client, une application terrain ou un outil de devis, accessibles sur navigateur et mobile, avec des écrans simples et rapides."
+   },
+   {
+    "title": "Relier les données à l'ERP",
+    "text": "Mettre en place les échanges avec Divalto pour les clients, articles, tarifs, stocks et commandes, afin d'éviter toute ressaisie et de garder l'ERP comme référence unique pour ces données."
+   },
+   {
+    "title": "Alléger les spécifiques",
+    "text": "À chaque application déployée, retirer les développements spécifiques devenus inutiles dans l'ERP, ce qui simplifie les montées de version suivantes et réduit les coûts de maintenance."
+   }
+  ],
+  "dataExtraction": "Les données de Divalto se lisent dans sa base ou par les interfaces d'échange prévues par l'éditeur. Clients, articles, tarifs, stocks et commandes s'échangent en continu avec les applications reliées.",
+  "risks": [
+   "Remplacer tout l'ERP sans nécessité transforme un besoin ciblé en projet long, coûteux et risqué.",
+   "Des échanges mal conçus entre l'ERP et les applications créent des écarts de stock ou de tarifs.",
+   "Ajouter des applications sans retirer les spécifiques devenus inutiles alourdit encore l'ensemble du système."
+  ],
+  "effortWeeks": {
+   "min": 5,
+   "max": 12
+  },
+  "relatedSolutions": [
+   "erp-sur-mesure",
+   "portail-client-b2b",
+   "application-mobile-metier"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il remplacer Divalto ?",
+    "a": "Rarement. L'ERP reste souvent le socle pour la comptabilité, les stocks et la production. Les besoins mal couverts sont traités par des applications reliées, plus simples à faire évoluer que des spécifiques."
+   },
+   {
+    "q": "Les applications seront-elles synchronisées avec l'ERP ?",
+    "a": "Oui. Clients, articles, tarifs, stocks et commandes s'échangent automatiquement, pour que chaque information soit saisie une seule fois et reste cohérente entre l'ERP et les applications."
+   },
+   {
+    "q": "Cela simplifie-t-il les montées de version ?",
+    "a": "Oui. En sortant les besoins particuliers de l'ERP vers des applications reliées, on réduit les développements spécifiques à reprendre à chaque nouvelle version de Divalto."
+   }
+  ]
+ },
+ {
+  "slug": "dossiers-partages",
+  "name": "des dossiers partagés",
+  "kind": "papier-email",
+  "signals": "Dans beaucoup de PME, l'activité repose sur des dossiers partagés sur un serveur, Google Drive ou SharePoint : un dossier par client, un sous-dossier par affaire, des tableurs de suivi et des documents nommés selon des règles que chacun applique à sa façon. Au début, c'est simple. Avec la croissance, on ne sait plus quelle version est la bonne, ni qui fait quoi, ni où en est chaque dossier.",
+  "problems": [
+   "Plusieurs versions d'un même document circulent, et personne ne sait avec certitude laquelle est la bonne à utiliser.",
+   "L'avancement de chaque dossier n'apparaît nulle part : il faut ouvrir les fichiers ou demander aux collègues pour savoir où on en est.",
+   "Les droits d'accès sont gérés à la main, avec des documents sensibles parfois visibles par des personnes qui ne devraient pas les voir.",
+   "Les clients reçoivent leurs documents par e-mail, en pièces jointes trop lourdes ou par des liens de partage qui expirent."
+  ],
+  "steps": [
+   {
+    "title": "Cartographier l'arborescence réelle",
+    "text": "Analyser la structure des dossiers, les règles de nommage, les tableurs de suivi et les documents types, pour comprendre quels dossiers, quelles étapes et quels documents structurent réellement l'activité."
+   },
+   {
+    "title": "Modéliser dossiers et étapes",
+    "text": "Transformer chaque type de dossier en fiche avec un statut, un responsable, des étapes et des documents attendus, afin que l'avancement soit visible sans ouvrir un seul fichier."
+   },
+   {
+    "title": "Construire l'application de suivi",
+    "text": "Développer l'application avec tableau des dossiers, documents versionnés, modèles générés automatiquement, droits par rôle et espace client pour échanger les documents avec les clients en toute sécurité."
+   },
+   {
+    "title": "Reprendre les dossiers vivants",
+    "text": "Importer les dossiers en cours avec leurs documents principaux, en les rattachant aux bons clients, et laisser l'ancienne arborescence en lecture seule pour les archives plus anciennes."
+   },
+   {
+    "title": "Basculer et fermer l'ancien partage",
+    "text": "Former l'équipe, basculer la création des nouveaux dossiers dans l'application, puis passer l'ancien partage en archive consultable pour éviter que les deux systèmes coexistent durablement."
+   }
+  ],
+  "dataExtraction": "Les fichiers des dossiers partagés se lisent directement depuis le serveur ou par l'API de Google Drive et de SharePoint. Les tableurs de suivi donnent les statuts, à recouper avec les dossiers réels.",
+  "risks": [
+   "Reprendre toute l'arborescence historique sans tri transfère le désordre dans le nouvel outil.",
+   "Laisser l'ancien partage modifiable après la bascule crée deux sources de vérité qui divergent rapidement.",
+   "Des droits d'accès mal définis dès le départ exposent des documents sensibles à de mauvais destinataires."
+  ],
+  "effortWeeks": {
+   "min": 3,
+   "max": 8
+  },
+  "relatedSolutions": [
+   "gestion-documentaire-ged",
+   "application-metier",
+   "portail-client-b2b"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il reprendre tous les anciens fichiers ?",
+    "a": "Non. Seuls les dossiers en cours et les documents utiles sont repris. Les archives restent consultables en lecture seule dans l'ancien partage, sans encombrer le nouvel outil."
+   },
+   {
+    "q": "Les clients pourront-ils déposer leurs documents ?",
+    "a": "Oui. Un espace client sécurisé permet de déposer et de récupérer les documents de chaque dossier, sans pièces jointes ni liens de partage qui expirent au mauvais moment."
+   },
+   {
+    "q": "Que devient Google Drive ou SharePoint ?",
+    "a": "Ils peuvent rester pour la bureautique courante. L'application prend en charge les dossiers métier, leurs étapes et leurs documents, avec un suivi clair de l'avancement de chacun."
+   }
+  ]
+ },
+ {
+  "slug": "jira-detourne",
+  "name": "un Jira détourné",
+  "kind": "saas-limite",
+  "signals": "Jira est conçu pour les équipes de développement d'applications web. Beaucoup d'entreprises l'ont pourtant étendu à d'autres usages : demandes clients, achats, recrutements, validations internes ou suivi de production. Les tableaux, champs personnalisés et automatisations s'empilent, les équipes non techniques s'y perdent, et chaque nouveau besoin rend la configuration plus fragile et plus coûteuse en licences.",
+  "problems": [
+   "Les équipes non techniques trouvent l'outil complexe et contournent Jira avec des e-mails, des messageries et des tableurs.",
+   "Les champs personnalisés, flux et automatisations empilés rendent la configuration fragile et difficile à faire évoluer.",
+   "Les clients ou partenaires externes ne peuvent pas suivre leurs demandes sans licences supplémentaires ou accès complexes.",
+   "Le coût des licences augmente avec chaque utilisateur ajouté, y compris pour des personnes qui ne font que consulter."
+  ],
+  "steps": [
+   {
+    "title": "Séparer les usages",
+    "text": "Distinguer ce qui relève vraiment du développement d'applications web, où Jira reste pertinent, des processus métier qui y ont été ajoutés faute de mieux, comme les demandes clients ou les validations internes."
+   },
+   {
+    "title": "Décrire les processus métier",
+    "text": "Pour chaque processus détourné, décrire les étapes, les rôles, les informations nécessaires, les délais et les notifications attendues, avec les personnes qui le vivent au quotidien."
+   },
+   {
+    "title": "Construire l'application métier",
+    "text": "Développer une application simple pour ces processus, avec des écrans adaptés à chaque rôle, un portail pour les clients ou partenaires, et des tableaux de bord compréhensibles par tous."
+   },
+   {
+    "title": "Reprendre les tickets utiles",
+    "text": "Exporter les tickets ouverts et l'historique récent des processus concernés depuis Jira, les nettoyer et les importer dans l'application en conservant les commentaires et les pièces jointes utiles."
+   },
+   {
+    "title": "Recentrer Jira sur l'application web",
+    "text": "Basculer les processus métier dans l'application, retirer de Jira les tableaux et champs devenus inutiles, et réduire le nombre de licences aux seules équipes de développement."
+   }
+  ],
+  "dataExtraction": "Jira exporte les tickets, champs, commentaires et pièces jointes en tableur ou par son API. Les champs personnalisés demandent un travail de correspondance avec le modèle de données de la nouvelle application.",
+  "risks": [
+   "Reproduire tous les champs personnalisés de Jira recrée la même complexité dans la nouvelle application.",
+   "Couper l'accès aux anciens tickets trop tôt prive les équipes de l'historique dont elles ont encore besoin.",
+   "Oublier une automatisation existante fait disparaître une notification ou une validation sans que personne ne s'en aperçoive."
+  ],
+  "effortWeeks": {
+   "min": 4,
+   "max": 9
+  },
+  "relatedSolutions": [
+   "application-metier",
+   "outil-automatisation-metier",
+   "application-sav-ticketing"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il abandonner Jira ?",
+    "a": "Non, pas pour le développement d'applications web, où il reste très adapté. On sort de Jira les processus métier qui y ont été ajoutés et que les équipes non techniques vivent mal."
+   },
+   {
+    "q": "Les clients pourront-ils suivre leurs demandes ?",
+    "a": "Oui. Un portail simple leur permet de déposer une demande, de suivre son avancement et d'échanger avec l'équipe, sans licence ni formation particulière à prévoir."
+   },
+   {
+    "q": "Combien coûte ce type de projet ?",
+    "a": "Le coût dépend du nombre de processus à reprendre. Un premier processus, avec portail et tableaux de bord, se réalise en quatre à neuf semaines, à prix ferme et sans licence par utilisateur."
+   }
+  ]
+ }
+]

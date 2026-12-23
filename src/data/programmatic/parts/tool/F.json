@@ -1,0 +1,105 @@
+[
+ {
+  "slug": "quickbooks",
+  "noPairs": true,
+  "name": "QuickBooks",
+  "vendor": "Intuit",
+  "category": "compta",
+  "whatItIs": "QuickBooks est l'outil de comptabilité en ligne d'Intuit, très répandu dans le monde anglo-saxon et utilisé en France par des TPE, des PME et des filiales de groupes étrangers. Il couvre la facturation, les achats, la banque, la TVA et le suivi de trésorerie.",
+  "integration": "QuickBooks Online expose une API REST sécurisée par OAuth 2.0, qui permet de lire et créer clients, fournisseurs, produits, factures, avoirs, paiements et écritures. Des webhooks signalent les modifications pour éviter d'interroger l'API en continu. Les quotas d'appels, la gestion des taxes et la correspondance du plan de comptes avec les usages français sont les points à cadrer avant de concevoir les échanges.",
+  "interfaces": [
+   "REST",
+   "Webhooks"
+  ],
+  "commonFlows": [
+   "Création des factures et avoirs émis par une application métier, avec leurs comptes de produits et taux de TVA.",
+   "Remontée des paiements reçus pour mettre à jour les statuts et arrêter les relances.",
+   "Envoi des factures fournisseurs validées dans un circuit d'approbation, pièce jointe comprise.",
+   "Consolidation du chiffre d'affaires et des encours d'une filiale dans le reporting du groupe."
+  ],
+  "pitfalls": [
+   "Les jetons OAuth expirent régulièrement et doivent être renouvelés automatiquement, sinon les échanges s'arrêtent sans alerte visible.",
+   "Le paramétrage des taxes diffère selon la version du pays : chaque taux de TVA français doit être vérifié avant les premiers envois.",
+   "Les quotas d'appels limitent les imports massifs, qu'il faut regrouper par lots et étaler dans le temps."
+  ],
+  "effortDays": {
+   "min": 3,
+   "max": 7
+  },
+  "relatedSolutions": [
+   "application-facturation",
+   "outil-automatisation-metier",
+   "dashboard-bi",
+   "plateforme-saas-abonnement"
+  ],
+  "questions": [
+   {
+    "q": "QuickBooks a-t-il une API ?",
+    "a": "Oui, QuickBooks Online propose une API REST complète sécurisée par OAuth 2.0, avec des webhooks qui signalent les créations et modifications de factures, de paiements et de tiers."
+   },
+   {
+    "q": "Peut-on envoyer les factures d'une application métier vers QuickBooks ?",
+    "a": "Oui. Chaque facture validée est créée dans QuickBooks avec ses lignes, ses comptes et sa TVA, et le paiement enregistré dans QuickBooks remonte ensuite dans l'application."
+   },
+   {
+    "q": "QuickBooks convient-il à une filiale française d'un groupe étranger ?",
+    "a": "C'est un cas fréquent. Le connecteur alimente QuickBooks pour la comptabilité locale et extrait les chiffres utiles au reporting du groupe, en respectant les obligations françaises vérifiées avec l'expert-comptable."
+   },
+   {
+    "q": "Combien coûte une intégration QuickBooks ?",
+    "a": "Trois à sept jours de développement, soit environ 1 500 à 5 000 €, hors licences QuickBooks. Le nombre de flux et la reprise éventuelle d'historique expliquent l'écart. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "colissimo-api",
+  "name": "Colissimo (API)",
+  "vendor": "La Poste",
+  "category": "logistique",
+  "whatItIs": "Colissimo est le service de livraison de colis de La Poste, utilisé par une grande partie des marchands français pour les envois à domicile, en point de retrait et à l'international. Les entreprises sous contrat accèdent à ses services web pour automatiser leurs expéditions.",
+  "integration": "Les services web Colissimo permettent de générer les étiquettes d'expédition et les documents douaniers, de choisir un point de retrait et de préparer les retours. Le suivi des colis s'obtient par une API de suivi de La Poste, avec des statuts normalisés. L'accès demande un contrat Colissimo et ses identifiants, et les formats d'étiquette doivent correspondre aux imprimantes thermiques de l'entrepôt.",
+  "interfaces": [
+   "REST",
+   "SOAP"
+  ],
+  "commonFlows": [
+   "Génération automatique de l'étiquette et du numéro de suivi dès qu'une commande est préparée.",
+   "Choix du point de retrait par le client pendant la commande, transmis avec l'expédition.",
+   "Remontée des statuts de livraison vers la commande et notification du client à chaque étape.",
+   "Création d'étiquettes de retour depuis l'espace client ou le service après-vente."
+  ],
+  "pitfalls": [
+   "Les poids et dimensions saisis approximativement entraînent des refacturations : ils doivent venir de la fiche article ou d'une pesée.",
+   "Les envois hors Union européenne exigent des données douanières complètes, sans quoi le colis reste bloqué au départ.",
+   "Un format d'étiquette mal choisi produit des impressions illisibles sur les imprimantes thermiques et ralentit la préparation."
+  ],
+  "effortDays": {
+   "min": 3,
+   "max": 6
+  },
+  "relatedSolutions": [
+   "application-logistique",
+   "application-gestion-commerciale",
+   "application-sav-ticketing",
+   "portail-client-b2b"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il un contrat Colissimo pour utiliser l'API ?",
+    "a": "Oui, les services web d'expédition sont réservés aux entreprises sous contrat, qui reçoivent des identifiants dédiés. Le suivi des colis est accessible par l'API de suivi de La Poste."
+   },
+   {
+    "q": "Colissimo en direct ou une plateforme multi-transporteurs ?",
+    "a": "Le direct convient quand Colissimo porte l'essentiel des envois. Une plateforme multi-transporteurs comme Sendcloud devient utile dès qu'on compare plusieurs transporteurs selon le poids ou la destination."
+   },
+   {
+    "q": "Peut-on proposer les points de retrait au client ?",
+    "a": "Oui. Le client choisit son point de retrait pendant la commande, et l'identifiant du point est transmis avec l'expédition pour générer la bonne étiquette dès la préparation."
+   },
+   {
+    "q": "Combien coûte une intégration Colissimo ?",
+    "a": "Trois à six jours de développement, soit environ 1 500 à 4 500 €, hors licences Colissimo. Le nombre de services utilisés, comme les retours ou l'international, explique l'écart. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ }
+]

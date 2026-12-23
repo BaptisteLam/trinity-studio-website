@@ -1,0 +1,191 @@
+[
+ {
+  "slug": "oracle-forms",
+  "name": "une application Oracle Forms",
+  "kind": "application-vieillissante",
+  "signals": "Oracle Forms a servi pendant des années à construire des applications de gestion robustes sur des bases Oracle, dans l'industrie, la finance, la santé ou les collectivités. Ces applications fonctionnent encore, mais leur interface date, leur déploiement dépend de composants anciens, les compétences se raréfient et chaque évolution coûte cher alors que les utilisateurs attendent un outil web moderne.",
+  "problems": [
+   "Les développeurs qui maîtrisent Oracle Forms se font rares et leurs interventions deviennent coûteuses et difficiles à planifier.",
+   "L'interface ancienne ralentit les utilisateurs et rend la formation des nouveaux arrivants longue et pénible.",
+   "Le déploiement repose sur des composants techniques anciens qui posent des problèmes de sécurité et de compatibilité.",
+   "Ouvrir l'application à des partenaires, à des clients ou à des usages mobiles demande des développements lourds."
+  ],
+  "steps": [
+   {
+    "title": "Inventorier écrans et traitements",
+    "text": "Recenser les écrans, les états, les traitements stockés en base et les utilisateurs de chacun, pour distinguer les fonctions indispensables de celles qui ne servent plus et qu'il est inutile de reprendre."
+   },
+   {
+    "title": "Extraire la logique de la base",
+    "text": "Relire les procédures, déclencheurs et paquets PL/SQL qui portent une grande partie des règles métier, et documenter ces règles avec les utilisateurs clés avant de concevoir la nouvelle application."
+   },
+   {
+    "title": "Construire une application web",
+    "text": "Développer une application web moderne avec les mêmes objets métier, des écrans repensés pour les usages actuels et une interface de programmation qui ouvre les données aux autres outils."
+   },
+   {
+    "title": "Réutiliser ou migrer la base",
+    "text": "Selon le contexte, garder la base Oracle existante dans un premier temps ou migrer les données vers une base plus simple à exploiter, avec des contrôles de cohérence complets."
+   },
+   {
+    "title": "Basculer par modules",
+    "text": "Remplacer les écrans module par module, en gardant l'ancienne application accessible en lecture, puis arrêter les composants Forms une fois tous les usages couverts et validés."
+   }
+  ],
+  "dataExtraction": "Les données vivent dans une base Oracle, accessible en SQL et exportable table par table. Une grande partie des règles est codée en PL/SQL dans la base elle-même, ce qui impose de relire ce code avant toute migration.",
+  "risks": [
+   "Une règle métier cachée dans un déclencheur de base est perdue si le code PL/SQL n'est pas relu en entier.",
+   "Migrer la base et l'interface en même temps augmente fortement le risque d'erreur par rapport à une approche en deux temps.",
+   "Les états imprimés et exports réglementaires oubliés dans l'analyse manquent le jour de la bascule."
+  ],
+  "effortWeeks": {
+   "min": 8,
+   "max": 16
+  },
+  "relatedSolutions": [
+   "application-metier",
+   "erp-sur-mesure",
+   "application-gestion-metier"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on garder notre base Oracle ?",
+    "a": "Oui. La nouvelle application peut s'appuyer sur la base existante dans un premier temps, ce qui réduit les risques, puis les données peuvent être migrées plus tard vers une base plus simple à exploiter."
+   },
+   {
+    "q": "Que deviennent les traitements en PL/SQL ?",
+    "a": "Ils sont relus et classés. Certains restent en base, d'autres sont réécrits dans l'application, et ceux qui ne servent plus sont abandonnés après validation avec les utilisateurs concernés."
+   },
+   {
+    "q": "Combien de temps dure une migration depuis Oracle Forms ?",
+    "a": "Il faut compter de huit à seize semaines selon le nombre d'écrans, de traitements et d'états, avec une bascule module par module qui limite les perturbations pour les équipes."
+   }
+  ]
+ },
+ {
+  "slug": "hubspot-trop-cher",
+  "name": "un HubSpot devenu trop cher",
+  "kind": "saas-limite",
+  "signals": "HubSpot séduit par sa prise en main rapide et ses offres gratuites. Avec la croissance, les besoins poussent vers les éditions supérieures : plus d'utilisateurs, plus de contacts, des objets personnalisés, des automatisations avancées. La facture annuelle grimpe fortement alors que l'équipe n'utilise qu'une partie des fonctions et contourne encore l'outil pour ses processus propres, comme les devis complexes ou le suivi après-vente.",
+  "problems": [
+   "Le passage aux éditions supérieures multiplie la facture annuelle pour quelques fonctions réellement nécessaires au quotidien.",
+   "La facturation au nombre de contacts pénalise les entreprises qui ont de grandes bases de prospects ou de clients.",
+   "Les processus propres au métier, comme les devis complexes ou le suivi après-vente, restent dans des tableurs à côté.",
+   "Les données clés sont liées à l'outil, et les exporter proprement avec leurs historiques demande un vrai travail."
+  ],
+  "steps": [
+   {
+    "title": "Comparer usages et coûts",
+    "text": "Mesurer les fonctions réellement utilisées, le nombre d'utilisateurs, la taille de la base et le coût sur plusieurs années, pour savoir si un CRM sur-mesure est plus rentable dans votre cas."
+   },
+   {
+    "title": "Décrire le processus commercial",
+    "text": "Formaliser les étapes de vente, les informations utiles, les automatisations indispensables et les liens avec les devis, la facturation et l'après-vente, à partir du travail quotidien des équipes."
+   },
+   {
+    "title": "Construire le CRM sur-mesure",
+    "text": "Développer un CRM sans licence par utilisateur ni par contact, avec les automatisations utiles, les devis intégrés et des connexions vers l'ERP, la facturation et l'outil d'e-mailing."
+   },
+   {
+    "title": "Reprendre contacts et historiques",
+    "text": "Exporter contacts, entreprises, affaires, activités et notes, nettoyer les doublons et les fiches obsolètes, puis charger les données dans le nouveau CRM en contrôlant les volumes."
+   },
+   {
+    "title": "Basculer avant l'échéance",
+    "text": "Planifier la bascule avant le renouvellement de l'abonnement, former les équipes sur leurs nouveaux écrans et garder un export complet archivé pour retrouver l'historique en cas de besoin."
+   }
+  ],
+  "dataExtraction": "Les données HubSpot s'exportent depuis l'interface ou par son API, objet par objet, avec les associations entre contacts, entreprises et affaires. Les propriétés personnalisées et les historiques d'activités demandent une correspondance précise.",
+  "risks": [
+   "Les formulaires du site et les séquences d'e-mails oubliés dans l'analyse cessent de fonctionner le jour de la bascule.",
+   "Basculer après la date de renouvellement engage une année d'abonnement supplémentaire inutile.",
+   "Reprendre tous les contacts sans nettoyage transporte des milliers de fiches obsolètes dans le nouvel outil."
+  ],
+  "effortWeeks": {
+   "min": 5,
+   "max": 10
+  },
+  "relatedSolutions": [
+   "crm-b2b-sur-mesure",
+   "outil-automatisation-metier",
+   "configurateur-cpq"
+  ],
+  "questions": [
+   {
+    "q": "Un CRM sur-mesure revient-il moins cher que HubSpot ?",
+    "a": "Souvent oui sur trois ans dès que l'équipe dépasse quelques utilisateurs en édition avancée, car il n'y a plus de licence par utilisateur ni par contact. Le simulateur et une comparaison chiffrée le confirment pour votre cas."
+   },
+   {
+    "q": "Peut-on garder l'e-mailing marketing ?",
+    "a": "Oui. Les campagnes peuvent passer par un outil d'e-mailing dédié comme Brevo ou Mailchimp, relié au CRM sur-mesure, ce qui coûte en général bien moins cher que les éditions marketing avancées."
+   },
+   {
+    "q": "Les formulaires de notre site continueront-ils de fonctionner ?",
+    "a": "Oui, à condition de les recenser au cadrage. Chaque formulaire est reconnecté au nouveau CRM avant la bascule, et les nouveaux contacts arrivent directement avec leur origine."
+   }
+  ]
+ },
+ {
+  "slug": "planning-mural",
+  "name": "un planning mural ou un tableau magnétique",
+  "kind": "papier-email",
+  "signals": "Dans beaucoup d'ateliers, d'entreprises de chantier ou de services, le planning vit sur un grand tableau magnétique ou un planning mural. Il est visible de tous et facile à modifier, tant que tout le monde est dans le même bureau. Dès que les équipes se dispersent, que les changements se multiplient ou que la direction veut des chiffres, le tableau devient une source d'erreurs, de photos envoyées par téléphone et d'appels incessants.",
+  "problems": [
+   "Les équipes sur le terrain ne voient pas les changements de dernière minute et partent sur la mauvaise mission.",
+   "Personne ne garde l'historique des plannings, ce qui empêche de mesurer la charge, les retards ou la rentabilité.",
+   "Une seule personne sait réellement organiser le tableau, et la moindre absence de sa part désorganise toute l'activité.",
+   "Les heures réalisées et les déplacements sont ressaisis à la main pour la paie et la facturation chaque mois."
+  ],
+  "steps": [
+   {
+    "title": "Photographier et décrire le tableau",
+    "text": "Relever les lignes, les colonnes, les codes couleur, les aimants et les règles implicites du tableau avec la personne qui l'organise, pour comprendre la logique réelle du planning."
+   },
+   {
+    "title": "Modéliser ressources et missions",
+    "text": "Décrire les équipes, les compétences, les véhicules, les chantiers ou missions et leurs contraintes, pour construire un planning numérique qui respecte exactement les mêmes règles que le tableau."
+   },
+   {
+    "title": "Construire un planning partagé",
+    "text": "Développer un planning visuel par glisser-déposer, accessible au bureau sur grand écran et sur téléphone pour les équipes, avec notification à chaque changement qui les concerne."
+   },
+   {
+    "title": "Relier temps et facturation",
+    "text": "Faire remonter les heures réalisées, les trajets et les remarques depuis le terrain, puis préparer automatiquement les éléments de paie et de facturation à partir du planning réel."
+   },
+   {
+    "title": "Basculer en douceur",
+    "text": "Afficher le planning numérique sur un écran à la place du tableau pendant quelques semaines, recueillir les remarques des équipes, puis décrocher définitivement le tableau."
+   }
+  ],
+  "dataExtraction": "Un tableau mural n'a pas d'export : les ressources, les codes et les règles se relèvent avec son organisateur, et les plannings récents se reconstituent à partir de photos ou de tableurs si un historique est utile.",
+  "risks": [
+   "Oublier une règle implicite du tableau, comme un code couleur, crée des erreurs de planification dès les premiers jours.",
+   "Un outil plus complexe que le tableau décourage la personne qui organise le planning et l'équipe revient aux aimants.",
+   "Des équipes terrain sans accès simple sur téléphone continuent d'appeler le bureau pour connaître leur planning."
+  ],
+  "effortWeeks": {
+   "min": 3,
+   "max": 7
+  },
+  "relatedSolutions": [
+   "application-gestion-metier",
+   "application-mobile-metier",
+   "application-gestion-projet"
+  ],
+  "questions": [
+   {
+    "q": "Le planning numérique sera-t-il aussi simple que le tableau ?",
+    "a": "Oui, c'est la condition du succès. Il reprend la même logique visuelle avec un glisser-déposer, s'affiche sur grand écran au bureau et se consulte d'un coup d'œil sur téléphone par les équipes."
+   },
+   {
+    "q": "Les équipes seront-elles prévenues des changements ?",
+    "a": "Oui. Chaque modification qui concerne une personne lui envoie une notification sur son téléphone, avec la mission, l'adresse et les informations utiles, ce qui supprime les appels de vérification."
+   },
+   {
+    "q": "Peut-on en tirer des chiffres pour la direction ?",
+    "a": "Oui. Le planning réel, les heures et les trajets alimentent des tableaux de bord sur la charge, l'occupation des équipes et la rentabilité des missions, impossibles à obtenir avec un tableau mural."
+   }
+  ]
+ }
+]

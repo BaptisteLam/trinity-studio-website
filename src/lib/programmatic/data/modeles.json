@@ -1,0 +1,2877 @@
+{
+ "groups": [
+  "Argent et facturation",
+  "Ventes et relation client",
+  "Équipes et planning",
+  "Stocks, achats et maintenance",
+  "Documents et conformité",
+  "Pilotage et rentabilité"
+ ],
+ "items": [
+  {
+   "slug": "suivi-des-devis",
+   "name": "Suivi des devis",
+   "group": 0,
+   "intro": "Un tableau pour suivre chaque devis envoyé, sa date de relance, son statut et le taux de transformation.",
+   "columns": [
+    "N° devis",
+    "Client",
+    "Date d’envoi",
+    "Montant HT",
+    "Statut",
+    "Prochaine relance",
+    "Jours depuis envoi",
+    "Motif de perte"
+   ],
+   "steps": [
+    "Saisissez chaque devis à l’envoi : numéro, client, date et montant.",
+    "Choisissez le statut dans la liste déroulante et mettez à jour après chaque échange.",
+    "Planifiez la prochaine relance : la ligne passe en orange au-delà de dix jours sans réponse.",
+    "Une fois par semaine, triez par statut pour relancer ce qui est en attente.",
+    "Chaque mois, comptez les devis signés et envoyés pour suivre votre taux de transformation."
+   ],
+   "limits": [
+    {
+     "title": "Les relances dépendent de la mémoire de chacun",
+     "text": "Le fichier montre ce qui est en retard, mais n’envoie rien : il faut penser à regarder."
+    },
+    {
+     "title": "Pas d’historique des échanges",
+     "text": "Les e-mails et appels restent ailleurs, sans lien avec le devis."
+    },
+    {
+     "title": "Un seul utilisateur à la fois",
+     "text": "Dès que plusieurs commerciaux le partagent, les versions divergent."
+    }
+   ],
+   "next": [
+    {
+     "label": "Automatiser la relance de devis",
+     "href": "/automatiser/relance-de-devis"
+    },
+    {
+     "label": "Automatiser la génération de devis",
+     "href": "/automatiser/generation-de-devis"
+    },
+    {
+     "label": "Application web pour le directeur commercial",
+     "href": "/pour/directeur-commercial"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Comment calculer le taux de transformation ?",
+     "a": "Nombre de devis signés divisé par le nombre de devis envoyés sur la même période. Comptez en montant et en nombre : les deux racontent des choses différentes."
+    },
+    {
+     "q": "Quand ce fichier ne suffit-il plus ?",
+     "a": "Quand plusieurs personnes émettent des devis, que des relances sont oubliées ou que vous voulez un reporting sans le reconstituer à la main."
+    }
+   ],
+   "alert": "Devis envoyé depuis plus de 10 jours"
+  },
+  {
+   "slug": "relance-factures-impayees",
+   "name": "Relance des factures impayées",
+   "group": 0,
+   "intro": "Un échéancier des factures clients avec le retard en jours, l’indemnité forfaitaire de 40 € et une estimation des pénalités.",
+   "columns": [
+    "N° facture",
+    "Client",
+    "Date de facture",
+    "Échéance",
+    "Montant TTC",
+    "Payée le",
+    "Jours de retard",
+    "Taux annuel (%)",
+    "Pénalités estimées",
+    "Dernière relance"
+   ],
+   "steps": [
+    "Saisissez chaque facture émise avec sa date d’échéance et son montant TTC.",
+    "Indiquez la date de paiement dès l’encaissement : la ligne sort du retard.",
+    "Saisissez le taux de pénalité de vos conditions de règlement (au moins trois fois le taux d’intérêt légal).",
+    "Triez par jours de retard décroissant et relancez en commençant par le haut.",
+    "Notez la date de chaque relance pour ne pas relancer deux fois le même jour."
+   ],
+   "limits": [
+    {
+     "title": "La relance reste manuelle",
+     "text": "Le fichier signale les retards, mais c’est vous qui écrivez et envoyez."
+    },
+    {
+     "title": "Le paiement est saisi à la main",
+     "text": "Il faut rapprocher le relevé bancaire pour renseigner la date de règlement."
+    },
+    {
+     "title": "Aucun envoi tracé",
+     "text": "Les e-mails de relance et leurs réponses sont ailleurs."
+    }
+   ],
+   "next": [
+    {
+     "label": "Automatiser la relance des factures impayées",
+     "href": "/automatiser/relance-factures-impayees"
+    },
+    {
+     "label": "Calculateur de pénalités de retard",
+     "href": "/calculateur-penalites-retard-paiement"
+    },
+    {
+     "label": "Application web pour le directeur financier",
+     "href": "/pour/directeur-financier-daf"
+    }
+   ],
+   "faq": [
+    {
+     "q": "L’indemnité de 40 € est-elle dans le calcul ?",
+     "a": "Le modèle estime les pénalités ; l’indemnité forfaitaire de recouvrement de 40 € s’y ajoute pour chaque facture payée en retard entre professionnels. Le calculateur en ligne l’inclut."
+    },
+    {
+     "q": "Le taux est-il obligatoire ?",
+     "a": "Le taux de pénalité doit figurer dans vos conditions de règlement et ne peut pas être inférieur à trois fois le taux d’intérêt légal. Vérifiez avec votre conseil."
+    }
+   ],
+   "alert": "Facture en retard"
+  },
+  {
+   "slug": "suivi-de-stock",
+   "name": "Suivi de stock",
+   "group": 3,
+   "intro": "Un tableau de stock avec seuil d’alerte, valeur du stock et indicateur de réapprovisionnement.",
+   "columns": [
+    "Référence",
+    "Désignation",
+    "Stock actuel",
+    "Seuil d’alerte",
+    "Prix d’achat HT",
+    "Valeur du stock",
+    "À commander ?",
+    "Fournisseur"
+   ],
+   "steps": [
+    "Listez vos références avec leur stock actuel et un seuil d’alerte réaliste.",
+    "Mettez à jour le stock après chaque entrée et sortie.",
+    "Les lignes sous le seuil passent en orange et affichent « Oui » dans « À commander ».",
+    "Regroupez les références à commander par fournisseur.",
+    "Faites un comptage physique d’une partie des références chaque semaine."
+   ],
+   "limits": [
+    {
+     "title": "Les mouvements sont saisis à la main",
+     "text": "Un oubli de saisie fausse le stock sans que rien ne le signale."
+    },
+    {
+     "title": "Pas de traçabilité",
+     "text": "On ne sait pas qui a retiré quoi ni quand."
+    },
+    {
+     "title": "Le seuil est fixe",
+     "text": "Il ne tient pas compte de la consommation récente ni du délai du fournisseur."
+    }
+   ],
+   "next": [
+    {
+     "label": "Automatiser le réapprovisionnement du stock",
+     "href": "/automatiser/reapprovisionnement-stock"
+    },
+    {
+     "label": "Automatiser l’inventaire tournant",
+     "href": "/automatiser/inventaire-tournant"
+    },
+    {
+     "label": "Remplacer un suivi de stock sur tableur",
+     "href": "/remplacer/suivi-de-stock-sur-tableur"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Comment fixer le seuil d’alerte ?",
+     "a": "Consommation moyenne par jour × délai de livraison du fournisseur, plus une marge de sécurité. Commencez prudent et ajustez après quelques semaines."
+    },
+    {
+     "q": "Peut-on suivre plusieurs entrepôts ?",
+     "a": "Avec ce modèle, ajoutez une colonne « Emplacement » ; au-delà de deux ou trois lieux, un outil dédié devient préférable."
+    }
+   ],
+   "alert": "Stock sous le seuil"
+  },
+  {
+   "slug": "planning-equipe-hebdomadaire",
+   "name": "Planning d’équipe hebdomadaire",
+   "group": 2,
+   "intro": "Un planning de semaine par personne avec total d’heures et contrôle de la durée maximale.",
+   "columns": [
+    "Salarié",
+    "Lundi (h)",
+    "Mardi (h)",
+    "Mercredi (h)",
+    "Jeudi (h)",
+    "Vendredi (h)",
+    "Samedi (h)",
+    "Total semaine",
+    "Contrôle 48 h"
+   ],
+   "steps": [
+    "Saisissez le nom de chaque salarié et ses heures prévues par jour.",
+    "Le total de la semaine se calcule seul.",
+    "Une ligne passe en orange si la durée maximale hebdomadaire de 48 heures est dépassée.",
+    "Dupliquez la feuille pour chaque semaine.",
+    "Communiquez le planning dès qu’il est validé."
+   ],
+   "limits": [
+    {
+     "title": "Pas de règles de repos",
+     "text": "Le fichier ne vérifie ni le repos quotidien ni le repos hebdomadaire."
+    },
+    {
+     "title": "Pas de gestion des absences",
+     "text": "Congés et arrêts doivent être recoupés à la main."
+    },
+    {
+     "title": "Diffusion manuelle",
+     "text": "Chacun doit recevoir la bonne version, sans notification."
+    }
+   ],
+   "next": [
+    {
+     "label": "Automatiser le planning des équipes",
+     "href": "/automatiser/planning-des-equipes"
+    },
+    {
+     "label": "Automatiser le pointage et les heures",
+     "href": "/automatiser/pointage-et-heures"
+    },
+    {
+     "label": "Remplacer un planning sur tableur",
+     "href": "/remplacer/planning-sur-tableur"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Les limites légales sont-elles prises en compte ?",
+     "a": "Seule la durée maximale hebdomadaire de 48 heures est contrôlée. Les repos, les durées quotidiennes et les règles de votre convention restent à vérifier."
+    },
+    {
+     "q": "Comment gérer les équipes tournantes ?",
+     "a": "Ajoutez une colonne « Poste » et une feuille par roulement. Au-delà, un outil de planning dédié est plus sûr."
+    }
+   ],
+   "alert": "Durée hebdomadaire maximale dépassée"
+  },
+  {
+   "slug": "suivi-des-conges",
+   "name": "Suivi des congés",
+   "group": 2,
+   "intro": "Un tableau de soldes de congés avec jours acquis, pris et restants, et une liste des absences.",
+   "columns": [
+    "Salarié",
+    "Date de début",
+    "Date de fin",
+    "Type",
+    "Jours ouvrés",
+    "Validé par",
+    "Statut"
+   ],
+   "steps": [
+    "Chaque demande est saisie avec ses dates et son type.",
+    "Le nombre de jours ouvrés se calcule seul.",
+    "Le responsable choisit le statut : les demandes en attente sont en orange.",
+    "Faites un récapitulatif annuel par salarié avec un tableau croisé.",
+    "Contrôlez les chevauchements avant de valider."
+   ],
+   "limits": [
+    {
+     "title": "Pas de solde automatique",
+     "text": "Les droits acquis et le solde sont à tenir à la main."
+    },
+    {
+     "title": "Pas de contrôle de couverture",
+     "text": "Le fichier ne signale pas qu’une équipe se retrouve vide."
+    },
+    {
+     "title": "Jours fériés à renseigner",
+     "text": "Le calcul des jours ouvrés ne connaît pas vos jours fériés locaux."
+    }
+   ],
+   "next": [
+    {
+     "label": "Automatiser les demandes de congés",
+     "href": "/automatiser/demandes-de-conges"
+    },
+    {
+     "label": "Application web pour le DRH",
+     "href": "/pour/directeur-des-ressources-humaines"
+    },
+    {
+     "label": "Automatiser le planning des équipes",
+     "href": "/automatiser/planning-des-equipes"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Comment prendre en compte les jours fériés ?",
+     "a": "La fonction de jours ouvrés accepte une liste de jours fériés en troisième argument : listez-les dans une feuille et référencez-la."
+    },
+    {
+     "q": "Convient-il à une grande équipe ?",
+     "a": "Jusqu’à une vingtaine de personnes, oui. Au-delà, les chevauchements et les soldes deviennent difficiles à tenir."
+    }
+   ],
+   "alert": "Demande en attente de validation"
+  },
+  {
+   "slug": "suivi-des-heures-par-projet",
+   "name": "Suivi des heures par projet",
+   "group": 5,
+   "intro": "Un tableau de saisie des heures par projet avec coût, montant à facturer et temps consommé par rapport au budget.",
+   "columns": [
+    "Date",
+    "Collaborateur",
+    "Projet",
+    "Heures",
+    "Taux horaire (€)",
+    "Coût",
+    "Facturable ?",
+    "Commentaire"
+   ],
+   "steps": [
+    "Saisissez vos heures chaque jour, pas en fin de semaine.",
+    "Choisissez si le temps est facturable.",
+    "Créez un tableau croisé dynamique par projet pour obtenir le total.",
+    "Comparez le total au budget d’heures vendu.",
+    "Facturez à partir du détail, sans reconstituer de mémoire."
+   ],
+   "limits": [
+    {
+     "title": "La saisie dépend de la discipline",
+     "text": "Les heures oubliées sont perdues, et personne ne rappelle."
+    },
+    {
+     "title": "Consolidation manuelle",
+     "text": "Rassembler les fichiers de plusieurs personnes est un travail en soi."
+    },
+    {
+     "title": "Pas de lien avec la facture",
+     "text": "La facture se prépare à part, à partir de ce détail."
+    }
+   ],
+   "next": [
+    {
+     "label": "Automatiser la facturation du temps passé",
+     "href": "/automatiser/facturation-du-temps-passe"
+    },
+    {
+     "label": "Automatiser le suivi de rentabilité par projet",
+     "href": "/automatiser/suivi-de-rentabilite-projets"
+    },
+    {
+     "label": "Application web pour le directeur de projet",
+     "href": "/pour/directeur-de-projet"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Comment obtenir le total par projet ?",
+     "a": "Sélectionnez le tableau et insérez un tableau croisé dynamique : projet en lignes, heures en valeurs."
+    },
+    {
+     "q": "Peut-on suivre le budget restant ?",
+     "a": "Ajoutez une feuille avec le budget d’heures par projet et une formule qui soustrait le total consommé."
+    }
+   ],
+   "alert": null
+  },
+  {
+   "slug": "budget-previsionnel-tresorerie",
+   "name": "Prévision de trésorerie sur 13 semaines",
+   "group": 0,
+   "intro": "Un plan de trésorerie sur 13 semaines : encaissements, décaissements, solde et alerte sous le seuil.",
+   "columns": [
+    "Semaine",
+    "Solde de départ",
+    "Encaissements",
+    "Décaissements",
+    "Solde de fin",
+    "Seuil minimum",
+    "Alerte"
+   ],
+   "steps": [
+    "Saisissez le solde bancaire de départ en première ligne.",
+    "Pour chaque semaine, indiquez les encaissements attendus et les décaissements prévus.",
+    "Reportez le solde de fin dans le solde de départ de la semaine suivante.",
+    "Fixez un seuil minimum : les semaines sous le seuil passent en orange.",
+    "Mettez à jour chaque semaine avec le réalisé."
+   ],
+   "limits": [
+    {
+     "title": "Les prévisions sont déclaratives",
+     "text": "Elles reposent sur les échéances théoriques, pas sur les retards réels des clients."
+    },
+    {
+     "title": "Report du solde manuel",
+     "text": "Il faut recopier le solde de fin dans la semaine suivante."
+    },
+    {
+     "title": "Pas de rapprochement bancaire",
+     "text": "Le réalisé se met à jour à la main."
+    }
+   ],
+   "next": [
+    {
+     "label": "Automatiser le suivi de trésorerie",
+     "href": "/automatiser/suivi-de-tresorerie"
+    },
+    {
+     "label": "Automatiser la relance des factures impayées",
+     "href": "/automatiser/relance-factures-impayees"
+    },
+    {
+     "label": "Application web pour le directeur financier",
+     "href": "/pour/directeur-financier-daf"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Pourquoi 13 semaines ?",
+     "a": "C’est un horizon assez court pour être fiable et assez long pour anticiper un creux. Beaucoup de directions financières l’utilisent comme horizon de pilotage."
+    },
+    {
+     "q": "Un plan de trésorerie remplace-t-il un expert-comptable ?",
+     "a": "Non : c’est un outil de pilotage. Les hypothèses et le financement se discutent avec votre expert-comptable."
+    }
+   ],
+   "alert": "Solde sous le seuil minimum"
+  },
+  {
+   "slug": "notes-de-frais",
+   "name": "Notes de frais",
+   "group": 0,
+   "intro": "Un tableau de notes de frais avec catégorie, TVA, plafond par catégorie et statut de validation.",
+   "columns": [
+    "Date",
+    "Salarié",
+    "Catégorie",
+    "Montant TTC",
+    "TVA récupérable",
+    "Justificatif joint ?",
+    "Plafond OK ?",
+    "Statut"
+   ],
+   "steps": [
+    "Chaque salarié saisit ses dépenses avec la catégorie et le montant TTC.",
+    "Indiquez si le justificatif est joint.",
+    "Le plafond repas (modifiable) signale les dépassements.",
+    "Le responsable valide ou refuse.",
+    "À la fin du mois, additionnez les notes validées par salarié."
+   ],
+   "limits": [
+    {
+     "title": "Justificatifs hors fichier",
+     "text": "Les tickets sont dans des enveloppes ou des e-mails, séparés des lignes."
+    },
+    {
+     "title": "Pas de circuit de validation",
+     "text": "Le fichier ne prévient personne qu’une note attend."
+    },
+    {
+     "title": "Barème kilométrique à part",
+     "text": "Les indemnités kilométriques se calculent dans un autre tableau."
+    }
+   ],
+   "next": [
+    {
+     "label": "Automatiser les notes de frais",
+     "href": "/automatiser/notes-de-frais"
+    },
+    {
+     "label": "Application web pour le responsable comptable",
+     "href": "/pour/responsable-comptable"
+    },
+    {
+     "label": "Automatiser la validation des achats",
+     "href": "/automatiser/validation-des-achats"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Quel plafond de repas appliquer ?",
+     "a": "Le plafond de ce modèle (25 €) est un exemple à adapter à votre politique de frais. Il n’a pas de valeur légale."
+    },
+    {
+     "q": "Les justificatifs doivent-ils être conservés ?",
+     "a": "Oui, pendant les durées prévues par la réglementation comptable et fiscale. Vérifiez avec votre expert-comptable."
+    }
+   ],
+   "alert": "Plafond dépassé"
+  },
+  {
+   "slug": "suivi-des-clients-et-affaires",
+   "name": "Suivi des clients et des affaires",
+   "group": 1,
+   "intro": "Un mini-CRM sur tableur : prospects, étape, montant estimé, prochaine action et valeur pondérée du pipeline.",
+   "columns": [
+    "Entreprise",
+    "Contact",
+    "Étape",
+    "Montant estimé",
+    "Probabilité (%)",
+    "Valeur pondérée",
+    "Prochaine action",
+    "Date prochaine action"
+   ],
+   "steps": [
+    "Créez une ligne par affaire avec l’entreprise et le contact.",
+    "Choisissez l’étape et estimez une probabilité honnête.",
+    "Notez toujours la prochaine action et sa date : elle passe en orange si elle est en retard.",
+    "Additionnez la valeur pondérée pour prévoir le chiffre d’affaires.",
+    "Faites le point chaque semaine, ligne par ligne."
+   ],
+   "limits": [
+    {
+     "title": "Pas d’historique d’échanges",
+     "text": "Les e-mails et appels ne sont pas rattachés à la fiche."
+    },
+    {
+     "title": "Une seule version à la fois",
+     "text": "Dès que plusieurs commerciaux l’utilisent, les modifications se croisent."
+    },
+    {
+     "title": "Aucun rappel automatique",
+     "text": "Les actions en retard sont visibles, mais personne n’est prévenu."
+    }
+   ],
+   "next": [
+    {
+     "label": "Application web pour le directeur commercial",
+     "href": "/pour/directeur-commercial"
+    },
+    {
+     "label": "Remplacer un CRM sur tableur",
+     "href": "/remplacer/crm-sur-tableur"
+    },
+    {
+     "label": "Automatiser le reporting commercial",
+     "href": "/automatiser/reporting-commercial"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Comment estimer la probabilité ?",
+     "a": "Basez-vous sur votre historique : part des affaires gagnées à chaque étape. À défaut, restez prudent plutôt qu’optimiste."
+    },
+    {
+     "q": "Jusqu’à combien d’affaires ce modèle tient-il ?",
+     "a": "Quelques dizaines d’affaires actives par commercial. Au-delà, ou à plusieurs, un CRM devient nécessaire."
+    }
+   ],
+   "alert": "Action en retard"
+  },
+  {
+   "slug": "suivi-des-contrats-et-echeances",
+   "name": "Suivi des contrats et échéances",
+   "group": 4,
+   "intro": "Un tableau des contrats avec date d’échéance, préavis, délai restant et alerte avant la date limite de résiliation.",
+   "columns": [
+    "Contrat",
+    "Contrepartie",
+    "Date de début",
+    "Date d’échéance",
+    "Préavis (jours)",
+    "Date limite de résiliation",
+    "Jours restants",
+    "Montant annuel"
+   ],
+   "steps": [
+    "Listez chaque contrat avec sa date d’échéance et son préavis.",
+    "La date limite de résiliation se calcule seule.",
+    "La ligne passe en orange à moins de soixante jours de la date limite.",
+    "Décidez de reconduire ou de résilier avant cette date.",
+    "Archivez le contrat signé et son avenant dans un dossier unique."
+   ],
+   "limits": [
+    {
+     "title": "Pas de lien avec le document",
+     "text": "Le contrat signé est ailleurs, et la clause exacte aussi."
+    },
+    {
+     "title": "Pas d’alerte envoyée",
+     "text": "Le tableau avertit seulement si quelqu’un l’ouvre."
+    },
+    {
+     "title": "Pas d’historique des renégociations",
+     "text": "Les avenants et les prix passés ne sont pas conservés."
+    }
+   ],
+   "next": [
+    {
+     "label": "Automatiser le renouvellement de contrats",
+     "href": "/automatiser/renouvellement-de-contrats"
+    },
+    {
+     "label": "Automatiser les contrats et signatures",
+     "href": "/automatiser/signature-et-contrats"
+    },
+    {
+     "label": "Application web pour le responsable juridique",
+     "href": "/pour/responsable-juridique"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Qu’est-ce que le préavis ?",
+     "a": "C’est le délai à respecter avant l’échéance pour résilier ou ne pas reconduire un contrat. Il figure dans les conditions du contrat."
+    },
+    {
+     "q": "Les clauses de tacite reconduction ?",
+     "a": "Selon le type de contrat, des informations préalables au client peuvent être obligatoires. Vérifiez avec votre conseil."
+    }
+   ],
+   "alert": "Date limite de résiliation dans moins de 60 jours"
+  },
+  {
+   "slug": "suivi-des-reclamations",
+   "name": "Suivi des réclamations clients",
+   "group": 1,
+   "intro": "Un registre de réclamations avec gravité, responsable, délai de réponse et cause récurrente.",
+   "columns": [
+    "Date",
+    "Client",
+    "Objet",
+    "Gravité",
+    "Responsable",
+    "Réponse apportée le",
+    "Délai (jours)",
+    "Cause",
+    "Statut"
+   ],
+   "steps": [
+    "Enregistrez chaque réclamation le jour même.",
+    "Attribuez une gravité et un responsable.",
+    "Notez la date de réponse : le délai se calcule seul.",
+    "Classez la cause pour repérer ce qui revient.",
+    "Faites une revue mensuelle des causes récurrentes."
+   ],
+   "limits": [
+    {
+     "title": "Pas d’échéance automatique",
+     "text": "Une réclamation sans réponse n’est vue que si quelqu’un regarde."
+    },
+    {
+     "title": "Pièces séparées",
+     "text": "Les photos, e-mails et bons de livraison restent hors du fichier."
+    },
+    {
+     "title": "Pas d’accusé de réception",
+     "text": "Le client n’est pas prévenu automatiquement de la prise en charge."
+    }
+   ],
+   "next": [
+    {
+     "label": "Automatiser le traitement des réclamations",
+     "href": "/automatiser/traitement-des-reclamations"
+    },
+    {
+     "label": "Application web pour le service client",
+     "href": "/pour/responsable-service-client"
+    },
+    {
+     "label": "Application web pour le responsable qualité",
+     "href": "/pour/responsable-qualite"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Quel délai de réponse viser ?",
+     "a": "Cela dépend de votre activité et de vos engagements. Fixez un délai par gravité et suivez-le : l’important est de répondre dans le délai annoncé."
+    },
+    {
+     "q": "À quoi sert la cause ?",
+     "a": "À repérer les problèmes qui reviennent et à les traiter à la source, pas seulement dossier par dossier."
+    }
+   ],
+   "alert": "Réclamation sans réponse"
+  },
+  {
+   "slug": "suivi-de-maintenance-preventive",
+   "name": "Suivi de maintenance préventive",
+   "group": 3,
+   "intro": "Un planning d’entretien par équipement avec périodicité, prochaine échéance et alerte avant la date.",
+   "columns": [
+    "Équipement",
+    "Localisation",
+    "Périodicité (jours)",
+    "Dernière intervention",
+    "Prochaine échéance",
+    "Jours restants",
+    "Intervenant",
+    "Observations"
+   ],
+   "steps": [
+    "Listez chaque équipement avec sa périodicité d’entretien.",
+    "Renseignez la date de la dernière intervention.",
+    "La prochaine échéance se calcule seule.",
+    "Les lignes à moins de trente jours passent en orange.",
+    "Après chaque intervention, mettez à jour la date et notez les observations."
+   ],
+   "limits": [
+    {
+     "title": "Aucun ordre de travail",
+     "text": "Le fichier signale l’échéance, mais ne la planifie ni ne l’affecte."
+    },
+    {
+     "title": "Pas de stock de pièces",
+     "text": "Les pièces nécessaires ne sont pas vérifiées."
+    },
+    {
+     "title": "Pas d’historique détaillé",
+     "text": "Seule la dernière intervention est visible."
+    }
+   ],
+   "next": [
+    {
+     "label": "Automatiser la maintenance préventive",
+     "href": "/automatiser/maintenance-preventive"
+    },
+    {
+     "label": "Application web pour le responsable maintenance",
+     "href": "/pour/responsable-maintenance"
+    },
+    {
+     "label": "Automatiser les contrôles réglementaires",
+     "href": "/automatiser/controles-reglementaires"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Les contrôles réglementaires sont-ils à part ?",
+     "a": "Oui : ajoutez une colonne « Réglementaire » pour les distinguer, car leur périodicité est imposée."
+    },
+    {
+     "q": "Comment suivre des équipements nombreux ?",
+     "a": "Au-delà de quelques dizaines, un outil de maintenance avec ordres de travail devient préférable."
+    }
+   ],
+   "alert": "Échéance dans moins de 30 jours"
+  },
+  {
+   "slug": "suivi-des-commandes-fournisseurs",
+   "name": "Suivi des commandes fournisseurs",
+   "group": 3,
+   "intro": "Un tableau de commandes d’achat avec date de livraison prévue, retard et rapprochement de la facture.",
+   "columns": [
+    "N° commande",
+    "Fournisseur",
+    "Date de commande",
+    "Livraison prévue",
+    "Livré le",
+    "Retard (jours)",
+    "Montant HT",
+    "Facture reçue ?",
+    "Payée ?"
+   ],
+   "steps": [
+    "Saisissez chaque commande avec la livraison prévue.",
+    "Notez la date de livraison réelle à la réception.",
+    "Les livraisons en retard passent en orange.",
+    "Cochez la réception de la facture et son paiement.",
+    "Avant paiement, comparez commande, livraison et facture."
+   ],
+   "limits": [
+    {
+     "title": "Relances manuelles",
+     "text": "Aucun rappel n’est envoyé au fournisseur."
+    },
+    {
+     "title": "Rapprochement visuel",
+     "text": "Le contrôle commande-livraison-facture se fait à l’œil."
+    },
+    {
+     "title": "Pas de budget en cours",
+     "text": "Les engagements par service ne sont pas consolidés."
+    }
+   ],
+   "next": [
+    {
+     "label": "Automatiser les commandes fournisseurs",
+     "href": "/automatiser/commandes-fournisseurs"
+    },
+    {
+     "label": "Automatiser la validation des achats",
+     "href": "/automatiser/validation-des-achats"
+    },
+    {
+     "label": "Application web pour le responsable achats",
+     "href": "/pour/responsable-achats"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Qu’est-ce que le contrôle en trois points ?",
+     "a": "Comparer la commande, la réception et la facture avant de payer : c’est la meilleure protection contre les erreurs de prix et de quantités."
+    },
+    {
+     "q": "Peut-on suivre les achats par service ?",
+     "a": "Ajoutez une colonne « Service » et un tableau croisé pour consolider les engagements."
+    }
+   ],
+   "alert": "Livraison en retard"
+  },
+  {
+   "slug": "suivi-des-formations-et-habilitations",
+   "name": "Suivi des formations et habilitations",
+   "group": 2,
+   "intro": "Un tableau des formations et habilitations par salarié avec date de validité et alerte avant expiration.",
+   "columns": [
+    "Salarié",
+    "Formation / habilitation",
+    "Date d’obtention",
+    "Validité (mois)",
+    "Date d’expiration",
+    "Jours restants",
+    "Organisme",
+    "Attestation jointe ?"
+   ],
+   "steps": [
+    "Saisissez chaque formation ou habilitation avec sa date et sa durée de validité.",
+    "La date d’expiration se calcule seule.",
+    "Les lignes à moins de quatre-vingt-dix jours passent en orange.",
+    "Planifiez le renouvellement avant l’expiration.",
+    "Classez l’attestation et cochez sa présence."
+   ],
+   "limits": [
+    {
+     "title": "Alertes uniquement visuelles",
+     "text": "Personne n’est prévenu si le fichier reste fermé."
+    },
+    {
+     "title": "Attestations hors fichier",
+     "text": "Les justificatifs sont dans des dossiers à part."
+    },
+    {
+     "title": "Pas de blocage d’affectation",
+     "text": "Rien n’empêche d’affecter une personne dont l’habilitation a expiré."
+    }
+   ],
+   "next": [
+    {
+     "label": "Automatiser le suivi des formations",
+     "href": "/automatiser/suivi-des-formations"
+    },
+    {
+     "label": "Automatiser les certificats et habilitations",
+     "href": "/automatiser/certificats-et-habilitations"
+    },
+    {
+     "label": "Application web pour le responsable formation",
+     "href": "/pour/responsable-formation"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Quelle durée de validité renseigner ?",
+     "a": "Celle indiquée sur l’attestation ou fixée par la réglementation applicable. En cas de doute, demandez à l’organisme de formation."
+    },
+    {
+     "q": "Peut-on suivre les sous-traitants ?",
+     "a": "Oui : ajoutez-les dans le même tableau avec une colonne « Entreprise »."
+    }
+   ],
+   "alert": "Expiration dans moins de 90 jours"
+  },
+  {
+   "slug": "registre-des-traitements-rgpd",
+   "name": "Registre des traitements RGPD simplifié",
+   "group": 4,
+   "intro": "Un registre simplifié des traitements de données personnelles : finalité, catégories de données, base légale, durée et sous-traitants.",
+   "columns": [
+    "Traitement",
+    "Finalité",
+    "Catégories de données",
+    "Personnes concernées",
+    "Base légale",
+    "Destinataires / sous-traitants",
+    "Durée de conservation",
+    "Mesures de sécurité",
+    "Dernière revue"
+   ],
+   "steps": [
+    "Listez chaque traitement de données personnelles de votre activité.",
+    "Pour chacun, précisez la finalité, les données, les personnes et la base légale.",
+    "Indiquez la durée de conservation et les mesures de sécurité.",
+    "Listez les destinataires et sous-traitants.",
+    "Revoyez le registre au moins une fois par an."
+   ],
+   "limits": [
+    {
+     "title": "Un tableur n’est pas un système de conformité",
+     "text": "Il documente mais n’applique pas les durées ni les droits des personnes."
+    },
+    {
+     "title": "Les demandes d’exercice de droits sont à part",
+     "text": "Le délai d’un mois n’est suivi nulle part."
+    },
+    {
+     "title": "Mise à jour irrégulière",
+     "text": "Un registre non revu devient vite faux."
+    }
+   ],
+   "next": [
+    {
+     "label": "Automatiser le registre RGPD",
+     "href": "/automatiser/registre-rgpd"
+    },
+    {
+     "label": "Application web pour le responsable conformité",
+     "href": "/pour/responsable-conformite"
+    },
+    {
+     "label": "RGPD et application web métier",
+     "href": "/questions/rgpd-et-application-web-metier"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Le registre est-il obligatoire ?",
+     "a": "Il l’est pour la plupart des organisations qui traitent des données personnelles. Les exceptions sont étroites ; vérifiez avec votre conseil ou le délégué à la protection des données."
+    },
+    {
+     "q": "Ce modèle suffit-il pour un contrôle ?",
+     "a": "C’est une base simplifiée. Un contrôle attend un registre complet et à jour ; faites-le valider par votre conseil."
+    }
+   ],
+   "alert": null
+  },
+  {
+   "slug": "calcul-de-rentabilite-par-projet",
+   "name": "Calcul de rentabilité par projet",
+   "group": 5,
+   "intro": "Un tableau qui compare, pour chaque projet, le montant vendu aux coûts réels et calcule la marge.",
+   "columns": [
+    "Projet",
+    "Client",
+    "Montant vendu HT",
+    "Heures passées",
+    "Coût horaire (€)",
+    "Achats et frais",
+    "Coût total",
+    "Marge (€)",
+    "Marge (%)"
+   ],
+   "steps": [
+    "Saisissez le montant vendu de chaque projet.",
+    "Reportez les heures passées et le coût horaire moyen.",
+    "Ajoutez les achats et frais refacturables ou non.",
+    "La marge en euros et en pourcentage se calcule seule.",
+    "Les projets sous 20 % de marge passent en orange : le seuil se modifie."
+   ],
+   "limits": [
+    {
+     "title": "Heures saisies ailleurs",
+     "text": "Les heures viennent d’un autre fichier, ressaisies ici."
+    },
+    {
+     "title": "Coût horaire moyen",
+     "text": "Un taux unique lisse des profils très différents."
+    },
+    {
+     "title": "Calcul a posteriori",
+     "text": "La marge se lit à la fin, quand il est trop tard pour agir."
+    }
+   ],
+   "next": [
+    {
+     "label": "Automatiser le suivi de rentabilité par projet",
+     "href": "/automatiser/suivi-de-rentabilite-projets"
+    },
+    {
+     "label": "Automatiser la facturation du temps passé",
+     "href": "/automatiser/facturation-du-temps-passe"
+    },
+    {
+     "label": "Application web pour le directeur technique",
+     "href": "/pour/directeur-technique"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Quel coût horaire utiliser ?",
+     "a": "Le salaire chargé divisé par les heures effectivement travaillées, éventuellement majoré des frais de structure. Utilisez la même base pour tous vos projets."
+    },
+    {
+     "q": "Quelle marge viser ?",
+     "a": "Elle dépend de votre activité. L’important est de la connaître avant la fin du projet pour pouvoir agir."
+    }
+   ],
+   "alert": "Marge inférieure à 20 %"
+  },
+  {
+   "slug": "suivi-des-abonnements-et-outils",
+   "name": "Suivi des abonnements et outils",
+   "group": 5,
+   "intro": "Un inventaire des abonnements de l’entreprise avec coût annuel, nombre d’utilisateurs, date de renouvellement et alerte avant échéance.",
+   "columns": [
+    "Outil",
+    "Usage",
+    "Responsable",
+    "Coût mensuel",
+    "Coût annuel",
+    "Utilisateurs payés",
+    "Utilisateurs actifs",
+    "Date de renouvellement",
+    "Jours avant renouvellement",
+    "Décision"
+   ],
+   "steps": [
+    "Listez tous les abonnements, même petits : ils s’additionnent.",
+    "Indiquez le coût, le nombre de comptes payés et de comptes réellement actifs.",
+    "Saisissez la date de renouvellement : la ligne passe en orange à moins de 45 jours.",
+    "Décidez pour chaque outil : garder, renégocier ou résilier.",
+    "Refaites le point chaque trimestre."
+   ],
+   "limits": [
+    {
+     "title": "Les dates se perdent",
+     "text": "Le fichier alerte seulement s’il est ouvert."
+    },
+    {
+     "title": "Utilisation à vérifier ailleurs",
+     "text": "Le nombre d’utilisateurs actifs se relève dans chaque outil."
+    },
+    {
+     "title": "Pas de vue consolidée des données",
+     "text": "On ne voit pas quelles données sont dans quel outil."
+    }
+   ],
+   "next": [
+    {
+     "label": "Abonnements cumulés : les remplacer",
+     "href": "/remplacer/abonnements-saas-cumules"
+    },
+    {
+     "label": "Sur-mesure ou SaaS : calculateur",
+     "href": "/sur-mesure-ou-saas"
+    },
+    {
+     "label": "Checklist : audit des outils",
+     "href": "/checklists/audit-des-outils-de-l-entreprise"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Pourquoi compter les utilisateurs actifs ?",
+     "a": "Parce que payer des comptes inutilisés est la source d’économie la plus simple."
+    },
+    {
+     "q": "Quand remplacer plusieurs abonnements par un seul outil ?",
+     "a": "Quand ils se recoupent et que les équipes ressaisissent des données entre eux."
+    }
+   ],
+   "alert": "Renouvellement dans moins de 45 jours"
+  },
+  {
+   "slug": "inventaire-du-materiel-informatique",
+   "name": "Inventaire du matériel informatique",
+   "group": 4,
+   "intro": "Un parc de matériel avec utilisateur, date d’achat, garantie et âge, pour planifier les renouvellements.",
+   "columns": [
+    "Équipement",
+    "Numéro de série",
+    "Utilisateur",
+    "Date d’achat",
+    "Prix d’achat",
+    "Garantie (mois)",
+    "Fin de garantie",
+    "Âge (années)",
+    "État"
+   ],
+   "steps": [
+    "Listez chaque équipement avec son numéro de série et son utilisateur.",
+    "Renseignez la date d’achat et la durée de garantie.",
+    "La fin de garantie et l’âge se calculent seuls.",
+    "Marquez l’état et planifiez les renouvellements.",
+    "Mettez à jour à chaque arrivée et départ de salarié."
+   ],
+   "limits": [
+    {
+     "title": "Mise à jour manuelle",
+     "text": "Les mouvements ne sont pas détectés automatiquement."
+    },
+    {
+     "title": "Pas de suivi des logiciels installés",
+     "text": "Seul le matériel est listé."
+    },
+    {
+     "title": "Pas de lien avec les achats",
+     "text": "Les factures sont ailleurs."
+    }
+   ],
+   "next": [
+    {
+     "label": "Application web pour le DSI de PME",
+     "href": "/pour/dsi-de-pme"
+    },
+    {
+     "label": "Automatiser l’onboarding d’un salarié",
+     "href": "/automatiser/onboarding-salarie"
+    },
+    {
+     "label": "Qu’est-ce qu’un système d’information ?",
+     "href": "/questions/qu-est-ce-qu-un-systeme-d-information"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Quelle durée de vie prévoir ?",
+     "a": "Elle dépend de l’usage et de l’équipement ; suivez l’âge et l’état plutôt qu’une règle unique."
+    },
+    {
+     "q": "Faut-il suivre les petits équipements ?",
+     "a": "Ceux qui ont de la valeur ou des données, oui ; le reste peut être regroupé."
+    }
+   ],
+   "alert": "Équipement à remplacer"
+  },
+  {
+   "slug": "suivi-des-candidats",
+   "name": "Suivi des candidats",
+   "group": 2,
+   "intro": "Un tableau de recrutement avec étape, source, prochain contact et délai depuis la candidature.",
+   "columns": [
+    "Candidat",
+    "Poste",
+    "Source",
+    "Date de candidature",
+    "Étape",
+    "Prochain contact",
+    "Jours depuis candidature",
+    "Commentaire"
+   ],
+   "steps": [
+    "Saisissez chaque candidature à réception.",
+    "Mettez l’étape à jour après chaque échange.",
+    "Notez la date du prochain contact : la ligne passe en orange si elle est dépassée.",
+    "Analysez les sources pour savoir lesquelles amènent des embauches.",
+    "Répondez à tous les candidats, y compris les refus."
+   ],
+   "limits": [
+    {
+     "title": "Données personnelles",
+     "text": "Le tableau contient des données sensibles : limitez l’accès et fixez une durée de conservation."
+    },
+    {
+     "title": "Pas d’envoi de messages",
+     "text": "Les réponses sont à écrire à la main."
+    },
+    {
+     "title": "Pas de planning d’entretiens",
+     "text": "L’agenda est géré ailleurs."
+    }
+   ],
+   "next": [
+    {
+     "label": "Automatiser le suivi des candidats",
+     "href": "/automatiser/recrutement-suivi-candidats"
+    },
+    {
+     "label": "Application web pour le DRH",
+     "href": "/pour/directeur-des-ressources-humaines"
+    },
+    {
+     "label": "Checklist : RGPD d’une application web",
+     "href": "/checklists/rgpd-application-web"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Combien de temps conserver les candidatures ?",
+     "a": "Définissez une durée courte (souvent deux ans maximum sans nouvelle sollicitation) et informez les candidats. Vérifiez avec votre conseil."
+    },
+    {
+     "q": "Comment mesurer l’efficacité du recrutement ?",
+     "a": "Par le délai entre candidature et offre, et le nombre d’embauches par source."
+    }
+   ],
+   "alert": "Contact en retard"
+  },
+  {
+   "slug": "onboarding-nouveau-salarie",
+   "name": "Onboarding d’un nouveau salarié",
+   "group": 2,
+   "intro": "Une liste de tâches à réaliser avant, pendant et après l’arrivée d’un salarié, avec responsable et échéance.",
+   "columns": [
+    "Tâche",
+    "Moment",
+    "Responsable",
+    "Échéance",
+    "Fait ?",
+    "Commentaire"
+   ],
+   "steps": [
+    "Dupliquez la feuille pour chaque arrivée.",
+    "Adaptez la liste de tâches au poste.",
+    "Attribuez un responsable et une échéance à chaque tâche.",
+    "Cochez au fur et à mesure : les retards passent en orange.",
+    "Faites un point au bout d’un mois avec le salarié."
+   ],
+   "limits": [
+    {
+     "title": "Pas de création automatique des accès",
+     "text": "Les comptes et droits sont créés ailleurs."
+    },
+    {
+     "title": "Les rappels sont manuels",
+     "text": "Personne n’est prévenu qu’une tâche est en retard."
+    },
+    {
+     "title": "Pas de signature des documents",
+     "text": "Contrat et règlement sont gérés à part."
+    }
+   ],
+   "next": [
+    {
+     "label": "Automatiser l’arrivée d’un salarié",
+     "href": "/automatiser/onboarding-salarie"
+    },
+    {
+     "label": "Application web pour le DRH",
+     "href": "/pour/directeur-des-ressources-humaines"
+    },
+    {
+     "label": "Modèle : inventaire du matériel informatique",
+     "href": "/modeles/inventaire-du-materiel-informatique"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Que contient un bon onboarding ?",
+     "a": "Les accès et le matériel prêts, l’accueil, la présentation de l’équipe, les objectifs de la première période et un point régulier."
+    },
+    {
+     "q": "Qui doit le piloter ?",
+     "a": "Le manager, appuyé par les RH et l’informatique."
+    }
+   ],
+   "alert": "Tâche en retard"
+  },
+  {
+   "slug": "suivi-des-interventions",
+   "name": "Suivi des interventions",
+   "group": 3,
+   "intro": "Un registre d’interventions avec technicien, durée, pièces utilisées et statut de facturation.",
+   "columns": [
+    "Date",
+    "Client",
+    "Site / adresse",
+    "Technicien",
+    "Nature",
+    "Durée (h)",
+    "Pièces (€)",
+    "Taux horaire (€)",
+    "Montant à facturer",
+    "Facturé ?"
+   ],
+   "steps": [
+    "Saisissez chaque intervention le jour même.",
+    "Renseignez la durée, les pièces et le taux horaire.",
+    "Le montant à facturer se calcule seul.",
+    "Les interventions non facturées passent en orange.",
+    "Facturez chaque semaine à partir de ce registre."
+   ],
+   "limits": [
+    {
+     "title": "Saisie au bureau",
+     "text": "Les informations remontent du terrain avec du retard."
+    },
+    {
+     "title": "Pas de planning",
+     "text": "Les rendez-vous sont gérés dans un autre outil."
+    },
+    {
+     "title": "Pas de photos ni signatures",
+     "text": "Les preuves d’intervention sont à part."
+    }
+   ],
+   "next": [
+    {
+     "label": "Automatiser le dispatch des interventions",
+     "href": "/automatiser/dispatch-interventions"
+    },
+    {
+     "label": "Comment gérer un planning d’interventions",
+     "href": "/questions/comment-gerer-un-planning-d-interventions"
+    },
+    {
+     "label": "Application mobile métier",
+     "href": "/solutions/application-mobile-metier"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Comment éviter les oublis de facturation ?",
+     "a": "En suivant le statut « facturé » et en revoyant les lignes non facturées chaque semaine."
+    },
+    {
+     "q": "Faut-il saisir sur le terrain ?",
+     "a": "C’est préférable : une saisie immédiate évite les oublis de pièces."
+    }
+   ],
+   "alert": "Intervention à facturer"
+  },
+  {
+   "slug": "suivi-de-chantier",
+   "name": "Suivi de chantier",
+   "group": 3,
+   "intro": "Un tableau de chantier avec budget, dépenses, avancement et marge prévisionnelle.",
+   "columns": [
+    "Chantier",
+    "Client",
+    "Budget vendu HT",
+    "Dépenses à ce jour",
+    "Avancement (%)",
+    "Coût prévisionnel final",
+    "Marge prévisionnelle",
+    "Statut"
+   ],
+   "steps": [
+    "Saisissez le budget vendu de chaque chantier.",
+    "Mettez à jour les dépenses et l’avancement chaque semaine.",
+    "Le coût final prévisionnel est extrapolé de l’avancement.",
+    "Les chantiers dont la marge est négative passent en orange.",
+    "Comparez avec le budget pour agir avant la fin."
+   ],
+   "limits": [
+    {
+     "title": "Extrapolation simple",
+     "text": "Le calcul suppose un avancement proportionnel aux dépenses."
+    },
+    {
+     "title": "Dépenses saisies à la main",
+     "text": "Heures, matériaux et sous-traitance viennent de plusieurs sources."
+    },
+    {
+     "title": "Pas de photos ni de réserves",
+     "text": "Le suivi qualitatif est à part."
+    }
+   ],
+   "next": [
+    {
+     "label": "Comment suivre un chantier en temps réel",
+     "href": "/questions/comment-suivre-un-chantier-en-temps-reel"
+    },
+    {
+     "label": "Outil de gestion de chantier et BTP",
+     "href": "/solutions/application-chantier-btp"
+    },
+    {
+     "label": "Entreprise générale du bâtiment",
+     "href": "/metiers/entreprise-generale-du-batiment"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Comment mesurer l’avancement ?",
+     "a": "Par le travail réalisé par rapport au travail prévu, pas par les dépenses. Utilisez des jalons mesurables."
+    },
+    {
+     "q": "Quand agir ?",
+     "a": "Dès que la marge prévisionnelle se dégrade, pas à la clôture."
+    }
+   ],
+   "alert": "Marge prévisionnelle négative"
+  },
+  {
+   "slug": "planning-de-production",
+   "name": "Planning de production",
+   "group": 3,
+   "intro": "Un planning d’ordres de fabrication avec quantités, dates et retard, par poste de charge.",
+   "columns": [
+    "N° ordre",
+    "Produit",
+    "Quantité",
+    "Poste",
+    "Début prévu",
+    "Fin prévue",
+    "Fin réelle",
+    "Retard (jours)",
+    "Statut"
+   ],
+   "steps": [
+    "Saisissez chaque ordre de fabrication avec son poste et ses dates.",
+    "Renseignez la fin réelle à l’achèvement.",
+    "Les ordres en retard passent en orange.",
+    "Triez par poste pour équilibrer la charge.",
+    "Revoyez le planning chaque jour avec l’atelier."
+   ],
+   "limits": [
+    {
+     "title": "Pas de calcul de capacité",
+     "text": "Le fichier ne vérifie pas que le poste peut tout absorber."
+    },
+    {
+     "title": "Pas de lien avec le stock",
+     "text": "Les matières ne sont pas contrôlées."
+    },
+    {
+     "title": "Mises à jour au bureau",
+     "text": "L’atelier ne saisit pas directement."
+    }
+   ],
+   "next": [
+    {
+     "label": "Directeur de production",
+     "href": "/pour/directeur-de-production"
+    },
+    {
+     "label": "Atelier de sous-traitance industrielle",
+     "href": "/metiers/atelier-de-sous-traitance-industrielle"
+    },
+    {
+     "label": "Modèle : suivi de stock",
+     "href": "/modeles/suivi-de-stock"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Comment lisser la charge ?",
+     "a": "En visualisant le nombre d’heures par poste et par semaine, puis en décalant les ordres non urgents."
+    },
+    {
+     "q": "Quand passer à un outil de planification ?",
+     "a": "Quand les aléas obligent à replanifier plusieurs fois par jour."
+    }
+   ],
+   "alert": "Ordre en retard"
+  },
+  {
+   "slug": "suivi-des-tournees-de-livraison",
+   "name": "Suivi des tournées de livraison",
+   "group": 3,
+   "intro": "Un registre de livraisons avec chauffeur, créneau, statut et incidents.",
+   "columns": [
+    "Date",
+    "Chauffeur",
+    "Client",
+    "Adresse",
+    "Créneau prévu",
+    "Heure réelle",
+    "Statut",
+    "Incident"
+   ],
+   "steps": [
+    "Saisissez les livraisons de la journée avec leur créneau.",
+    "Renseignez l’heure réelle et le statut.",
+    "Notez tout incident (absent, refus, dommage).",
+    "Les livraisons reportées ou en échec passent en orange.",
+    "Analysez les causes chaque semaine."
+   ],
+   "limits": [
+    {
+     "title": "Pas de suivi en temps réel",
+     "text": "Le statut est saisi après coup."
+    },
+    {
+     "title": "Pas d’optimisation de tournée",
+     "text": "L’ordre des arrêts est décidé ailleurs."
+    },
+    {
+     "title": "Pas de preuve de livraison",
+     "text": "La signature du client n’est pas conservée."
+    }
+   ],
+   "next": [
+    {
+     "label": "Automatiser le suivi des livraisons",
+     "href": "/automatiser/suivi-des-livraisons"
+    },
+    {
+     "label": "Transporteur routier",
+     "href": "/metiers/transporteur-routier"
+    },
+    {
+     "label": "Directeur logistique",
+     "href": "/pour/directeur-logistique"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Comment informer les clients ?",
+     "a": "Par un message automatique avec le créneau, ce que fait un outil dédié mais pas un tableur."
+    },
+    {
+     "q": "Que mesurer ?",
+     "a": "Le taux de livraison dans le créneau et le taux d’échec au premier passage."
+    }
+   ],
+   "alert": "Livraison reportée ou en échec"
+  },
+  {
+   "slug": "tableau-de-bord-commercial",
+   "name": "Tableau de bord commercial",
+   "group": 1,
+   "intro": "Un suivi mensuel des ventes avec objectif, réalisé, écart et taux d’atteinte.",
+   "columns": [
+    "Mois",
+    "Objectif de chiffre d’affaires",
+    "Réalisé",
+    "Écart",
+    "Atteinte (%)",
+    "Nouveaux clients",
+    "Devis envoyés",
+    "Devis signés",
+    "Taux de transformation (%)"
+   ],
+   "steps": [
+    "Fixez l’objectif mensuel de chiffre d’affaires.",
+    "Saisissez le réalisé, les devis envoyés et signés.",
+    "L’écart et les taux se calculent seuls.",
+    "Les mois sous 80 % d’atteinte passent en orange.",
+    "Commentez chaque écart en réunion commerciale."
+   ],
+   "limits": [
+    {
+     "title": "Les chiffres sont ressaisis",
+     "text": "Ils viennent de la facturation et du suivi des devis."
+    },
+    {
+     "title": "Pas de détail par commercial ou client",
+     "text": "Le fichier est agrégé."
+    },
+    {
+     "title": "Vue rétrospective",
+     "text": "Il ne prévoit pas les ventes à venir."
+    }
+   ],
+   "next": [
+    {
+     "label": "Automatiser le reporting commercial",
+     "href": "/automatiser/reporting-commercial"
+    },
+    {
+     "label": "Directeur commercial",
+     "href": "/pour/directeur-commercial"
+    },
+    {
+     "label": "Modèle : suivi des devis",
+     "href": "/modeles/suivi-des-devis"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Quels indicateurs suivre en plus ?",
+     "a": "Le panier moyen, le délai de signature et la répartition par source."
+    },
+    {
+     "q": "Comment prévoir les ventes ?",
+     "a": "En pondérant les affaires en cours par leur probabilité, ce que fait le modèle de suivi des affaires."
+    }
+   ],
+   "alert": "Atteinte inférieure à 80 %"
+  },
+  {
+   "slug": "evaluation-des-fournisseurs",
+   "name": "Évaluation des fournisseurs",
+   "group": 3,
+   "intro": "Une grille de notation des fournisseurs sur la qualité, les délais et le prix, avec note globale.",
+   "columns": [
+    "Fournisseur",
+    "Catégorie",
+    "Qualité (1-5)",
+    "Délais (1-5)",
+    "Prix (1-5)",
+    "Service (1-5)",
+    "Note globale",
+    "Décision",
+    "Dernière évaluation"
+   ],
+   "steps": [
+    "Listez vos fournisseurs principaux par catégorie.",
+    "Notez de 1 à 5 chaque critère, avec des faits.",
+    "La note globale se calcule seule.",
+    "Les notes sous 3 passent en orange.",
+    "Réévaluez chaque semestre."
+   ],
+   "limits": [
+    {
+     "title": "Notes subjectives",
+     "text": "Sans données de livraison, la note reste une impression."
+    },
+    {
+     "title": "Pas de lien avec les commandes",
+     "text": "Les retards réels ne sont pas repris automatiquement."
+    },
+    {
+     "title": "Pas de pondération par défaut",
+     "text": "Tous les critères pèsent autant."
+    }
+   ],
+   "next": [
+    {
+     "label": "Application web pour le responsable achats",
+     "href": "/pour/responsable-achats"
+    },
+    {
+     "label": "Modèle : commandes fournisseurs",
+     "href": "/modeles/suivi-des-commandes-fournisseurs"
+    },
+    {
+     "label": "Centrale d’achat et groupement",
+     "href": "/metiers/centrale-d-achat-et-groupement"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Quels critères choisir ?",
+     "a": "Qualité, délai, prix et service sont courants ; ajoutez la sécurité ou l’environnement si pertinents."
+    },
+    {
+     "q": "À quelle fréquence évaluer ?",
+     "a": "Au moins une fois par an, plus souvent pour les fournisseurs critiques."
+    }
+   ],
+   "alert": "Note globale inférieure à 3"
+  },
+  {
+   "slug": "suivi-des-appels-d-offres",
+   "name": "Suivi des appels d’offres",
+   "group": 1,
+   "intro": "Un suivi des consultations avec date limite, décision de répondre, montant estimé et résultat.",
+   "columns": [
+    "Consultation",
+    "Donneur d’ordre",
+    "Date limite",
+    "Jours restants",
+    "Décision",
+    "Montant estimé",
+    "Résultat",
+    "Motif"
+   ],
+   "steps": [
+    "Enregistrez chaque consultation avec sa date limite.",
+    "Décidez vite : répondre ou passer.",
+    "Estimez le montant pour prioriser.",
+    "Notez le résultat et le motif.",
+    "Analysez les motifs de perte tous les trimestres."
+   ],
+   "limits": [
+    {
+     "title": "Pas de bibliothèque de réponses",
+     "text": "Les dossiers types sont ailleurs."
+    },
+    {
+     "title": "Pas de travail collaboratif",
+     "text": "Chacun rédige dans son coin."
+    },
+    {
+     "title": "Rappels manuels",
+     "text": "Les dates limites ne sont signalées que si le fichier est ouvert."
+    }
+   ],
+   "next": [
+    {
+     "label": "Directeur commercial",
+     "href": "/pour/directeur-commercial"
+    },
+    {
+     "label": "Automatiser la génération de devis",
+     "href": "/automatiser/generation-de-devis"
+    },
+    {
+     "label": "Modèle : suivi des devis",
+     "href": "/modeles/suivi-des-devis"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Comment décider de répondre ?",
+     "a": "Sur l’adéquation, la marge attendue, la charge de réponse et les chances réalistes."
+    },
+    {
+     "q": "Que faire des motifs de perte ?",
+     "a": "Les analyser pour ajuster l’offre ou renoncer à certains types de consultations."
+    }
+   ],
+   "alert": "Date limite dans moins de 7 jours"
+  },
+  {
+   "slug": "registre-des-incidents",
+   "name": "Registre des incidents",
+   "group": 4,
+   "intro": "Un registre d’incidents (techniques, qualité, sécurité) avec gravité, cause, action corrective et clôture.",
+   "columns": [
+    "Date",
+    "Description",
+    "Gravité",
+    "Responsable",
+    "Cause",
+    "Action corrective",
+    "Échéance",
+    "Statut"
+   ],
+   "steps": [
+    "Enregistrez chaque incident le jour même.",
+    "Attribuez une gravité et un responsable.",
+    "Cherchez la cause, pas seulement le symptôme.",
+    "Fixez une action corrective et une échéance.",
+    "Clôturez après vérification de l’efficacité."
+   ],
+   "limits": [
+    {
+     "title": "Pas de notification",
+     "text": "Les actions en retard ne préviennent personne."
+    },
+    {
+     "title": "Pas de pièces jointes",
+     "text": "Photos et rapports sont ailleurs."
+    },
+    {
+     "title": "Analyse des tendances manuelle",
+     "text": "Il faut un tableau croisé pour voir ce qui revient."
+    }
+   ],
+   "next": [
+    {
+     "label": "Responsable qualité",
+     "href": "/pour/responsable-qualite"
+    },
+    {
+     "label": "Automatiser le traitement des réclamations",
+     "href": "/automatiser/traitement-des-reclamations"
+    },
+    {
+     "label": "Modèle : suivi des réclamations",
+     "href": "/modeles/suivi-des-reclamations"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Pourquoi suivre la cause ?",
+     "a": "Parce qu’une action sur la cause évite que l’incident revienne."
+    },
+    {
+     "q": "Les incidents de sécurité ont-ils des obligations particulières ?",
+     "a": "Certaines violations de données imposent une notification dans des délais courts ; vérifiez avec votre conseil."
+    }
+   ],
+   "alert": "Action corrective en retard"
+  },
+  {
+   "slug": "budget-annuel-par-service",
+   "name": "Budget annuel par service",
+   "group": 0,
+   "intro": "Un budget mensuel par service avec réalisé, écart et taux de consommation.",
+   "columns": [
+    "Service",
+    "Poste de dépense",
+    "Budget annuel",
+    "Réalisé à ce jour",
+    "Reste",
+    "Consommé (%)",
+    "Responsable",
+    "Commentaire"
+   ],
+   "steps": [
+    "Saisissez le budget annuel de chaque poste de dépense.",
+    "Mettez à jour le réalisé chaque mois.",
+    "Le reste et le taux de consommation se calculent seuls.",
+    "Les postes à plus de 90 % passent en orange.",
+    "Réunissez les responsables chaque trimestre."
+   ],
+   "limits": [
+    {
+     "title": "Réalisé ressaisi",
+     "text": "Les chiffres viennent de la comptabilité."
+    },
+    {
+     "title": "Pas de prévision",
+     "text": "Le fichier montre le passé, pas la fin d’année."
+    },
+    {
+     "title": "Pas de validation des dépenses",
+     "text": "Il ne bloque rien."
+    }
+   ],
+   "next": [
+    {
+     "label": "Application web pour le directeur financier",
+     "href": "/pour/directeur-financier-daf"
+    },
+    {
+     "label": "Modèle : prévision de trésorerie",
+     "href": "/modeles/budget-previsionnel-tresorerie"
+    },
+    {
+     "label": "Automatiser la validation des achats",
+     "href": "/automatiser/validation-des-achats"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Comment répartir le budget dans l’année ?",
+     "a": "Selon la saisonnalité réelle plutôt que par douzièmes égaux."
+    },
+    {
+     "q": "Qui doit suivre le budget ?",
+     "a": "Chaque responsable de service pour ses postes, et la direction financière pour l’ensemble."
+    }
+   ],
+   "alert": "Plus de 90 % du budget consommé"
+  },
+  {
+   "slug": "suivi-du-pret-de-materiel",
+   "name": "Suivi du prêt de matériel",
+   "group": 3,
+   "intro": "Un registre des prêts de matériel avec emprunteur, date de retour prévue et retard.",
+   "columns": [
+    "Matériel",
+    "Référence",
+    "Emprunteur",
+    "Date de sortie",
+    "Retour prévu",
+    "Retour réel",
+    "Retard (jours)",
+    "État au retour"
+   ],
+   "steps": [
+    "Enregistrez chaque sortie de matériel avec l’emprunteur et le retour prévu.",
+    "Notez le retour réel et l’état.",
+    "Les retards passent en orange.",
+    "Relancez les emprunteurs concernés.",
+    "Faites un inventaire régulier du matériel."
+   ],
+   "limits": [
+    {
+     "title": "Pas de réservation",
+     "text": "Deux personnes peuvent demander le même matériel."
+    },
+    {
+     "title": "Pas de rappel automatique",
+     "text": "La relance est manuelle."
+    },
+    {
+     "title": "Pas de suivi d’entretien",
+     "text": "Les contrôles périodiques sont à part."
+    }
+   ],
+   "next": [
+    {
+     "label": "Loueur de matériel",
+     "href": "/metiers/loueur-de-materiel"
+    },
+    {
+     "label": "Automatiser la maintenance préventive",
+     "href": "/automatiser/maintenance-preventive"
+    },
+    {
+     "label": "Modèle : maintenance préventive",
+     "href": "/modeles/suivi-de-maintenance-preventive"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Comment éviter les pertes ?",
+     "a": "Un registre systématique, un responsable et des étiquettes sur le matériel."
+    },
+    {
+     "q": "Faut-il facturer les retards ?",
+     "a": "C’est à décider selon votre politique, indiquée à l’emprunteur à l’avance."
+    }
+   ],
+   "alert": "Retour en retard"
+  },
+  {
+   "slug": "budget-previsionnel-annuel",
+   "name": "Budget prévisionnel annuel",
+   "group": 0,
+   "intro": "Un budget par poste de recette et de dépense, avec le réalisé à ce jour, l’écart en euros et en pourcentage.",
+   "columns": [
+    "Poste",
+    "Type",
+    "Budget annuel",
+    "Réalisé à ce jour",
+    "Écart",
+    "Écart (%)",
+    "Commentaire"
+   ],
+   "steps": [
+    "Listez vos postes de recette et de dépense avec leur budget annuel.",
+    "Chaque mois, saisissez le réalisé cumulé.",
+    "L’écart se calcule seul, en euros et en pourcentage.",
+    "Les lignes qui s’écartent de plus de 10 % passent en orange.",
+    "Commentez chaque écart pour garder la mémoire des décisions."
+   ],
+   "limits": [
+    {
+     "title": "Un budget statique",
+     "text": "Le fichier compare à un budget annuel, sans tenir compte de la saisonnalité."
+    },
+    {
+     "title": "Réalisé saisi à la main",
+     "text": "Les chiffres viennent de la comptabilité et se ressaisissent."
+    },
+    {
+     "title": "Pas de prévision glissante",
+     "text": "Une révision en cours d’année demande de modifier le budget."
+    }
+   ],
+   "next": [
+    {
+     "label": "Prévision de trésorerie sur 13 semaines",
+     "href": "/modeles/budget-previsionnel-tresorerie"
+    },
+    {
+     "label": "Application web pour le contrôleur de gestion",
+     "href": "/pour/controleur-de-gestion"
+    },
+    {
+     "label": "Automatiser le tableau de bord de direction",
+     "href": "/automatiser/tableau-de-bord-direction"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Faut-il un budget par mois ?",
+     "a": "Un budget mensuel donne un suivi plus fin quand l’activité est saisonnière. Sinon, un budget trimestriel suffit."
+    },
+    {
+     "q": "Comment traiter un écart ?",
+     "a": "En cherchant sa cause, puis en décidant s’il est ponctuel ou durable. Seul un écart durable justifie de réviser le budget."
+    }
+   ],
+   "alert": "Écart de plus de 10 % avec le budget"
+  },
+  {
+   "slug": "echeancier-paiements-fournisseurs",
+   "name": "Échéancier des paiements fournisseurs",
+   "group": 0,
+   "intro": "Un échéancier des factures fournisseurs à payer, avec les jours restants et le total des sommes à régler.",
+   "columns": [
+    "Fournisseur",
+    "N° facture",
+    "Date de facture",
+    "Date d’échéance",
+    "Montant TTC",
+    "Payée le",
+    "Jours avant échéance",
+    "Mode de paiement"
+   ],
+   "steps": [
+    "Saisissez chaque facture fournisseur dès sa réception.",
+    "Renseignez l’échéance et le mode de paiement.",
+    "Les jours restants se calculent seuls.",
+    "Les factures à échéance proche passent en orange.",
+    "Indiquez la date de paiement pour sortir la ligne de la liste."
+   ],
+   "limits": [
+    {
+     "title": "Pas de rapprochement bancaire",
+     "text": "Le fichier ne vérifie pas que le paiement a bien été débité."
+    },
+    {
+     "title": "Pas de validation",
+     "text": "Le circuit d’approbation de la facture est géré ailleurs."
+    },
+    {
+     "title": "Alerte uniquement à l’ouverture",
+     "text": "Personne n’est prévenu si le fichier reste fermé."
+    }
+   ],
+   "next": [
+    {
+     "label": "Suivi des commandes fournisseurs",
+     "href": "/modeles/suivi-des-commandes-fournisseurs"
+    },
+    {
+     "label": "Automatiser la validation des achats",
+     "href": "/automatiser/validation-des-achats"
+    },
+    {
+     "label": "Application web pour le responsable des moyens généraux",
+     "href": "/pour/responsable-des-moyens-generaux"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Que dit la loi sur les délais de paiement ?",
+     "a": "Les délais maximaux sont encadrés par le code de commerce. Vérifiez les règles applicables à votre situation."
+    },
+    {
+     "q": "Comment éviter les doubles paiements ?",
+     "a": "En saisissant chaque facture une seule fois, avec son numéro, et en pointant la date de paiement."
+    }
+   ],
+   "alert": "Échéance dans moins de 7 jours ou dépassée"
+  },
+  {
+   "slug": "calcul-du-prix-de-revient",
+   "name": "Calcul du prix de revient",
+   "group": 5,
+   "intro": "Un calcul du prix de revient d’un produit ou d’un service à partir des matières, du temps et des frais, avec la marge sur le prix de vente.",
+   "columns": [
+    "Produit ou service",
+    "Matières ou achats",
+    "Heures de travail",
+    "Coût horaire",
+    "Autres frais",
+    "Prix de revient",
+    "Prix de vente HT",
+    "Marge (€)",
+    "Taux de marge (%)"
+   ],
+   "steps": [
+    "Saisissez chaque produit ou service.",
+    "Renseignez les matières, le temps passé, le coût horaire et les autres frais.",
+    "Le prix de revient se calcule seul.",
+    "Comparez avec le prix de vente : marge et taux de marge s’affichent.",
+    "Les lignes sous 20 % de marge passent en orange."
+   ],
+   "limits": [
+    {
+     "title": "Coût horaire à fixer",
+     "text": "Le fichier utilise le coût horaire que vous saisissez : à calculer avec les charges réelles."
+    },
+    {
+     "title": "Frais généraux répartis à la main",
+     "text": "Les charges communes ne sont pas réparties automatiquement."
+    },
+    {
+     "title": "Pas de volume",
+     "text": "Le fichier calcule par unité, pas selon les quantités vendues."
+    }
+   ],
+   "next": [
+    {
+     "label": "Suivi de rentabilité par projet",
+     "href": "/automatiser/suivi-de-rentabilite-projets"
+    },
+    {
+     "label": "Modèle : suivi des heures par projet",
+     "href": "/modeles/suivi-des-heures-par-projet"
+    },
+    {
+     "label": "Application web pour le contrôleur de gestion",
+     "href": "/pour/controleur-de-gestion"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Quel taux de marge viser ?",
+     "a": "Il dépend du secteur et des charges de structure. Calculez votre seuil minimal avant de fixer un objectif."
+    },
+    {
+     "q": "Faut-il inclure les frais généraux ?",
+     "a": "Oui, au moins par une répartition simple, sinon le prix de revient est sous-estimé."
+    }
+   ],
+   "alert": "Taux de marge inférieur à 20 %"
+  },
+  {
+   "slug": "seuil-de-rentabilite",
+   "name": "Seuil de rentabilité",
+   "group": 5,
+   "intro": "Un calcul du seuil de rentabilité par produit à partir du prix, du coût variable et des charges fixes à couvrir.",
+   "columns": [
+    "Produit ou offre",
+    "Prix de vente unitaire",
+    "Coût variable unitaire",
+    "Marge unitaire",
+    "Charges fixes mensuelles",
+    "Seuil (unités par mois)",
+    "Seuil (chiffre d’affaires)",
+    "Ventes actuelles (unités)"
+   ],
+   "steps": [
+    "Saisissez le prix de vente et le coût variable de chaque offre.",
+    "Indiquez les charges fixes mensuelles à couvrir.",
+    "Le seuil en unités et en chiffre d’affaires se calcule seul.",
+    "Renseignez les ventes actuelles pour voir si le seuil est atteint.",
+    "Les lignes sous le seuil passent en orange."
+   ],
+   "limits": [
+    {
+     "title": "Une seule offre à la fois",
+     "text": "Les charges fixes sont à répartir entre les offres selon votre choix."
+    },
+    {
+     "title": "Hypothèses constantes",
+     "text": "Prix et coûts sont supposés stables sur la période."
+    },
+    {
+     "title": "Pas de saisonnalité",
+     "text": "Le seuil est mensuel et moyen."
+    }
+   ],
+   "next": [
+    {
+     "label": "Calcul du prix de revient",
+     "href": "/modeles/calcul-du-prix-de-revient"
+    },
+    {
+     "label": "Application web pour le contrôleur de gestion",
+     "href": "/pour/controleur-de-gestion"
+    },
+    {
+     "label": "Mesurer le retour sur investissement",
+     "href": "/questions/comment-mesurer-le-retour-sur-investissement"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Qu’est-ce qu’un coût variable ?",
+     "a": "Un coût qui évolue avec l’activité : matières, sous-traitance, commissions. À distinguer des charges fixes."
+    },
+    {
+     "q": "À quoi sert le seuil de rentabilité ?",
+     "a": "À savoir combien vendre pour couvrir ses charges, et donc à évaluer un prix ou un investissement."
+    }
+   ],
+   "alert": "Ventes sous le seuil de rentabilité"
+  },
+  {
+   "slug": "suivi-des-leads",
+   "name": "Suivi des leads",
+   "group": 1,
+   "intro": "Un tableau pour suivre chaque prise de contact entrante, sa source, son étape et le délai depuis le dernier échange.",
+   "columns": [
+    "Date de contact",
+    "Nom ou entreprise",
+    "Source",
+    "Besoin",
+    "Étape",
+    "Valeur estimée",
+    "Prochaine action",
+    "Date prochaine action",
+    "Jours depuis contact"
+   ],
+   "steps": [
+    "Saisissez chaque nouveau contact le jour même.",
+    "Indiquez la source et le besoin exprimé.",
+    "Mettez l’étape à jour après chaque échange.",
+    "Notez toujours la prochaine action et sa date.",
+    "Les actions en retard passent en orange."
+   ],
+   "limits": [
+    {
+     "title": "Pas de rappel automatique",
+     "text": "Le fichier alerte seulement s’il est ouvert."
+    },
+    {
+     "title": "Pas d’historique des échanges",
+     "text": "Les e-mails et appels restent dans d’autres outils."
+    },
+    {
+     "title": "Un seul utilisateur à la fois",
+     "text": "Le partage simultané de fichiers crée des conflits de version."
+    }
+   ],
+   "next": [
+    {
+     "label": "Suivi des clients et des affaires",
+     "href": "/modeles/suivi-des-clients-et-affaires"
+    },
+    {
+     "label": "Automatiser la qualification des demandes",
+     "href": "/automatiser/qualification-des-demandes"
+    },
+    {
+     "label": "CRM sur-mesure ou fichier clients",
+     "href": "/comparer/crm-sur-mesure-ou-fichier-clients"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Quel délai de réponse viser ?",
+     "a": "Le plus court possible : répondre le jour même augmente nettement les chances de rendez-vous. Mesurez votre délai actuel avant de fixer un objectif."
+    },
+    {
+     "q": "Quand passer à un CRM ?",
+     "a": "Quand plusieurs personnes alimentent la liste ou que l’historique des échanges devient nécessaire."
+    }
+   ],
+   "alert": "Action en retard"
+  },
+  {
+   "slug": "suivi-des-garanties-et-retours",
+   "name": "Suivi des garanties et des retours",
+   "group": 3,
+   "intro": "Un registre des produits vendus avec la date de fin de garantie et le suivi des retours ou des réparations.",
+   "columns": [
+    "Client",
+    "Produit",
+    "N° de série",
+    "Date d’achat",
+    "Garantie (mois)",
+    "Fin de garantie",
+    "Sous garantie ?",
+    "Motif du retour",
+    "Statut"
+   ],
+   "steps": [
+    "Enregistrez chaque vente avec le numéro de série.",
+    "Indiquez la durée de garantie.",
+    "La date de fin et la situation se calculent seules.",
+    "Saisissez chaque retour avec son motif et son statut.",
+    "Les produits hors garantie passent en orange."
+   ],
+   "limits": [
+    {
+     "title": "Pas de pièces jointes",
+     "text": "Les photos et justificatifs restent dans d’autres dossiers."
+    },
+    {
+     "title": "Pas de coût de réparation",
+     "text": "Le suivi financier n’est pas inclus."
+    },
+    {
+     "title": "Garanties légales à vérifier",
+     "text": "Le fichier applique la durée saisie ; les obligations légales sont à valider avec votre conseil."
+    }
+   ],
+   "next": [
+    {
+     "label": "Automatiser les retours et garanties",
+     "href": "/automatiser/retours-et-garanties"
+    },
+    {
+     "label": "Application web pour le responsable e-commerce",
+     "href": "/pour/responsable-e-commerce"
+    },
+    {
+     "label": "Outil SAV et ticketing",
+     "href": "/solutions/application-sav-ticketing"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Comment gérer une demande hors garantie ?",
+     "a": "En proposant un devis de réparation et en notant la décision du client dans le statut."
+    },
+    {
+     "q": "Faut-il garder les numéros de série ?",
+     "a": "Oui, ils permettent de retrouver la vente et la durée de garantie sans ambiguïté."
+    }
+   ],
+   "alert": "Hors garantie"
+  },
+  {
+   "slug": "suivi-des-livraisons-clients",
+   "name": "Suivi des livraisons clients",
+   "group": 3,
+   "intro": "Un tableau pour suivre chaque livraison, de l’expédition à la réception, avec le retard par rapport à la date promise.",
+   "columns": [
+    "N° commande",
+    "Client",
+    "Date d’expédition",
+    "Livraison promise",
+    "Livrée le",
+    "Retard (jours)",
+    "Transporteur",
+    "Statut"
+   ],
+   "steps": [
+    "Saisissez chaque commande expédiée.",
+    "Indiquez la date de livraison promise.",
+    "Renseignez la date de livraison réelle à réception.",
+    "Le retard se calcule seul.",
+    "Les livraisons en retard passent en orange."
+   ],
+   "limits": [
+    {
+     "title": "Pas de suivi en temps réel",
+     "text": "Le statut est mis à jour à la main."
+    },
+    {
+     "title": "Pas d’envoi de notification au client",
+     "text": "Les messages se rédigent ailleurs."
+    },
+    {
+     "title": "Un seul transporteur par ligne",
+     "text": "Les expéditions multiples demandent plusieurs lignes."
+    }
+   ],
+   "next": [
+    {
+     "label": "Automatiser le suivi des livraisons",
+     "href": "/automatiser/suivi-des-livraisons"
+    },
+    {
+     "label": "Application web pour le responsable d’exploitation",
+     "href": "/pour/responsable-d-exploitation"
+    },
+    {
+     "label": "Outil logistique et supply chain",
+     "href": "/solutions/application-logistique"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Comment réduire les litiges de livraison ?",
+     "a": "En conservant la preuve de livraison et en informant le client dès qu’un retard est connu."
+    },
+    {
+     "q": "Que mesurer ?",
+     "a": "Le taux de livraisons dans les délais et le retard moyen par transporteur."
+    }
+   ],
+   "alert": "Livraison en retard"
+  },
+  {
+   "slug": "suivi-des-tickets-support",
+   "name": "Suivi des tickets de support",
+   "group": 1,
+   "intro": "Un registre des demandes de support avec priorité, responsable, délai de résolution et statut.",
+   "columns": [
+    "Date d’ouverture",
+    "Client",
+    "Sujet",
+    "Priorité",
+    "Assigné à",
+    "Statut",
+    "Résolu le",
+    "Délai de résolution (jours)"
+   ],
+   "steps": [
+    "Saisissez chaque demande à réception.",
+    "Choisissez la priorité et assignez un responsable.",
+    "Mettez le statut à jour à chaque étape.",
+    "Renseignez la date de résolution : le délai se calcule seul.",
+    "Les tickets urgents non résolus passent en orange."
+   ],
+   "limits": [
+    {
+     "title": "Pas de réponse depuis le fichier",
+     "text": "Les échanges avec le client se font ailleurs."
+    },
+    {
+     "title": "Pas de rappel automatique",
+     "text": "Les délais ne déclenchent aucun message."
+    },
+    {
+     "title": "Pas d’historique par client",
+     "text": "Il faut filtrer pour retrouver les demandes passées."
+    }
+   ],
+   "next": [
+    {
+     "label": "Outil SAV et ticketing sur-mesure",
+     "href": "/solutions/application-sav-ticketing"
+    },
+    {
+     "label": "Automatiser le traitement des réclamations",
+     "href": "/automatiser/traitement-des-reclamations"
+    },
+    {
+     "label": "Modèle : suivi des réclamations clients",
+     "href": "/modeles/suivi-des-reclamations"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Comment définir les priorités ?",
+     "a": "Par l’impact sur le client et l’urgence : un blocage total passe avant une question générale."
+    },
+    {
+     "q": "Quand passer à un outil dédié ?",
+     "a": "Quand le volume dépasse quelques demandes par jour ou que plusieurs personnes y répondent."
+    }
+   ],
+   "alert": "Ticket urgent non résolu"
+  },
+  {
+   "slug": "planning-de-projet-simple",
+   "name": "Planning de projet simple",
+   "group": 5,
+   "intro": "Un planning de tâches avec responsable, dates, durée et avancement, qui repère les tâches en retard.",
+   "columns": [
+    "Tâche",
+    "Responsable",
+    "Début",
+    "Fin prévue",
+    "Durée (jours ouvrés)",
+    "Avancement (%)",
+    "État",
+    "Commentaire"
+   ],
+   "steps": [
+    "Listez les tâches du projet dans l’ordre.",
+    "Attribuez un responsable et des dates.",
+    "La durée en jours ouvrés se calcule seule.",
+    "Mettez l’avancement à jour chaque semaine.",
+    "Les tâches en retard passent en orange."
+   ],
+   "limits": [
+    {
+     "title": "Pas de dépendances",
+     "text": "Le fichier ne décale pas les tâches suivantes en cas de retard."
+    },
+    {
+     "title": "Pas de charge par personne",
+     "text": "On ne voit pas qu’une personne est surchargée."
+    },
+    {
+     "title": "Pas de vue graphique",
+     "text": "La lecture se fait en tableau."
+    }
+   ],
+   "next": [
+    {
+     "label": "Outil de gestion de projet sur-mesure",
+     "href": "/solutions/application-gestion-projet"
+    },
+    {
+     "label": "Comment éviter qu’un projet dérape",
+     "href": "/questions/comment-eviter-qu-un-projet-derape"
+    },
+    {
+     "label": "Application web pour le chargé d’affaires",
+     "href": "/pour/charge-d-affaires"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Combien de tâches prévoir ?",
+     "a": "Assez pour suivre l’avancement sans noyer l’équipe : quelques dizaines pour un projet de quelques mois."
+    },
+    {
+     "q": "Comment mesurer l’avancement ?",
+     "a": "Par le travail réellement terminé, pas par le temps écoulé."
+    }
+   ],
+   "alert": "Tâche en retard"
+  },
+  {
+   "slug": "suivi-des-risques-projet",
+   "name": "Suivi des risques d’un projet",
+   "group": 5,
+   "intro": "Un registre des risques avec probabilité, impact, criticité calculée, action de maîtrise et responsable.",
+   "columns": [
+    "Risque",
+    "Probabilité (1 à 5)",
+    "Impact (1 à 5)",
+    "Criticité",
+    "Action de maîtrise",
+    "Responsable",
+    "Date de revue",
+    "Statut"
+   ],
+   "steps": [
+    "Listez les risques du projet en équipe.",
+    "Évaluez la probabilité et l’impact de 1 à 5.",
+    "La criticité se calcule seule.",
+    "Définissez une action et un responsable pour chaque risque important.",
+    "Les risques critiques non maîtrisés passent en orange."
+   ],
+   "limits": [
+    {
+     "title": "Évaluation subjective",
+     "text": "Les notes dépendent du jugement de l’équipe."
+    },
+    {
+     "title": "Pas de suivi des coûts",
+     "text": "L’impact financier n’est pas calculé."
+    },
+    {
+     "title": "Revue manuelle",
+     "text": "Le fichier ne rappelle pas les dates de revue."
+    }
+   ],
+   "next": [
+    {
+     "label": "Comment éviter qu’un projet dérape",
+     "href": "/questions/comment-eviter-qu-un-projet-derape"
+    },
+    {
+     "label": "Checklist : avant de signer un devis",
+     "href": "/checklists/avant-de-signer-un-devis-de-developpement"
+    },
+    {
+     "label": "Que faire si le projet dépasse le budget",
+     "href": "/questions/que-faire-si-le-projet-depasse-le-budget"
+    }
+   ],
+   "faq": [
+    {
+     "q": "À quelle fréquence revoir les risques ?",
+     "a": "À chaque point d’avancement, au minimum une fois par mois pour un projet de plusieurs mois."
+    },
+    {
+     "q": "Quels risques sont les plus fréquents ?",
+     "a": "Un périmètre qui s’élargit, des données incomplètes et des utilisateurs peu disponibles pour la recette."
+    }
+   ],
+   "alert": "Risque critique non maîtrisé"
+  },
+  {
+   "slug": "suivi-des-objectifs-et-resultats",
+   "name": "Suivi des objectifs et résultats",
+   "group": 5,
+   "intro": "Un tableau d’objectifs avec résultats clés, cible, valeur actuelle et avancement calculé.",
+   "columns": [
+    "Objectif",
+    "Résultat clé",
+    "Responsable",
+    "Valeur de départ",
+    "Cible",
+    "Valeur actuelle",
+    "Avancement (%)",
+    "Commentaire"
+   ],
+   "steps": [
+    "Définissez peu d’objectifs, chacun avec quelques résultats clés mesurables.",
+    "Saisissez la valeur de départ et la cible.",
+    "Mettez la valeur actuelle à jour régulièrement.",
+    "L’avancement se calcule seul.",
+    "Les résultats en retard passent en orange."
+   ],
+   "limits": [
+    {
+     "title": "Valeurs saisies à la main",
+     "text": "Les chiffres viennent d’autres outils."
+    },
+    {
+     "title": "Pas de pondération",
+     "text": "Tous les résultats comptent de la même façon."
+    },
+    {
+     "title": "Pas d’historique",
+     "text": "Seule la valeur actuelle est conservée."
+    }
+   ],
+   "next": [
+    {
+     "label": "Tableau de bord de direction automatisé",
+     "href": "/automatiser/tableau-de-bord-direction"
+    },
+    {
+     "label": "Application web pour le contrôleur de gestion",
+     "href": "/pour/controleur-de-gestion"
+    },
+    {
+     "label": "Mettre en place un reporting fiable",
+     "href": "/questions/comment-mettre-en-place-un-reporting-fiable"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Combien d’objectifs fixer ?",
+     "a": "Quelques-uns seulement : au-delà de trois à cinq, l’attention se disperse."
+    },
+    {
+     "q": "Comment choisir un résultat clé ?",
+     "a": "Il doit être mesurable, daté et dépendre de l’action de l’équipe."
+    }
+   ],
+   "alert": "Avancement inférieur à 30 %"
+  },
+  {
+   "slug": "suivi-des-heures-supplementaires",
+   "name": "Suivi des heures supplémentaires",
+   "group": 2,
+   "intro": "Un relevé hebdomadaire des heures travaillées par salarié avec calcul des heures au-delà du seuil légal ou conventionnel saisi.",
+   "columns": [
+    "Salarié",
+    "Semaine (n°)",
+    "Heures travaillées",
+    "Seuil hebdomadaire",
+    "Heures supplémentaires",
+    "Validé par",
+    "Commentaire"
+   ],
+   "steps": [
+    "Indiquez le seuil hebdomadaire applicable (légal ou conventionnel).",
+    "Saisissez les heures travaillées chaque semaine.",
+    "Les heures supplémentaires se calculent seules.",
+    "Faites valider les lignes concernées.",
+    "Les lignes avec heures supplémentaires passent en orange."
+   ],
+   "limits": [
+    {
+     "title": "Règles simplifiées",
+     "text": "Les majorations, contingents et repos compensateurs sont à traiter selon votre convention."
+    },
+    {
+     "title": "Pas de contrôle des durées maximales",
+     "text": "Le fichier ne vérifie que le seuil saisi."
+    },
+    {
+     "title": "Données personnelles",
+     "text": "Limitez l’accès au fichier."
+    }
+   ],
+   "next": [
+    {
+     "label": "Planning d’équipe hebdomadaire",
+     "href": "/modeles/planning-equipe-hebdomadaire"
+    },
+    {
+     "label": "Automatiser le pointage et les heures",
+     "href": "/automatiser/pointage-et-heures"
+    },
+    {
+     "label": "Application web pour le directeur des ressources humaines",
+     "href": "/pour/directeur-des-ressources-humaines"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Quel seuil saisir ?",
+     "a": "Le seuil applicable à votre entreprise, selon la loi et votre convention collective. Vérifiez-le avec votre conseil."
+    },
+    {
+     "q": "Le fichier calcule-t-il la paie ?",
+     "a": "Non, il prépare les éléments à transmettre à la paie."
+    }
+   ],
+   "alert": "Heures supplémentaires à valider"
+  },
+  {
+   "slug": "suivi-des-entretiens-annuels",
+   "name": "Suivi des entretiens annuels",
+   "group": 2,
+   "intro": "Un calendrier des entretiens annuels et professionnels par salarié, avec date prévue, date réalisée et retard.",
+   "columns": [
+    "Salarié",
+    "Manager",
+    "Type",
+    "Date prévue",
+    "Date réalisée",
+    "Statut",
+    "Objectifs fixés ?",
+    "Commentaire"
+   ],
+   "steps": [
+    "Listez les salariés et leur manager.",
+    "Planifiez la date de chaque entretien.",
+    "Saisissez la date réalisée après l’entretien.",
+    "Le statut se calcule seul.",
+    "Les entretiens en retard passent en orange."
+   ],
+   "limits": [
+    {
+     "title": "Pas de comptes rendus",
+     "text": "Le contenu des entretiens est conservé ailleurs."
+    },
+    {
+     "title": "Données personnelles",
+     "text": "Limitez l’accès au fichier."
+    },
+    {
+     "title": "Obligations à vérifier",
+     "text": "Les entretiens obligatoires et leur périodicité sont à valider avec votre conseil."
+    }
+   ],
+   "next": [
+    {
+     "label": "Automatiser le suivi des formations",
+     "href": "/automatiser/suivi-des-formations"
+    },
+    {
+     "label": "Application web pour le directeur des ressources humaines",
+     "href": "/pour/directeur-des-ressources-humaines"
+    },
+    {
+     "label": "Plateforme RH sur-mesure",
+     "href": "/solutions/plateforme-rh"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Qui doit conduire l’entretien ?",
+     "a": "Le manager direct, avec un modèle de trame identique pour tous."
+    },
+    {
+     "q": "Comment éviter les retards ?",
+     "a": "En planifiant les dates dès le début de l’année et en relançant le manager avant l’échéance."
+    }
+   ],
+   "alert": "Entretien en retard"
+  },
+  {
+   "slug": "controle-qualite-par-lot",
+   "name": "Contrôle qualité par lot",
+   "group": 3,
+   "intro": "Un registre des contrôles réalisés par lot avec résultat, écart constaté, action corrective et taux de non-conformité.",
+   "columns": [
+    "Date",
+    "N° de lot",
+    "Produit",
+    "Quantité contrôlée",
+    "Quantité non conforme",
+    "Taux de non-conformité (%)",
+    "Cause",
+    "Action corrective",
+    "Responsable"
+   ],
+   "steps": [
+    "Saisissez chaque lot contrôlé.",
+    "Indiquez la quantité contrôlée et la quantité non conforme.",
+    "Le taux de non-conformité se calcule seul.",
+    "Notez la cause et l’action corrective.",
+    "Les lots au-dessus de 2 % passent en orange."
+   ],
+   "limits": [
+    {
+     "title": "Seuil à adapter",
+     "text": "Le seuil de 2 % est un exemple : fixez celui de votre activité."
+    },
+    {
+     "title": "Pas de photos",
+     "text": "Les preuves sont conservées ailleurs."
+    },
+    {
+     "title": "Pas de statistiques de maîtrise",
+     "text": "Le fichier ne produit pas de cartes de contrôle."
+    }
+   ],
+   "next": [
+    {
+     "label": "Application web pour le chef d’atelier",
+     "href": "/pour/chef-d-atelier"
+    },
+    {
+     "label": "Automatiser les alertes et seuils",
+     "href": "/automatiser/alertes-et-seuils"
+    },
+    {
+     "label": "Application mobile métier",
+     "href": "/solutions/application-mobile-metier"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Quel taux de non-conformité accepter ?",
+     "a": "Il dépend du produit et des exigences du client. Fixez-le avec vos clients et suivez son évolution."
+    },
+    {
+     "q": "Comment saisir sur le terrain ?",
+     "a": "Sur tablette ou téléphone pour éviter la ressaisie, avec un formulaire court."
+    }
+   ],
+   "alert": "Taux de non-conformité supérieur à 2 %"
+  },
+  {
+   "slug": "suivi-des-sauvegardes-et-mises-a-jour",
+   "name": "Suivi des sauvegardes et mises à jour",
+   "group": 4,
+   "intro": "Un registre des systèmes avec fréquence de sauvegarde, dernier test de restauration et date des dernières mises à jour.",
+   "columns": [
+    "Système ou application",
+    "Responsable",
+    "Fréquence de sauvegarde",
+    "Dernière sauvegarde vérifiée",
+    "Dernier test de restauration",
+    "Jours depuis le test",
+    "Dernière mise à jour",
+    "Remarque"
+   ],
+   "steps": [
+    "Listez tous les systèmes qui contiennent des données importantes.",
+    "Indiquez la fréquence de sauvegarde et la dernière vérification.",
+    "Planifiez un test de restauration au moins chaque trimestre.",
+    "Notez la date du dernier test : les jours écoulés se calculent seuls.",
+    "Les systèmes non testés depuis 90 jours passent en orange."
+   ],
+   "limits": [
+    {
+     "title": "Déclaratif",
+     "text": "Le fichier ne vérifie pas que la sauvegarde existe réellement."
+    },
+    {
+     "title": "Pas de surveillance",
+     "text": "Aucune alerte n’est envoyée en cas d’échec."
+    },
+    {
+     "title": "Périodicité à adapter",
+     "text": "Les 90 jours sont un exemple de rythme."
+    }
+   ],
+   "next": [
+    {
+     "label": "Comment sécuriser une application web métier",
+     "href": "/questions/comment-securiser-une-application-web-metier"
+    },
+    {
+     "label": "Checklist : sécurité d’une application web",
+     "href": "/checklists/securite-application-web-metier"
+    },
+    {
+     "label": "Application web pour le DSI de PME",
+     "href": "/pour/dsi-de-pme"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Pourquoi tester la restauration ?",
+     "a": "Parce qu’une sauvegarde non testée peut être inutilisable le jour où l’on en a besoin."
+    },
+    {
+     "q": "Où conserver les sauvegardes ?",
+     "a": "Hors du système principal, dans un lieu distinct, avec un accès restreint."
+    }
+   ],
+   "alert": "Aucun test de restauration depuis plus de 90 jours"
+  },
+  {
+   "slug": "suivi-des-demandes-internes",
+   "name": "Suivi des demandes internes",
+   "group": 4,
+   "intro": "Un registre des demandes adressées aux services généraux ou à l’informatique, avec priorité, responsable et délai de traitement.",
+   "columns": [
+    "Date",
+    "Demandeur",
+    "Service concerné",
+    "Demande",
+    "Priorité",
+    "Traité par",
+    "Traitée le",
+    "Délai (jours)"
+   ],
+   "steps": [
+    "Saisissez chaque demande reçue, quel que soit son canal.",
+    "Choisissez le service concerné et la priorité.",
+    "Indiquez qui la traite.",
+    "Renseignez la date de traitement : le délai se calcule seul.",
+    "Les demandes urgentes non traitées passent en orange."
+   ],
+   "limits": [
+    {
+     "title": "Saisie centralisée à organiser",
+     "text": "Si les demandes arrivent par plusieurs canaux, quelqu’un doit les reporter."
+    },
+    {
+     "title": "Pas de notification au demandeur",
+     "text": "Le retour se fait ailleurs."
+    },
+    {
+     "title": "Pas de catégories fines",
+     "text": "Le suivi par type de demande demande des filtres manuels."
+    }
+   ],
+   "next": [
+    {
+     "label": "Application web pour le responsable des moyens généraux",
+     "href": "/pour/responsable-des-moyens-generaux"
+    },
+    {
+     "label": "Outil SAV et ticketing sur-mesure",
+     "href": "/solutions/application-sav-ticketing"
+    },
+    {
+     "label": "Intranet d’entreprise",
+     "href": "/solutions/intranet-entreprise"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Comment limiter les demandes par canaux multiples ?",
+     "a": "En imposant un point d’entrée unique, par exemple un formulaire, et en répondant uniquement à ce canal."
+    },
+    {
+     "q": "Quel délai viser ?",
+     "a": "Un délai par priorité, annoncé aux demandeurs, plutôt qu’un objectif unique."
+    }
+   ],
+   "alert": "Demande urgente non traitée"
+  }
+ ]
+}

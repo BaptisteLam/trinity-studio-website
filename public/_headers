@@ -1,0 +1,111 @@
+# Trinity Studio — En-têtes Cloudflare Pages
+# Stratégie : assets hashés immutables, HTML revalidé, sécurité E-E-A-T.
+
+# ─── Assets hashés (Vite ajoute un hash → contenu immuable) ─────────
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+  X-Content-Type-Options: nosniff
+
+# ─── Images statiques (uploads, portfolio) ──────────────────────────
+/uploads/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/portfolio/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# ─── Variantes images modernes ──────────────────────────────────────
+/*.avif
+  Cache-Control: public, max-age=31536000, immutable
+  Content-Type: image/avif
+
+/*.webp
+  Cache-Control: public, max-age=31536000, immutable
+  Content-Type: image/webp
+
+# ─── Favicons ───────────────────────────────────────────────────────
+/favicon.ico
+  Cache-Control: public, max-age=86400
+
+# ─── Sitemaps et fichiers SEO (revalider quotidiennement) ───────────
+/sitemap.xml
+  Cache-Control: public, max-age=3600
+  Content-Type: application/xml; charset=utf-8
+
+/sitemap-*.xml
+  Cache-Control: public, max-age=3600
+  Content-Type: application/xml; charset=utf-8
+
+/rss.xml
+  Cache-Control: public, max-age=3600
+  Content-Type: application/rss+xml; charset=utf-8
+
+/atom.xml
+  Cache-Control: public, max-age=3600
+  Content-Type: application/atom+xml; charset=utf-8
+
+/feed.json
+  Cache-Control: public, max-age=3600
+  Content-Type: application/feed+json; charset=utf-8
+
+/robots.txt
+  Cache-Control: public, max-age=86400
+
+# ─── HTML : revalider à chaque requête (SPA + meta dynamiques) ──────
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+# ─── En-têtes globaux : sécurité & SEO ──────────────────────────────
+# HSTS (préchargeable après audit hstspreload.org), X-Frame-Options,
+# Referrer-Policy (transmet la source aux liens externes), Permissions-Policy
+# minimaliste, X-Robots-Tag implicite via robots.txt.
+/*
+  Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: interest-cohort=(), browsing-topics=()
+  X-Content-Type-Options: nosniff
+
+# ─── Zones non-indexables ───────────────────────────────────────────
+/admin/*
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: private, no-store
+
+/unsubscribe
+  X-Robots-Tag: noindex, nofollow
+
+/merci
+  X-Robots-Tag: noindex, follow
+
+/thank-you
+  X-Robots-Tag: noindex, follow
+
+# ─── Pivot juin 2026 : familles « site web » déréférencées ──────────────────
+# On ne se positionne plus sur la demande « site web ». Ces familles sont
+# servies en fallback SPA (HTML brut = shell home, robots=index) ; le composant
+# ne pose le noindex qu'APRÈS hydratation JS. Ce X-Robots-Tag edge garantit un
+# noindex IMMÉDIAT (dès la réponse HTTP, sans attendre le rendu JS).
+# Préfixes fixes uniquement — ne touchent jamais /solutions, /blog, /glossaire,
+# /outils, /developpement-sur-mesure, /creation-saas, /creation-application-web…
+/agence-web-*
+  X-Robots-Tag: noindex, follow
+/faq/*
+  X-Robots-Tag: noindex, follow
+/tarifs/*
+  X-Robots-Tag: noindex, follow
+/use-case/*
+  X-Robots-Tag: noindex, follow
+/budget/*
+  X-Robots-Tag: noindex, follow
+
+# ─── Fichiers pour assistants IA et jeu de données ouvert (réutilisables, CC BY 4.0) ──
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=3600
+
+/llms-full.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=3600
+
+/data/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=3600

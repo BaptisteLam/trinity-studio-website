@@ -1,0 +1,191 @@
+[
+ {
+  "slug": "zoho-crm-limite",
+  "name": "un Zoho CRM limité",
+  "kind": "saas-limite",
+  "signals": "Zoho CRM attire par son prix et sa richesse fonctionnelle. Beaucoup de PME l'ont adopté puis personnalisé à l'extrême : modules ajoutés, champs par dizaines, scripts et automatisations entre plusieurs applications Zoho. Avec le temps, l'outil devient lourd à faire évoluer, les équipes n'utilisent qu'une petite partie des écrans, et les processus propres à l'entreprise restent mal couverts malgré tout le paramétrage.",
+  "problems": [
+   "Les personnalisations empilées rendent chaque évolution risquée et dépendante d'une seule personne qui connaît la configuration.",
+   "Les commerciaux n'utilisent qu'une petite partie des écrans et contournent l'outil avec des tableurs et des messageries.",
+   "Les processus métier propres à l'entreprise restent mal couverts malgré les modules et scripts ajoutés au fil des années.",
+   "Le coût des licences et des applications complémentaires augmente sans amélioration visible pour les équipes au quotidien."
+  ],
+  "steps": [
+   {
+    "title": "Faire l'inventaire de la configuration",
+    "text": "Recenser modules, champs, scripts, automatisations et applications Zoho reliées, en repérant ce qui est réellement utilisé par les équipes et ce qui ne sert plus depuis longtemps."
+   },
+   {
+    "title": "Décrire le cycle de vente réel",
+    "text": "Avec les commerciaux et la direction, décrire les étapes de vente, les informations indispensables, les devis et les liens avec les autres services, pour concevoir un outil plus simple et plus juste."
+   },
+   {
+    "title": "Construire le CRM sur-mesure",
+    "text": "Développer un CRM avec vos étapes, vos fiches, vos devis et vos tableaux de bord, relié à la facturation et aux autres outils, avec des écrans pensés pour chaque rôle de l'équipe commerciale."
+   },
+   {
+    "title": "Reprendre comptes et historiques",
+    "text": "Exporter comptes, contacts, affaires, activités et notes depuis Zoho, les nettoyer, dédoublonner et les charger en conservant les liens et l'historique utile de chaque relation client."
+   },
+   {
+    "title": "Basculer et alléger les licences",
+    "text": "Former l'équipe sur ses propres comptes, basculer à une date définie, vérifier les relances et les rapports la première semaine, puis résilier les licences et applications devenues inutiles."
+   }
+  ],
+  "dataExtraction": "Zoho CRM exporte comptes, contacts, affaires, activités et notes en tableur, et son API donne accès aux données détaillées. Les modules personnalisés demandent une correspondance champ par champ avant la reprise.",
+  "risks": [
+   "Reproduire tous les champs et modules personnalisés recrée la complexité qui pénalisait les équipes.",
+   "Une reprise qui perd les liens entre comptes, contacts et affaires prive les commerciaux de leur contexte.",
+   "Oublier une automatisation existante supprime une relance ou une notification sans que personne ne le remarque."
+  ],
+  "effortWeeks": {
+   "min": 4,
+   "max": 9
+  },
+  "relatedSolutions": [
+   "crm-b2b-sur-mesure",
+   "application-gestion-commerciale",
+   "outil-automatisation-metier"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il quitter Zoho CRM ?",
+    "a": "Pas toujours. Un nettoyage de la configuration peut suffire. Un CRM sur-mesure se justifie quand les personnalisations deviennent ingérables et que les processus métier restent mal couverts malgré elles."
+   },
+   {
+    "q": "Peut-on récupérer tout l'historique ?",
+    "a": "Oui. Comptes, contacts, affaires, activités et notes s'exportent et se reprennent avec leurs liens, pour que chaque commercial retrouve le contexte complet de ses clients dès le premier jour."
+   },
+   {
+    "q": "Que deviennent les autres applications Zoho ?",
+    "a": "Elles sont étudiées une par une. Certaines restent en place et sont reliées au nouveau CRM, d'autres sont remplacées par des fonctions intégrées, selon ce qui simplifie le plus le travail."
+   }
+  ]
+ },
+ {
+  "slug": "wavesoft",
+  "name": "WaveSoft",
+  "kind": "erp-rigide",
+  "signals": "WaveSoft équipe de nombreuses PME françaises pour la gestion commerciale, les achats, les stocks et la comptabilité. L'ERP fait bien son travail de fond, mais les besoins propres à l'entreprise passent par des développements spécifiques, les équipes terrain et les clients n'ont pas d'accès simple, et des tableurs se développent autour pour combler ce que l'outil ne couvre pas.",
+  "problems": [
+   "Les adaptations demandent des développements spécifiques chez l'intégrateur, coûteux et longs à obtenir pour chaque besoin.",
+   "Les commerciaux et techniciens sur le terrain n'ont pas d'accès mobile simple aux stocks, tarifs, commandes et historiques clients.",
+   "Les clients professionnels ne peuvent ni commander en ligne, ni suivre leurs livraisons, ni récupérer leurs documents sans appeler.",
+   "Des tableurs parallèles se multiplient pour suivre les processus que l'ERP ne couvre pas, avec des ressaisies quotidiennes."
+  ],
+  "steps": [
+   {
+    "title": "Repérer les besoins non couverts",
+    "text": "Recenser les tableurs, ressaisies et demandes des équipes terrain et des clients qui ne trouvent pas de réponse dans l'ERP, et classer ces besoins selon le temps perdu chaque semaine."
+   },
+   {
+    "title": "Garder le socle de l'ERP",
+    "text": "WaveSoft reste la référence pour la gestion commerciale, les stocks et la comptabilité. Les besoins particuliers sont traités par des applications reliées plutôt que par de nouveaux développements spécifiques."
+   },
+   {
+    "title": "Construire les applications reliées",
+    "text": "Développer un portail de commande client, une application terrain ou un outil métier, accessibles sur navigateur et mobile, avec des écrans simples conçus pour chaque type d'utilisateur."
+   },
+   {
+    "title": "Synchroniser les données",
+    "text": "Mettre en place les échanges avec WaveSoft pour les clients, articles, tarifs, stocks et commandes, afin que chaque information soit saisie une seule fois et partagée automatiquement entre les outils."
+   },
+   {
+    "title": "Mesurer et étendre",
+    "text": "Mesurer le temps gagné et les erreurs évitées sur le premier besoin traité, abandonner les tableurs remplacés, puis étendre la démarche aux besoins suivants par ordre de priorité."
+   }
+  ],
+  "dataExtraction": "Les données de WaveSoft se lisent dans sa base ou par les interfaces prévues par l'éditeur. Clients, articles, tarifs, stocks et commandes s'échangent ensuite en continu avec les applications reliées.",
+  "risks": [
+   "Vouloir remplacer tout l'ERP pour un besoin ciblé allonge le projet et augmente fortement les risques.",
+   "Des échanges mal conçus entre l'ERP et les applications créent des écarts de stock ou de tarifs.",
+   "Laisser vivre les tableurs parallèles après le déploiement recrée les ressaisies que le projet devait supprimer."
+  ],
+  "effortWeeks": {
+   "min": 4,
+   "max": 10
+  },
+  "relatedSolutions": [
+   "erp-sur-mesure",
+   "portail-client-b2b",
+   "application-mobile-metier"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il remplacer WaveSoft ?",
+    "a": "Rarement. L'ERP reste le socle de la gestion. Les besoins mal couverts sont traités par des applications reliées, plus rapides à livrer et plus simples à faire évoluer que des spécifiques."
+   },
+   {
+    "q": "Les clients pourront-ils commander en ligne ?",
+    "a": "Oui. Un portail de commande relié à l'ERP affiche les tarifs et les stocks de chaque client, transmet les commandes automatiquement et donne accès aux factures et livraisons."
+   },
+   {
+    "q": "Combien de temps faut-il pour un premier résultat ?",
+    "a": "Compter de quatre à dix semaines pour une première application reliée, à prix ferme, puis étendre progressivement aux autres besoins selon les priorités définies ensemble."
+   }
+  ]
+ },
+ {
+  "slug": "planner-teams",
+  "name": "Planner et Teams",
+  "kind": "saas-limite",
+  "signals": "Avec Microsoft 365, beaucoup d'entreprises organisent leurs projets et leurs demandes dans Planner, Teams et des listes partagées. C'est disponible, gratuit et familier. Mais dès que les processus se précisent, les tableaux se multiplient, les informations se dispersent entre conversations et fichiers, aucun indicateur fiable ne ressort, et les clients ne voient rien de l'avancement.",
+  "problems": [
+   "Les tâches, conversations et fichiers d'un même dossier sont dispersés entre plusieurs tableaux, canaux et dossiers partagés.",
+   "Aucune règle métier n'est appliquée : étapes, validations et délais dépendent de la discipline de chaque personne.",
+   "La direction ne dispose d'aucun indicateur fiable sur la charge, les retards ou la rentabilité des projets en cours.",
+   "Les clients et partenaires externes ne peuvent pas suivre l'avancement de leurs demandes sans échanges d'e-mails."
+  ],
+  "steps": [
+   {
+    "title": "Observer l'usage réel",
+    "text": "Analyser les tableaux Planner, les canaux Teams, les listes et les dossiers utilisés, pour comprendre quels processus y vivent vraiment et quelles informations sont indispensables à chaque étape."
+   },
+   {
+    "title": "Modéliser les processus",
+    "text": "Décrire chaque processus avec ses étapes, ses rôles, ses validations et ses délais, pour qu'ils soient appliqués par l'outil et non plus par la seule discipline de chacun."
+   },
+   {
+    "title": "Construire l'application métier",
+    "text": "Développer une application avec dossiers, étapes, tâches, documents et tableaux de bord, ainsi qu'un portail pour les clients et partenaires, connectée à Microsoft 365 pour la connexion et les fichiers."
+   },
+   {
+    "title": "Garder Teams pour échanger",
+    "text": "Relier l'application à Teams pour les notifications et les discussions, afin que les équipes gardent leurs habitudes de communication tout en travaillant dans un outil structuré."
+   },
+   {
+    "title": "Basculer et archiver",
+    "text": "Reprendre les dossiers en cours, basculer les nouveaux dossiers dans l'application, puis archiver les anciens tableaux Planner pour éviter que les deux systèmes coexistent durablement."
+   }
+  ],
+  "dataExtraction": "Les tâches Planner, listes et fichiers se lisent par l'API de Microsoft 365. Les conversations Teams restent en place et seules les informations utiles aux dossiers en cours sont reprises.",
+  "risks": [
+   "Une application qui ignore Teams oblige les équipes à jongler entre deux outils et freine l'adoption.",
+   "Reprendre tous les anciens tableaux sans tri transfère le désordre existant dans la nouvelle application.",
+   "Laisser Planner ouvert pour les nouveaux dossiers après la bascule recrée deux sources d'information."
+  ],
+  "effortWeeks": {
+   "min": 3,
+   "max": 8
+  },
+  "relatedSolutions": [
+   "application-gestion-projet",
+   "application-metier",
+   "portail-client-b2b"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il abandonner Microsoft 365 ?",
+    "a": "Non. La connexion, les fichiers et Teams restent en place. L'application structure les processus métier et s'intègre à Microsoft 365 pour que les équipes gardent leurs habitudes."
+   },
+   {
+    "q": "Les clients pourront-ils suivre leurs dossiers ?",
+    "a": "Oui. Un portail leur montre l'avancement, les documents et les prochaines étapes, et leur permet d'échanger avec l'équipe sans multiplier les e-mails ni les invitations dans Teams."
+   },
+   {
+    "q": "Combien coûte ce type de projet ?",
+    "a": "Un premier processus, avec portail et tableaux de bord, se réalise en trois à huit semaines selon le périmètre, à prix ferme et sans licence supplémentaire par utilisateur."
+   }
+  ]
+ }
+]

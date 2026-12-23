@@ -1,0 +1,22 @@
+project_id = "huqobuxxgtjffxmissnp"
+
+[functions.send-contact-email]
+verify_jwt = false
+
+[functions.send-transactional-email]
+verify_jwt = true
+
+[functions.preview-transactional-email]
+verify_jwt = false
+
+[functions.handle-email-unsubscribe]
+verify_jwt = false
+
+[functions.handle-email-suppression]
+verify_jwt = false
+
+[functions.notify-new-lead]
+verify_jwt = false
+
+[functions.admin-leads]
+verify_jwt = false

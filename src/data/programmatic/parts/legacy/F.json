@@ -1,0 +1,191 @@
+[
+ {
+  "slug": "zapier-make",
+  "name": "des automatisations Zapier ou Make",
+  "kind": "no-code-limite",
+  "signals": "Beaucoup de PME relient leurs outils avec des dizaines de scénarios Zapier ou Make : un formulaire crée une fiche dans le CRM, une commande déclenche une facture, un tableur alimente un e-mail. Au début, c'est rapide et efficace. Puis les scénarios se multiplient, la facture mensuelle grimpe avec le nombre d'opérations, les erreurs passent inaperçues et plus personne ne sait vraiment quel scénario fait quoi ni dans quel ordre.",
+  "problems": [
+   "Le coût mensuel augmente avec chaque opération, et les volumes de croissance rendent la facture difficile à prévoir.",
+   "Un scénario qui échoue en silence laisse des commandes, des leads ou des factures perdus pendant plusieurs jours.",
+   "Les dizaines de scénarios créés par différentes personnes ne sont documentés nulle part et deviennent impossibles à faire évoluer.",
+   "Les données sensibles transitent par des services tiers hébergés hors de France, ce qui complique la conformité et les audits de sécurité."
+  ],
+  "steps": [
+   {
+    "title": "Inventorier tous les scénarios",
+    "text": "Lister chaque scénario, son déclencheur, les outils qu'il relie, le volume d'opérations par mois et la personne qui en dépend, puis repérer les doublons, les scénarios inutiles et ceux qui portent un processus critique."
+   },
+   {
+    "title": "Regrouper par processus métier",
+    "text": "Rassembler les scénarios qui forment ensemble un même processus, comme la vente, la facturation ou l'onboarding client, pour les reconstruire comme un tout cohérent plutôt que pièce par pièce."
+   },
+   {
+    "title": "Reconstruire les flux critiques",
+    "text": "Développer les processus critiques dans une application ou un service d'intégration maîtrisé, avec journal des échanges, reprises automatiques en cas d'erreur et alertes quand un flux bloque."
+   },
+   {
+    "title": "Basculer et comparer",
+    "text": "Faire tourner l'ancien et le nouveau flux en parallèle sur une période courte, comparer les résultats sur des cas réels, puis désactiver le scénario d'origine une fois les écarts expliqués."
+   },
+   {
+    "title": "Garder le no-code pour l'accessoire",
+    "text": "Conserver Zapier ou Make pour les petites automatisations non critiques, avec une règle claire sur ce qui peut y vivre et ce qui doit passer par l'application maîtrisée."
+   }
+  ],
+  "dataExtraction": "Les scénarios s'exportent sous forme de descriptions ou se relisent écran par écran pour retrouver déclencheurs, filtres et transformations. Les historiques d'exécution donnent les volumes réels et les erreurs fréquentes, utiles pour dimensionner les nouveaux flux et prioriser.",
+  "risks": [
+   "Un scénario oublié dans l'inventaire continue de tourner et crée des doublons avec le nouveau flux pendant des semaines.",
+   "Des transformations cachées dans un filtre ou une formule ne sont pas reproduites et faussent les données en aval.",
+   "Tout reconstruire d'un coup immobilise l'équipe alors que seuls quelques flux justifient vraiment un développement sur-mesure."
+  ],
+  "effortWeeks": {
+   "min": 3,
+   "max": 8
+  },
+  "relatedSolutions": [
+   "outil-automatisation-metier",
+   "crm-b2b-sur-mesure",
+   "application-gestion-metier"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il supprimer tous nos scénarios Zapier ou Make ?",
+    "a": "Non. Seuls les flux critiques, coûteux ou fragiles méritent d'être reconstruits dans une application maîtrisée. Les petites automatisations accessoires peuvent rester en no-code, avec une règle claire sur ce qui y a sa place."
+   },
+   {
+    "q": "Le sur-mesure coûte-t-il moins cher que Zapier à terme ?",
+    "a": "Souvent, dès que les volumes d'opérations deviennent importants. Le développement a un coût initial, mais il supprime la facture qui grimpe avec chaque opération et réduit les pertes liées aux erreurs silencieuses."
+   },
+   {
+    "q": "Comment éviter les erreurs silencieuses ?",
+    "a": "Chaque flux reconstruit tient un journal des échanges, relance automatiquement en cas d'échec temporaire et envoie une alerte à la bonne personne quand une donnée reste bloquée trop longtemps."
+   }
+  ]
+ },
+ {
+  "slug": "application-php-maison",
+  "name": "une application PHP maison ancienne",
+  "kind": "application-vieillissante",
+  "signals": "De nombreuses entreprises tournent sur une application web en PHP développée il y a dix ou quinze ans par un stagiaire, un freelance ou un salarié parti depuis. Elle couvre des besoins précis que rien d'autre ne couvre, mais repose sur une version de PHP qui n'est plus maintenue, un code sans tests ni documentation, et un serveur que personne n'ose mettre à jour de peur que tout s'arrête.",
+  "problems": [
+   "La version de PHP et les bibliothèques ne reçoivent plus de correctifs de sécurité, ce qui expose les données de l'entreprise.",
+   "Le code sans tests ni documentation rend chaque modification risquée, même pour un développeur expérimenté qui découvre le projet.",
+   "L'hébergeur impose une mise à jour du serveur que l'application ne supporte pas, avec une date butoir qui approche.",
+   "L'interface ancienne ne s'affiche pas correctement sur mobile et décourage les nouveaux utilisateurs de l'adopter vraiment."
+  ],
+  "steps": [
+   {
+    "title": "Auditer code, base et serveur",
+    "text": "Récupérer le code, la base de données et la configuration du serveur, mesurer les failles connues, cartographier les écrans et traitements réellement utilisés, puis chiffrer les options de remise à niveau ou de reconstruction."
+   },
+   {
+    "title": "Sécuriser l'existant en urgence",
+    "text": "Corriger les failles les plus graves, mettre en place des sauvegardes testées et isoler le serveur, pour gagner du temps sans exposer les données pendant la suite du projet."
+   },
+   {
+    "title": "Écrire les règles métier",
+    "text": "Documenter avec les utilisateurs les règles, calculs et cas particuliers que le code applique, et constituer des jeux de tests réels pour vérifier que la nouvelle version donne les mêmes résultats."
+   },
+   {
+    "title": "Reconstruire par module",
+    "text": "Reconstruire l'application module par module dans une technologie maintenue, avec tests automatiques, interface adaptée au mobile et reprise des données à chaque étape de la bascule."
+   },
+   {
+    "title": "Basculer puis éteindre l'ancien",
+    "text": "Basculer les utilisateurs module par module, garder l'ancienne application en lecture seule le temps de vérifier, puis l'arrêter et archiver ses données de façon consultable."
+   }
+  ],
+  "dataExtraction": "Les données d'une application PHP vivent le plus souvent dans une base MySQL ou PostgreSQL, lisible directement en SQL. Les encodages de caractères anciens, les champs mal typés et les fichiers déposés sur le serveur demandent une attention particulière pendant la reprise.",
+  "risks": [
+   "Des tâches planifiées sur le serveur, invisibles dans l'interface, alimentent des exports ou des e-mails et sont oubliées à la bascule.",
+   "Les problèmes d'encodage des caractères accentués corrompent les noms et adresses s'ils ne sont pas détectés avant la reprise.",
+   "Attendre la date butoir de l'hébergeur pour agir oblige à une migration précipitée, sans tests ni période de recouvrement."
+  ],
+  "effortWeeks": {
+   "min": 4,
+   "max": 10
+  },
+  "relatedSolutions": [
+   "application-gestion-metier",
+   "application-metier",
+   "outil-automatisation-metier"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il mettre à jour ou reconstruire notre application PHP ?",
+    "a": "Cela dépend de l'état du code. Une application bien structurée peut être remise à niveau. Un code fragile, sans tests et très ancien coûte souvent moins cher à reconstruire proprement, module par module."
+   },
+   {
+    "q": "Peut-on garder nos données ?",
+    "a": "Oui. La base MySQL ou PostgreSQL se lit directement, et les données sont reprises, nettoyées et contrôlées à chaque étape, avec une attention particulière aux encodages anciens."
+   },
+   {
+    "q": "Que faire si l'hébergeur impose une mise à jour bientôt ?",
+    "a": "Commencer par sécuriser et isoler l'existant pour gagner du temps, puis planifier la reconstruction sans précipitation. Une migration faite dans l'urgence, sans tests, crée plus de problèmes qu'elle n'en résout."
+   }
+  ]
+ },
+ {
+  "slug": "asana",
+  "name": "Asana",
+  "kind": "saas-limite",
+  "signals": "Asana est apprécié pour organiser les tâches et les projets d'équipe. Mais quand une entreprise y fait vivre un vrai processus métier, comme le traitement des commandes, le suivi des dossiers clients ou la production, les limites apparaissent : champs personnalisés détournés, règles d'automatisation plafonnées, calculs impossibles, rapports insuffisants et tarifs qui grimpent avec chaque utilisateur, y compris ceux qui consultent seulement.",
+  "problems": [
+   "Les dossiers clients ou commandes sont forcés dans des tâches et sous-tâches qui ne reflètent pas la réalité du métier.",
+   "Les calculs de prix, de délais ou de marges restent impossibles et se font à côté dans des tableurs.",
+   "Les automatisations atteignent vite leurs limites selon l'offre souscrite et obligent à des contournements fragiles.",
+   "Le coût par utilisateur pèse lourd dès qu'il faut donner l'accès à des collaborateurs occasionnels ou à des clients."
+  ],
+  "steps": [
+   {
+    "title": "Distinguer projets et processus",
+    "text": "Séparer ce qui relève vraiment de la gestion de projet, qui peut rester dans Asana, de ce qui est un processus métier répétitif, comme les commandes ou les dossiers, à sortir vers une application."
+   },
+   {
+    "title": "Modéliser le processus métier",
+    "text": "Décrire les objets réels, comme le client, la commande ou le dossier, leurs statuts, leurs règles et leurs calculs, pour construire une application qui parle le langage de l'équipe."
+   },
+   {
+    "title": "Reprendre les données utiles",
+    "text": "Exporter les projets, tâches, champs personnalisés et pièces jointes d'Asana, puis les transformer vers le nouveau modèle en conservant l'historique utile et en écartant le reste."
+   },
+   {
+    "title": "Connecter plutôt qu'isoler",
+    "text": "Relier l'application à Asana par son API quand l'équipe veut garder ses projets, pour créer des tâches automatiquement à partir des dossiers sans double saisie entre les deux outils."
+   },
+   {
+    "title": "Basculer avec l'équipe",
+    "text": "Former les utilisateurs sur des cas réels, faire coexister les deux outils quelques semaines, puis réduire les licences Asana aux seuls usages de gestion de projet."
+   }
+  ],
+  "dataExtraction": "Asana permet l'export des projets en CSV ou JSON, et son API donne accès aux tâches, sous-tâches, champs personnalisés, commentaires et pièces jointes. Les champs détournés de leur usage demandent une analyse pour retrouver leur sens réel.",
+  "risks": [
+   "Des informations essentielles cachées dans les commentaires ou les noms de tâches sont perdues si l'export ne les analyse pas.",
+   "Sortir aussi la gestion de projet d'Asana sans raison crée une résistance inutile chez des équipes satisfaites de l'outil.",
+   "Des automatisations Asana actives sont oubliées et continuent de créer des tâches après la bascule vers la nouvelle application."
+  ],
+  "effortWeeks": {
+   "min": 3,
+   "max": 8
+  },
+  "relatedSolutions": [
+   "application-gestion-projet",
+   "application-gestion-metier",
+   "outil-automatisation-metier"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il quitter complètement Asana ?",
+    "a": "Pas forcément. Asana reste pertinent pour la gestion de projet. Ce sont les processus métier répétitifs, avec leurs calculs et leurs règles, qui gagnent à vivre dans une application dédiée, reliée à Asana si besoin."
+   },
+   {
+    "q": "Peut-on récupérer nos données Asana ?",
+    "a": "Oui. Les projets s'exportent en CSV ou JSON, et l'API donne accès aux tâches, champs personnalisés, commentaires et pièces jointes, que l'on transforme vers le nouveau modèle métier."
+   },
+   {
+    "q": "L'application peut-elle créer des tâches dans Asana ?",
+    "a": "Oui. Par l'API d'Asana, un dossier ou une commande peut créer automatiquement les tâches correspondantes dans le bon projet, sans double saisie pour l'équipe ni oubli."
+   }
+  ]
+ }
+]

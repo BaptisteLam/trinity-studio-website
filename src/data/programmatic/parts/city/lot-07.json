@@ -1,0 +1,232 @@
+[
+  {
+    "slug": "nanterre",
+    "digitalEcosystem": "Nanterre partage avec Courbevoie et Puteaux le quartier d'affaires de La Défense : le secteur Nanterre-Préfecture et les Terrasses accueillent des sièges de grands groupes et les directions informatiques qui les accompagnent. L'Université Paris Nanterre forme en droit, économie, gestion et informatique appliquée. La commune est reliée à Paris par le RER A et la ligne L, et l'aréna Paris La Défense Arena, installée sur son territoire, y attire salons et événements professionnels.",
+    "employers": [
+      {"name": "Préfecture des Hauts-de-Seine", "sector": "Administration de l'État"},
+      {"name": "Conseil départemental des Hauts-de-Seine", "sector": "Collectivité territoriale"},
+      {"name": "Université Paris Nanterre", "sector": "Enseignement supérieur et recherche"},
+      {"name": "Vinci (siège social)", "sector": "Construction et concessions"},
+      {"name": "Forvia (siège social)", "sector": "Équipementier automobile"},
+      {"name": "Tribunal judiciaire de Nanterre", "sector": "Justice"}
+    ],
+    "fabric": "Chef-lieu des Hauts-de-Seine, Nanterre concentre une part importante d'emplois publics : préfecture, département, juridictions et université. Le long de l'axe historique, entre l'Arche et la Seine, des immeubles tertiaires abritent des sièges de groupes du BTP, de l'assurance et de l'automobile, entourés d'un réseau de sous-traitants, cabinets et sociétés de services. Les PME locales travaillent souvent en fournisseurs de ces donneurs d'ordre, avec des exigences d'interfaçage et de sécurité héritées des grands comptes.",
+    "talentPool": "L'Université Paris Nanterre, l'une des plus grandes d'Île-de-France par ses effectifs, forme juristes, économistes, gestionnaires et profils MIAGE. Les développeurs expérimentés se recrutent surtout dans le vivier de La Défense et de l'ouest parisien, où la concurrence salariale des grands groupes est vive.",
+    "industries": [
+      {
+        "industry": "secteur-public",
+        "strength": "forte",
+        "hook": "Préfecture, conseil départemental et juridictions font de Nanterre une ville administrative de premier plan. Leurs prestataires et délégataires manipulent des dossiers à forte traçabilité : un outil métier doit y journaliser chaque décision, gérer des habilitations fines et produire des exports exploitables par les services instructeurs.",
+        "entities": ["Préfecture des Hauts-de-Seine", "Conseil départemental des Hauts-de-Seine", "Tribunal judiciaire de Nanterre"]
+      },
+      {
+        "industry": "juridique",
+        "strength": "moyenne",
+        "hook": "Le tribunal judiciaire, le tribunal de commerce et le barreau des Hauts-de-Seine attirent autour de la préfecture des cabinets d'avocats, études et services contentieux d'entreprises. Leur besoin récurrent : suivre échéances procédurales et pièces par dossier, avec un calendrier d'audiences partagé plutôt que des agendas individuels.",
+        "entities": ["Tribunal judiciaire de Nanterre", "Tribunal de commerce de Nanterre", "Barreau des Hauts-de-Seine"]
+      }
+    ],
+    "costFactor": 1.12,
+    "collaboration": "Depuis Paris, le RER A dépose à Nanterre-Préfecture en une vingtaine de minutes depuis Châtelet : les ateliers de cadrage et les recettes se tiennent sans difficulté dans vos locaux, le reste du projet avançant à distance entre deux points hebdomadaires.",
+    "verified": false
+  },
+  {
+    "slug": "vitry-sur-seine",
+    "digitalEcosystem": "Vitry-sur-Seine n'a pas de pôle numérique propre ; son écosystème se lit à l'échelle de l'opération d'intérêt national Orly-Rungis–Seine-Amont, dont le secteur des Ardoines, le long de la Seine, est le principal chantier de renouvellement urbain. La future gare Les Ardoines de la ligne 15 Sud du Grand Paris Express, le RER C et le tramway T9 organisent la desserte. Le marché international, souvent associé au secteur, se trouve à Rungis et Chevilly-Larue, pas à Vitry.",
+    "employers": [
+      {"name": "Sanofi (site de recherche et de production de Vitry-sur-Seine)", "sector": "Industrie pharmaceutique"},
+      {"name": "MAC VAL, musée d'art contemporain du Val-de-Marne", "sector": "Culture"},
+      {"name": "Ville de Vitry-sur-Seine", "sector": "Collectivité territoriale"}
+    ],
+    "fabric": "Vitry-sur-Seine, l'une des communes les plus peuplées du Val-de-Marne, conserve un héritage industriel marqué le long de la Seine, avec des emprises d'activités, d'entrepôts et de services urbains. Le site Sanofi y reste un employeur scientifique majeur. Le reste du tissu se compose de PME artisanales, de sous-traitants du bâtiment et de commerces de proximité, dans un territoire où les friches des Ardoines sont progressivement converties en quartiers mixtes.",
+    "talentPool": "L'IUT de Créteil-Vitry, rattaché à l'Université Paris-Est Créteil, dispose d'un site à Vitry et forme des techniciens supérieurs. Pour des profils d'ingénieurs en développement d’applications, les entreprises puisent plutôt dans le vivier parisien et les établissements du Val-de-Marne, accessibles par le RER C.",
+    "industries": [],
+    "costFactor": 1.08,
+    "collaboration": "Le RER C relie Vitry à la gare d'Austerlitz en un quart d'heure environ et le tramway T9 longe l'avenue de Choisy : organiser un atelier sur place, dans l'atelier ou l'entrepôt concerné, demande à peine plus d'organisation qu'un rendez-vous intra-muros.",
+    "verified": false
+  },
+  {
+    "slug": "creteil",
+    "digitalEcosystem": "Préfecture du Val-de-Marne, Créteil structure son écosystème numérique autour de l'Université Paris-Est Créteil, de ses laboratoires et de l'IUT de Créteil-Vitry. Le pôle hospitalo-universitaire Henri-Mondor, associé à l'Institut Mondor de recherche biomédicale, génère des projets de données de santé et de recherche clinique. La ligne 8 du métro dessert la ville jusqu'à Pointe du Lac, et la ligne 15 Sud du Grand Paris Express doit y ajouter une gare à Créteil-L'Échat.",
+    "employers": [
+      {"name": "Préfecture du Val-de-Marne", "sector": "Administration de l'État"},
+      {"name": "Conseil départemental du Val-de-Marne", "sector": "Collectivité territoriale"},
+      {"name": "Hôpital Henri-Mondor (AP-HP)", "sector": "Santé"},
+      {"name": "Centre hospitalier intercommunal de Créteil", "sector": "Santé"},
+      {"name": "Université Paris-Est Créteil", "sector": "Enseignement supérieur et recherche"},
+      {"name": "Rectorat de l'académie de Créteil", "sector": "Éducation nationale"}
+    ],
+    "fabric": "Ville nouvelle des années 1970, Créteil associe fonctions administratives départementales, grands établissements hospitaliers et un pôle universitaire étendu. Le centre commercial Créteil Soleil draine une clientèle de tout le sud-est francilien. Les entreprises privées sont surtout des PME de services, de santé et de commerce, souvent prestataires des hôpitaux, du rectorat ou des collectivités, ce qui oriente leurs besoins vers la conformité et l'interopérabilité avec des systèmes publics.",
+    "talentPool": "L'Université Paris-Est Créteil forme en informatique, santé, droit, économie et gestion, et son IUT de Créteil-Vitry prépare des profils techniques en alternance. La présence de facultés de médecine et de laboratoires hospitaliers fournit aussi des compétences rares en données cliniques.",
+    "industries": [
+      {
+        "industry": "sante-cliniques",
+        "strength": "forte",
+        "hook": "Henri-Mondor, le CHI de Créteil et l'Institut Mondor de recherche biomédicale concentrent soins, enseignement et recherche. Les prestataires de ces établissements doivent composer avec l'hébergement de données de santé, l'identitovigilance et des interfaces vers les dossiers patients hospitaliers, contraintes à intégrer dès la conception.",
+        "entities": ["Hôpital Henri-Mondor (AP-HP)", "Centre hospitalier intercommunal de Créteil", "Institut Mondor de recherche biomédicale"]
+      },
+      {
+        "industry": "secteur-public",
+        "strength": "moyenne",
+        "hook": "Préfecture, département et rectorat de la plus grande académie de France par ses effectifs d'élèves font de Créteil un centre de décision public. Les outils de gestion qui gravitent autour doivent absorber de fortes volumétries saisonnières, comme les affectations ou les campagnes d'inscription.",
+        "entities": ["Préfecture du Val-de-Marne", "Conseil départemental du Val-de-Marne", "Rectorat de l'académie de Créteil"]
+      }
+    ],
+    "costFactor": 1.09,
+    "collaboration": "La ligne 8 du métro mène de la place de la Concorde à Créteil-Préfecture sans correspondance : nos consultants s'y rendent pour les ateliers utilisateurs, notamment dans des services hospitaliers où l'observation du terrain vaut mieux qu'une visioconférence.",
+    "verified": false
+  },
+  {
+    "slug": "asnieres-sur-seine",
+    "digitalEcosystem": "Asnières-sur-Seine ne possède pas d'écosystème numérique autonome : ses entreprises s'appuient sur la boucle nord de la Seine et sur la proximité immédiate de Paris 17e et de Clichy. La ville est reliée à Saint-Lazare par les lignes J et L du Transilien et au centre de Paris par la ligne 13 du métro. Les réseaux professionnels, incubateurs et événements tech fréquentés par les dirigeants locaux sont donc majoritairement parisiens ou situés à La Défense.",
+    "employers": [
+      {"name": "Louis Vuitton (ateliers historiques d'Asnières)", "sector": "Maroquinerie de luxe"},
+      {"name": "Ville d'Asnières-sur-Seine", "sector": "Collectivité territoriale"},
+      {"name": "Centre communal d'action sociale d'Asnières-sur-Seine", "sector": "Action sociale"}
+    ],
+    "fabric": "Commune résidentielle dense des Hauts-de-Seine, Asnières compte une population active largement employée à Paris et à La Défense. Le tissu local repose sur des TPE et PME de services aux entreprises, des professions libérales, du commerce et de l'artisanat. Les ateliers Louis Vuitton, installés depuis le XIXe siècle, rappellent une tradition d'artisanat d'art. Les besoins applicatifs y sont ceux de structures de petite taille, sans direction informatique interne.",
+    "talentPool": "Asnières n'accueille pas d'université ; son vivier se confond avec celui de l'ouest parisien. L'Université Paris Nanterre, le Pôle Léonard de Vinci à Courbevoie et les établissements parisiens forment les profils techniques et de gestion recrutés par les entreprises locales.",
+    "industries": [],
+    "costFactor": 1.1,
+    "collaboration": "À huit minutes de Saint-Lazare par le Transilien, ou via la ligne 13 jusqu'aux Courtilles, Asnières permet des réunions sur place en demi-journée ; pour une petite structure, deux ou trois ateliers physiques suffisent généralement, le suivi se faisant en visio.",
+    "verified": false
+  },
+  {
+    "slug": "aubervilliers",
+    "digitalEcosystem": "Aubervilliers appartient à la Plaine Commune et au nord-est parisien en pleine mutation. Le Campus Condorcet, ouvert en 2019, y réunit établissements et laboratoires de sciences humaines et sociales autour d'un Grand équipement documentaire, source de projets de données et d'humanités numériques. La ville est desservie par les lignes 7 et 12 du métro, et le prolongement de la ligne 12 jusqu'à Mairie d'Aubervilliers a rapproché ses quartiers d'activités de Paris.",
+    "employers": [
+      {"name": "Veolia (siège social)", "sector": "Services à l'environnement"},
+      {"name": "Saint-Gobain Recherche", "sector": "Recherche industrielle"},
+      {"name": "Campus Condorcet", "sector": "Enseignement supérieur et recherche"},
+      {"name": "Institut national d'études démographiques (INED)", "sector": "Recherche publique"},
+      {"name": "Théâtre de la Commune, centre dramatique national", "sector": "Culture"}
+    ],
+    "fabric": "Ancienne ville d'industrie et d'entrepôts le long du canal Saint-Denis, Aubervilliers accueille aujourd'hui des sièges et centres de recherche de grands groupes à côté d'un tissu dense de grossistes, importateurs et commerçants de gros, notamment dans le textile et l'habillement. Cette coexistence entre tertiaire récent, recherche et négoce crée des besoins très différents : outils de gestion de stocks et de commandes pour les grossistes, applications de données pour les laboratoires.",
+    "talentPool": "Le Campus Condorcet attire chercheurs, doctorants et ingénieurs d'études en sciences sociales et démographie. Les profils de développement se recrutent dans le vivier de Plaine Commune et de Paris nord-est, avec l'Université Paris 8 et l'Université Sorbonne Paris Nord à proximité.",
+    "industries": [
+      {
+        "industry": "education-formation",
+        "strength": "moyenne",
+        "hook": "Le Campus Condorcet regroupe des équipes de recherche en sciences humaines, l'INED et une bibliothèque de recherche mutualisée. Ces structures gèrent corpus, enquêtes et fonds documentaires : les outils attendus relèvent de la collecte de données d'enquête, du catalogage et de l'archivage pérenne.",
+        "entities": ["Campus Condorcet", "Institut national d'études démographiques (INED)", "Grand équipement documentaire du Campus Condorcet"]
+      }
+    ],
+    "costFactor": 1.09,
+    "collaboration": "Aubervilliers se rejoint depuis le centre de Paris par la ligne 12 ou la ligne 7 en moins d'une demi-heure : un atelier dans l'entrepôt d'un grossiste ou dans un laboratoire du campus s'organise facilement dans la journée.",
+    "verified": false
+  },
+  {
+    "slug": "colombes",
+    "digitalEcosystem": "Colombes se situe dans la boucle nord de la Seine, entre La Défense et Gennevilliers, sans pôle numérique identifié sur son territoire. Ses entreprises se rattachent à l'écosystème de La Défense, accessible en quelques stations, et au bassin de l'ouest parisien. La commune est desservie par la ligne J du Transilien depuis Saint-Lazare et par le tramway T2, qui la relie à La Défense et au sud des Hauts-de-Seine.",
+    "employers": [
+      {"name": "Hôpital Louis-Mourier (AP-HP)", "sector": "Santé"},
+      {"name": "Stade olympique Yves-du-Manoir", "sector": "Équipement sportif"},
+      {"name": "Ville de Colombes", "sector": "Collectivité territoriale"}
+    ],
+    "fabric": "Colombes mêle quartiers pavillonnaires, grands ensembles et zones d'activités héritées de son passé industriel. Son économie repose aujourd'hui sur des PME de services, du commerce, de l'artisanat et des activités tertiaires installées à proximité de La Défense, qui fournit l'essentiel de l'emploi de bureau. L'hôpital Louis-Mourier et les équipements publics comptent parmi les principaux employeurs sur place, dans une commune où l'on travaille surtout ailleurs.",
+    "talentPool": "Sans université sur place, Colombes profite de la proximité de l'Université Paris Nanterre et du Pôle Léonard de Vinci. Le recrutement technique se fait dans le vivier de l'ouest francilien, très sollicité par les entreprises de La Défense.",
+    "industries": [],
+    "costFactor": 1.09,
+    "collaboration": "Colombes est à une douzaine de minutes de Saint-Lazare par la ligne J, et le T2 la relie à La Défense : la plupart des réunions de pilotage se tiennent à distance, avec des ateliers sur site réservés aux phases de cadrage et de recette.",
+    "verified": false
+  },
+  {
+    "slug": "aulnay-sous-bois",
+    "digitalEcosystem": "Aulnay-sous-Bois s'inscrit dans l'est de la Seine-Saint-Denis, entre Paris et le pôle aéroportuaire de Roissy, sans écosystème numérique propre. Les dirigeants d'entreprise s'appuient sur les réseaux de Paris Terres d'Envol et sur l'offre parisienne. La ville est desservie par le RER B et par le tramway T4, qui la relie à Bondy et à Clichy-sous-Bois. La reconversion de l'ancienne usine automobile PSA, fermée en 2014, reste un enjeu d'aménagement majeur.",
+    "employers": [
+      {"name": "Centre hospitalier intercommunal Robert-Ballanger", "sector": "Santé"},
+      {"name": "Centre commercial O'Parinor", "sector": "Commerce"},
+      {"name": "Garonor", "sector": "Plateforme logistique"},
+      {"name": "Ville d'Aulnay-sous-Bois", "sector": "Collectivité territoriale"}
+    ],
+    "fabric": "Aulnay-sous-Bois a longtemps été marquée par l'usine PSA, dont la fermeture en 2014 a profondément modifié l'emploi industriel local. Le tissu actuel associe commerce, avec le centre O'Parinor, logistique autour de la plateforme Garonor et des autoroutes A1 et A3, et PME de services et du bâtiment. La proximité de Roissy oriente une partie de l'activité vers le transport, l'entreposage et la sous-traitance aéroportuaire.",
+    "talentPool": "Aulnay ne compte pas d'établissement universitaire ; l'Université Sorbonne Paris Nord et l'Université Paris 8, en Seine-Saint-Denis, forment une partie des profils techniques. Les compétences en exploitation logistique sont plus faciles à trouver localement que les développeurs confirmés.",
+    "industries": [],
+    "costFactor": 1.08,
+    "collaboration": "Le RER B mène de Châtelet à Aulnay-sous-Bois en une vingtaine de minutes : les ateliers sur un quai logistique ou en magasin se planifient sans nuit sur place, et les démonstrations intermédiaires se font à distance.",
+    "verified": false
+  },
+  {
+    "slug": "versailles",
+    "digitalEcosystem": "Préfecture des Yvelines, Versailles se rattache à l'écosystème de Paris-Saclay par l'Université de Versailles Saint-Quentin-en-Yvelines, liée à l'Université Paris-Saclay. Le centre INRAE de Versailles et l'Institut Jean-Pierre Bourgin y portent une recherche en biologie végétale riche en données. La ville est desservie par le RER C et par les lignes L, N et U du Transilien, avec trois gares principales qui la relient à Paris et à Saint-Quentin-en-Yvelines.",
+    "employers": [
+      {"name": "Préfecture des Yvelines", "sector": "Administration de l'État"},
+      {"name": "Conseil départemental des Yvelines", "sector": "Collectivité territoriale"},
+      {"name": "Établissement public du château, du musée et du domaine national de Versailles", "sector": "Patrimoine et tourisme"},
+      {"name": "Cour d'appel de Versailles", "sector": "Justice"},
+      {"name": "Université de Versailles Saint-Quentin-en-Yvelines", "sector": "Enseignement supérieur et recherche"},
+      {"name": "Centre INRAE de Versailles", "sector": "Recherche agronomique"}
+    ],
+    "fabric": "L'économie versaillaise repose sur trois piliers : l'administration départementale et judiciaire, le tourisme patrimonial porté par le château, et une recherche publique en agronomie et en sciences du vivant. Le tissu privé se compose surtout de professions libérales, de cabinets juridiques, de commerces et de PME de services. L'industrie est plus présente dans le reste des Yvelines, vers Saint-Quentin-en-Yvelines et la vallée de la Seine.",
+    "talentPool": "L'UVSQ forme en sciences, droit, santé et informatique ; l'École nationale supérieure de paysage et l'École nationale supérieure d'architecture de Versailles complètent l'offre. Le plateau de Saclay, proche, fournit des ingénieurs et chercheurs de haut niveau.",
+    "industries": [
+      {
+        "industry": "hotellerie-tourisme",
+        "strength": "forte",
+        "hook": "Le domaine national de Versailles accueille chaque année plusieurs millions de visiteurs, avec une hôtellerie haut de gamme à ses abords. La billetterie horodatée, la gestion des groupes et des flux de visite ou les réservations hôtelières exigent des outils capables d'absorber des pics saisonniers très marqués.",
+        "entities": ["Château de Versailles", "Waldorf Astoria Versailles – Trianon Palace", "Airelles Château de Versailles, Le Grand Contrôle"]
+      },
+      {
+        "industry": "juridique",
+        "strength": "moyenne",
+        "hook": "Siège d'une cour d'appel au ressort étendu sur l'ouest francilien, Versailles concentre juridictions et cabinets d'avocats. Les outils utiles y gèrent le suivi des procédures d'appel, la communication électronique avec les greffes et la facturation au temps passé par dossier.",
+        "entities": ["Cour d'appel de Versailles", "Tribunal judiciaire de Versailles", "Barreau de Versailles"]
+      },
+      {
+        "industry": "secteur-public",
+        "strength": "moyenne",
+        "hook": "Préfecture et conseil départemental des Yvelines pilotent depuis Versailles des politiques couvrant un département à la fois rural et urbain. Leurs partenaires associatifs et prestataires ont besoin d'outils de suivi de subventions et de dossiers usagers compatibles avec les exigences de reporting public.",
+        "entities": ["Préfecture des Yvelines", "Conseil départemental des Yvelines"]
+      }
+    ],
+    "costFactor": 1.08,
+    "collaboration": "Versailles est à une trentaine de minutes de Paris par le RER C ou par le Transilien depuis Saint-Lazare et Montparnasse : nous y animons les ateliers dans vos bureaux, ou à mi-chemin selon la localisation de vos équipes.",
+    "verified": false
+  },
+  {
+    "slug": "courbevoie",
+    "digitalEcosystem": "Courbevoie porte une large part du quartier d'affaires de La Défense, dont les tours abritent sièges sociaux, cabinets d'audit et directions des systèmes d'information de groupes internationaux. Le Pôle universitaire Léonard de Vinci, installé sur la commune, réunit une école d'ingénieurs, une école de management et une école du numérique. L'accès se fait par le RER A, la ligne 1 du métro et le Transilien, avec des connexions directes vers Paris et l'ouest francilien.",
+    "employers": [
+      {"name": "TotalEnergies (siège, tour Coupole)", "sector": "Énergie"},
+      {"name": "Saint-Gobain (siège, tour Saint-Gobain)", "sector": "Matériaux de construction"},
+      {"name": "EY (tour First)", "sector": "Audit et conseil"},
+      {"name": "Pôle universitaire Léonard de Vinci", "sector": "Enseignement supérieur"}
+    ],
+    "fabric": "À Courbevoie, l'emploi est dominé par le tertiaire supérieur de La Défense : énergie, matériaux, audit, conseil et fonctions support de grands groupes. Autour gravitent des sociétés de services numériques, des cabinets spécialisés et des PME fournisseurs qui doivent se conformer aux politiques de sécurité et d'achats de leurs clients. Le reste de la commune, plus résidentiel, accueille commerces et professions libérales.",
+    "talentPool": "Le Pôle Léonard de Vinci regroupe l'ESILV (ingénieurs), l'EMLV (management) et l'IIM (numérique), qui alimentent en stagiaires et alternants les entreprises de La Défense. Les profils confirmés y sont nombreux mais très disputés.",
+    "industries": [
+      {
+        "industry": "education-formation",
+        "strength": "moyenne",
+        "hook": "Le Pôle Léonard de Vinci forme sur un même campus ingénieurs, managers et spécialistes du numérique, avec une forte proportion d'alternants. La gestion des rythmes d'alternance, des conventions avec les entreprises et des parcours transversaux entre écoles appelle des outils de scolarité spécifiques.",
+        "entities": ["Pôle universitaire Léonard de Vinci", "ESILV", "EMLV", "IIM"]
+      }
+    ],
+    "costFactor": 1.14,
+    "collaboration": "Depuis Paris, la ligne 1 ou le RER A atteignent La Défense en un quart d'heure : les ateliers se tiennent dans vos salles de réunion, en tenant compte des procédures d'accueil des tours, qui imposent souvent un enregistrement préalable des visiteurs.",
+    "verified": false
+  },
+  {
+    "slug": "rueil-malmaison",
+    "digitalEcosystem": "Rueil-Malmaison, dans l'ouest des Hauts-de-Seine, abrite le siège de Schneider Electric et le campus d'IFP Energies nouvelles, ce qui lui donne un profil tourné vers l'énergie, l'automatisme et la recherche appliquée. Le quartier d'affaires Rueil 2000, près de la gare RER A, concentre bureaux et sièges d'entreprises. Les entreprises locales restent connectées à La Défense, à quelques stations, et au reste de l'écosystème numérique de l'ouest parisien.",
+    "employers": [
+      {"name": "Schneider Electric (siège social)", "sector": "Gestion de l'énergie et automatismes"},
+      {"name": "IFP Energies nouvelles", "sector": "Recherche énergétique"},
+      {"name": "IFP School", "sector": "Enseignement supérieur"},
+      {"name": "Musée national des châteaux de Malmaison et Bois-Préau", "sector": "Patrimoine"}
+    ],
+    "fabric": "Rueil-Malmaison combine un quartier d'affaires, Rueil 2000, des sièges de grands groupes et un tissu de PME de services, d'ingénierie et de commerce. La présence de Schneider Electric et d'IFPEN attire des bureaux d'études, intégrateurs et sous-traitants spécialisés dans l'énergie et le contrôle industriel. Le cadre résidentiel aisé soutient par ailleurs professions libérales et commerces de centre-ville.",
+    "talentPool": "IFP School forme des ingénieurs spécialisés dans l'énergie et les motorisations, en lien avec les laboratoires d'IFPEN. Les développeurs se recrutent dans le bassin de l'ouest parisien, où la proximité de La Défense tire les salaires vers le haut.",
+    "industries": [
+      {
+        "industry": "energie-environnement",
+        "strength": "forte",
+        "hook": "Le siège de Schneider Electric, IFPEN et son école d'ingénieurs font de Rueil un centre de décision et de recherche énergétique. Les bureaux d'études et intégrateurs voisins manipulent données de capteurs, modèles de simulation et suivis d'essais, ce qui suppose des outils ouverts aux formats industriels et aux séries temporelles.",
+        "entities": ["Schneider Electric", "IFP Energies nouvelles", "IFP School"]
+      }
+    ],
+    "costFactor": 1.12,
+    "collaboration": "La gare Rueil-Malmaison du RER A est à vingt minutes de Charles-de-Gaulle-Étoile : les ateliers techniques se tiennent volontiers sur place, près des bancs d'essai ou des équipes métier, et le suivi courant bascule en visioconférence.",
+    "verified": false
+  }
+]

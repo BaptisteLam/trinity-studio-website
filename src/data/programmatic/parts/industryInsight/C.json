@@ -1,0 +1,323 @@
+[
+  {
+    "slug": "rh-recrutement",
+    "landscape": "Un cabinet de recrutement ou une agence d'intérim vit entre un ATS (Teamtailor, Flatchr, Taleez pour les structures moyennes), un outil de gestion de l'intérim pour les contrats de mission et les relevés d'heures, et la plateforme Pixid qu'imposent de nombreux grands clients utilisateurs. Le vivier réel dort souvent dans un Excel partagé et dans les boîtes mail des consultants. La dette typique : des doublons de candidats entre agences, des CV conservés sans date de purge, et une ressaisie des heures entre l'extranet client, la paie intérimaire et la facturation. La contrainte propre au métier est le volume : des centaines de missions à contractualiser avant le premier jour.",
+    "buyingProcess": "Dans une agence d'intérim indépendante ou un cabinet de 10 à 80 consultants, le dirigeant fondateur tranche, souvent après avis du directeur des opérations et d'un ou deux consultants seniors. Le cycle dure deux à quatre mois, sans appel d'offres formel. Dans les réseaux d'agences, la tête de réseau impose l'outil et les franchisés suivent. Les intégrateurs interviennent surtout sur le paramétrage de la paie intérimaire, rarement sur le vivier ou le portail candidat.",
+    "budgetContext": "Estimations 2026 : un cabinet de moins de 20 consultants dépense généralement 3 000 à 15 000 euros par an en abonnements ATS et multidiffusion. Une agence d'intérim multi-sites consacre plutôt 40 000 à 150 000 euros annuels à son outil de gestion, à la paie et aux connecteurs clients. Un développement spécifique autour du vivier ou d'un portail entreprise se situe souvent entre 15 000 et 50 000 euros.",
+    "regulation": [
+      "RGPD et recommandations de la CNIL : conservation d'un dossier de candidat non retenu limitée en principe à deux ans après le dernier contact.",
+      "Code du travail, article L1132-1 : interdiction des critères discriminatoires, y compris dans les filtres de tri et les questionnaires de présélection.",
+      "Code du travail, articles L1251-1 et suivants : contrat de mission et contrat de mise à disposition obligatoires pour chaque intérimaire.",
+      "Règlement (UE) 2024/1689 sur l'IA : les systèmes de tri et d'évaluation de candidats sont classés à haut risque (annexe III).",
+      "Directive (UE) 2023/970 sur la transparence salariale : fourchette de rémunération à communiquer aux candidats, transposition en droit français à suivre."
+    ],
+    "triggers2026": [
+      "La directive sur la transparence salariale, dont la date de transposition était fixée à juin 2026, oblige à structurer les fourchettes de salaire dans chaque annonce multidiffusée.",
+      "Les obligations de l'AI Act sur les outils de scoring de CV, selon le calendrier connu et un report encore discuté, poussent à documenter chaque algorithme de tri.",
+      "Selon le calendrier connu, toutes les entreprises doivent recevoir des factures électroniques depuis le 1er septembre 2026 : les agences d'intérim facturant des centaines de relevés d'heures revoient leur chaîne.",
+      "Un vivier dépassant plusieurs dizaines de milliers de profils rend la purge RGPD manuelle impossible et déclenche des projets d'automatisation."
+    ],
+    "buyingMistakes": [
+      "Choisir un ATS pensé pour le recrutement interne d'entreprise alors que le cabinet gère des mandats clients, des honoraires et des shortlists partagées.",
+      "Négliger le connecteur Pixid ou les extranets des clients utilisateurs, ce qui laisse la ressaisie des relevés d'heures intacte après le projet.",
+      "Importer tout l'Excel historique dans le nouvel outil sans appliquer les durées de conservation, et hériter d'un vivier non conforme dès le premier jour."
+    ],
+    "questions": [
+      {
+        "q": "Combien de temps un cabinet de recrutement peut-il garder un CV ?",
+        "a": "Un cabinet de recrutement peut en principe conserver le dossier d'un candidat non retenu jusqu'à deux ans après le dernier contact, selon les recommandations de la CNIL. Au-delà, il faut supprimer ou anonymiser, sauf accord explicite du candidat pour prolonger. Un ATS correctement paramétré date chaque interaction et déclenche une relance de consentement avant l'échéance."
+      },
+      {
+        "q": "Un ATS du marché suffit-il pour une agence d'intérim ?",
+        "a": "Un ATS du marché suffit pour sourcer et suivre des candidatures, mais une agence d'intérim a aussi besoin des contrats de mission, des relevés d'heures, de la paie intérimaire et de la facturation client. Ces fonctions relèvent d'un outil de gestion de l'intérim ; le sur-mesure se justifie surtout pour relier ces briques et construire un portail client ou intérimaire."
+      },
+      {
+        "q": "L'AI Act concerne-t-il le tri automatique des CV ?",
+        "a": "Oui : le règlement européen sur l'IA classe à haut risque les systèmes utilisés pour trier des candidatures, évaluer des candidats ou filtrer des annonces. Le fournisseur et l'utilisateur doivent documenter le fonctionnement, assurer une supervision humaine et journaliser les décisions. Le calendrier d'application de ces obligations fait l'objet d'un report discuté au niveau européen, à vérifier avant tout déploiement."
+      },
+      {
+        "q": "Comment réduire le time-to-fill dans un cabinet de recrutement ?",
+        "a": "Le time-to-fill d'un cabinet baisse surtout quand le vivier existant est interrogeable en quelques secondes par compétence, zone et disponibilité, avant toute nouvelle annonce. Un objectif réaliste est de présenter une première shortlist en moins de cinq jours ouvrés. Cela suppose des fiches candidats dédoublonnées, qualifiées après chaque entretien et rattachées aux mandats précédents."
+      },
+      {
+        "q": "Quel budget pour un portail candidats et entreprises sur-mesure ?",
+        "a": "Un portail sur-mesure permettant aux candidats de postuler et aux entreprises clientes de suivre leurs mandats coûte en général 15 000 à 45 000 euros, selon le nombre de connecteurs (ATS, jobboards, signature électronique). Il faut ajouter 15 à 20 % par an de maintenance. Cette estimation 2026 vaut pour un cabinet ou une agence de 10 à 250 salariés."
+      }
+    ]
+  },
+  {
+    "slug": "editeurs-logiciel",
+    "landscape": "Un éditeur SaaS de 10 à 200 personnes tourne sur un socle cloud (AWS, Azure, Google Cloud ou OVHcloud), Stripe ou Chargebee pour la facturation récurrente, HubSpot ou Salesforce pour le commercial, Jira et GitHub ou GitLab pour la delivery. La dette ne se trouve pas dans les outils de gestion mais dans le produit lui-même : un MVP bâti sur Bubble ou sur un monolithe écrit à la hâte, un modèle multi-tenant fragile où l'isolation des données clients repose sur un simple filtre applicatif, et une API publique non versionnée. Les exigences sécurité des clients grands comptes, questionnaires de 200 lignes compris, deviennent la contrainte dominante.",
+    "buyingProcess": "Chez un éditeur, le CTO décide seul de l'architecture et des prestataires de développement ; le CEO arbitre le budget, souvent en fonction de la prochaine levée de fonds. Le cycle est court, trois à six semaines, sans appel d'offres. Les prestataires sont choisis sur un test technique ou une première itération facturée. La question clé est la réversibilité : le code, les dépôts et la documentation doivent appartenir à l'éditeur dès la première ligne.",
+    "budgetContext": "Estimations 2026 : une startup en amorçage confie souvent 25 000 à 60 000 euros à l'externe pour industrialiser un MVP. Une scale-up post-série A externalise plutôt des briques précises, 30 000 à 120 000 euros par chantier, comme un module de facturation, une API partenaires ou une migration multi-tenant. Les coûts cloud et d'observabilité, souvent sous-estimés, pèsent vite 5 à 15 % du chiffre d'affaires.",
+    "regulation": [
+      "RGPD, article 28 : l'éditeur SaaS agit en sous-traitant de ses clients et doit fournir un accord de traitement des données.",
+      "Règlement (UE) 2024/2847 sur la cyber-résilience (Cyber Resilience Act) : obligations de signalement des vulnérabilités activement exploitées dès septembre 2026.",
+      "Directive (UE) 2022/2555 dite NIS 2 : les clients assujettis répercutent leurs exigences de sécurité sur leurs fournisseurs d’outils.",
+      "Qualification SecNumCloud de l'ANSSI : exigée ou fortement attendue par certains acheteurs publics et opérateurs sensibles pour l'hébergement.",
+      "Règlement (UE) 2023/2854 sur les données (Data Act) : obligations de portabilité et de changement de fournisseur cloud applicables depuis septembre 2025."
+    ],
+    "triggers2026": [
+      "Les premières obligations de signalement du Cyber Resilience Act, attendues en septembre 2026, imposent aux éditeurs une gestion formelle des vulnérabilités et un inventaire des composants (SBOM).",
+      "Selon le calendrier connu, les éditeurs d’applications de gestion doivent exposer ou consommer les flux de facturation électronique des plateformes agréées pour leurs clients.",
+      "Les grands comptes exigent désormais SSO SAML, journal d'audit et isolation des données par tenant avant de signer, ce qui déclenche des refontes d'architecture.",
+      "L'intégration de fonctions d'IA générative dans le produit oblige à revoir la gestion des données clients utilisées pour l'inférence et les engagements contractuels associés."
+    ],
+    "buyingMistakes": [
+      "Confier le cœur du produit à un prestataire sans clause de propriété du code ni accès aux dépôts, puis découvrir la dépendance lors de la due diligence d'une levée.",
+      "Réécrire intégralement un MVP qui fonctionne au lieu d'extraire progressivement les modules critiques, et geler la roadmap commerciale pendant six mois.",
+      "Repousser le multi-tenant et la facturation à l'usage, puis devoir migrer les données de centaines de clients en production sous contrainte de temps."
+    ],
+    "questions": [
+      {
+        "q": "Faut-il réécrire un MVP no-code avant de lever des fonds ?",
+        "a": "Réécrire un MVP no-code avant une levée n'est utile que si l'outil bloque la scalabilité, la sécurité exigée par les clients ou la propriété intellectuelle. Une approche plus sûre consiste à extraire d'abord la logique métier critique dans une API codée, en gardant l'interface existante. Les investisseurs regardent surtout la maîtrise du code et la capacité de l'équipe à le faire évoluer."
+      },
+      {
+        "q": "Le Cyber Resilience Act s'applique-t-il à un éditeur SaaS ?",
+        "a": "Le Cyber Resilience Act vise les produits comportant des éléments numériques mis sur le marché européen ; un SaaS pur relève surtout de NIS 2, mais les applications installées, agents et SDK distribués par l'éditeur entrent dans son champ. Les obligations de signalement de vulnérabilités s'appliquent à partir de septembre 2026 et l'ensemble des exigences fin 2027, selon le calendrier connu."
+      },
+      {
+        "q": "Combien coûte l'industrialisation d'un MVP SaaS ?",
+        "a": "Industrialiser un MVP SaaS coûte en général 25 000 à 60 000 euros en 2026 : tests automatisés, pipeline CI/CD, multi-tenant, authentification SSO, observabilité et documentation de l'API. Le délai typique est de 8 à 14 semaines. L'effort dépend surtout de la qualité du modèle de données initial et du nombre de clients déjà en production à migrer."
+      },
+      {
+        "q": "Comment garder la propriété du code avec un prestataire externe ?",
+        "a": "Un éditeur garde la propriété du code en exigeant contractuellement la cession des droits patrimoniaux au fur et à mesure des paiements, des dépôts Git hébergés sur son propre compte et un accès administrateur à l'infrastructure cloud. La documentation d'architecture et les scripts de déploiement doivent faire partie des livrables, sans quoi la réversibilité reste théorique."
+      },
+      {
+        "q": "Un éditeur doit-il viser SOC 2 ou ISO 27001 ?",
+        "a": "Un éditeur qui vend surtout en Europe tire généralement plus de valeur de la certification ISO/IEC 27001, mieux reconnue par les acheteurs publics et les grands groupes européens. Le rapport SOC 2 devient pertinent dès que des clients nord-américains le réclament. Dans les deux cas, prévoir six à douze mois de préparation et un outillage de journalisation et de gestion des accès."
+      }
+    ]
+  },
+  {
+    "slug": "telecom",
+    "landscape": "Chez un opérateur alternatif ou un intégrateur télécom, le système d'information se découpe en OSS (inventaire réseau, provisioning, supervision) et BSS (catalogue d'offres, facturation récurrente, CRM). Les petites structures supervisent avec Centreon, Zabbix ou PRTG, tiennent leur inventaire IP dans NetBox ou dans Excel, et facturent via un outil télécom de niche peu ouvert. La dette classique : des commandes de liens transmises par e-mail aux opérateurs de gros, des interventions de techniciens suivies sur tableur, et un extranet revendeur figé depuis dix ans. La contrainte structurante est la dépendance aux interfaces des opérateurs d'infrastructure pour chaque commande ou signalisation de panne.",
+    "buyingProcess": "Chez un intégrateur ou un opérateur de 20 à 250 salariés, le directeur technique porte le besoin et le dirigeant signe ; le directeur administratif intervient dès que la facturation est touchée. Le cycle dure trois à six mois car toute migration de BSS menace le chiffre d'affaires récurrent. Les appels d'offres restent rares hors collectivités et réseaux d'initiative publique. Les éditeurs de BSS de niche imposent souvent leurs propres intégrateurs.",
+    "budgetContext": "Estimations 2026 : un intégrateur de moins de 50 salariés consacre souvent 20 000 à 80 000 euros par an à ses outils de supervision, de ticketing et de facturation. Un opérateur alternatif de taille intermédiaire engage plutôt 100 000 à 400 000 euros annuels sur son OSS/BSS. Un portail revendeur ou une application d'intervention sur-mesure se chiffre souvent entre 20 000 et 50 000 euros.",
+    "regulation": [
+      "Code des postes et des communications électroniques (CPCE) : obligations des opérateurs déclarés auprès de l'ARCEP, dont la portabilité des numéros.",
+      "Article L32-3 du CPCE : secret des correspondances, qui encadre l'accès des outils de supervision et de support au contenu des communications.",
+      "Directive (UE) 2022/2555 dite NIS 2 : les fournisseurs de réseaux et services de communications électroniques figurent parmi les secteurs couverts.",
+      "RGPD et directive ePrivacy : conservation et usage des données de trafic et de localisation des abonnés strictement encadrés."
+    ],
+    "triggers2026": [
+      "Le plan de fermeture du réseau cuivre d'Orange, échelonné jusqu'en 2030, oblige les intégrateurs à migrer des parcs entiers de lignes et à suivre chaque site client.",
+      "L'extinction progressive des réseaux 2G annoncée par les opérateurs mobiles impose d'inventorier les alarmes, terminaux de paiement et objets connectés encore dépendants.",
+      "La transposition de NIS 2 en France oblige de nombreux opérateurs de taille moyenne à formaliser gestion des incidents, journalisation et contrôle des accès.",
+      "Selon le calendrier connu, la réception de factures électroniques est obligatoire depuis le 1er septembre 2026, ce qui touche les achats de liens auprès des opérateurs de gros."
+    ],
+    "buyingMistakes": [
+      "Migrer le BSS et la facturation récurrente en une seule bascule, sans période de double facturation contrôlée, et générer des erreurs sur des milliers d'abonnements.",
+      "Construire un portail revendeur sans l'appuyer sur un catalogue d'offres unique, ce qui démultiplie les grilles tarifaires incohérentes entre canaux.",
+      "Sous-estimer l'intégration aux interfaces de commande des opérateurs d'infrastructure, souvent le poste le plus long d'un projet de provisioning."
+    ],
+    "questions": [
+      {
+        "q": "Comment un intégrateur télécom peut-il gérer la fin du cuivre ?",
+        "a": "Un intégrateur télécom gère la fin du cuivre en inventoriant d'abord chaque ligne cuivre de ses clients, avec l'usage réel (voix, alarme, ascenseur, TPE) et la date de fermeture annoncée par Orange pour la commune. Un outil de suivi de migration relie ensuite chaque site à une offre fibre ou 4G et planifie les interventions, en priorisant les lots proches de l'échéance."
+      },
+      {
+        "q": "Faut-il un OSS/BSS sur-mesure pour un petit opérateur ?",
+        "a": "Un petit opérateur a rarement intérêt à développer un OSS/BSS complet : la facturation télécom récurrente, la TVA et la portabilité sont mieux couvertes par un éditeur spécialisé. Le sur-mesure devient pertinent autour de ce socle, pour un portail client ou revendeur, l'automatisation des commandes auprès des opérateurs de gros ou un tableau de bord de MTTR."
+      },
+      {
+        "q": "NIS 2 concerne-t-il un intégrateur télécom de 50 salariés ?",
+        "a": "NIS 2 concerne en principe les fournisseurs de réseaux ou services de communications électroniques accessibles au public dès 50 salariés ou 10 millions d'euros de chiffre d'affaires, et parfois en dessous. Un intégrateur qui revend ou opère des services télécom doit donc vérifier son statut selon le texte de transposition français, dont le calendrier est à suivre."
+      },
+      {
+        "q": "Quel indicateur suivre pour les pannes chez un opérateur ?",
+        "a": "Le MTTR (temps moyen de rétablissement) est l'indicateur de panne le plus utile chez un opérateur, à suivre par type de lien et par engagement contractuel (GTR de 4 heures ou 8 heures). Un outil de supervision relié au ticketing permet de mesurer le délai réel entre l'alarme, l'ouverture du ticket chez l'opérateur de gros et le rétablissement."
+      },
+      {
+        "q": "Combien coûte un portail revendeur pour un opérateur télécom ?",
+        "a": "Un portail revendeur pour un opérateur télécom coûte en général 25 000 à 50 000 euros en 2026 : éligibilité à l'adresse, catalogue et tarifs par partenaire, prise de commande, suivi de mise en service et commissions. Le budget augmente de 5 000 à 15 000 euros par interface avec un opérateur d'infrastructure ou avec le BSS existant."
+      }
+    ]
+  },
+  {
+    "slug": "pharma-biotech",
+    "landscape": "Un laboratoire ou un sous-traitant pharmaceutique combine un LIMS (LabWare, STARLIMS, LabVantage), un ELN côté R&D, un QMS pour les déviations et les CAPA (Veeva Vault, MasterControl ou un outil maison) et un ERP, souvent SAP, pour la gestion des lots. Dans les biotechs de 20 à 150 personnes, la réalité est plus artisanale : procédures signées sur papier, feuilles Excel « validées » verrouillées par macro, et un partage de fichiers qui tient lieu de GED qualité. La contrainte transversale est la validation des systèmes informatisés : tout outil qui touche une donnée GxP doit être qualifié et tracé, ce qui double souvent l'effort d'un projet.",
+    "buyingProcess": "En pharma, aucun outil GxP n'est acheté sans l'assurance qualité, qui détient de fait un droit de veto ; l'utilisateur métier (laboratoire de contrôle, production) exprime le besoin et la direction financière arbitre. Le cycle dure six à douze mois, avec un cahier des charges utilisateur (URS), un audit fournisseur et une analyse de risques. Les grands laboratoires passent par des appels d'offres et des sociétés de conseil en validation.",
+    "budgetContext": "Estimations 2026 : une biotech de 20 à 50 personnes investit souvent 30 000 à 120 000 euros dans un premier QMS ou ELN, validation comprise. Un sous-traitant pharmaceutique de taille intermédiaire engage plutôt 150 000 à 500 000 euros pour un LIMS. Pour un outil spécifique, la documentation de validation représente couramment 30 à 50 % du budget de développement.",
+    "regulation": [
+      "Guide des Bonnes Pratiques de Fabrication (BPF) publié par l'ANSM, transposition française des EU GMP, pour tout site fabriquant ou contrôlant des médicaments.",
+      "EU GMP Annexe 11 et 21 CFR Part 11 de la FDA : exigences sur les systèmes informatisés, signatures électroniques et pistes d'audit.",
+      "GAMP 5 de l'ISPE (seconde édition, 2022) : référentiel de validation des systèmes informatisés fondé sur l'analyse de risques.",
+      "Principes ALCOA+ d'intégrité des données : donnée attribuable, lisible, contemporaine, originale, exacte, complète, cohérente, durable et disponible.",
+      "Règlement délégué (UE) 2016/161 sur les dispositifs de sécurité : sérialisation et identifiant unique sur chaque boîte de médicament."
+    ],
+    "triggers2026": [
+      "Le projet de révision de l'Annexe 11 des EU GMP et la nouvelle Annexe 22 consacrée à l'IA, soumis à consultation en 2025, poussent à réévaluer les systèmes informatisés validés.",
+      "L'approche Computer Software Assurance promue par la FDA incite à alléger la validation des outils à faible risque et à la concentrer sur les fonctions critiques.",
+      "Une inspection ANSM ou FDA annoncée, avec des observations sur l'intégrité des données, reste le déclencheur le plus fréquent d'un remplacement des tableurs qualité.",
+      "Le passage d'une biotech de la phase clinique à la production commerciale impose un QMS électronique et une libération de lots traçable."
+    ],
+    "buyingMistakes": [
+      "Développer un outil GxP sans plan de validation ni matrice de traçabilité, puis devoir le requalifier entièrement avant la première inspection.",
+      "Choisir un LIMS de grand laboratoire pour une biotech de trente personnes, et passer deux ans à le paramétrer au lieu de produire des résultats.",
+      "Oublier la piste d'audit et la gestion des signatures électroniques dans le périmètre initial, alors qu'elles conditionnent la conformité 21 CFR Part 11."
+    ],
+    "questions": [
+      {
+        "q": "Un outil sur-mesure peut-il être validé GxP ?",
+        "a": "Un outil sur-mesure peut être validé GxP s'il est développé selon GAMP 5 : spécifications utilisateur (URS), analyse de risques, spécifications fonctionnelles, tests tracés (IQ, OQ, PQ) et gestion des changements. GAMP 5 classe ces développements en catégorie 5, la plus exigeante. Prévoir 30 à 50 % d'effort supplémentaire pour la documentation de validation."
+      },
+      {
+        "q": "Un fichier Excel peut-il servir de registre qualité en pharma ?",
+        "a": "Un fichier Excel peut servir en pharma à condition d'être validé : cellules verrouillées, formules vérifiées, versions contrôlées et piste d'audit. En pratique, Excel ne fournit pas nativement de piste d'audit conforme à l'Annexe 11 ni de signature électronique au sens du 21 CFR Part 11, ce qui en fait un constat récurrent lors des inspections."
+      },
+      {
+        "q": "Quelle différence entre LIMS, ELN et QMS en laboratoire ?",
+        "a": "Le LIMS gère les échantillons, les analyses et les résultats du laboratoire de contrôle ; l'ELN remplace le cahier de laboratoire papier en R&D ; le QMS pilote les déviations, CAPA, contrôles des changements et formations. Une biotech commence souvent par un QMS électronique, puis ajoute un LIMS lorsque le volume d'analyses de libération de lots augmente."
+      },
+      {
+        "q": "Que signifie ALCOA+ pour un outil de laboratoire ?",
+        "a": "ALCOA+ impose qu'une donnée de laboratoire soit attribuable à une personne, lisible, enregistrée au moment de l'acte, originale et exacte, puis complète, cohérente, durable et disponible. Pour un outil, cela se traduit par des comptes nominatifs, un horodatage serveur, une piste d'audit non modifiable et un archivage accessible pendant toute la durée de conservation réglementaire."
+      },
+      {
+        "q": "Combien coûte un QMS électronique pour une biotech ?",
+        "a": "Un QMS électronique pour une biotech de 20 à 100 personnes coûte en 2026 de l'ordre de 30 000 à 120 000 euros la première année, abonnement ou développement plus validation. Les solutions SaaS spécialisées sont souvent le meilleur choix à ce stade ; le sur-mesure se justifie pour un processus atypique, comme un portail de partage de données avec un CDMO."
+      }
+    ]
+  },
+  {
+    "slug": "hotellerie-tourisme",
+    "landscape": "Un hôtel indépendant ou un petit groupe fonctionne autour d'un PMS (Mews, Oracle Opera, Medialog, Misterbooking), d'un channel manager comme D-Edge ou SiteMinder qui pousse prix et disponibilités vers Booking.com et Expedia, et d'un moteur de réservation sur le site. Le yield se fait encore souvent à la main, dans un tableur alimenté par des exports. La dette classique : chaque établissement du groupe a son propre PMS, les fiches clients ne se consolident jamais, et la taxe de séjour se recalcule mois après mois. La contrainte métier est le temps réel : une chambre vendue deux fois, c'est un délogement et un avis négatif.",
+    "buyingProcess": "Dans un hôtel indépendant, le propriétaire exploitant décide seul, conseillé par son revenue manager lorsqu'il en a un. Dans un groupe de 5 à 30 établissements, le directeur des opérations et le DAF choisissent, les directeurs d'hôtel sont consultés sur l'ergonomie de la réception. Le cycle dure deux à cinq mois et se cale sur la basse saison : aucune bascule de PMS ne se fait en juillet. Les éditeurs de PMS installent eux-mêmes et certifient les connecteurs.",
+    "budgetContext": "Estimations 2026 : un hôtel indépendant de 30 à 80 chambres dépense souvent 5 000 à 20 000 euros par an en PMS, channel manager et moteur de réservation. Un groupe de dix établissements consacre plutôt 80 000 à 250 000 euros annuels à l’outil, commissions OTA non comprises. Un CRM fidélité ou un tableau de bord multi-sites spécifique se chiffre souvent entre 20 000 et 50 000 euros.",
+    "regulation": [
+      "Taxe de séjour, articles L2333-26 et suivants du CGCT : collecte par nuitée et reversement à la commune selon la délibération locale.",
+      "Fiche individuelle de police, article R611-42 du CESEDA : à faire remplir par chaque client de nationalité étrangère à l'arrivée.",
+      "Réglementation des établissements recevant du public, type O pour les hôtels : registre de sécurité et contrôles périodiques obligatoires.",
+      "PCI DSS : norme de sécurité imposée à tout établissement qui stocke, traite ou transmet des données de carte bancaire.",
+      "Règlement (UE) 2022/1925 sur les marchés numériques : Booking.com désigné contrôleur d'accès, clauses de parité tarifaire interdites."
+    ],
+    "triggers2026": [
+      "Le règlement (UE) 2024/1028 sur les locations de courte durée et la loi Le Meur généralisent l'enregistrement des meublés de tourisme, avec échéance au 20 mai 2026.",
+      "L'interdiction des clauses de parité tarifaire pour Booking.com relance les projets de moteur de réservation directe et de tarifs réservés aux membres.",
+      "Selon le calendrier connu, les ETI hôtelières émettent des factures électroniques depuis le 1er septembre 2026, les PME à partir du 1er septembre 2027, séminaires et groupes compris.",
+      "Le regroupement d'hôtels indépendants en petits groupes pousse à consolider réservations, fiches clients et RevPAR de PMS différents."
+    ],
+    "buyingMistakes": [
+      "Développer un moteur de réservation maison sans connexion certifiée au channel manager, et créer des surréservations dès le premier week-end complet.",
+      "Choisir un PMS pour la réception sans vérifier son API, puis découvrir que le CRM de fidélité ne peut lire ni séjours ni dépenses annexes.",
+      "Planifier la bascule du PMS en haute saison ou sans double saisie de sécurité pendant les premières nuits."
+    ],
+    "questions": [
+      {
+        "q": "Comment réduire la dépendance d'un hôtel à Booking.com ?",
+        "a": "Un hôtel réduit sa dépendance à Booking.com en rendant la réservation directe réellement plus avantageuse : tarif membre, petit-déjeuner offert ou annulation plus souple, sur un moteur de réservation connecté au channel manager. La levée des clauses de parité par le règlement européen sur les marchés numériques le permet. Un objectif réaliste est de gagner 5 à 10 points de part directe en deux saisons."
+      },
+      {
+        "q": "Un groupe hôtelier doit-il avoir un seul PMS pour tous ses hôtels ?",
+        "a": "Un groupe hôtelier gagne à converger vers un PMS unique quand ses établissements ont une taille et une clientèle comparables, car les fiches clients et le reporting se consolident naturellement. Si les hôtels sont hétérogènes (résidence, boutique-hôtel, hôtel d'affaires), une couche de consolidation au-dessus de plusieurs PMS coûte souvent moins cher qu'une migration forcée."
+      },
+      {
+        "q": "Comment un hôtel doit-il calculer et déclarer la taxe de séjour ?",
+        "a": "Un hôtel calcule la taxe de séjour par personne et par nuitée selon le tarif voté par la commune pour sa catégorie de classement, avec les exonérations légales comme les mineurs. Le PMS doit l'isoler sur chaque facture et produire l'état périodique de reversement. Pour un groupe multi-communes, la difficulté est de maintenir chaque barème à jour."
+      },
+      {
+        "q": "Quel indicateur suivre en priorité dans un hôtel indépendant ?",
+        "a": "Le RevPAR, revenu hébergement divisé par le nombre de chambres disponibles, est l'indicateur prioritaire d'un hôtel indépendant car il combine taux d'occupation et prix moyen. À suivre à côté : la part de réservations directes et le coût d'acquisition par canal, commissions OTA incluses. Un tableau de bord quotidien relié au PMS évite les exports manuels."
+      },
+      {
+        "q": "Combien coûte un CRM fidélité pour un petit groupe hôtelier ?",
+        "a": "Un CRM fidélité sur-mesure pour un groupe de 5 à 20 hôtels coûte en général 25 000 à 50 000 euros en 2026, selon le nombre de PMS à connecter et la complexité du programme (points, statuts, avantages sur place). Il faut compter 4 000 à 10 000 euros par connecteur PMS supplémentaire et une maintenance annuelle de 15 à 20 %."
+      }
+    ]
+  },
+  {
+    "slug": "associations-federations",
+    "landscape": "Les petites et moyennes associations utilisent AssoConnect ou un outil associatif équivalent, HelloAsso pour encaisser cotisations et dons, et une comptabilité tenue sur un outil généraliste ou par l'expert-comptable. Dans une fédération ou un syndicat professionnel, l'enjeu est la structure en réseau : fédération nationale, ligues ou comités régionaux, clubs ou adhérents, chacun avec ses droits. Les dettes typiques : un fichier Access développé par un bénévole il y a quinze ans, des listes d'adhérents par région qui ne se recoupent pas, des reçus fiscaux édités à la main. La contrainte propre est humaine : des utilisateurs bénévoles, peu formés, qui changent à chaque assemblée générale.",
+    "buyingProcess": "Dans une fédération, le délégué général ou le directeur prépare le dossier, mais le bureau puis le conseil d'administration votent l'investissement, souvent inscrit au budget de l'exercice suivant. Le cycle dure quatre à neuf mois, calé sur l'AG et les campagnes de renouvellement. Les fédérations financées par des fonds publics mettent parfois les prestataires en concurrence. Les bénévoles élus qui utiliseront l'outil doivent être associés au choix.",
+    "budgetContext": "Estimations 2026 : une association de moins de 1 000 adhérents consacre souvent 500 à 5 000 euros par an à ses outils de gestion. Une fédération de plusieurs dizaines de milliers de licenciés ou adhérents engage plutôt 30 000 à 150 000 euros pour un système de gestion des adhésions en réseau. Les frais de transaction sur les paiements en ligne sont à intégrer au calcul.",
+    "regulation": [
+      "Loi du 1er juillet 1901 relative au contrat d'association : statuts, instances et règles de gouvernance qui conditionnent les droits d'accès.",
+      "Articles 200 et 238 bis du CGI : reçus fiscaux pour dons, et article 222 bis sur la déclaration annuelle des montants de reçus émis.",
+      "Règlement ANC n° 2018-06 : plan comptable des personnes morales de droit privé à but non lucratif, avec suivi des fonds dédiés.",
+      "Contrat d'engagement républicain issu de la loi du 24 août 2021, à souscrire par les associations sollicitant une subvention publique.",
+      "RGPD : base légale et durée de conservation distinctes pour adhérents, anciens adhérents, donateurs et contacts de prospection."
+    ],
+    "triggers2026": [
+      "La déclaration annuelle des montants de reçus fiscaux émis oblige les associations collectant des dons à fiabiliser leur fichier donateurs et à générer les reçus automatiquement.",
+      "Selon le calendrier connu, seules les associations assujetties à la TVA sont concernées par la facturation électronique, en réception dès septembre 2026 et en émission en 2027 pour la plupart.",
+      "Le vieillissement des bases Access ou des outils développés par d'anciens bénévoles, devenus impossibles à maintenir, déclenche des refontes de la gestion des adhésions.",
+      "Les fédérations cherchent à offrir un espace membre et une adhésion en ligne en quelques minutes pour enrayer la baisse du renouvellement."
+    ],
+    "buyingMistakes": [
+      "Choisir un outil conçu pour une association isolée alors que la fédération doit gérer droits et reversements entre national, régions et structures locales.",
+      "Lancer le projet sans figer la grille de cotisations et les catégories d'adhérents, que le conseil d'administration rediscute ensuite pendant le développement.",
+      "Négliger la formation des bénévoles et secrétaires de clubs, qui retournent à leur tableur dès la première campagne de renouvellement."
+    ],
+    "questions": [
+      {
+        "q": "Quel outil pour gérer les adhérents d'une fédération ?",
+        "a": "Une fédération a besoin d'un outil qui gère la hiérarchie national, régions et structures locales, avec des droits par niveau et la répartition automatique des cotisations. Les outils associatifs standards conviennent jusqu'à quelques milliers d'adhérents sans réseau. Au-delà, ou avec des licences sportives et assurances à gérer, un développement spécifique ou un CRM adapté devient pertinent."
+      },
+      {
+        "q": "Une association doit-elle déclarer les reçus fiscaux qu'elle émet ?",
+        "a": "Oui : depuis 2021, l'article 222 bis du Code général des impôts oblige les organismes délivrant des reçus fiscaux à déclarer chaque année à l'administration le montant global des dons et le nombre de reçus émis. Un outil de gestion des dons doit donc numéroter les reçus, conserver les justificatifs et produire ce total sans retraitement manuel."
+      },
+      {
+        "q": "Comment améliorer le taux de renouvellement des adhésions ?",
+        "a": "Le taux de renouvellement des adhésions progresse quand la réadhésion se fait en ligne en moins de trois minutes, avec des relances automatiques à J-30, J-7 et après échéance. Un espace membre qui montre les services rendus pendant l'année, comme événements, documentation ou représentation, renforce la décision. Viser un suivi du taux par région et par ancienneté."
+      },
+      {
+        "q": "Combien coûte un portail adhérents sur-mesure pour une fédération ?",
+        "a": "Un portail adhérents sur-mesure pour une fédération coûte en général 25 000 à 60 000 euros en 2026 : adhésion et paiement en ligne, espace membre, annuaire, gestion des structures locales et reversements. Le budget dépend surtout du nombre de niveaux du réseau et de la reprise des données historiques, souvent dispersées entre plusieurs fichiers régionaux."
+      },
+      {
+        "q": "Une association non assujettie à la TVA est-elle concernée par la facture électronique ?",
+        "a": "Une association non assujettie à la TVA n'est en principe pas soumise à l'obligation de facturation électronique, qui vise les opérations entre assujettis établis en France. En revanche, une association qui exerce des activités lucratives soumises à la TVA doit recevoir des factures électroniques depuis septembre 2026 selon le calendrier connu, à vérifier auprès de l'administration fiscale."
+      }
+    ]
+  },
+  {
+    "slug": "media-edition",
+    "landscape": "Un éditeur de presse fait tourner un CMS (WordPress, souvent en version VIP, Arc XP ou un CMS propriétaire), un DAM pour les photos et vidéos, un paywall et une gestion d'abonnés (Piano, Poool ou un outil maison), une régie publicitaire et une plateforme de gestion du consentement. Côté livre, l'éditeur alimente les bases Electre et Dilicom en métadonnées ONIX et gère droits d'auteur et redditions de comptes, souvent dans un outil vieillissant ou des tableurs. La dette majeure : les abonnés papier, numériques et offres couplées vivent dans des systèmes séparés. La contrainte propre au métier est la rapidité éditoriale : publier en quelques secondes, sans intervention technique.",
+    "buyingProcess": "Dans un groupe de presse régional ou spécialisé, le directeur général et le directeur de la diffusion ou du numérique décident ; la rédaction en chef pèse fortement sur le choix du CMS. Chez un éditeur de livres, le directeur administratif et financier porte les projets de droits d'auteur. Le cycle dure trois à huit mois. Les aides publiques à la presse et les fonds de transition numérique rythment souvent le calendrier.",
+    "budgetContext": "Estimations 2026 : un titre spécialisé de 10 à 50 salariés consacre souvent 20 000 à 80 000 euros par an à son CMS, son paywall et son outil d'e-mailing. Un groupe de presse régional engage plutôt 200 000 à 800 000 euros annuels sur sa pile numérique. Chez un éditeur de livres, un module de droits d'auteur sur-mesure coûte couramment 20 000 à 50 000 euros.",
+    "regulation": [
+      "Loi du 29 juillet 1881 sur la liberté de la presse : directeur de la publication, droit de réponse et responsabilité éditoriale en ligne.",
+      "Loi du 24 juillet 2019 créant un droit voisin des éditeurs et agences de presse, négocié avec les plateformes et services d'IA.",
+      "Loi du 16 août 2022 : résiliation d'un abonnement souscrit en ligne en trois clics, via une fonctionnalité dédiée et accessible.",
+      "Loi du 10 août 1981 relative au prix du livre, dite loi Lang : prix unique fixé par l'éditeur et rabais limités à 5 %.",
+      "Lignes directrices de la CNIL sur les cookies et traceurs : refus aussi simple que l'acceptation, avec incidence directe sur les revenus publicitaires."
+    ],
+    "triggers2026": [
+      "Les obligations de transparence de l'AI Act (article 50), applicables à partir d'août 2026 selon le calendrier connu, imposent de signaler certains contenus générés ou manipulés par IA.",
+      "La négociation de licences avec les éditeurs de modèles d'IA pousse à inventorier, tagger et protéger les archives éditoriales exploitables.",
+      "La baisse du trafic issu des moteurs de recherche, liée aux réponses générées, oblige les éditeurs à investir dans la newsletter et l'abonnement direct.",
+      "Le règlement européen sur la liberté des médias, applicable depuis août 2025, renforce les obligations de transparence sur la propriété et l'indépendance éditoriale."
+    ],
+    "buyingMistakes": [
+      "Choisir un CMS sur démonstration à la direction, sans tester le workflow d'un secrétaire de rédaction un soir de bouclage.",
+      "Déployer un paywall sans unifier au préalable les abonnés papier et numériques, ce qui bloque les lecteurs abonnés au journal imprimé.",
+      "Oublier le parcours de résiliation en trois clics dans le cahier des charges et devoir le rajouter sous la pression d'un contrôle de la DGCCRF."
+    ],
+    "questions": [
+      {
+        "q": "Comment un éditeur de presse doit-il gérer la résiliation d'abonnement ?",
+        "a": "Un éditeur de presse doit proposer, depuis la loi du 16 août 2022, une fonctionnalité de résiliation en trois clics pour tout abonnement souscrit en ligne, accessible sans connexion préalable obligatoire. Le système d'abonnement doit confirmer la résiliation par écrit et appliquer la date d'effet. Un parcours de rétention reste possible s'il ne bloque pas la résiliation."
+      },
+      {
+        "q": "Faut-il développer son propre paywall ou utiliser Piano ?",
+        "a": "Un titre de presse a généralement intérêt à utiliser un paywall du marché comme Piano ou Poool, qui intègrent règles de compteur, tests et analytique. Le développement spécifique se justifie pour unifier abonnés papier et numériques, gérer des offres couplées ou des licences collectives d'entreprise, que les outils standards couvrent mal."
+      },
+      {
+        "q": "Que change l'AI Act pour un média qui utilise l'IA générative ?",
+        "a": "L'AI Act impose, à partir d'août 2026 selon le calendrier connu, de signaler les contenus générés ou manipulés par IA qui pourraient passer pour authentiques, notamment les hypertrucages. Un texte généré publié pour informer le public doit être signalé, sauf s'il a fait l'objet d'une relecture humaine sous responsabilité éditoriale. Le CMS doit tracer cette relecture."
+      },
+      {
+        "q": "Quel outil pour gérer les droits d'auteur chez un éditeur de livres ?",
+        "a": "Un éditeur de livres a besoin d'un outil qui calcule les droits par contrat, par taux progressif et par format (broché, poche, numérique), déduit les à-valoir et produit les redditions de comptes annuelles. Les petites maisons tiennent souvent ce calcul sur tableur ; au-delà de quelques centaines de contrats actifs, un outil dédié ou sur-mesure limite les erreurs."
+      },
+      {
+        "q": "Comment augmenter le taux de conversion en abonné d'un site de presse ?",
+        "a": "Le taux de conversion en abonné d'un site de presse augmente quand le paywall s'appuie sur le comportement du lecteur (fréquence de visite, inscription à une newsletter) plutôt que sur un compteur fixe. Un objectif réaliste est de convertir 1 à 3 % des lecteurs identifiés par e-mail. Le préalable technique est une base unique reliant compte, newsletter et abonnement."
+      }
+    ]
+  }
+]

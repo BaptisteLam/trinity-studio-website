@@ -1,0 +1,219 @@
+[
+  {
+    "slug": "retail-commerce",
+    "landscape": "Un réseau de magasins tourne en général sur un outil de caisse (Cegid Retail, Lightspeed ou la caisse imposée par la centrale), un site marchand sous Shopify, PrestaShop ou Magento et une gestion commerciale vieillissante au siège. Les stocks par boutique se consolident encore par exports Excel hebdomadaires, ce qui rend le click and collect et le ship-from-store peu fiables. La fidélité vit dans un module de caisse isolé, sans lien avec les commandes web. Contraintes propres au commerce : pics des soldes et du Black Friday, inventaires tournants, remontée des tickets quasi en temps réel et outil de caisse sécurisé exigé par l'administration fiscale.",
+    "buyingProcess": "Dans une enseigne, la décision se prend entre le dirigeant, le directeur omnicanal ou e-commerce et le DAF ; dans une franchise, la tête de réseau choisit l'outil et l'impose aux franchisés par le contrat. Le cycle dure trois à six mois, mais le calendrier commercial fixe la fenêtre : aucune mise en production entre octobre et fin janvier. Les agences partenaires Shopify et les intégrateurs Cegid pèsent lourd dans le choix.",
+    "budgetContext": "Estimations 2026 : un commerçant de 3 à 10 boutiques mobilise 15 à 40 k€ pour une synchronisation stocks web-magasin ou une application de click and collect ; un réseau de 20 à 80 points de vente engage 40 à 150 k€ pour un référentiel produit unique et un pilotage par magasin ; au-delà, les budgets deviennent pluriannuels et portés par une DSI.",
+    "regulation": [
+      "Article 286, I-3° bis du code général des impôts : outil de caisse garantissant inaltérabilité, sécurisation, conservation et archivage, souvent prouvé par la certification NF525.",
+      "Norme PCI DSS : interdiction de stocker le cryptogramme des cartes bancaires, ce qui impose la tokenisation via le prestataire de paiement.",
+      "Loi AGEC : fin de l'impression systématique du ticket de caisse depuis le 1er août 2023, avec ticket dématérialisé à proposer au client.",
+      "Directive Omnibus transposée au code de la consommation : toute réduction de prix s'annonce par rapport au prix le plus bas des 30 jours précédents.",
+      "RGPD et référentiel de la CNIL sur la gestion commerciale : consentement pour l'e-mail et le SMS promotionnels, durée de conservation des fiches fidélité."
+    ],
+    "triggers2026": [
+      "Facturation électronique selon le calendrier connu : réception des factures fournisseurs obligatoire depuis le 1er septembre 2026, e-reporting des ventes aux particuliers en 2026 ou 2027 selon la taille.",
+      "Acte européen sur l'accessibilité applicable depuis juin 2025 aux sites marchands hors microentreprises, qui pousse à auditer tunnel de commande et comptes clients.",
+      "Généralisation du retrait en magasin et du ship-from-store, impossible sans stock unifié par référence et par boutique rafraîchi plusieurs fois par heure.",
+      "Ouverture de points de vente ou reprise de franchisés, qui révèle l'absence de tableau de bord comparable par magasin et par mètre carré."
+    ],
+    "buyingMistakes": [
+      "Changer de caisse avant d'avoir défini un référentiel produit unique (EAN, déclinaisons taille et couleur), puis constater que web et boutiques n'ont pas les mêmes codes articles.",
+      "Planifier un déploiement en novembre, en pleine préparation du Black Friday et de Noël, quand aucun directeur de magasin n'accepte de former ses vendeurs.",
+      "Acheter un module fidélité séparé qui n'identifie pas le client au passage en caisse, laissant la majorité des tickets anonymes et la valeur vie client incalculable."
+    ],
+    "questions": [
+      {"q": "Comment synchroniser les stocks entre mes magasins et mon site e-commerce ?", "a": "La synchronisation des stocks web-magasin repose sur un référentiel article commun (même EAN par déclinaison) et sur la remontée des ventes de caisse toutes les 5 à 15 minutes vers un service central, qui publie ensuite la disponibilité au site et aux marketplaces. Il faut aussi un stock de sécurité par boutique, sinon le client réserve en ligne un article déjà vendu au comptoir."},
+      {"q": "Un outil de caisse développé sur-mesure est-il autorisé en France ?", "a": "Un commerçant assujetti à la TVA qui encaisse des particuliers doit utiliser un outil de caisse garantissant inaltérabilité, sécurisation, conservation et archivage des données (article 286 du CGI), en pratique certifié NF525. Développer sa propre caisse suppose donc une certification coûteuse. Le choix raisonnable consiste à garder une caisse certifiée du marché et à brancher les outils sur-mesure (stocks, fidélité, pilotage) sur son API ou ses exports."},
+      {"q": "Combien coûte une application de click and collect pour un réseau de boutiques ?", "a": "Une application de click and collect pour un réseau de 5 à 30 boutiques se situe en ordre de grandeur entre 20 et 60 k€ en 2026, selon le nombre de caisses à connecter et la présence ou non d'un stock unifié. Le poste le plus lourd n'est pas l'interface client mais la fiabilité du stock par magasin et le circuit de préparation en boutique."},
+      {"q": "Comment exploiter les données de fidélité de mes clients en magasin ?", "a": "Les données de fidélité en magasin deviennent exploitables quand chaque ticket est rattaché à un identifiant client unique, partagé avec le compte web. On peut alors calculer la fréquence d'achat, le panier moyen et la valeur vie client par boutique, puis segmenter les campagnes. Objectif réaliste : viser plus de 50 % du chiffre d'affaires identifié, avec un consentement marketing recueilli conformément au RGPD."},
+      {"q": "La facture électronique concerne-t-elle un commerce qui vend aux particuliers ?", "a": "Une vente à un particulier ne donne pas lieu à facture électronique mais à l'e-reporting : le commerçant transmet à l'administration les données agrégées de ses ventes et de la TVA via une plateforme agréée, en 2026 ou 2027 selon sa taille, selon le calendrier connu. Côté achats, la réception des factures fournisseurs électroniques est obligatoire pour toutes les entreprises depuis le 1er septembre 2026."}
+    ]
+  },
+  {
+    "slug": "energie-environnement",
+    "landscape": "Les exploitants d'installations s'appuient sur une GMAO (Carl Source, Coswin, Maximo chez les grands comptes), sur une supervision SCADA pour les sites automatisés et, dans le photovoltaïque, sur les portails de monitoring des fabricants d'onduleurs. Les collecteurs de déchets utilisent des outils de pesée et de tournées. La dette typique : parc d'équipements tenu sur Excel, rapports d'intervention papier ressaisis au bureau, relevés de compteurs photographiés au téléphone. Contraintes du métier : sites dispersés sans couverture réseau, séparation stricte entre informatique de gestion et réseau industriel, horodatage des mesures opposable lors d'un contrôle de la DREAL.",
+    "buyingProcess": "Chez un installateur ou un mainteneur, le dirigeant tranche avec le responsable d'exploitation ; chez un producteur ou un exploitant multi-sites, la direction technique porte le besoin et le responsable cybersécurité peut bloquer tout accès au réseau industriel. Les régies, SEM et syndicats d'énergie achètent selon le code de la commande publique. Le cycle court de quatre à neuf mois. Les intégrateurs en automatisme et les éditeurs de GMAO sont souvent consultés avant l'agence applicatives.",
+    "budgetContext": "Ordres de grandeur 2026 : un installateur de 10 à 49 salariés investit 15 à 40 k€ dans une application d'intervention terrain hors ligne ; un exploitant de 50 à 249 salariés engage 40 à 120 k€ pour un portail consolidant supervision, maintenance et reporting ; les grands producteurs gèrent des budgets OT distincts, où le sur-mesure reste un satellite de la GMAO.",
+    "regulation": [
+      "Directive CSRD et normes ESRS : reporting de durabilité, dont les vagues suivantes ont été repoussées par la directive « stop-the-clock » de 2025.",
+      "Décret tertiaire (dispositif Éco Énergie Tertiaire) : réduction des consommations des bâtiments tertiaires de plus de 1 000 m², déclarées chaque année sur OPERAT.",
+      "Trackdéchets : plateforme nationale obligatoire depuis 2022 pour les bordereaux de suivi des déchets dangereux, accessible par API.",
+      "Réglementation ICPE : registres, contrôles périodiques et déclaration annuelle des émissions polluantes sur GEREP pour les installations classées concernées.",
+      "Directive NIS 2 : exigences de cybersécurité pour les entités de l'énergie et de la gestion des déchets, transposition française à vérifier auprès de l'ANSSI."
+    ],
+    "triggers2026": [
+      "Clients grands comptes qui exigent des données carbone et de consommation de leurs sous-traitants, même quand la PME n'est pas elle-même soumise à la CSRD.",
+      "Loi APER : ombrières photovoltaïques obligatoires sur les grands parkings extérieurs, premières échéances en 2026 selon le calendrier connu, d'où un afflux de chantiers à planifier.",
+      "Facturation électronique selon le calendrier connu : réception obligatoire depuis le 1er septembre 2026, émission en 2026 pour les ETI et en 2027 pour les PME.",
+      "Croissance des parcs installés sous contrat de maintenance, qui rend ingérable le suivi des visites préventives et des pénalités de disponibilité sur tableur."
+    ],
+    "buyingMistakes": [
+      "Acheter une GMAO sans mode hors ligne alors que les techniciens interviennent en chaufferie, en toiture ou en zone rurale sans couverture mobile.",
+      "Brancher une application web directement sur l'automate ou le SCADA sans passerelle ni segmentation, ce qui expose le réseau industriel à une attaque.",
+      "Lancer un outil de reporting RSE avant d'avoir fiabilisé les données de comptage, qui restent ressaisies à la main et invalident chaque indicateur publié."
+    ],
+    "questions": [
+      {"q": "Quelle GMAO choisir pour un parc de centrales solaires ou de chaufferies ?", "a": "Une GMAO pour un parc de centrales solaires ou de chaufferies doit gérer l'arborescence site-équipement, les plans de maintenance préventive, les contrats de disponibilité et la saisie hors ligne. Les éditeurs du marché couvrent bien ce socle ; le sur-mesure se justifie surtout pour relier la GMAO aux données de supervision, afin de déclencher un ordre de travail dès qu'un onduleur ou un brûleur passe en défaut."},
+      {"q": "Comment automatiser les déclarations OPERAT du décret tertiaire ?", "a": "L'automatisation des déclarations OPERAT consiste à collecter les consommations annuelles par bâtiment (factures, télérelève des compteurs, sous-comptage), à les rattacher aux surfaces et activités déclarées, puis à produire le fichier d'import accepté par la plateforme de l'ADEME. Pour un gestionnaire de 20 bâtiments ou plus, un outil dédié évite des semaines de consolidation manuelle et documente l'écart à l'objectif de réduction."},
+      {"q": "Mon outil de gestion des déchets peut-il se connecter à Trackdéchets ?", "a": "Trackdéchets, la plateforme publique de traçabilité des déchets dangereux, expose une API qui permet à un outil de collecte ou de pesée de créer et signer les bordereaux sans double saisie. Le connecteur doit gérer les statuts successifs (émission, enlèvement, réception, traitement) et les comptes des producteurs. Compter en ordre de grandeur 10 à 25 jours-homme selon le nombre de types de bordereaux utilisés."},
+      {"q": "La CSRD s'applique-t-elle à une PME du secteur de l'énergie en 2026 ?", "a": "La CSRD ne s'impose pas directement à une PME non cotée en 2026, d'autant que la directive « stop-the-clock » de 2025 a décalé les vagues suivantes. En revanche, les clients soumis demandent des données carbone et environnementales à leurs fournisseurs. La norme volontaire VSME publiée par l'EFRAG sert de cadre de réponse ; un outil de collecte structuré évite de refaire le questionnaire à chaque client."},
+      {"q": "Comment relier des capteurs IoT à un tableau de bord d'exploitation ?", "a": "Un tableau de bord d'exploitation alimenté par des capteurs IoT reçoit les mesures via une passerelle (MQTT, Modbus converti, API du fabricant), les stocke dans une base de séries temporelles, puis calcule disponibilité, production et alarmes. La règle de sécurité : la passerelle pousse les données vers l'extérieur, jamais l'inverse. Objectif réaliste : une latence inférieure à cinq minutes entre la mesure et l'affichage."}
+    ]
+  },
+  {
+    "slug": "agroalimentaire",
+    "landscape": "Les transformateurs travaillent avec un ERP généraliste (Sage X3, Microsoft Dynamics) complété de verticaux agroalimentaires, des balances et indicateurs de pesage Bizerba ou Mettler-Toledo, un LIMS au laboratoire et l'EDI imposé par la grande distribution. La dette typique : plan HACCP dans un document Word, relevés de température et autocontrôles sur fiches papier, traçabilité des lots de matières premières reconstituée sur Excel le jour d'un rappel. Contraintes propres : ateliers humides lavés à haute pression, opérateurs gantés, poids variables, étiquetage GS1-128 et DLC calculées par produit, audits IFS ou BRCGS inopinés.",
+    "buyingProcess": "Le besoin naît souvent chez le responsable qualité après un audit ou une non-conformité, puis le directeur industriel et le DAF arbitrent ; dans une coopérative, le conseil d'administration valide les investissements importants. Le cycle dure quatre à huit mois et se cale sur les dates d'audit et les arrêts de production estivaux. Les intégrateurs ERP spécialisés agroalimentaire orientent fortement le choix et proposent leurs propres modules de traçabilité.",
+    "budgetContext": "Estimations 2026 : une PME transformatrice de 10 à 49 salariés consacre 15 à 45 k€ à la dématérialisation des autocontrôles ou à un module de traçabilité amont-aval ; une usine de 50 à 249 salariés investit 40 à 120 k€ dans un suivi de production connecté aux balances ; une ETI multi-sites engage des projets ERP de plusieurs centaines de milliers d'euros, avec le sur-mesure en périphérie.",
+    "regulation": [
+      "Règlement (CE) n° 178/2002 : traçabilité « un pas en amont, un pas en aval » de chaque lot de denrée alimentaire.",
+      "Règlement (CE) n° 852/2004 du paquet hygiène : plan de maîtrise sanitaire fondé sur les principes HACCP, avec enregistrement des autocontrôles.",
+      "Règlement INCO (UE) n° 1169/2011 : étiquetage des allergènes, de la DLC ou de la DDM et de la déclaration nutritionnelle.",
+      "Référentiels IFS Food et BRCGS Food Safety : exigés par la grande distribution, avec tests de traçabilité et de rappel chronométrés en audit.",
+      "Lois EGalim : contrats écrits et prise en compte des indicateurs de coûts de production agricole dans les négociations avec la distribution."
+    ],
+    "triggers2026": [
+      "Facturation électronique selon le calendrier connu : les enseignes de la grande distribution émettent dès septembre 2026, ce qui oblige à articuler EDI existant et plateforme agréée.",
+      "Déclaration publique des rappels sur RappelConso, qui rend visible toute lenteur à identifier les lots et les clients livrés.",
+      "Négociations commerciales annuelles closes au 1er mars, qui exigent de chiffrer l'évolution des coûts matière par référence pour défendre les hausses de tarif.",
+      "Pénurie d'opérateurs qualifiés en atelier, qui pousse à remplacer les fiches papier par des saisies guidées sur terminal durci."
+    ],
+    "buyingMistakes": [
+      "Tracer par ordre de fabrication sans enregistrer les lots de matières premières consommés, ce qui oblige à rappeler une journée entière de production au lieu d'un lot.",
+      "Équiper l'atelier de tablettes grand public qui ne supportent ni le lavage haute pression ni la saisie avec gants, puis revenir aux fiches papier.",
+      "Oublier les poids variables et l'étiquette logistique GS1-128 dans le cahier des charges, découverts au premier référencement chez un distributeur."
+    ],
+    "questions": [
+      {"q": "Combien de temps doit prendre un rappel de lot dans une PME agroalimentaire ?", "a": "Un rappel de lot bien outillé permet d'identifier en moins de quatre heures les matières premières concernées, les produits finis impactés et les clients livrés avec leurs quantités, objectif couramment visé lors des tests de traçabilité IFS ou BRCGS. Sans traçabilité amont-aval informatisée, la reconstitution depuis les bons de livraison et les fiches de production prend souvent plus d'une journée."},
+      {"q": "Comment dématérialiser les relevés HACCP et les autocontrôles en atelier ?", "a": "La dématérialisation des relevés HACCP passe par des formulaires guidés sur terminal durci, reliés aux points critiques du plan de maîtrise sanitaire : température, pH, nettoyage, détection de métaux. Chaque saisie est horodatée et signée par l'opérateur, et un écart hors limite déclenche une action corrective obligatoire. L'intérêt principal est de présenter à l'auditeur un historique complet et infalsifiable en quelques clics."},
+      {"q": "ERP agroalimentaire ou outil de traçabilité sur-mesure : que choisir ?", "a": "Un ERP agroalimentaire du marché convient quand l'entreprise renouvelle sa gestion commerciale, ses achats et sa comptabilité en même temps. Un outil de traçabilité sur-mesure se justifie quand l'ERP en place tient la gestion mais ignore les lots d'atelier, les balances et les autocontrôles. Dans ce cas, un module de 30 à 60 k€ connecté à l'ERP coûte nettement moins qu'une migration complète."},
+      {"q": "Que doit prouver un système de traçabilité lors d'un audit IFS Food ?", "a": "Lors d'un audit IFS Food, le système de traçabilité doit démontrer qu'à partir d'un lot de produit fini on retrouve les lots de matières premières et d'emballages utilisés, les étapes de production et les clients livrés, et inversement. L'auditeur réalise un test chronométré et vérifie le bilan matière. Un outil qui enregistre les consommations réelles par lot, pesées comprises, facilite ce contrôle."},
+      {"q": "La facture électronique change-t-elle l'EDI avec la grande distribution ?", "a": "La facture électronique ne supprime pas l'EDI commandes et avis d'expédition avec la grande distribution, mais les factures doivent désormais transiter par une plateforme agréée dans un format reconnu par la réforme. Un fournisseur agroalimentaire doit vérifier que son prestataire EDI est lui-même plateforme agréée ou partenaire de l'une d'elles, selon le calendrier connu : réception depuis septembre 2026, émission des PME en septembre 2027."}
+    ]
+  },
+  {
+    "slug": "automobile-mobilite",
+    "landscape": "Une concession fonctionne sur un DMS agréé par le constructeur (Autoline de Kerridge, Incadea ou l'outil maison de la marque), complété par les portails constructeur pour garanties, commandes de véhicules neufs et campagnes de rappel. Les réparateurs indépendants consultent les catalogues de pièces TecDoc. Loueurs et gestionnaires de flottes empilent un outil de parc, télématique et cartes carburant. Dettes classiques : ordres de réparation papier, suivi des véhicules d'occasion sur Excel, groupes multimarques avec un DMS différent par marque et aucun reporting consolidé. Contrainte forte : l'accès aux données du DMS dépend du contrat de distribution.",
+    "buyingProcess": "Dans un groupe de distribution, le président ou le directeur de plaque décide, avec le directeur après-vente et le contrôleur de gestion ; le constructeur encadre tout ce qui touche au DMS et aux processus de marque. Chez un loueur, le directeur des opérations porte le besoin. Le cycle dure trois à six mois. Les éditeurs de DMS et leurs intégrateurs contrôlent les interfaces, et leur accord conditionne souvent la faisabilité d'un projet sur-mesure.",
+    "budgetContext": "Ordres de grandeur 2026 : un garage ou une concession indépendante consacre 10 à 30 k€ à une prise de rendez-vous atelier ou à un suivi des VO ; un groupe de 5 à 20 sites engage 40 à 120 k€ pour un reporting consolidé multi-DMS ; un loueur ou un gestionnaire de flotte mobilise 50 à 150 k€ pour une plateforme reliant télématique, entretien et facturation.",
+    "regulation": [
+      "Règlement (UE) n° 461/2010 d'exemption par catégorie de l'après-vente automobile, prolongé jusqu'en 2028 : concurrence entre réseaux agréés et réparateurs indépendants.",
+      "Règlement (UE) 2018/858 : accès des opérateurs indépendants aux informations sur la réparation et l'entretien des véhicules (RMI).",
+      "Loi d'orientation des mobilités de 2019 : part minimale de véhicules à faibles émissions lors du renouvellement des flottes de plus de 100 véhicules.",
+      "Règlements ONU R155 et R156 : cybersécurité et mises à jour applicatives des véhicules, exigés pour l'homologation européenne des véhicules neufs.",
+      "RGPD et recommandations de la CNIL sur la géolocalisation des véhicules de salariés : information préalable et désactivation hors temps de travail."
+    ],
+    "triggers2026": [
+      "Électrification des ateliers : habilitations électriques NF C18-550 à suivre par technicien et planning adapté aux temps d'immobilisation des véhicules électriques.",
+      "Passage de plusieurs constructeurs au modèle d'agent en Europe, qui transforme la relation commerciale des concessions et leurs flux de facturation.",
+      "Facturation électronique selon le calendrier connu : réception obligatoire depuis septembre 2026, émission en 2027 pour les PME, y compris vers les clients flottes.",
+      "Rachats de concessions par des groupes régionaux, qui exigent de comparer atelier, VO et rentabilité par site malgré des DMS hétérogènes."
+    ],
+    "buyingMistakes": [
+      "Faire développer un outil qui ressaisit les ordres de réparation au lieu de lire le DMS, sans vérifier les conditions d'accès aux données fixées par le constructeur.",
+      "Identifier les véhicules par immatriculation plutôt que par numéro VIN, ce qui casse l'historique d'entretien à chaque réimmatriculation ou importation.",
+      "Géolocaliser en continu les véhicules de service sans information des salariés ni coupure hors temps de travail, contrairement aux recommandations de la CNIL."
+    ],
+    "questions": [
+      {"q": "Peut-on connecter un outil sur-mesure au DMS d'une concession ?", "a": "Connecter un outil sur-mesure au DMS d'une concession est possible quand l'éditeur ouvre une API ou des exports planifiés, et que le contrat constructeur autorise l'usage des données. Il faut vérifier ces deux points avant tout chiffrage. En pratique, un connecteur en lecture (ordres de réparation, stock VO, rendez-vous) demande 10 à 30 jours-homme ; l'écriture dans le DMS est plus rarement permise."},
+      {"q": "Comment réduire le délai d'immobilisation des véhicules à l'atelier ?", "a": "Le délai d'immobilisation à l'atelier baisse quand la prise de rendez-vous qualifie la panne en amont, que les pièces sont commandées avant l'arrivée du véhicule et que le chef d'atelier voit la charge réelle par compagnon. Un outil de planning relié au DMS et aux catalogues de pièces peut viser une réduction d'une demi-journée par intervention courante."},
+      {"q": "Quel outil pour gérer une flotte d'entreprise et son verdissement ?", "a": "Un outil de gestion de flotte doit suivre chaque véhicule par VIN : contrat de location, entretiens, sinistres, amendes, consommation et énergie. Pour une flotte de plus de 100 véhicules légers, la loi d'orientation des mobilités impose une part minimale de véhicules à faibles émissions au renouvellement ; l'outil doit donc calculer ce taux par année de renouvellement et produire la déclaration."},
+      {"q": "Un réparateur indépendant a-t-il accès aux données techniques des constructeurs ?", "a": "Un réparateur indépendant a droit, selon le règlement (UE) 2018/858, aux informations sur la réparation et l'entretien des véhicules (RMI) publiées par chaque constructeur, généralement via un portail payant à la durée. Le règlement (UE) n° 461/2010, prolongé jusqu'en 2028, protège aussi la concurrence sur les pièces. Un outil d'atelier peut rattacher ces informations à l'ordre de réparation, mais pas les aspirer automatiquement sans accord."},
+      {"q": "Combien coûte un reporting consolidé pour un groupe de concessions ?", "a": "Un reporting consolidé pour un groupe de 5 à 20 concessions coûte en ordre de grandeur 40 à 100 k€ en 2026. Le budget dépend surtout du nombre de DMS différents à connecter et de la qualité de leurs exports. Le livrable type : chiffre d'affaires atelier, taux de productivité des compagnons, rotation du stock VO et marge par site, rafraîchis chaque nuit."}
+    ]
+  },
+  {
+    "slug": "secteur-public",
+    "landscape": "Une collectivité fonctionne avec des progiciels métier d'éditeurs spécialisés (Berger-Levrault, Ciril GROUP, JVS-Mairistem, Arpège) pour les finances, la paie, l'état civil ou l'urbanisme, un parapheur électronique comme iParapheur de Libriciel, le protocole PES avec la DGFiP et Chorus Pro pour les factures fournisseurs. La dette typique : formulaires PDF à imprimer puis rescanner, portail usager vieux de dix ans, progiciels cloisonnés qui obligent les agents à ressaisir une même demande trois fois. Contraintes propres : accessibilité RGAA, homologation de sécurité, souveraineté de l'hébergement et réversibilité exigée à chaque renouvellement de marché.",
+    "buyingProcess": "Le besoin est porté par un service métier ou le DSI, arbitré par le directeur général des services et validé politiquement par l'élu délégué au numérique ; le service commande publique conduit la procédure. L'achat suit le code de la commande publique : procédure adaptée (MAPA) sous les seuils européens, procédure formalisée au-delà, ou recours à une centrale d'achat comme l'UGAP. La dépense doit figurer au budget voté, d'où un cycle de six à dix-huit mois.",
+    "budgetContext": "Estimations 2026 : une commune de 5 000 à 20 000 habitants mobilise 10 à 40 k€ par projet numérique, souvent en MAPA ; une intercommunalité ou un département engage 50 à 200 k€ pour un portail de démarches ou une application agents ; les syndicats informatiques mutualisent des budgets entre collectivités adhérentes, avec des marchés pluriannuels à bons de commande.",
+    "regulation": [
+      "Code de la commande publique, en vigueur depuis le 1er avril 2019 : MAPA, procédures formalisées au-delà des seuils européens et centrales d'achat.",
+      "RGAA version 4.1 : déclaration d'accessibilité, schéma pluriannuel et mention du niveau de conformité obligatoires pour les services publics en ligne.",
+      "Référentiel général de sécurité (RGS) de l'ANSSI : homologation de sécurité obligatoire des téléservices avant leur mise en service.",
+      "RGPD, article 37 : désignation obligatoire d'un délégué à la protection des données pour toute autorité ou tout organisme public.",
+      "Doctrine « cloud au centre » de l'État et qualification SecNumCloud : hébergement des données sensibles chez des prestataires qualifiés par l'ANSSI."
+    ],
+    "triggers2026": [
+      "Élections municipales de mars 2026 : les nouvelles équipes traduisent leur plan de mandat en projets de guichet numérique et de relation usager.",
+      "Rançongiciels visant les collectivités, qui imposent de sortir des applications non maintenues et de revoir sauvegardes, authentification et homologation.",
+      "Renouvellement des marchés de progiciels arrivant à échéance, occasion de réclamer des API ouvertes et des clauses de réversibilité effectives.",
+      "Réforme de la facturation électronique entre entreprises : les factures adressées aux entités publiques restent sur Chorus Pro, à articuler avec les nouvelles plateformes agréées des fournisseurs."
+    ],
+    "buyingMistakes": [
+      "Rédiger un CCTP qui décrit une solution précise plutôt que le besoin fonctionnel, ce qui oriente la consultation et fragilise le marché face à un recours.",
+      "Laisser l'audit RGAA et la déclaration d'accessibilité hors du périmètre initial, puis devoir les financer par avenant après la vérification de service régulier.",
+      "Omettre la réversibilité dans le marché : sans export des données et remise du code source prévus, le renouvellement suivant devient captif du titulaire."
+    ],
+    "questions": [
+      {"q": "Une mairie peut-elle commander un outil sur-mesure sans appel d'offres ?", "a": "Une mairie peut commander un outil sur-mesure sans appel d'offres formalisé quand le montant reste sous les seuils européens : elle passe alors un marché à procédure adaptée (MAPA), dont elle fixe elle-même la publicité et la mise en concurrence. Sous le seuil de dispense de procédure, à vérifier dans le code de la commande publique à la date du besoin, trois devis comparés restent une bonne pratique."},
+      {"q": "Qu'est-ce que l'UGAP et peut-on acheter du développement d’applications web par elle ?", "a": "L'UGAP (Union des groupements d'achats publics) est la centrale d'achat public généraliste de l'État : un acheteur public qui commande par son intermédiaire est dispensé de publicité et de mise en concurrence. Pour du développement sur-mesure, cela suppose que le besoin entre dans un marché de services numériques qu'elle a attribué ; une petite agence intervient alors en général comme sous-traitante du titulaire."},
+      {"q": "Quelles obligations RGAA pour le portail d'une collectivité ?", "a": "Le portail d'une collectivité doit respecter le RGAA, publier une déclaration d'accessibilité indiquant le taux de conformité mesuré par audit, un schéma pluriannuel de mise en accessibilité et un moyen de contact pour signaler un défaut. La mention « accessibilité : non, partiellement ou totalement conforme » figure en pied de page. Un audit complet sur un échantillon d'une quinzaine de pages est la base de cette déclaration."},
+      {"q": "Comment relier une démarche en ligne de collectivité à FranceConnect ?", "a": "Relier une démarche en ligne à FranceConnect exige une demande d'habilitation déposée sur DataPass, qui décrit la démarche, les données d'identité demandées et leur finalité. Après validation, l'équipe technique intègre le protocole OpenID Connect avec les identifiants fournis, d'abord en environnement de test. Compter quelques semaines d'instruction administrative, souvent plus longues que le développement lui-même."},
+      {"q": "Combien de temps dure l'achat d'un outil par une collectivité ?", "a": "L'achat d'un outil par une collectivité prend en général six à dix-huit mois : inscription au budget voté, rédaction du cahier des charges, consultation d'au moins trois semaines en MAPA ou de plusieurs mois en procédure formalisée, analyse des offres, délibération si nécessaire, puis notification. Passer par une centrale d'achat comme l'UGAP raccourcit la phase de consultation mais pas la préparation budgétaire."}
+    ]
+  },
+  {
+    "slug": "education-formation",
+    "landscape": "Les organismes de formation gèrent sessions, conventions et financements dans des outils comme Digiforma ou Dendreo, diffusent les contenus sur un LMS (Moodle, 360Learning) et publient leur offre CPF sur EDOF, l'espace des organismes de la Caisse des dépôts. Les CFA utilisent souvent Ypareo pour le suivi des apprentis. La dette classique : feuilles d'émargement papier scannées, bilan pédagogique et financier compilé à la main, preuves Qualiopi éparpillées dans des dossiers partagés. Contraintes du métier : multiplicité des financeurs (OPCO, CPF, Régions, France Travail), chacun avec ses pièces justificatives, et preuves d'assiduité exigées pour la formation à distance.",
+    "buyingProcess": "Dans un organisme de formation, le dirigeant décide avec le responsable pédagogique et le référent qualité ; dans un groupe d'écoles privées, la direction générale et la DSI du groupe arbitrent. Les universités et établissements publics achètent via la commande publique. Le cycle est court, un à quatre mois, et calé sur la rentrée de septembre ou la date de l'audit Qualiopi. Les éditeurs SaaS dominent ; les intégrateurs sont rares.",
+    "budgetContext": "Estimations 2026 : un organisme de 10 à 49 salariés consacre 15 à 40 k€ à un portail apprenant ou à des connecteurs entre gestion, LMS et comptabilité ; un CFA ou une école de 50 à 249 salariés engage 40 à 100 k€ pour un suivi d'alternance complet ; les groupes multi-écoles financent des plateformes plus larges, souvent avec un socle SaaS conservé.",
+    "regulation": [
+      "Certification Qualiopi, référentiel national qualité à 7 critères et 32 indicateurs : condition d'accès aux fonds publics et mutualisés depuis le 1er janvier 2022.",
+      "Bilan pédagogique et financier : déclaration annuelle obligatoire de chaque organisme de formation, transmise à l'administration et contrôlée par les services régionaux.",
+      "Conditions générales EDOF de la Caisse des dépôts : règles de publication des offres CPF, de déclaration d'entrée, de sortie et de service fait.",
+      "Participation forfaitaire du titulaire CPF instaurée le 2 mai 2024, qui modifie le parcours d'achat et le taux de conversion des inscriptions.",
+      "RGPD appliqué aux apprenants : en France, consentement parental requis avant 15 ans pour les services en ligne fondés sur le consentement."
+    ],
+    "triggers2026": [
+      "Audits de surveillance et de renouvellement Qualiopi, qui exigent des preuves datées par indicateur plutôt que des dossiers reconstitués la veille.",
+      "Baisse des niveaux de prise en charge des contrats d'apprentissage engagée en 2025, qui oblige les CFA à piloter coût et rentabilité par formation.",
+      "Facturation électronique selon le calendrier connu : réception depuis septembre 2026, émission en 2027 pour les PME, périmètre à vérifier selon le régime de TVA de l'organisme.",
+      "Contrôles renforcés contre la fraude au CPF, qui réclament une traçabilité fine de l'assiduité et des échanges avec chaque stagiaire."
+    ],
+    "buyingMistakes": [
+      "Choisir un LMS sur sa liste de fonctionnalités sans vérifier qu'il exporte les preuves de connexion et d'assiduité exigées par les OPCO pour la formation à distance.",
+      "Gérer le CPF hors de l’outil de gestion en recopiant les statuts EDOF, ce qui crée des écarts de facturation et des dossiers bloqués au service fait.",
+      "Commander un portail apprenant avant d'avoir cartographié les 32 indicateurs Qualiopi, puis découvrir que l'auditeur attend des preuves que l'outil ne produit pas."
+    ],
+    "questions": [
+      {"q": "Quel outil utiliser pour préparer un audit Qualiopi ?", "a": "Préparer un audit Qualiopi demande un outil qui rattache chaque preuve à l'un des 32 indicateurs : analyse du besoin, positionnement, émargements, évaluations, recueil des appréciations et traitement des réclamations. Les outils de gestion d'organisme de formation couvrent l'essentiel ; un développement complémentaire se justifie quand les preuves vivent dans plusieurs outils (LMS, CRM, visioconférence) qu'il faut consolider automatiquement."},
+      {"q": "Comment automatiser l'émargement des stagiaires en présentiel et à distance ?", "a": "L'émargement électronique des stagiaires doit prouver l'identité du signataire, la date et la demi-journée concernée, avec une signature horodatée non modifiable. En présentiel, la signature sur tablette ou via un lien envoyé par SMS suffit ; à distance, on complète par les journaux de connexion du LMS ou de la visioconférence. Les OPCO et la Caisse des dépôts peuvent réclamer ces preuves lors d'un contrôle."},
+      {"q": "Peut-on connecter son outil de formation à EDOF et Mon Compte Formation ?", "a": "La connexion entre un outil de gestion de formation et EDOF sert à synchroniser les offres CPF, les dossiers des stagiaires et les déclarations d'entrée et de sortie. Plusieurs éditeurs spécialisés proposent déjà cette synchronisation. Pour un connecteur sur-mesure, les modalités d'accès technique fixées par la Caisse des dépôts doivent être vérifiées avant tout chiffrage, car elles conditionnent la faisabilité."},
+      {"q": "Combien coûte une plateforme de formation sur-mesure pour un organisme ?", "a": "Une plateforme de formation sur-mesure pour un organisme de formation coûte en ordre de grandeur 25 à 70 k€ en 2026, selon qu'elle se limite à un portail apprenant relié au LMS existant ou qu'elle gère aussi inscriptions, financements et facturation. Pour moins de 500 apprenants par an et des parcours standards, un outil de gestion du marché reste presque toujours plus rentable."},
+      {"q": "Comment un CFA peut-il suivre ses apprentis entre l'entreprise et le centre ?", "a": "Un CFA suit ses apprentis avec un livret d'apprentissage numérique partagé entre le formateur référent, le maître d'apprentissage et l'apprenti : absences, compétences travaillées en entreprise, évaluations et visites. L'outil doit alerter le référent dès trois absences non justifiées ou une rupture envisagée, afin d'intervenir avant la perte du contrat et du financement associé."}
+    ]
+  },
+  {
+    "slug": "juridique",
+    "landscape": "Les cabinets d'avocats gèrent dossiers, temps et facturation dans des outils comme Secib ou Kleos, et communiquent avec les juridictions par le RPVA via e-Barreau. Les études notariales travaillent sur des suites métier comme Genapi ou Fichorga, reliées à Télé@ctes pour la publicité foncière. Les directions juridiques d'entreprise suivent contrats et contentieux sur tableur ou dans un outil de gestion des contrats. Dettes typiques : pièces dispersées entre e-mails et serveurs de fichiers, temps saisi en fin de mois de mémoire, vérification des conflits d'intérêts faite à la main. Contrainte absolue : le secret professionnel s'étend à tout prestataire.",
+    "buyingProcess": "Dans un cabinet, les associés décident collégialement, souvent sur proposition du secrétaire général ou de l'office manager, ce qui allonge le cycle à trois à six mois. Dans une étude, le notaire titulaire tranche, en tenant compte des outils de la profession. En entreprise, le directeur juridique porte le besoin, mais la DSI et les achats du groupe imposent sécurité et hébergement. Les éditeurs verticaux restent l'interlocuteur par défaut.",
+    "budgetContext": "Ordres de grandeur 2026 : un cabinet ou une étude de 10 à 49 personnes consacre 10 à 35 k€ à un portail client ou à l'automatisation d'actes ; un cabinet d'affaires de 50 à 249 personnes engage 40 à 120 k€ pour relier gestion, GED et facturation ; une direction juridique de groupe investit 30 à 100 k€ dans un outil de gestion des contrats.",
+    "regulation": [
+      "Article 66-5 de la loi du 31 décembre 1971 : secret professionnel de l'avocat couvrant consultations, correspondances et pièces du dossier.",
+      "Règlement intérieur national (RIN) de la profession d'avocat : conflits d'intérêts, confidentialité et règles de conservation des dossiers.",
+      "Règlement eIDAS (UE) n° 910/2014 : niveaux de signature électronique simple, avancée et qualifiée, et valeur probante des actes signés.",
+      "Obligations de lutte contre le blanchiment (LCB-FT) du code monétaire et financier : vigilance clientèle et conservation des pièces pendant cinq ans.",
+      "Loi Sapin II : programme anticorruption obligatoire au-delà de 500 salariés et 100 M€ de chiffre d'affaires, piloté par les directions juridiques."
+    ],
+    "triggers2026": [
+      "Pression des clients pour l'IA générative appliquée aux contrats et à la recherche, avec exigence d'un hébergement maîtrisé compatible avec le secret professionnel.",
+      "Facturation électronique selon le calendrier connu : réception depuis septembre 2026, émission des honoraires en 2027 pour les cabinets PME.",
+      "Cyberattaques ciblant les cabinets et les études, qui rendent inacceptables les partages de pièces par pièce jointe non chiffrée.",
+      "Clients entreprises qui exigent un portail de suivi des dossiers et des budgets d'honoraires consultable en continu."
+    ],
+    "buyingMistakes": [
+      "Brancher un assistant d'IA générative grand public sur des pièces de dossier sans garanties contractuelles sur l'usage des données, en violation du secret professionnel.",
+      "Acheter un portail client non synchronisé avec l’outil de gestion du cabinet, qui oblige les assistantes à déposer chaque pièce deux fois.",
+      "Négliger la recherche de conflits d'intérêts dans le modèle de données, alors qu'elle conditionne l'ouverture de chaque nouveau dossier."
+    ],
+    "questions": [
+      {"q": "Un cabinet d'avocats peut-il utiliser l'IA générative sans violer le secret professionnel ?", "a": "Un cabinet d'avocats peut utiliser l'IA générative sans violer le secret professionnel à trois conditions : un contrat interdisant au fournisseur de réutiliser les données pour entraîner ses modèles, un hébergement localisé et chiffré dans l'Union européenne, et une traçabilité des requêtes par dossier. Les versions grand public gratuites ne remplissent généralement pas ces conditions et doivent être exclues pour les pièces clients."},
+      {"q": "Quel outil de gestion choisir pour un cabinet d'avocats de 20 personnes ?", "a": "Pour un cabinet d'avocats de 20 personnes, un outil de gestion du marché couvre dossiers, agenda, temps passés, facturation et lien avec le RPVA pour un abonnement par utilisateur. Le sur-mesure se justifie ensuite en complément : portail client, automatisation d'actes récurrents ou reporting de rentabilité par associé, lorsque l'éditeur ne propose ni API ni export exploitable."},
+      {"q": "Comment créer un portail client sécurisé pour un cabinet ou une étude notariale ?", "a": "Un portail client sécurisé pour un cabinet ou une étude notariale repose sur une authentification forte, un chiffrement des pièces au repos et en transit, des droits par dossier et un journal d'accès consultable. Il doit se synchroniser avec l’outil de gestion pour éviter les doubles dépôts. Budget indicatif en 2026 : 15 à 40 k€ selon le nombre d'intégrations."},
+      {"q": "Comment mieux suivre et facturer le temps passé dans un cabinet d'avocats ?", "a": "Le suivi du temps dans un cabinet d'avocats s'améliore quand la saisie se fait au fil de l'eau, depuis l'agenda, les e-mails et les documents rattachés au dossier, plutôt qu'en fin de mois. Un outil qui propose des temps pré-remplis à valider peut viser un taux de temps facturé supérieur de 10 % à une saisie de mémoire, en réduisant les oublis."},
+      {"q": "Où héberger les données d'un cabinet d'avocats ou d'une étude ?", "a": "Les données d'un cabinet d'avocats ou d'une étude notariale doivent être hébergées dans l'Union européenne, idéalement en France, chez un prestataire soumis au seul droit européen, avec chiffrement, sauvegardes séparées et contrat de sous-traitance RGPD. Le secret professionnel impose de limiter l'accès du prestataire aux données. La qualification SecNumCloud n'est pas obligatoire mais offre la garantie la plus forte."}
+    ]
+  }
+]

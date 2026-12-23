@@ -1,0 +1,322 @@
+[
+  {
+    "slug": "nextjs",
+    "name": "Next.js",
+    "role": "développeur Next.js",
+    "category": "front",
+    "definition": "Next.js est un framework React maintenu par Vercel qui ajoute au front-end le rendu côté serveur, la génération statique, le routage par fichiers et des routes API. En B2B, Next.js sert quand une même base doit porter des pages publiques indexables et un espace connecté, avec un rendu rapide dès le premier affichage.",
+    "bestFor": [
+      "Portail client B2B dont le catalogue, les fiches produits et la documentation doivent être indexés par Google tout en partageant les composants de l'espace connecté.",
+      "Plateforme SaaS qui réunit site marketing, tunnel d'inscription et application dans un seul dépôt TypeScript, pour éviter deux équipes et deux déploiements distincts.",
+      "Configurateur produit consulté sur mobile par des commerciaux terrain, où le premier affichage doit rester rapide grâce au rendu serveur et au streaming des composants.",
+      "Front d'une architecture headless branchée sur un CMS, un PIM ou un ERP, où Next.js agrège plusieurs API côté serveur sans exposer les clés au navigateur."
+    ],
+    "notFor": [
+      "Application interne entièrement derrière authentification, sans enjeu de référencement : une SPA React avec Vite est plus simple à héberger et à faire maintenir.",
+      "Équipe qui ne maîtrise pas encore React : la frontière entre composants serveur et composants client ajoute une couche conceptuelle qui ralentit fortement la première version.",
+      "Back-office lourd en règles métier, transactions et traitements batch : Next.js n'est pas un back-end complet, il faut un vrai service Node.js, Django ou Java derrière."
+    ],
+    "typicalProjects": [
+      "Portail distributeur avec catalogue public indexé, tarifs négociés affichés après connexion, commande rapide par référence et historique des factures récupéré depuis l'ERP via une API, livré en 10 à 14 semaines.",
+      "Site et application d'un éditeur SaaS dans un monorepo : pages marketing générées statiquement, documentation versionnée, onboarding, tableau de bord abonné, authentification SSO et facturation par abonnement.",
+      "Configurateur CPQ pour un fabricant d'équipements : sélection d'options avec règles de compatibilité, calcul de prix côté serveur, génération du devis PDF et transmission automatique au CRM.",
+      "Refonte d'un extranet vieillissant en front headless Next.js, branché sur les API existantes, avec migration progressive page par page pour ne jamais couper l'accès des partenaires."
+    ],
+    "pricing": {
+      "tjmFreelance": { "min": 450, "max": 700 },
+      "tjmAgency": { "min": 600, "max": 900 },
+      "mvpFixed": { "min": 25000, "max": 60000 },
+      "note": "Base : développeur Next.js confirmé de 4 à 8 ans, React et TypeScript maîtrisés. Le MVP couvre un portail ou un SaaS de 8 à 15 écrans sur une API existante. Back-end, design et hébergement Vercel ou cloud sont chiffrés à part."
+    },
+    "alternatives": [
+      { "name": "React + Vite", "whenBetter": "Meilleur pour une application métier entièrement derrière connexion, sans SEO : build plus simple, hébergement statique sur n'importe quel CDN et moins de concepts serveur." },
+      { "name": "Nuxt", "whenBetter": "Préférable si l'équipe pratique déjà Vue.js : mêmes promesses de rendu serveur et de génération statique, avec une courbe d'apprentissage souvent jugée plus douce." },
+      { "name": "Astro", "whenBetter": "Plus adapté à un site éditorial ou documentaire majoritairement statique, avec peu d'interactivité : moins de JavaScript envoyé au navigateur et une performance plus facile à tenir." }
+    ],
+    "hiring": {
+      "freelance": "Un freelance Next.js senior démarre vite sur un MVP et connaît souvent l'écosystème Vercel par cœur. Limite : il arbitre seul entre rendu serveur, cache et composants client, et ces choix deviennent coûteux à défaire.",
+      "agency": "Une agence apporte design, back-end et recette en plus du front Next.js, ce qui évite de coordonner trois prestataires. Limite : TJM plus élevé et risque de rotation des développeurs entre deux phases du projet.",
+      "inHouse": "Recruter un développeur Next.js en CDI se justifie si le produit évolue chaque semaine. Limite : le vivier React est large, mais les profils qui maîtrisent vraiment l'App Router restent rares et très courtisés."
+    },
+    "pitfalls": [
+      "Mélanger sans règle composants serveur et composants client : des données sensibles fuient dans le bundle ou la page devient entièrement cliente, perdant l'intérêt du rendu serveur.",
+      "Cache mal compris : des prix ou des stocks affichés périmés parce que la revalidation n'a pas été pensée pour chaque type de donnée.",
+      "Dépendance implicite à Vercel : middleware, optimisation d'images et fonctions edge se comportent différemment en auto-hébergement Docker, à tester avant de choisir l'hébergeur.",
+      "Mettre la logique métier dans les routes API Next.js par facilité, puis découvrir qu'aucun autre client, application mobile ou ERP, ne peut la réutiliser proprement."
+    ],
+    "industryFit": [
+      { "industry": "distribution-negoce", "why": "Un négociant expose des milliers de références avec fiches techniques indexables, puis affiche après connexion les remises par client et la disponibilité par dépôt." },
+      { "industry": "editeurs-logiciel", "why": "Un éditeur SaaS tient site d'acquisition, documentation et application dans une seule base, ce qui accélère les tests de pages tarifaires sans toucher au produit." },
+      { "industry": "industrie-manufacturing", "why": "Un fabricant publie un catalogue technique référencé et un configurateur qui calcule variantes et délais, alimenté par l'ERP de production via une API serveur." },
+      { "industry": "immobilier", "why": "Un promoteur publie programmes et lots indexables avec filtres instantanés, puis ouvre un espace acquéreur sécurisé pour suivre les appels de fonds et les documents de vente." },
+      { "industry": "retail-commerce", "why": "Une enseigne construit un front headless pour ses franchisés et ses clients professionnels, où la vitesse du premier affichage pèse directement sur la conversion des commandes." },
+      { "industry": "hotellerie-tourisme", "why": "Un groupe hôtelier sert des pages d'offres séminaires bien référencées et un moteur de réservation groupes qui interroge le PMS en temps réel côté serveur." },
+      { "industry": "media-edition", "why": "Un éditeur de presse professionnelle combine articles indexés, paywall par abonnement entreprise et pages régénérées à la demande pour absorber les pics d'audience." },
+      { "industry": "conseil-services", "why": "Un cabinet de conseil publie études et contenus d'expertise optimisés pour la recherche, puis ouvre un espace client où il dépose livrables et comptes rendus de mission." }
+    ],
+    "relatedSolutions": ["portail-client-b2b", "plateforme-saas-abonnement", "configurateur-cpq", "marketplace-sur-mesure"],
+    "questions": [
+      { "q": "Combien coûte un développeur Next.js freelance en 2026 ?", "a": "Un développeur Next.js freelance confirmé se facture en France de 450 à 700 € par jour en 2026, le haut de fourchette pour les profils rodés à l'App Router et au rendu serveur. Une agence facture 600 à 900 € par jour, design et back-end compris dans l'équipe. Un MVP de portail B2B se situe généralement entre 25 000 et 60 000 €." },
+      { "q": "Faut-il choisir Next.js ou React seul pour une application métier ?", "a": "Next.js se justifie quand une partie de l'application doit être indexée par Google ou s'afficher très vite dès le premier chargement. Pour un outil métier entièrement derrière connexion, React avec Vite reste plus simple : hébergement statique, pas de serveur Node.js à maintenir, moins de pièges de cache. Le critère décisif est la présence de pages publiques." },
+      { "q": "Next.js oblige-t-il à héberger son application chez Vercel ?", "a": "Next.js n'impose pas Vercel : le framework s'exécute sur tout serveur Node.js, en conteneur Docker, chez un hébergeur français ou sur un cloud souverain. Certaines fonctions, comme l'optimisation d'images, le middleware ou le cache incrémental, demandent alors une configuration supplémentaire. Prévoir 2 à 4 jours de mise au point pour un auto-hébergement propre." },
+      { "q": "Next.js peut-il servir de back-end pour un outil B2B ?", "a": "Next.js peut porter des routes API et des server actions, suffisantes pour un formulaire ou un proxy vers d'autres services. Pour un outil B2B avec workflows, files de traitement, imports ERP et droits fins, un back-end séparé en Node.js, Django ou Java reste préférable, car il sera réutilisable par une application mobile ou un partenaire." },
+      { "q": "Combien de temps faut-il pour livrer un portail client en Next.js ?", "a": "Un portail client B2B en Next.js avec catalogue, authentification, historique de commandes et connexion à un ERP existant demande généralement 10 à 16 semaines à une équipe de deux ou trois personnes. Le délai dépend surtout de la qualité des API de l'ERP : un connecteur à construire de zéro ajoute souvent 3 à 5 semaines." }
+    ]
+  },
+  {
+    "slug": "vuejs",
+    "name": "Vue.js",
+    "role": "développeur Vue.js",
+    "category": "front",
+    "definition": "Vue.js est un framework JavaScript open source créé par Evan You, conçu pour construire des interfaces réactives de façon progressive : d'un simple composant ajouté à une page existante jusqu'à une application complète. En version 3, Vue.js s'appuie sur la Composition API, sur Pinia pour la gestion d'état et sur Nuxt pour le rendu serveur.",
+    "bestFor": [
+      "Moderniser progressivement un back-office PHP ou Symfony existant en remplaçant écran par écran les formulaires complexes, sans réécrire l'application entière d'un coup.",
+      "Applications de saisie intensive, comme des bons d'intervention ou des fiches produit, où la réactivité des formulaires et la lisibilité des templates HTML priment.",
+      "PME disposant d'une petite équipe polyvalente : la syntaxe proche du HTML permet à un développeur back-end de contribuer au front sans long apprentissage.",
+      "Tableaux de bord métier avec filtres, graphiques et mises à jour fréquentes, où le système de réactivité fin évite des rendus inutiles sur de gros volumes."
+    ],
+    "notFor": [
+      "Projet qui doit partager beaucoup de code avec une application mobile React Native : l'écosystème React offre alors une mutualisation que Vue.js ne permet pas.",
+      "Grand programme multi-équipes exigeant des conventions strictes : Angular fournit d'office architecture, injection de dépendances et outillage, là où Vue.js laisse beaucoup de choix ouverts.",
+      "Recrutement prévu en volume dans un bassin d'emploi réduit : le vivier de développeurs Vue.js reste nettement plus étroit que celui de React en France."
+    ],
+    "typicalProjects": [
+      "Back-office de gestion des interventions pour une entreprise de maintenance : planning glisser-déposer, fiche d'intervention avec pièces et temps passés, validation du chef d'équipe et export vers la facturation, en 8 à 12 semaines.",
+      "Migration d'une application Vue 2 arrivée en fin de support vers Vue 3 et Pinia : audit des dépendances, réécriture des mixins en composables, tests de non-régression écran par écran.",
+      "Outil de gestion de catalogue pour un grossiste : édition en masse des attributs, import de fichiers fournisseurs, contrôle des champs obligatoires et publication vers le site et les marketplaces.",
+      "Tableau de bord d'exploitation pour une régie de collecte de déchets : tournées du jour, taux de remplissage des bacs remontés par capteurs, alertes et carte interactive des incidents."
+    ],
+    "pricing": {
+      "tjmFreelance": { "min": 400, "max": 600 },
+      "tjmAgency": { "min": 550, "max": 800 },
+      "mvpFixed": { "min": 18000, "max": 45000 },
+      "note": "Base : développeur Vue.js confirmé de 4 à 7 ans, Vue 3 et TypeScript. Le MVP correspond à un back-office de 10 à 15 écrans sur une API existante. Un TJM inférieur à React reflète la demande du marché, pas une moindre qualité."
+    },
+    "alternatives": [
+      { "name": "React", "whenBetter": "Meilleur si l'entreprise veut recruter facilement, réutiliser des bibliothèques de composants riches ou partager du code avec une application mobile React Native." },
+      { "name": "Angular", "whenBetter": "Préférable pour une application très volumineuse maintenue par plusieurs équipes, qui ont besoin d'un cadre imposé plutôt que de conventions à définir elles-mêmes." },
+      { "name": "Svelte", "whenBetter": "Intéressant pour des widgets embarqués ou des interfaces légères où le poids du JavaScript compte, si l'équipe accepte un écosystème et un vivier plus restreints." }
+    ],
+    "hiring": {
+      "freelance": "Un freelance Vue.js coûte souvent un peu moins cher qu'un profil React équivalent et s'intègre vite dans un existant PHP. Limite : peu de disponibilités immédiates, la communauté française étant plus restreinte.",
+      "agency": "Une agence garantit la continuité si le seul développeur Vue.js part, et peut mener la migration de Vue 2 vers Vue 3 avec méthode. Limite : vérifier qu'elle pratique réellement Vue et ne sous-traite pas.",
+      "inHouse": "Former un développeur Laravel ou Symfony interne à Vue.js est réaliste en quelques semaines, grâce aux templates proches du HTML. Limite : sans référent front expérimenté, l'architecture des composants dérive vite."
+    },
+    "pitfalls": [
+      "Rester sur Vue 2 : cette version a atteint sa fin de support fin 2023, et chaque dépendance non migrée devient un risque de sécurité.",
+      "Mélanger Options API et Composition API sans règle d'équipe, ce qui produit des composants illisibles et un état partagé impossible à tracer.",
+      "Démarrer un nouveau projet avec Vuex alors que Pinia est désormais la bibliothèque d'état officiellement recommandée par l'équipe de Vue.js.",
+      "Choisir Nuxt par réflexe pour un outil interne sans pages publiques, puis porter un serveur Node.js et sa complexité sans aucun bénéfice de référencement."
+    ],
+    "industryFit": [
+      { "industry": "energie-environnement", "why": "Un opérateur de collecte ou de maintenance d'installations suit tournées, relevés de capteurs et incidents sur des tableaux de bord réactifs consultés toute la journée." },
+      { "industry": "btp-construction", "why": "Une entreprise du BTP digitalise bons de livraison, pointage de chantier et métrés dans des formulaires rapides, ajoutés progressivement à son application de gestion existante." },
+      { "industry": "distribution-negoce", "why": "Un grossiste édite en masse des milliers de fiches produits, attributs techniques et prix fournisseurs dans une interface de saisie qui doit rester fluide." },
+      { "industry": "education-formation", "why": "Un organisme de formation gère sessions, émargements et convocations dans un back-office où des équipes pédagogiques non techniques attendent une ergonomie simple." },
+      { "industry": "associations-federations", "why": "Une fédération sportive ou professionnelle modernise son outil d'adhésions écrit en PHP, écran par écran, avec un budget annuel contraint et une petite équipe." },
+      { "industry": "agroalimentaire", "why": "Un industriel agroalimentaire saisit contrôles qualité, lots et DLC en atelier sur tablette, avec validation instantanée des seuils et des champs obligatoires." },
+      { "industry": "logistique-transport", "why": "Un transporteur régional planifie ses tournées dans un planning glisser-déposer où chaque modification recalcule aussitôt la charge des véhicules et les créneaux de livraison." },
+      { "industry": "secteur-public", "why": "Une collectivité enrichit un portail usagers existant avec des formulaires dynamiques en Vue.js, sans refondre l'application ni changer un hébergement souvent contraint." }
+    ],
+    "relatedSolutions": ["application-gestion-metier", "dashboard-bi", "application-metier", "outil-automatisation-metier"],
+    "questions": [
+      { "q": "Quel est le tarif journalier d'un développeur Vue.js en France ?", "a": "Le TJM d'un développeur Vue.js freelance confirmé tourne autour de 400 à 600 € en France en 2026, un peu sous un profil React équivalent parce que la demande est moindre. Côté agence, prévoir 550 à 800 € par jour. Un back-office métier MVP en Vue.js représente généralement un budget de 18 000 à 45 000 €." },
+      { "q": "Vue.js ou React : lequel choisir pour une application interne ?", "a": "Vue.js convient très bien à une application interne de gestion : templates lisibles, réactivité fine, intégration facile dans un existant PHP. React l'emporte si l'entreprise prévoit de recruter plusieurs développeurs, veut une application mobile React Native ou dépend de bibliothèques spécialisées. Pour une PME avec un ou deux développeurs polyvalents, Vue.js est souvent le choix le plus économe." },
+      { "q": "Faut-il migrer une application Vue 2 vers Vue 3 ?", "a": "La migration de Vue 2 vers Vue 3 est nécessaire : Vue 2 n'est plus maintenu depuis fin 2023 et ne reçoit plus de correctifs de sécurité, hors support étendu payant. Pour un back-office de 30 à 60 écrans, compter 20 à 50 jours de travail selon le nombre de bibliothèques tierces à remplacer, notamment Vuex et les composants d'interface." },
+      { "q": "Vue.js est-il adapté à un outil B2B maintenu pendant dix ans ?", "a": "Vue.js est adapté à un outil B2B de longue durée à condition de fixer tôt les conventions : Composition API, TypeScript, Pinia, structure des dossiers et tests de composants. Le framework a déjà connu une rupture majeure entre les versions 2 et 3 ; réserver un budget de montée de version tous les trois à quatre ans limite la dette." },
+      { "q": "Peut-on intégrer Vue.js dans une application Symfony ou Laravel existante ?", "a": "Vue.js s'intègre progressivement dans une application Symfony ou Laravel : chaque écran peut monter un composant Vue sur une page rendue par le serveur, sans changer d'architecture. Cette approche modernise d'abord les formulaires les plus pénibles, souvent 5 à 10 écrans, avant de décider si une séparation complète entre front et API vaut l'investissement." }
+    ]
+  },
+  {
+    "slug": "angular",
+    "name": "Angular",
+    "role": "développeur Angular",
+    "category": "front",
+    "definition": "Angular est un framework front-end open source maintenu par Google, écrit en TypeScript, qui fournit d'office routage, formulaires typés, injection de dépendances, client HTTP et outillage de test. Angular publie une version majeure environ tous les six mois et vise les applications d'entreprise volumineuses, maintenues par plusieurs équipes sur de longues durées.",
+    "bestFor": [
+      "Application métier de plus de cent écrans maintenue par plusieurs équipes, où une structure imposée évite que chaque développeur invente sa propre architecture.",
+      "Formulaires complexes à forte validation, comme des dossiers de souscription ou de sinistre, où les Reactive Forms typés gèrent dépendances entre champs et règles conditionnelles.",
+      "DSI déjà équipée en Java Spring ou .NET, dont les développeurs retrouvent dans Angular les notions de services, d'injection et de typage strict.",
+      "Outil à durée de vie de dix ans ou plus, qui profite du calendrier de versions prévisible et des migrations automatiques fournies par le CLI."
+    ],
+    "notFor": [
+      "Site vitrine, landing page ou portail dont le référencement est central : le rendu serveur Angular existe mais reste moins direct que Next.js ou Nuxt.",
+      "MVP de startup à valider en quelques semaines avec un seul développeur : la cérémonie de services, de configuration et de conventions ralentit les premières itérations.",
+      "Petit widget à insérer dans une page existante : le poids initial et l'outillage d'Angular sont disproportionnés face à Vue.js ou à du JavaScript natif."
+    ],
+    "typicalProjects": [
+      "Outil de gestion des sinistres pour un courtier : déclaration multi-étapes, pièces justificatives, calcul des franchises, circuit de validation par rôle et historique complet des échanges avec l'assureur, en 4 à 6 mois.",
+      "Refonte d'un client lourd .NET ou Java Swing en application web Angular : reprise des écrans à forte densité de données, grilles éditables, raccourcis clavier et droits par profil.",
+      "Migration d'une application AngularJS 1.x vers Angular moderne, par cohabitation temporaire puis bascule module par module, avec tests end-to-end pour sécuriser chaque étape de la transition.",
+      "Plateforme de gestion de dossiers de subventions pour un organisme public : instruction multi-acteurs, workflow d'avis, génération de courriers, conformité RGAA et journal d'audit des décisions."
+    ],
+    "pricing": {
+      "tjmFreelance": { "min": 450, "max": 650 },
+      "tjmAgency": { "min": 600, "max": 850 },
+      "mvpFixed": { "min": 25000, "max": 60000 },
+      "note": "Base : développeur Angular confirmé de 5 à 8 ans, RxJS et signals maîtrisés. Le MVP vise une application de gestion de 15 à 25 écrans avec workflows. Les missions longues en grands comptes tirent les TJM vers le haut de fourchette."
+    },
+    "alternatives": [
+      { "name": "React", "whenBetter": "Meilleur si le projet doit démarrer vite, recruter dans le plus grand vivier du marché ou partager des composants avec un site public et une application mobile." },
+      { "name": "Vue.js", "whenBetter": "Préférable pour une PME avec une petite équipe qui veut moderniser un existant progressivement, sans adopter tout le cadre d'Angular dès le premier écran." },
+      { "name": "Blazor", "whenBetter": "Pertinent pour une DSI entièrement .NET qui veut écrire le front en C# et partager modèles et validations avec le back-end, en acceptant un écosystème plus restreint." }
+    ],
+    "hiring": {
+      "freelance": "Les freelances Angular expérimentés sont nombreux, formés dans les grands comptes, la banque et l'assurance. Limite : beaucoup enchaînent des missions longues et acceptent mal un MVP court ou un TJM de PME.",
+      "agency": "Une agence cadre l'architecture, les conventions et la chaîne de tests dès le départ, ce qu'Angular récompense sur la durée. Limite : le coût de cadrage initial pèse lourd sur un petit périmètre.",
+      "inHouse": "Un développeur Java ou C# interne monte en compétence sur Angular plus facilement que sur React, grâce au typage et aux services. Limite : RxJS demande un vrai temps d'apprentissage et d'accompagnement."
+    },
+    "pitfalls": [
+      "Abonnements RxJS jamais libérés : fuites mémoire et requêtes en double qui dégradent l'application après une journée d'utilisation continue par les opérateurs.",
+      "Laisser passer plusieurs versions majeures sans mettre à jour, puis affronter un saut de trois ou quatre versions avec des bibliothèques tierces abandonnées entre-temps.",
+      "Sur-architecturer un petit projet avec couches, façades et store global NgRx, alors que des services simples et des signals suffiraient largement.",
+      "Négliger la détection de changements sur les grandes grilles de données : sans stratégie OnPush ou signals, l'interface ralentit dès quelques milliers de lignes."
+    ],
+    "industryFit": [
+      { "industry": "finance-assurance", "why": "Un assureur ou un courtier outille souscription et sinistres avec des formulaires très réglementés, où chaque champ conditionnel et chaque contrôle doivent être typés." },
+      { "industry": "secteur-public", "why": "Une administration fait maintenir ses applications d'instruction de dossiers par des prestataires successifs ; la structure imposée d'Angular facilite la reprise entre équipes." },
+      { "industry": "pharma-biotech", "why": "Un laboratoire saisit essais, lots et déviations qualité dans des écrans validés, où la traçabilité des modifications et la stabilité du code comptent lors des audits." },
+      { "industry": "telecom", "why": "Un opérateur équipe ses conseillers de consoles de gestion d'abonnés très denses, avec raccourcis clavier, grilles éditables et dizaines de vues selon le profil." },
+      { "industry": "energie-environnement", "why": "Un gestionnaire de réseau supervise actifs, interventions et relevés dans des applications métier maintenues sur une décennie, souvent adossées à un back-end Java." },
+      { "industry": "sante-cliniques", "why": "Un groupe de cliniques construit la planification des blocs opératoires et des lits, avec des règles de disponibilité complexes et des droits d'accès fins par métier soignant." },
+      { "industry": "juridique", "why": "Une direction juridique gère contentieux, échéances procédurales et pièces dans une application riche, où les formulaires de saisie sont nombreux et strictement contrôlés." },
+      { "industry": "industrie-manufacturing", "why": "Un industriel remplace un client lourd de suivi de production par une application web affichant ordres de fabrication, nomenclatures et non-conformités en grilles denses." }
+    ],
+    "relatedSolutions": ["application-metier", "application-gestion-metier", "intranet-entreprise", "gestion-documentaire-ged"],
+    "questions": [
+      { "q": "Combien facture un développeur Angular freelance en 2026 ?", "a": "Un développeur Angular freelance confirmé demande en France 450 à 650 € par jour en 2026, davantage en Île-de-France sur des missions bancaires longues. Les agences pratiquent plutôt 600 à 850 € par jour. Un MVP d'application de gestion en Angular, avec workflows et droits par rôle, se chiffre entre 25 000 et 60 000 €." },
+      { "q": "Angular est-il encore un bon choix face à React ?", "a": "Angular reste un bon choix pour une application métier volumineuse, maintenue par plusieurs équipes pendant des années : routage, formulaires, injection de dépendances et tests sont fournis et cohérents. React est préférable pour un produit à itérer vite ou un front public. Avec les signals et les composants standalone, Angular a nettement allégé son code de base." },
+      { "q": "Comment migrer une application AngularJS vers Angular ?", "a": "AngularJS 1.x n'est plus maintenu depuis fin 2021 ; passer à Angular moderne est une réécriture, pas une simple mise à jour. La méthode la plus sûre fait cohabiter les deux frameworks puis bascule module par module, avec des tests end-to-end sur les parcours critiques. Pour une cinquantaine d'écrans, prévoir 3 à 6 mois selon la dette existante." },
+      { "q": "À quel rythme faut-il mettre à jour une application Angular ?", "a": "Angular publie une version majeure environ tous les six mois, et chaque version reste supportée environ dix-huit mois, support actif puis support long compris. Monter de version à chaque majeure avec la commande ng update coûte généralement 1 à 5 jours ; attendre plusieurs versions multiplie ce coût et le risque de régression." },
+      { "q": "Angular convient-il à une PME de 50 salariés ?", "a": "Angular convient à une PME si l'application est riche en formulaires, doit durer longtemps, et si le prestataire ou l'équipe interne maîtrise déjà le framework. Pour un outil de 10 à 15 écrans maintenu par un seul développeur, Vue.js ou React demandent moins de structure initiale et permettent de livrer une première version plus tôt." }
+    ]
+  },
+  {
+    "slug": "nodejs",
+    "name": "Node.js",
+    "role": "développeur Node.js",
+    "category": "back",
+    "definition": "Node.js est un environnement d'exécution JavaScript côté serveur, basé sur le moteur V8, dont la boucle d'événements non bloquante gère efficacement de nombreuses connexions simultanées. En B2B, Node.js porte des API REST ou GraphQL, des connecteurs entre outils et des fonctions temps réel, souvent avec NestJS, Fastify ou Express et TypeScript.",
+    "bestFor": [
+      "API d'intégration qui orchestre plusieurs services externes, ERP, CRM, transporteurs ou paiement, où l'essentiel du temps est passé à attendre des réponses réseau.",
+      "Fonctions temps réel comme le suivi de commande, la messagerie de support ou les notifications, grâce aux WebSockets et aux connexions longues peu coûteuses.",
+      "Équipe qui écrit déjà le front en TypeScript et veut partager types, schémas de validation et développeurs entre le client et le serveur.",
+      "Back-end de SaaS B2B multi-tenant structuré avec NestJS, où modules, guards et injection de dépendances cadrent une base de code appelée à grossir."
+    ],
+    "notFor": [
+      "Calculs lourds sur le processeur, comme l'optimisation de tournées, le traitement d'images ou la simulation : le thread principal unique bloque alors toutes les autres requêtes.",
+      "Projet centré sur l'analyse de données ou l'apprentissage automatique : l'écosystème Python est bien plus riche et évite des passerelles fragiles entre deux langages.",
+      "Back-office de gestion avec beaucoup d'écrans d'administration standard : Django ou Laravel fournissent admin et ORM intégrés, que Node.js oblige à assembler soi-même."
+    ],
+    "typicalProjects": [
+      "Middleware d'intégration entre un site B2B, l'ERP et le WMS : synchronisation des stocks toutes les cinq minutes, envoi des commandes, file de reprise sur erreur et tableau de supervision des flux.",
+      "API d'un SaaS de réservation de ressources partagées : gestion multi-tenant, créneaux, paiement en ligne, webhooks vers les clients et documentation OpenAPI générée automatiquement, sur NestJS et PostgreSQL.",
+      "Module de suivi en temps réel pour un transporteur : positions GPS reçues de la télématique, diffusion par WebSockets aux clients connectés et alertes de retard sur les créneaux promis.",
+      "Chatbot de support interne branché sur la base documentaire : API Node.js qui interroge un modèle de langage, contrôle les droits d'accès aux documents et journalise chaque réponse fournie."
+    ],
+    "pricing": {
+      "tjmFreelance": { "min": 450, "max": 700 },
+      "tjmAgency": { "min": 600, "max": 900 },
+      "mvpFixed": { "min": 20000, "max": 50000 },
+      "note": "Base : développeur Node.js confirmé de 4 à 8 ans, TypeScript, NestJS ou Fastify, PostgreSQL. Le MVP couvre une API métier avec authentification, 3 à 5 intégrations et déploiement conteneurisé. Des connecteurs ERP mal documentés font varier fortement le haut de fourchette."
+    },
+    "alternatives": [
+      { "name": "Python / Django", "whenBetter": "Meilleur quand le projet mêle gestion de données, back-office d'administration et traitements analytiques, ou quand l'équipe veut un framework complet plutôt qu'un assemblage de bibliothèques." },
+      { "name": "Java Spring Boot", "whenBetter": "Préférable dans une DSI déjà outillée sur la JVM, pour des traitements transactionnels lourds, du batch volumineux ou des exigences d'audit de niveau bancaire." },
+      { "name": "Go", "whenBetter": "Plus adapté aux services réseau à très forte charge ou aux outils d'infrastructure, où la faible empreinte mémoire et la concurrence native comptent davantage que la vitesse de développement." }
+    ],
+    "hiring": {
+      "freelance": "Le vivier de freelances Node.js est large, souvent full-stack JavaScript, ce qui facilite un démarrage rapide. Limite : la qualité varie énormément, et beaucoup n'ont jamais structuré ni exploité un back-end critique.",
+      "agency": "Une agence impose des conventions de projet, des tests d'intégration et une supervision des flux, souvent négligés sur un back-end Node.js. Limite : un prix plus élevé pour des connecteurs parfois simples.",
+      "inHouse": "Internaliser un développeur Node.js permet de faire évoluer les intégrations au rythme des changements d'outils. Limite : un profil unique concentre toute la connaissance des flux, d'où un risque en cas de départ."
+    },
+    "pitfalls": [
+      "Installer des dizaines de paquets npm peu maintenus pour gagner du temps, puis hériter de failles de sécurité et de dépendances abandonnées à chaque audit.",
+      "Bloquer la boucle d'événements avec un export Excel ou un calcul synchrone, ce qui fige l'API pour tous les utilisateurs pendant plusieurs secondes.",
+      "Écrire en JavaScript non typé une API destinée à durer : sans TypeScript ni validation des entrées, les régressions n'apparaissent qu'en production.",
+      "Rester sur une version de Node.js arrivée en fin de vie : sans suivre le calendrier LTS, les correctifs de sécurité cessent d'arriver."
+    ],
+    "industryFit": [
+      { "industry": "logistique-transport", "why": "Un transporteur agrège télématique, portails chargeurs et TMS ; Node.js encaisse des milliers de positions et d'événements par minute et les diffuse en temps réel." },
+      { "industry": "retail-commerce", "why": "Une enseigne synchronise stocks magasins, e-commerce et marketplaces par API, avec des webhooks entrants à traiter sans délai lors des pics de commandes." },
+      { "industry": "editeurs-logiciel", "why": "Un éditeur SaaS partage TypeScript entre front et back, publie une API documentée pour ses clients et gère webhooks et intégrations tierces." },
+      { "industry": "telecom", "why": "Un intégrateur télécom expose des API de provisioning et de suivi de tickets qui orchestrent des dizaines d'appels vers des systèmes réseau hétérogènes." },
+      { "industry": "hotellerie-tourisme", "why": "Un groupe hôtelier connecte channel manager, PMS et moteur de réservation, où la disponibilité doit se propager en quelques secondes pour éviter les surréservations." },
+      { "industry": "rh-recrutement", "why": "Un cabinet de recrutement relie multidiffusion d'annonces, jobboards et ATS par API, avec parsing des candidatures entrantes et notifications instantanées aux consultants." },
+      { "industry": "finance-assurance", "why": "Une fintech ou un courtier construit une passerelle vers agrégateurs bancaires, signature électronique et KYC, en orchestrant de nombreux appels externes asynchrones." },
+      { "industry": "automobile-mobilite", "why": "Un loueur ou un opérateur d'autopartage traite les événements des véhicules connectés, ouvertures, kilométrage et alertes, puis pousse les notifications aux clients." }
+    ],
+    "relatedSolutions": ["outil-automatisation-metier", "plateforme-saas-abonnement", "chatbot-ia-entreprise", "application-logistique"],
+    "questions": [
+      { "q": "Quel est le TJM d'un développeur Node.js en 2026 ?", "a": "Pour un développeur Node.js freelance confirmé, le TJM français se situe entre 450 et 700 € en 2026, le haut de fourchette pour les profils NestJS qui maîtrisent architecture et supervision. En agence, la journée coûte 600 à 900 €. Une API métier MVP avec trois à cinq intégrations revient généralement à 20 000 à 50 000 €." },
+      { "q": "Node.js est-il fiable pour le back-end d'un outil critique ?", "a": "Node.js est fiable pour un back-end critique s'il est écrit en TypeScript, structuré avec un framework comme NestJS, testé et exécuté sur une version LTS. Les limites sont connues : calculs processeur lourds et dépendances npm à surveiller. De nombreuses plateformes à fort trafic reposent sur Node.js ; la fiabilité dépend surtout de la discipline d'équipe." },
+      { "q": "Node.js ou Python : lequel choisir pour une API B2B ?", "a": "Node.js est préférable pour une API d'intégration ou temps réel, surtout si le front est déjà en TypeScript. Python, avec Django ou FastAPI, l'emporte si l'application manipule beaucoup de données, produit des analyses ou intègre de l'apprentissage automatique. Pour une API CRUD classique, les deux conviennent : le critère décisif devient les compétences de l'équipe." },
+      { "q": "Faut-il utiliser NestJS ou Express pour un projet Node.js ?", "a": "NestJS convient aux back-ends appelés à grossir : modules, injection de dépendances, validation et documentation OpenAPI sont intégrés, ce qui facilite la reprise par un autre développeur. Express ou Fastify suffisent pour un microservice de moins de 20 routes. Sur un outil B2B maintenu plusieurs années, NestJS évite de réinventer une architecture." },
+      { "q": "Combien de temps pour développer un connecteur ERP en Node.js ?", "a": "Un connecteur ERP en Node.js demande de 10 à 30 jours selon l'ERP : une API REST documentée se branche vite, alors qu'un échange par fichiers ou une base SQL partagée exige davantage de contrôles. Il faut ajouter une file de reprise sur erreur, des journaux exploitables et une alerte en cas de flux bloqué." }
+    ]
+  },
+  {
+    "slug": "python-django",
+    "name": "Python / Django",
+    "role": "développeur Python Django",
+    "category": "back",
+    "definition": "Django est un framework web Python open source qui fournit d'office ORM, migrations de base de données, authentification, protection CSRF et interface d'administration générée. En B2B, Python / Django convient aux applications de gestion riches en données, souvent exposées en API avec Django REST Framework et complétées par Celery pour les tâches asynchrones.",
+    "bestFor": [
+      "Application de gestion avec beaucoup de tables et de relations, où l'admin Django livre dès la première semaine un back-office exploitable par les équipes métier.",
+      "Plateforme qui combine gestion transactionnelle et traitements de données avec pandas, calculs statistiques ou modèles de prévision, le tout dans le même langage.",
+      "Projet intégrant de l'IA ou de l'extraction documentaire, puisque les bibliothèques de traitement du langage et de vision s'utilisent directement en Python.",
+      "Données sensibles exigeant des protections éprouvées par défaut : injection SQL, XSS, CSRF et stockage des mots de passe sont traités nativement par Django."
+    ],
+    "notFor": [
+      "Application temps réel très interactive, comme de la collaboration simultanée ou du suivi GPS en direct : Django Channels fonctionne, mais Node.js ou Elixir y sont plus naturels.",
+      "Microservice minimal de quelques routes sans base de données : Django embarque trop de briques, et FastAPI ou un service Node.js léger seront plus sobres.",
+      "Interface très riche attendue sans développeur JavaScript : Django gère bien les templates serveur, mais un front complexe demandera quand même React, Vue.js ou htmx."
+    ],
+    "typicalProjects": [
+      "Outil de gestion des contrats et de facturation récurrente pour une entreprise de services : fiches clients, avenants, échéanciers, génération des factures, relances et export comptable FEC, avec l'admin Django pour le support.",
+      "Plateforme de prévision des ventes pour un industriel agroalimentaire : import des historiques ERP, modèles de prévision en Python, ajustements manuels des commerciaux et export vers la planification de production.",
+      "GED métier avec extraction automatique : classement des factures fournisseurs et des contrats par OCR, extraction des montants et échéances, validation humaine et recherche plein texte PostgreSQL.",
+      "Plateforme e-learning interne : parcours, quiz, suivi des attestations réglementaires, rappels d'échéance envoyés par Celery et reporting par service pour les managers et les RH."
+    ],
+    "pricing": {
+      "tjmFreelance": { "min": 450, "max": 650 },
+      "tjmAgency": { "min": 580, "max": 850 },
+      "mvpFixed": { "min": 20000, "max": 50000 },
+      "note": "Base : développeur Python Django confirmé de 4 à 8 ans, Django REST Framework, PostgreSQL et Celery. Le MVP couvre une application de gestion avec admin, API et 10 à 15 écrans. Un volet data science ou IA se chiffre séparément."
+    },
+    "alternatives": [
+      { "name": "FastAPI", "whenBetter": "Meilleur pour une API pure, asynchrone et typée, sans back-office ni templates, par exemple pour exposer un modèle de machine learning à d'autres applications." },
+      { "name": "Node.js", "whenBetter": "Préférable si l'équipe travaille entièrement en TypeScript, si le temps réel domine ou si le produit consiste surtout à orchestrer des API tierces." },
+      { "name": "Laravel", "whenBetter": "Pertinent si le prestataire ou l'équipe interne maîtrise PHP et que l'hébergement existant est mutualisé, avec un écosystème de paquets de gestion très fourni." }
+    ],
+    "hiring": {
+      "freelance": "Les freelances Django sont souvent des profils polyvalents, capables de toucher à la donnée et à l'automatisation. Limite : une partie vient de la data science et néglige tests, sécurité et architecture applicative.",
+      "agency": "Une agence livre un projet Django complet, avec front, déploiement et supervision Celery, là où un profil seul bute sur l'interface. Limite : vérifier qu'elle ne réinvente pas ce que l'admin fournit déjà.",
+      "inHouse": "Python étant enseigné dans la plupart des écoles, recruter un junior Django en interne est plus facile qu'en Angular. Limite : un senior reste nécessaire pour cadrer modèles de données et migrations."
+    },
+    "pitfalls": [
+      "Requêtes N+1 cachées par l'ORM : une liste de 500 lignes déclenche 500 requêtes, faute de select_related ou prefetch_related bien placés.",
+      "Exposer l'admin Django comme interface définitive pour des clients externes, alors qu'il est conçu pour des utilisateurs internes de confiance.",
+      "Lancer des traitements longs dans la requête HTTP au lieu d'une file Celery, provoquant des délais d'attente dépassés sur les imports volumineux.",
+      "Modifier des migrations déjà appliquées en production ou les fusionner à la main, ce qui désynchronise durablement les bases de recette et de production."
+    ],
+    "industryFit": [
+      { "industry": "sante-cliniques", "why": "Une clinique ou un réseau de soins bâtit un outil de suivi des parcours patients, avec contrôle d'accès fin et journalisation adaptée aux exigences sur les données de santé." },
+      { "industry": "pharma-biotech", "why": "Un laboratoire relie gestion des échantillons, résultats d'analyses et traitements statistiques Python dans une même application, sans export manuel vers des tableurs." },
+      { "industry": "finance-assurance", "why": "Un courtier ou une société de gestion calcule commissions, encours et indicateurs de risque avec pandas, directement au sein de son application de gestion." },
+      { "industry": "agroalimentaire", "why": "Un industriel agroalimentaire prévoit la demande par référence et par enseigne pour limiter les pertes liées aux DLC courtes, avec des modèles Python branchés à l'ERP." },
+      { "industry": "education-formation", "why": "Un organisme de formation gère catalogue, inscriptions et preuves Qualiopi dans un back-office Django dont l'admin sert directement aux équipes administratives." },
+      { "industry": "juridique", "why": "Un cabinet d'avocats extrait automatiquement clauses et échéances de contrats scannés grâce aux bibliothèques Python de traitement du langage, puis les rattache aux dossiers." },
+      { "industry": "media-edition", "why": "Un éditeur gère fonds d'articles, droits et métadonnées, avec classement automatique des contenus par thématique et recherche plein texte sur des archives volumineuses." },
+      { "industry": "energie-environnement", "why": "Un bureau d'études énergétiques traite des séries de consommation et de production, calcule des bilans carbone et produit des rapports réglementaires à partir des mêmes données." }
+    ],
+    "relatedSolutions": ["application-gestion-metier", "gestion-documentaire-ged", "dashboard-bi", "chatbot-ia-entreprise"],
+    "questions": [
+      { "q": "Combien coûte un développeur Python Django en freelance ?", "a": "Un développeur Python Django freelance confirmé coûte en France 450 à 650 € par jour en 2026 ; un profil combinant Django et apprentissage automatique dépasse souvent 700 €. En agence, la fourchette monte à 580 à 850 € par jour. Une application de gestion MVP en Django, admin et API compris, coûte entre 20 000 et 50 000 €." },
+      { "q": "Django est-il adapté à une application métier B2B ?", "a": "Django est très adapté à une application métier B2B riche en données : ORM, migrations, authentification, permissions et interface d'administration sont fournis dès le départ. Une équipe livre ainsi un back-office utilisable en une à deux semaines, puis concentre le budget sur les écrans métier spécifiques et les intégrations avec l'ERP ou la comptabilité." },
+      { "q": "Django ou FastAPI : que choisir en 2026 ?", "a": "Django convient quand l'application a un modèle de données riche, un back-office et des utilisateurs internes ; FastAPI quand il s'agit d'une API légère et asynchrone, par exemple autour d'un modèle d'IA. Beaucoup de projets combinent les deux : Django pour la gestion, un service FastAPI dédié aux inférences ou aux calculs intensifs." },
+      { "q": "Python est-il assez performant pour un outil de gestion ?", "a": "Python est largement assez performant pour un outil de gestion : dans ce type d'application, le temps de réponse dépend surtout des requêtes SQL, des index et du cache, pas du langage. Les lenteurs d'une application Django viennent presque toujours de requêtes N+1 ou de traitements lourds exécutés dans la requête au lieu d'une file Celery." },
+      { "q": "Peut-on ajouter de l'IA à une application Django existante ?", "a": "Une application Django existante accueille facilement de l'IA, puisque les bibliothèques de traitement du langage, d'OCR et de prévision sont natives en Python. L'approche courante ajoute une tâche Celery qui appelle un modèle, stocke le résultat et le soumet à validation humaine. Un premier cas d'usage ciblé représente généralement 10 à 25 jours de travail." }
+    ]
+  }
+]

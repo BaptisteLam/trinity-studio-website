@@ -1,0 +1,285 @@
+[
+  {
+    "slug": "lisieux",
+    "digitalEcosystem": "Lisieux ne dispose pas d'un technopôle ou d'un label numérique propre. Les compétences numériques de proximité se trouvent surtout à Caen, à une cinquantaine de kilomètres, autour de l'Université de Caen Normandie et de l'ENSICAEN. Pour une entreprise du Pays d'Auge, cela signifie que les projets d’application web se pilotent souvent avec des prestataires extérieurs au bassin, d'où l'intérêt de spécifications écrites solides et de points de validation planifiés à l'avance.",
+    "employers": [
+      { "name": "Centre hospitalier Robert-Bisson", "sector": "Santé publique" },
+      { "name": "Sous-préfecture du Calvados à Lisieux", "sector": "Administration de l'État" },
+      { "name": "Communauté d'agglomération Lisieux Normandie", "sector": "Collectivité territoriale" },
+      { "name": "Sanctuaire de Lisieux (basilique Sainte-Thérèse)", "sector": "Tourisme religieux" }
+    ],
+    "fabric": "Lisieux est une petite ville-centre du Pays d'Auge, sous-préfecture du Calvados, dont l'économie repose sur les services publics, le commerce de centre-ville, un flux régulier de pèlerins et un arrière-pays agricole tourné vers le lait, les fromages et les produits cidricoles. Le tissu privé est dominé par des TPE et PME, souvent familiales, pour lesquelles un outil métier doit rester simple à administrer sans service informatique interne.",
+    "talentPool": "Le recrutement de profils techniques s'appuie principalement sur Caen (Université de Caen Normandie, ENSICAEN) et, dans une moindre mesure, sur Rouen. Localement, les profils disponibles relèvent davantage de la gestion, du commerce et de l'administration que du développement d’applications web.",
+    "industries": [
+      {
+        "industry": "hotellerie-tourisme",
+        "strength": "forte",
+        "hook": "Le sanctuaire dédié à sainte Thérèse attire chaque année des pèlerins de nombreux pays, souvent en groupes organisés. Hébergeurs et accueils de groupes jonglent avec des réservations collectives, des demandes multilingues et une forte saisonnalité liée au calendrier religieux, ce qu'un planning partagé et un portail de réservation groupe peuvent absorber.",
+        "entities": ["Basilique Sainte-Thérèse de Lisieux", "Carmel de Lisieux", "Cathédrale Saint-Pierre de Lisieux"]
+      },
+      {
+        "industry": "agroalimentaire",
+        "strength": "moyenne",
+        "hook": "Le Pays d'Auge concentre des appellations fromagères et cidricoles protégées, produites par des exploitations et ateliers de taille modeste. Le suivi des lots, des cahiers des charges d'appellation et des ventes directes ou en négoce se fait encore beaucoup sur papier, un terrain propice à une traçabilité numérique légère.",
+        "entities": ["AOP Livarot", "AOP Pont-l'Évêque", "AOC Calvados Pays d'Auge"]
+      }
+    ],
+    "costFactor": 0.88,
+    "collaboration": "Pour une PME lexovienne, Trinity Studio conduit le projet depuis Paris, en visioconférence, et vient sur place pour le cadrage et la recette. Lisieux reste accessible en train depuis Paris-Saint-Lazare, ce qui rend ces journées d'atelier faciles à organiser.",
+    "verified": false
+  },
+  {
+    "slug": "bordeaux",
+    "digitalEcosystem": "Bordeaux porte le label French Tech Bordeaux et accueille un écosystème numérique dense, des start-up SaaS aux ESN régionales. L'écosystème Darwin, installé dans d'anciennes casernes de la rive droite, héberge des entreprises et des associations. Cap Sciences anime la culture scientifique et numérique. Plusieurs écoles d'informatique privées, dont Epitech, ont un campus bordelais, en complément des filières de l'Université de Bordeaux et de Bordeaux INP situées sur le domaine universitaire de Talence-Pessac.",
+    "employers": [
+      { "name": "CHU de Bordeaux", "sector": "Santé publique" },
+      { "name": "Université de Bordeaux", "sector": "Enseignement supérieur et recherche" },
+      { "name": "Cdiscount (siège social)", "sector": "Commerce en ligne" },
+      { "name": "Grand Port Maritime de Bordeaux", "sector": "Transport et logistique portuaire" },
+      { "name": "Institut Bergonié", "sector": "Centre de lutte contre le cancer" },
+      { "name": "Préfecture de la Gironde", "sector": "Administration de l'État" }
+    ],
+    "fabric": "Capitale régionale de la Nouvelle-Aquitaine, Bordeaux combine un secteur tertiaire étendu (administrations régionales, sièges, services aux entreprises), une filière vin structurée autour du négoce et des châteaux, et un pôle santé hospitalo-universitaire. La métropole compte aussi une industrie aéronautique et spatiale concentrée dans les communes de l'ouest. Les PME bordelaises sont nombreuses dans le négoce, les services et le numérique, avec une concurrence forte pour les développeurs.",
+    "talentPool": "Le vivier se forme principalement sur le campus de Talence-Pessac, avec l'Université de Bordeaux et les écoles de Bordeaux INP, dont l'ENSEIRB-MATMECA pour l'informatique. KEDGE Business School forme les profils gestion et marketing. La demande locale en développeurs expérimentés reste supérieure à l'offre.",
+    "industries": [
+      {
+        "industry": "distribution-negoce",
+        "strength": "forte",
+        "hook": "La place de Bordeaux organise la vente des grands vins entre châteaux, courtiers et négociants, avec des campagnes en primeur et des allocations par millésime. Un négociant gère des stocks par château, format et millésime, des allocations clients et des prix qui évoluent vite : les tableurs atteignent vite leur limite.",
+        "entities": ["Place de Bordeaux", "CIVB (Conseil interprofessionnel du vin de Bordeaux)", "Cité du Vin"]
+      },
+      {
+        "industry": "sante-cliniques",
+        "strength": "moyenne",
+        "hook": "Le CHU de Bordeaux et l'Institut Bergonié structurent une filière de soins et de recherche clinique autour de laquelle gravitent cliniques privées, laboratoires et start-up de la e-santé. Les outils du secteur doivent composer avec l'hébergement de données de santé et l'interopérabilité avec les dossiers patients existants.",
+        "entities": ["CHU de Bordeaux", "Institut Bergonié", "Université de Bordeaux"]
+      },
+      {
+        "industry": "logistique-transport",
+        "strength": "moyenne",
+        "hook": "Le Grand Port Maritime de Bordeaux répartit ses terminaux le long de l'estuaire de la Gironde, de Bassens au Verdon. Transitaires et logisticiens girondins jonglent entre flux portuaires, fret routier et échanges avec l'Espagne, avec des déclarations et des suivis de conteneurs qui gagnent à être centralisés.",
+        "entities": ["Grand Port Maritime de Bordeaux", "Terminal de Bassens", "Terminal du Verdon"]
+      }
+    ],
+    "costFactor": 1.03,
+    "collaboration": "Trinity Studio n'a pas d'agence à Bordeaux : l'équipe travaille à distance et rejoint ses clients girondins pour les ateliers structurants. La ligne à grande vitesse met Bordeaux à environ deux heures de Paris, un aller-retour dans la journée suffit.",
+    "verified": false
+  },
+  {
+    "slug": "limoges",
+    "digitalEcosystem": "Le numérique limougeaud s'organise autour d'Ester Technopole, parc d'activités technologiques au nord de la ville, et de la recherche de l'Université de Limoges, notamment l'institut XLIM spécialisé en électronique, photonique, mathématiques et informatique. L'école d'ingénieurs ENSIL-ENSCI apporte des compétences en électronique, matériaux et céramique. L'écosystème est de taille modeste mais les liens entre laboratoires, industriels et collectivités sont directs, ce qui facilite l'identification des bons interlocuteurs.",
+    "employers": [
+      { "name": "Legrand (siège social)", "sector": "Matériel électrique" },
+      { "name": "CHU de Limoges", "sector": "Santé publique" },
+      { "name": "Université de Limoges", "sector": "Enseignement supérieur et recherche" },
+      { "name": "Bernardaud", "sector": "Porcelaine" },
+      { "name": "Préfecture de la Haute-Vienne", "sector": "Administration de l'État" }
+    ],
+    "fabric": "Limoges associe une tradition industrielle forte, porcelaine et arts du feu en tête, à la présence du siège mondial de Legrand, spécialiste des infrastructures électriques. Autour de ces piliers gravitent des sous-traitants, des ateliers de décoration et des PME de la céramique technique. L'emploi public (CHU, université, préfecture) pèse lourd dans une ville moyenne où les ETI industrielles restent rares mais très structurantes.",
+    "talentPool": "L'Université de Limoges et son école d'ingénieurs ENSIL-ENSCI forment des profils en électronique, informatique, matériaux et céramique, adossés aux laboratoires de recherche de l'université, dont XLIM. Le volume de diplômés reste limité, et une partie part vers Bordeaux, Toulouse ou Paris.",
+    "industries": [
+      {
+        "industry": "industrie-manufacturing",
+        "strength": "forte",
+        "hook": "La porcelaine de Limoges coexiste avec l'appareillage électrique de Legrand et la céramique technique. Les manufactures gèrent des références par forme et décor, des cuissons successives et des taux de casse variables, ce qui exige un suivi de production par lot que les ERP génériques couvrent mal.",
+        "entities": ["Legrand", "Bernardaud", "Haviland", "ENSIL-ENSCI"]
+      }
+    ],
+    "costFactor": 0.93,
+    "collaboration": "Trinity Studio suit ses projets limougeauds à distance, avec des démonstrations régulières en visio. Les ateliers d'analyse en atelier de production ou en manufacture se tiennent sur place, là où les contraintes de fabrication se comprennent le mieux.",
+    "verified": false
+  },
+  {
+    "slug": "poitiers",
+    "digitalEcosystem": "Au nord de Grand Poitiers, la Technopole du Futuroscope regroupe entreprises, établissements de formation et organismes publics à côté du parc de loisirs. Le CNED y a son siège, ce qui a ancré localement des compétences en formation à distance et en production de contenus pédagogiques. L'école d'ingénieurs ISAE-ENSMA y est également implantée. En ville, l'Université de Poitiers, l'une des plus anciennes de France, complète l'offre de recherche en informatique, mathématiques et sciences de l'ingénieur.",
+    "employers": [
+      { "name": "CHU de Poitiers", "sector": "Santé publique" },
+      { "name": "Université de Poitiers", "sector": "Enseignement supérieur et recherche" },
+      { "name": "CNED (siège)", "sector": "Enseignement à distance" },
+      { "name": "Parc du Futuroscope", "sector": "Loisirs et tourisme" },
+      { "name": "Préfecture de la Vienne", "sector": "Administration de l'État" }
+    ],
+    "fabric": "Poitiers est une ville universitaire et administrative où l'emploi public, la santé et l'enseignement occupent une place centrale. La zone du Futuroscope ajoute un pôle tertiaire et touristique distinct du centre historique. Le tissu privé se compose surtout de PME de services, de commerce et de sous-traitance, avec une population étudiante importante qui alimente stages et alternances dans les entreprises locales.",
+    "talentPool": "L'Université de Poitiers forme en informatique, mathématiques appliquées et gestion. L'ISAE-ENSMA prépare des ingénieurs en aéronautique, mécanique et énergétique. Le poids de la population étudiante facilite le recours à l'alternance, moins la rétention des profils seniors.",
+    "industries": [
+      {
+        "industry": "education-formation",
+        "strength": "forte",
+        "hook": "Entre le siège du CNED, l'université et les écoles de la Technopole du Futuroscope, Poitiers concentre une expertise rare en ingénierie pédagogique et en enseignement à distance. Les organismes de formation locaux ont besoin d'outils qui gèrent inscriptions, parcours individualisés, suivi d'assiduité et justificatifs pour les financeurs.",
+        "entities": ["CNED", "Université de Poitiers", "ISAE-ENSMA"]
+      }
+    ],
+    "costFactor": 0.93,
+    "collaboration": "Les entreprises poitevines travaillent avec Trinity Studio en mode distant, rythmé par des revues de sprint en visio. Poitiers est à environ une heure et demie de Paris en TGV, ce qui permet d'organiser sur place ateliers de cadrage et formation des utilisateurs.",
+    "verified": false
+  },
+  {
+    "slug": "la-rochelle",
+    "digitalEcosystem": "Le numérique rochelais s'appuie sur La Rochelle Université, dont les recherches en informatique et sur le littoral nourrissent des projets autour de la donnée environnementale, et sur deux établissements privés : l'EIGSI, école d'ingénieurs généralistes, et Excelia, école de commerce. Le tissu est composé de PME du numérique et d'indépendants plutôt que de grands éditeurs. Les thématiques du littoral, du nautisme et de la transition énergétique orientent une partie des projets.",
+    "employers": [
+      { "name": "Port Atlantique La Rochelle", "sector": "Port de commerce" },
+      { "name": "La Rochelle Université", "sector": "Enseignement supérieur et recherche" },
+      { "name": "Centre hospitalier de La Rochelle", "sector": "Santé publique" },
+      { "name": "Alstom (site d'Aytré)", "sector": "Construction ferroviaire" },
+      { "name": "Préfecture de la Charente-Maritime", "sector": "Administration de l'État" }
+    ],
+    "fabric": "L'économie rochelaise repose sur trois moteurs très visibles : le port de commerce de La Pallice, le tourisme et le nautisme autour du Vieux-Port et des Minimes, et une industrie de pointe représentée par la construction ferroviaire à Aytré et la fabrication de catamarans dans l'agglomération. Les PME locales travaillent souvent pour ces filières, avec une activité marquée par la saison estivale.",
+    "talentPool": "La Rochelle Université forme en informatique, en sciences du littoral et en gestion. L'EIGSI apporte des ingénieurs généralistes et Excelia des profils commerce et tourisme. Le cadre de vie attire des développeurs en télétravail, mais le vivier local reste de taille moyenne.",
+    "industries": [
+      {
+        "industry": "hotellerie-tourisme",
+        "strength": "forte",
+        "hook": "Entre le port des Minimes, l'Aquarium, les Francofolies et le Grand Pavois, La Rochelle vit au rythme d'un calendrier événementiel dense. Hébergeurs, loueurs de bateaux et organisateurs doivent absorber des pics de réservation brutaux, ce qui rend précieux un outil unifiant disponibilités, tarifs saisonniers et billetterie.",
+        "entities": ["Port des Minimes", "Aquarium La Rochelle", "Francofolies de La Rochelle", "Grand Pavois"]
+      },
+      {
+        "industry": "industrie-manufacturing",
+        "strength": "moyenne",
+        "hook": "Le site Alstom d'Aytré assemble du matériel ferroviaire à grande vitesse, tandis que Fountaine Pajot construit des catamarans à quelques kilomètres. Ces productions longues, configurées à la commande, imposent un suivi fin des nomenclatures, des options client et des contrôles qualité à chaque étape d'assemblage.",
+        "entities": ["Alstom (Aytré)", "Fountaine Pajot"]
+      },
+      {
+        "industry": "logistique-transport",
+        "strength": "moyenne",
+        "hook": "Port Atlantique La Rochelle traite des vracs agricoles, des produits forestiers et des hydrocarbures depuis la zone de La Pallice. Les négociants, manutentionnaires et transitaires qui gravitent autour du port échangent des documents d'escale, des pesées et des bons d'enlèvement qu'un portail commun permet de fiabiliser.",
+        "entities": ["Port Atlantique La Rochelle", "Zone portuaire de La Pallice"]
+      }
+    ],
+    "costFactor": 0.94,
+    "collaboration": "Aucun bureau rochelais chez Trinity Studio : le développement se fait à distance, avec des démos toutes les deux semaines. L'équipe se déplace pour les ateliers d'ouverture et de recette, de préférence hors période estivale.",
+    "verified": false
+  },
+  {
+    "slug": "pau",
+    "digitalEcosystem": "Pau dispose d'Hélioparc, technopole installée en ville qui accueille entreprises technologiques et services liés à l'énergie et au numérique. L'Université de Pau et des Pays de l'Adour (UPPA) y a son campus principal et une école d'ingénieurs, l'ENSGTI, orientée génie des procédés et énergie. La présence du centre scientifique de TotalEnergies explique une culture locale du calcul scientifique, de la géoscience et du traitement de données, rare pour une ville de cette taille.",
+    "employers": [
+      { "name": "TotalEnergies (Centre scientifique et technique Jean-Féger)", "sector": "Énergie" },
+      { "name": "Safran Helicopter Engines (Bordes)", "sector": "Aéronautique" },
+      { "name": "Teréga (siège)", "sector": "Transport et stockage de gaz" },
+      { "name": "Université de Pau et des Pays de l'Adour", "sector": "Enseignement supérieur et recherche" },
+      { "name": "Centre hospitalier de Pau", "sector": "Santé publique" },
+      { "name": "Préfecture des Pyrénées-Atlantiques", "sector": "Administration de l'État" }
+    ],
+    "fabric": "Préfecture du Béarn, Pau doit une partie de son profil économique à l'histoire du gaz de Lacq, qui a installé durablement l'énergie et la chimie dans le bassin. S'y ajoutent l'aéronautique avec Safran à Bordes, une agriculture structurée par des coopératives, et un tertiaire public important. Les PME paloises sont souvent sous-traitantes de ces grands donneurs d'ordre, avec des exigences documentaires et qualité élevées.",
+    "talentPool": "L'UPPA forme en informatique, géosciences, chimie et génie des procédés, notamment via l'ENSGTI. Pau Business School complète l'offre en gestion. Les ingénieurs expérimentés du secteur de l'énergie constituent un vivier spécifique, habitué aux données techniques complexes.",
+    "industries": [
+      {
+        "industry": "energie-environnement",
+        "strength": "forte",
+        "hook": "Le centre scientifique de TotalEnergies, le siège de Teréga et l'héritage du bassin de Lacq font de Pau une ville de l'énergie. Les sous-traitants locaux gèrent des dossiers d'inspection, des habilitations et des rapports techniques très normés, ce qui justifie des outils de suivi documentaire et d'interventions taillés pour ces exigences.",
+        "entities": ["TotalEnergies CSTJF", "Teréga", "Bassin de Lacq", "UPPA"]
+      }
+    ],
+    "costFactor": 0.92,
+    "collaboration": "Trinity Studio accompagne les entreprises béarnaises depuis Paris, principalement à distance. Pour les ateliers de cadrage, l'équipe rejoint Pau en avion ou en train, et regroupe les rencontres sur une même journée pour limiter les déplacements.",
+    "verified": false
+  },
+  {
+    "slug": "merignac",
+    "digitalEcosystem": "Mérignac est la deuxième commune de Bordeaux Métropole et bénéficie de l'écosystème métropolitain, dont le label French Tech Bordeaux. Sa spécificité est la technopole Bordeaux Technowest, tournée vers l'aéronautique, le spatial, la défense et les drones. Les entreprises mérignacaises n'ont pas de campus universitaire sur leur territoire mais recrutent sur celui de Talence-Pessac, tout proche, et profitent de l'aéroport pour recevoir clients et partenaires.",
+    "employers": [
+      { "name": "Dassault Aviation (site de Mérignac)", "sector": "Aéronautique" },
+      { "name": "Thales (site de Mérignac)", "sector": "Électronique de défense et avionique" },
+      { "name": "Aéroport de Bordeaux-Mérignac", "sector": "Transport aérien" },
+      { "name": "Base aérienne 106 Bordeaux-Mérignac", "sector": "Défense" }
+    ],
+    "fabric": "Mérignac concentre une part majeure de la filière aéronautique et défense de la métropole bordelaise, autour de l'aéroport, de la base aérienne et des sites de grands industriels. Les zones d'activités de la commune accueillent aussi des sièges régionaux, des sociétés de services et de nombreuses PME sous-traitantes, soumises aux référentiels qualité et aux exigences de confidentialité de leurs donneurs d'ordre.",
+    "talentPool": "Sans université sur place, Mérignac puise dans le vivier bordelais : Université de Bordeaux, écoles de Bordeaux INP et formations aéronautiques de la région. La concurrence entre industriels pour les ingénieurs systèmes embarqués et outils y est particulièrement vive.",
+    "industries": [
+      {
+        "industry": "industrie-manufacturing",
+        "strength": "forte",
+        "hook": "Dassault Aviation assemble à Mérignac des avions militaires et d'affaires, Thales y conçoit de l'électronique embarquée, et un réseau de sous-traitants gravite autour. Pour ces PME, un outil métier doit tracer chaque pièce, gérer les non-conformités et respecter les exigences de confidentialité des programmes.",
+        "entities": ["Dassault Aviation", "Thales", "Bordeaux Technowest"]
+      }
+    ],
+    "costFactor": 1.01,
+    "collaboration": "Travailler avec une PME mérignacaise se fait chez Trinity Studio à distance, avec une venue sur site pour les ateliers critiques. L'aéroport et la proximité de la gare Saint-Jean simplifient ces déplacements ; les sujets confidentiels peuvent être traités en présentiel.",
+    "verified": false
+  },
+  {
+    "slug": "pessac",
+    "digitalEcosystem": "Pessac, commune de Bordeaux Métropole, abrite une large part du domaine universitaire bordelais, partagé avec Talence et Gradignan. Sciences Po Bordeaux et l'Université Bordeaux Montaigne y sont installées, et de nombreux laboratoires de l'Université de Bordeaux se trouvent sur ce campus. Pessac bénéficie du label French Tech Bordeaux à l'échelle métropolitaine ; son rôle propre est celui d'un pôle de savoir et de recherche plutôt que d'un quartier d'affaires numériques.",
+    "employers": [
+      { "name": "Hôpital Haut-Lévêque (CHU de Bordeaux)", "sector": "Santé publique" },
+      { "name": "Hôpital Xavier-Arnozan (CHU de Bordeaux)", "sector": "Santé publique" },
+      { "name": "Université Bordeaux Montaigne", "sector": "Enseignement supérieur et recherche" },
+      { "name": "Sciences Po Bordeaux", "sector": "Enseignement supérieur" },
+      { "name": "Château Haut-Brion", "sector": "Viticulture" }
+    ],
+    "fabric": "L'économie pessacaise tient à la présence du campus, de deux hôpitaux du CHU et d'un vignoble urbain classé en appellation Pessac-Léognan. Le reste du tissu associe commerces, services à la personne, PME de la santé et entreprises issues de la recherche. La ville est aussi résidentielle, avec de nombreux actifs travaillant ailleurs dans la métropole.",
+    "talentPool": "Pessac accueille directement une partie des étudiants de la métropole : sciences humaines et langues à Bordeaux Montaigne, sciences politiques à Sciences Po Bordeaux, sciences et technologies sur le campus de l'Université de Bordeaux. Stages et projets de recherche appliquée sont accessibles sans quitter la commune.",
+    "industries": [
+      {
+        "industry": "sante-cliniques",
+        "strength": "forte",
+        "hook": "Les hôpitaux Haut-Lévêque et Xavier-Arnozan, rattachés au CHU de Bordeaux, font de Pessac un site hospitalier majeur, notamment en cardiologie. Prestataires, laboratoires et start-up qui travaillent avec eux doivent intégrer hébergement certifié des données de santé, traçabilité des accès et circuits de validation médicale.",
+        "entities": ["Hôpital Haut-Lévêque", "Hôpital Xavier-Arnozan", "CHU de Bordeaux"]
+      },
+      {
+        "industry": "education-formation",
+        "strength": "forte",
+        "hook": "Avec Bordeaux Montaigne, Sciences Po Bordeaux et une partie de l'Université de Bordeaux, le campus pessacais réunit des dizaines de milliers d'étudiants. Services de scolarité, laboratoires et associations y manipulent candidatures, conventions de stage et projets de recherche que des outils dédiés simplifient.",
+        "entities": ["Université Bordeaux Montaigne", "Sciences Po Bordeaux", "Université de Bordeaux"]
+      },
+      {
+        "industry": "agroalimentaire",
+        "strength": "moyenne",
+        "hook": "Pessac compte des crus prestigieux de l'appellation Pessac-Léognan, entourés par la ville. Ces domaines gèrent traçabilité parcellaire, registres de cave, allocations aux négociants et accueil œnotouristique, avec des volumes limités mais une exigence de précision élevée.",
+        "entities": ["Château Haut-Brion", "Château Pape Clément", "AOC Pessac-Léognan"]
+      }
+    ],
+    "costFactor": 1.0,
+    "collaboration": "Pour un laboratoire, une clinique ou un domaine pessacais, Trinity Studio pilote le projet à distance et se rend sur le campus ou sur site pour les entretiens utilisateurs. Le tramway B relie Pessac à la gare Saint-Jean.",
+    "verified": false
+  },
+  {
+    "slug": "niort",
+    "digitalEcosystem": "Niort a construit une culture numérique singulière autour de ses mutuelles d'assurance, qui emploient de grandes équipes informatiques et font travailler de nombreuses ESN et sociétés de conseil. Les métiers de la donnée, de la gestion de sinistres et de la relation adhérent y sont très représentés. L'Université de Poitiers dispose d'un pôle universitaire à Niort, orienté notamment vers les métiers du risque et de l'assurance. L'écosystème est moins axé sur les start-up que sur les grands systèmes d'information.",
+    "employers": [
+      { "name": "MAIF (siège)", "sector": "Assurance mutualiste" },
+      { "name": "Macif (siège)", "sector": "Assurance mutualiste" },
+      { "name": "MAAF (siège, Chauray)", "sector": "Assurance mutualiste" },
+      { "name": "Groupe IMA (Inter Mutuelles Assistance)", "sector": "Assistance" },
+      { "name": "Centre hospitalier de Niort", "sector": "Santé publique" },
+      { "name": "Préfecture des Deux-Sèvres", "sector": "Administration de l'État" }
+    ],
+    "fabric": "Niort est souvent présentée comme une capitale de l'assurance mutualiste : plusieurs grands sièges y sont concentrés, avec les services qui en dépendent (informatique, centres de relation client, assistance, expertise). Cette spécialisation donne à une ville moyenne un marché tertiaire qualifié, complété par le commerce, les services publics et une agriculture tournée vers l'élevage dans les Deux-Sèvres.",
+    "talentPool": "Le pôle niortais de l'Université de Poitiers forme aux métiers du risque, de l'assurance et de la gestion. Les mutuelles et leurs prestataires constituent le principal vivier de profils informatiques expérimentés, habitués aux systèmes de gestion de contrats et de sinistres.",
+    "industries": [
+      {
+        "industry": "finance-assurance",
+        "strength": "forte",
+        "hook": "MAIF, Macif, MAAF et IMA ont leur siège à Niort ou à ses portes. Autour d'eux travaillent courtiers, experts, réseaux de réparateurs et sociétés d'assistance, qui échangent déclarations de sinistre, rapports d'expertise et ordres de mission avec les assureurs et gagnent à automatiser ces flux.",
+        "entities": ["MAIF", "Macif", "MAAF", "IMA"]
+      }
+    ],
+    "costFactor": 0.95,
+    "collaboration": "Trinity Studio travaille à distance avec les entreprises niortaises, en s'adaptant aux exigences de sécurité des acteurs de l'assurance. Les ateliers de conception et les revues avec la DSI peuvent se tenir sur place, Niort étant desservie en TGV depuis Paris.",
+    "verified": false
+  },
+  {
+    "slug": "bayonne",
+    "digitalEcosystem": "Bayonne est la ville-centre de la Communauté d'agglomération Pays Basque. Le pôle numérique le plus identifié du secteur est la technopole Izarbel à Bidart, qui accueille l'école d'ingénieurs ESTIA et des entreprises technologiques. L'Université de Pau et des Pays de l'Adour dispose d'un campus à Bayonne. L'écosystème reste celui d'un territoire côtier de taille moyenne, avec des entreprises numériques réparties entre Bayonne, Anglet et Biarritz.",
+    "employers": [
+      { "name": "Centre hospitalier de la Côte Basque", "sector": "Santé publique" },
+      { "name": "Port de Bayonne", "sector": "Port de commerce" },
+      { "name": "Communauté d'agglomération Pays Basque", "sector": "Collectivité territoriale" },
+      { "name": "UPPA, campus de Bayonne", "sector": "Enseignement supérieur" },
+      { "name": "Sous-préfecture de Bayonne", "sector": "Administration de l'État" }
+    ],
+    "fabric": "L'agglomération bayonnaise forme avec Anglet et Biarritz une conurbation où se mêlent tourisme, commerce, services et activités portuaires sur l'Adour. Les savoir-faire gastronomiques, jambon et chocolat en tête, font partie de l'identité économique. Le tissu est composé en majorité de PME et d'entreprises familiales, avec une proximité de l'Espagne qui ouvre des marchés transfrontaliers et des besoins bilingues.",
+    "talentPool": "L'UPPA forme à Bayonne en droit, gestion et sciences, tandis que l'ESTIA, à Bidart, prépare des ingénieurs généralistes. Le territoire attire des profils expérimentés en quête de cadre de vie, mais le coût du logement freine le recrutement de jeunes diplômés.",
+    "industries": [
+      {
+        "industry": "hotellerie-tourisme",
+        "strength": "moyenne",
+        "hook": "Les Fêtes de Bayonne attirent chaque été une foule très supérieure à la population de la ville, et le Petit Bayonne attire des visiteurs toute l'année. Restaurateurs, hébergeurs et organisateurs doivent gérer des pics d'affluence extrêmes, des approvisionnements imprévisibles et du personnel saisonnier.",
+        "entities": ["Fêtes de Bayonne", "Musée Basque et de l'histoire de Bayonne", "Cathédrale Sainte-Marie de Bayonne"]
+      }
+    ],
+    "costFactor": 0.95,
+    "collaboration": "Depuis Paris, Trinity Studio accompagne les PME bayonnaises à distance et vient sur la côte basque pour les ateliers qui demandent de voir le terrain. Les échanges peuvent intégrer des utilisateurs côté espagnol lorsque l'activité est transfrontalière.",
+    "verified": false
+  }
+]

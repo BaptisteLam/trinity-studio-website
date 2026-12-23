@@ -1,0 +1,6498 @@
+{
+ "generatedFrom": "src/data/* (bun scripts/programmatic/build-reference.ts)",
+ "asOf": "2026-09",
+ "solutions": [
+  {
+   "slug": "intranet-entreprise",
+   "name": "Intranet d'entreprise sur-mesure",
+   "shortName": "Intranet entreprise",
+   "category": "Intranet & Portails",
+   "priceRange": "15 000 € – 60 000 €",
+   "duration": "8 à 16 semaines",
+   "audience": "PME, ETI et grands comptes multi-sites"
+  },
+  {
+   "slug": "portail-client-b2b",
+   "name": "Portail client B2B",
+   "shortName": "Portail client B2B",
+   "category": "Intranet & Portails",
+   "priceRange": "18 000 € – 70 000 €",
+   "duration": "8 à 18 semaines",
+   "audience": "PME / ETI B2B, distributeurs, éditeurs, industriels"
+  },
+  {
+   "slug": "extranet-partenaires",
+   "name": "Extranet partenaires & revendeurs",
+   "shortName": "Extranet partenaires",
+   "category": "Intranet & Portails",
+   "priceRange": "14 000 € – 50 000 €",
+   "duration": "7 à 14 semaines",
+   "audience": "Réseaux de distribution, franchises, marques à revendeurs"
+  },
+  {
+   "slug": "crm-b2b-sur-mesure",
+   "name": "CRM B2B sur-mesure",
+   "shortName": "CRM B2B sur-mesure",
+   "category": "CRM & Commercial",
+   "priceRange": "12 000 € – 45 000 €",
+   "duration": "6 à 14 semaines",
+   "audience": "PME / ETI à cycle de vente long et process commercial spécifique"
+  },
+  {
+   "slug": "outil-automatisation-metier",
+   "name": "Outil d'automatisation des process métier",
+   "shortName": "Automatisation métier",
+   "category": "CRM & Commercial",
+   "priceRange": "10 000 € – 40 000 €",
+   "duration": "5 à 12 semaines",
+   "audience": "PME / ETI cherchant à éliminer les tâches manuelles répétitives"
+  },
+  {
+   "slug": "dashboard-bi",
+   "name": "Dashboard & Business Intelligence",
+   "shortName": "Dashboard BI",
+   "category": "BI & Data",
+   "priceRange": "12 000 € – 50 000 €",
+   "duration": "6 à 12 semaines",
+   "audience": "Directions et PME / ETI pilotant à la donnée"
+  },
+  {
+   "slug": "application-metier",
+   "name": "Application métier sur-mesure",
+   "shortName": "Application métier",
+   "category": "Métier & Logistique",
+   "priceRange": "15 000 € – 60 000 €",
+   "duration": "8 à 16 semaines",
+   "audience": "PME / ETI avec un besoin métier qu'aucun outil du marché ne couvre"
+  },
+  {
+   "slug": "application-logistique",
+   "name": "Outil logistique & supply chain",
+   "shortName": "Outil logistique",
+   "category": "Métier & Logistique",
+   "priceRange": "18 000 € – 75 000 €",
+   "duration": "10 à 20 semaines",
+   "audience": "Transporteurs, entrepôts, e-commerçants, industriels"
+  },
+  {
+   "slug": "application-gestion-metier",
+   "name": "Outil de gestion métier (ERP léger)",
+   "shortName": "Outil de gestion",
+   "category": "Métier & Logistique",
+   "priceRange": "16 000 € – 60 000 €",
+   "duration": "8 à 18 semaines",
+   "audience": "PME / ETI dont l'activité ne rentre pas dans un ERP standard"
+  },
+  {
+   "slug": "plateforme-rh",
+   "name": "Plateforme RH & talent management",
+   "shortName": "Plateforme RH",
+   "category": "RH & Talent",
+   "priceRange": "15 000 € – 55 000 €",
+   "duration": "8 à 16 semaines",
+   "audience": "DRH de PME / ETI et cabinets de recrutement"
+  },
+  {
+   "slug": "plateforme-saas-abonnement",
+   "name": "Plateforme SaaS & abonnement",
+   "shortName": "Plateforme SaaS",
+   "category": "SaaS & IA",
+   "priceRange": "20 000 € – 80 000 €",
+   "duration": "8 à 16 semaines",
+   "audience": "Startups B2B, éditeurs d’applications, porteurs de projet SaaS"
+  },
+  {
+   "slug": "chatbot-ia-entreprise",
+   "name": "Chatbot & agent IA pour entreprise",
+   "shortName": "Chatbot IA entreprise",
+   "category": "SaaS & IA",
+   "priceRange": "8 000 € – 40 000 €",
+   "duration": "4 à 12 semaines",
+   "audience": "PME / ETI cherchant à automatiser support, ventes ou process internes"
+  },
+  {
+   "slug": "saas-startup",
+   "name": "Création de SaaS pour startup",
+   "shortName": "SaaS startup",
+   "category": "Startup & Produit",
+   "priceRange": "15 000 € – 45 000 €",
+   "duration": "6 à 12 semaines",
+   "audience": "startups, porteurs de projet et jeunes entrepreneurs"
+  },
+  {
+   "slug": "plateforme-elearning",
+   "name": "Plateforme e-learning (LMS) sur-mesure",
+   "shortName": "Plateforme e-learning",
+   "category": "Formation & E-learning",
+   "priceRange": "18 000 € – 50 000 €",
+   "duration": "8 à 16 semaines",
+   "audience": "organismes de formation, écoles, éditeurs de contenu et services RH"
+  },
+  {
+   "slug": "gestion-documentaire-ged",
+   "name": "GED & gestion documentaire sur-mesure",
+   "shortName": "GED sur-mesure",
+   "category": "Intranet & Portails",
+   "priceRange": "14 000 € – 45 000 €",
+   "duration": "8 à 14 semaines",
+   "audience": "PME et ETI qui veulent remplacer SharePoint ou un partage de fichiers anarchique"
+  },
+  {
+   "slug": "marketplace-sur-mesure",
+   "name": "Place de marché (marketplace) sur-mesure",
+   "shortName": "Marketplace",
+   "category": "Commerce & Marketplace",
+   "priceRange": "25 000 € – 50 000 €",
+   "duration": "10 à 20 semaines",
+   "audience": "éditeurs, fédérations, distributeurs et porteurs de projet marketplace B2B/B2C"
+  },
+  {
+   "slug": "plateforme-reservation",
+   "name": "Plateforme de réservation sur-mesure",
+   "shortName": "Plateforme réservation",
+   "category": "Commerce & Marketplace",
+   "priceRange": "12 000 € – 40 000 €",
+   "duration": "6 à 14 semaines",
+   "audience": "réseaux, franchises, loueurs, lieux et services à fort volume de rendez-vous"
+  },
+  {
+   "slug": "application-mobile-metier",
+   "name": "Application mobile métier sur-mesure",
+   "shortName": "Appli mobile métier",
+   "category": "Métier & Logistique",
+   "priceRange": "18 000 € – 50 000 €",
+   "duration": "8 à 16 semaines",
+   "audience": "PME et ETI avec des équipes terrain (techniciens, commerciaux, logistique)"
+  },
+  {
+   "slug": "application-sav-ticketing",
+   "name": "Outil SAV & ticketing sur-mesure",
+   "shortName": "Outil SAV",
+   "category": "CRM & Commercial",
+   "priceRange": "12 000 € – 40 000 €",
+   "duration": "6 à 12 semaines",
+   "audience": "PME et ETI avec un service client ou support à fort volume"
+  },
+  {
+   "slug": "application-gestion-projet",
+   "name": "Outil de gestion de projet sur-mesure",
+   "shortName": "Gestion de projet",
+   "category": "Métier & Logistique",
+   "priceRange": "14 000 € – 45 000 €",
+   "duration": "8 à 14 semaines",
+   "audience": "agences, bureaux d'études, ESN et PME pilotant des projets clients"
+  },
+  {
+   "slug": "configurateur-cpq",
+   "name": "Configurateur produit & devis (CPQ) sur-mesure",
+   "shortName": "Configurateur CPQ",
+   "category": "CRM & Commercial",
+   "priceRange": "18 000 € – 50 000 €",
+   "duration": "8 à 16 semaines",
+   "audience": "industriels, fabricants et PME à offres complexes ou personnalisables"
+  },
+  {
+   "slug": "portail-patient-sante",
+   "name": "Portail patient & plateforme e-santé sur-mesure",
+   "shortName": "Portail patient",
+   "category": "Santé & E-santé",
+   "priceRange": "25 000 € – 50 000 €",
+   "duration": "12 à 20 semaines",
+   "audience": "cliniques, centres de santé, réseaux de soins et éditeurs e-santé"
+  },
+  {
+   "slug": "application-facturation",
+   "name": "Outil de facturation & devis sur-mesure",
+   "shortName": "Outil de facturation",
+   "category": "CRM & Commercial",
+   "priceRange": "8 000 € – 35 000 €",
+   "duration": "6 à 12 semaines",
+   "audience": "PME, ETI et réseaux d'agences qui facturent des prestations complexes"
+  },
+  {
+   "slug": "application-gestion-commerciale",
+   "name": "Outil de gestion commerciale & ventes sur-mesure",
+   "shortName": "Gestion commerciale",
+   "category": "CRM & Commercial",
+   "priceRange": "15 000 € – 55 000 €",
+   "duration": "8 à 16 semaines",
+   "audience": "négociants, distributeurs, fabricants et PME de vente B2B"
+  },
+  {
+   "slug": "erp-sur-mesure",
+   "name": "ERP sur-mesure",
+   "shortName": "ERP sur-mesure",
+   "category": "Métier & Logistique",
+   "priceRange": "40 000 € – 150 000 €",
+   "duration": "16 à 36 semaines",
+   "audience": "PME et ETI dont les process dépassent les ERP standards"
+  },
+  {
+   "slug": "micro-crm-sur-mesure",
+   "name": "Micro-CRM sur-mesure pour TPE et PME",
+   "shortName": "Micro-CRM",
+   "category": "CRM & Commercial",
+   "priceRange": "6 000 € – 22 000 €",
+   "duration": "4 à 8 semaines",
+   "audience": "TPE, PME et équipes commerciales de 3 à 30 personnes"
+  },
+  {
+   "slug": "application-chantier-btp",
+   "name": "Outil de gestion de chantier & BTP sur-mesure",
+   "shortName": "Outil chantier BTP",
+   "category": "Métier & Logistique",
+   "priceRange": "15 000 € – 50 000 €",
+   "duration": "8 à 14 semaines",
+   "audience": "entreprises du bâtiment, des travaux publics et de la rénovation"
+  }
+ ],
+ "industries": [
+  {
+   "slug": "industrie-manufacturing",
+   "name": "Industrie & Manufacturing",
+   "nameLong": "l'industrie et la production manufacturière",
+   "tier": "A"
+  },
+  {
+   "slug": "logistique-transport",
+   "name": "Logistique & Transport",
+   "nameLong": "la logistique et le transport",
+   "tier": "A"
+  },
+  {
+   "slug": "distribution-negoce",
+   "name": "Distribution & Négoce",
+   "nameLong": "la distribution et le négoce B2B",
+   "tier": "A"
+  },
+  {
+   "slug": "btp-construction",
+   "name": "BTP & Construction",
+   "nameLong": "le BTP et la construction",
+   "tier": "A"
+  },
+  {
+   "slug": "immobilier",
+   "name": "Immobilier",
+   "nameLong": "l'immobilier professionnel",
+   "tier": "A"
+  },
+  {
+   "slug": "sante-cliniques",
+   "name": "Santé & Cliniques",
+   "nameLong": "le secteur de la santé et les établissements de soins",
+   "tier": "A"
+  },
+  {
+   "slug": "finance-assurance",
+   "name": "Finance & Assurance",
+   "nameLong": "la finance et l'assurance",
+   "tier": "A"
+  },
+  {
+   "slug": "conseil-services",
+   "name": "Conseil & Services B2B",
+   "nameLong": "le conseil et les services aux entreprises",
+   "tier": "A"
+  },
+  {
+   "slug": "retail-commerce",
+   "name": "Retail & Commerce",
+   "nameLong": "le retail et le commerce de détail",
+   "tier": "A"
+  },
+  {
+   "slug": "energie-environnement",
+   "name": "Énergie & Environnement",
+   "nameLong": "l'énergie et l'environnement",
+   "tier": "B"
+  },
+  {
+   "slug": "agroalimentaire",
+   "name": "Agroalimentaire",
+   "nameLong": "l'agroalimentaire",
+   "tier": "B"
+  },
+  {
+   "slug": "automobile-mobilite",
+   "name": "Automobile & Mobilité",
+   "nameLong": "l'automobile et la mobilité",
+   "tier": "B"
+  },
+  {
+   "slug": "secteur-public",
+   "name": "Secteur Public & Collectivités",
+   "nameLong": "le secteur public et les collectivités",
+   "tier": "B"
+  },
+  {
+   "slug": "education-formation",
+   "name": "Éducation & Formation",
+   "nameLong": "l'éducation et la formation professionnelle",
+   "tier": "B"
+  },
+  {
+   "slug": "juridique",
+   "name": "Juridique",
+   "nameLong": "le secteur juridique",
+   "tier": "B"
+  },
+  {
+   "slug": "rh-recrutement",
+   "name": "RH & Recrutement",
+   "nameLong": "les RH et le recrutement",
+   "tier": "B"
+  },
+  {
+   "slug": "editeurs-logiciel",
+   "name": "Éditeurs d’applications & Tech",
+   "nameLong": "les éditeurs d’applications et la tech",
+   "tier": "A"
+  },
+  {
+   "slug": "telecom",
+   "name": "Télécom & Réseaux",
+   "nameLong": "les télécoms et les réseaux",
+   "tier": "B"
+  },
+  {
+   "slug": "pharma-biotech",
+   "name": "Pharma & Biotech",
+   "nameLong": "la pharma et la biotech",
+   "tier": "B"
+  },
+  {
+   "slug": "hotellerie-tourisme",
+   "name": "Hôtellerie & Tourisme",
+   "nameLong": "l'hôtellerie et le tourisme",
+   "tier": "B"
+  },
+  {
+   "slug": "associations-federations",
+   "name": "Associations & Fédérations",
+   "nameLong": "les associations et fédérations",
+   "tier": "B"
+  },
+  {
+   "slug": "media-edition",
+   "name": "Médias & Édition",
+   "nameLong": "les médias et l'édition",
+   "tier": "B"
+  }
+ ],
+ "cities": [
+  {
+   "slug": "paris",
+   "name": "Paris",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Paris (75)",
+   "population": 2103000,
+   "profile": "metropole",
+   "sectors": [
+    "finance",
+    "luxe",
+    "tech & startups",
+    "conseil",
+    "mode"
+   ],
+   "features": [
+    "Station F",
+    "La Défense",
+    "Triangle d'Or"
+   ]
+  },
+  {
+   "slug": "marseille",
+   "name": "Marseille",
+   "prep": "à",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "regionSlug": "provence-alpes-cote-d-azur",
+   "departement": "Bouches-du-Rhône (13)",
+   "population": 873000,
+   "profile": "metropole",
+   "sectors": [
+    "logistique portuaire",
+    "tourisme",
+    "BTP",
+    "commerce",
+    "industrie navale"
+   ],
+   "features": [
+    "Port autonome",
+    "Euroméditerranée",
+    "Vieux-Port"
+   ]
+  },
+  {
+   "slug": "lyon",
+   "name": "Lyon",
+   "prep": "à",
+   "region": "Auvergne-Rhône-Alpes",
+   "regionSlug": "auvergne-rhone-alpes",
+   "departement": "Rhône (69)",
+   "population": 522000,
+   "profile": "metropole",
+   "sectors": [
+    "santé & biotech",
+    "numérique",
+    "industrie chimique",
+    "gastronomie",
+    "banque"
+   ],
+   "features": [
+    "Lyon Part-Dieu",
+    "Confluence",
+    "Biopôle Gerland"
+   ]
+  },
+  {
+   "slug": "toulouse",
+   "name": "Toulouse",
+   "prep": "à",
+   "region": "Occitanie",
+   "regionSlug": "occitanie",
+   "departement": "Haute-Garonne (31)",
+   "population": 504000,
+   "profile": "metropole",
+   "sectors": [
+    "aéronautique",
+    "spatial",
+    "santé",
+    "ESN & numérique",
+    "agroalimentaire"
+   ],
+   "features": [
+    "Airbus",
+    "Cluster Aerospace Valley",
+    "CNES"
+   ]
+  },
+  {
+   "slug": "nice",
+   "name": "Nice",
+   "prep": "à",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "regionSlug": "provence-alpes-cote-d-azur",
+   "departement": "Alpes-Maritimes (06)",
+   "population": 348000,
+   "profile": "metropole",
+   "sectors": [
+    "tourisme & hôtellerie",
+    "tech (Sophia Antipolis)",
+    "immobilier de prestige",
+    "santé",
+    "événementiel"
+   ],
+   "features": [
+    "Promenade des Anglais",
+    "Sophia Antipolis",
+    "Côte d'Azur"
+   ]
+  },
+  {
+   "slug": "nantes",
+   "name": "Nantes",
+   "prep": "à",
+   "region": "Pays de la Loire",
+   "regionSlug": "pays-de-la-loire",
+   "departement": "Loire-Atlantique (44)",
+   "population": 320000,
+   "profile": "metropole",
+   "sectors": [
+    "numérique",
+    "agroalimentaire",
+    "industrie navale",
+    "biotech",
+    "tourisme culturel"
+   ],
+   "features": [
+    "Île de Nantes",
+    "Quartier de la Création",
+    "Cluster numérique"
+   ]
+  },
+  {
+   "slug": "montpellier",
+   "name": "Montpellier",
+   "prep": "à",
+   "region": "Occitanie",
+   "regionSlug": "occitanie",
+   "departement": "Hérault (34)",
+   "population": 299000,
+   "profile": "metropole",
+   "sectors": [
+    "santé & biotech",
+    "tourisme",
+    "numérique",
+    "viticulture",
+    "agroalimentaire"
+   ],
+   "features": [
+    "BIC Cap Alpha",
+    "Centre hospitalier universitaire",
+    "Pôle Eurobiomed"
+   ]
+  },
+  {
+   "slug": "strasbourg",
+   "name": "Strasbourg",
+   "prep": "à",
+   "region": "Grand Est",
+   "regionSlug": "grand-est",
+   "departement": "Bas-Rhin (67)",
+   "population": 290000,
+   "profile": "metropole",
+   "sectors": [
+    "institutions européennes",
+    "industrie pharmaceutique",
+    "logistique",
+    "industrie automobile",
+    "tourisme"
+   ],
+   "features": [
+    "Parlement européen",
+    "Port autonome rhénan",
+    "Frontière allemande"
+   ]
+  },
+  {
+   "slug": "bordeaux",
+   "name": "Bordeaux",
+   "prep": "à",
+   "region": "Nouvelle-Aquitaine",
+   "regionSlug": "nouvelle-aquitaine",
+   "departement": "Gironde (33)",
+   "population": 261000,
+   "profile": "metropole",
+   "sectors": [
+    "viticulture & négoce",
+    "tourisme œnologique",
+    "aéronautique",
+    "numérique",
+    "commerce de luxe"
+   ],
+   "features": [
+    "Châteaux du Médoc",
+    "Cité du Vin",
+    "Aerocampus"
+   ]
+  },
+  {
+   "slug": "lille",
+   "name": "Lille",
+   "prep": "à",
+   "region": "Hauts-de-France",
+   "regionSlug": "hauts-de-france",
+   "departement": "Nord (59)",
+   "population": 236000,
+   "profile": "metropole",
+   "sectors": [
+    "textile & mode",
+    "logistique",
+    "commerce",
+    "numérique",
+    "santé"
+   ],
+   "features": [
+    "Euralille",
+    "EuraTechnologies",
+    "Frontière belge"
+   ]
+  },
+  {
+   "slug": "rennes",
+   "name": "Rennes",
+   "prep": "à",
+   "region": "Bretagne",
+   "regionSlug": "bretagne",
+   "departement": "Ille-et-Vilaine (35)",
+   "population": 220000,
+   "profile": "metropole",
+   "sectors": [
+    "cybersécurité",
+    "numérique",
+    "agroalimentaire",
+    "automobile",
+    "recherche"
+   ],
+   "features": [
+    "B<>com",
+    "Pôle Images & Réseaux",
+    "PSA Rennes"
+   ]
+  },
+  {
+   "slug": "reims",
+   "name": "Reims",
+   "prep": "à",
+   "region": "Grand Est",
+   "regionSlug": "grand-est",
+   "departement": "Marne (51)",
+   "population": 183000,
+   "profile": "grande",
+   "sectors": [
+    "champagne & viticulture",
+    "agroalimentaire",
+    "tourisme",
+    "santé",
+    "logistique"
+   ],
+   "features": [
+    "Maisons de Champagne",
+    "Cathédrale UNESCO",
+    "Bioéconomie"
+   ]
+  },
+  {
+   "slug": "le-havre",
+   "name": "Le Havre",
+   "prep": "au",
+   "region": "Normandie",
+   "regionSlug": "normandie",
+   "departement": "Seine-Maritime (76)",
+   "population": 165000,
+   "profile": "grande",
+   "sectors": [
+    "logistique portuaire",
+    "industrie chimique",
+    "commerce international",
+    "pétrochimie",
+    "tourisme"
+   ],
+   "features": [
+    "Port du Havre",
+    "HAROPA",
+    "Axe Seine"
+   ]
+  },
+  {
+   "slug": "saint-etienne",
+   "name": "Saint-Étienne",
+   "prep": "à",
+   "region": "Auvergne-Rhône-Alpes",
+   "regionSlug": "auvergne-rhone-alpes",
+   "departement": "Loire (42)",
+   "population": 173000,
+   "profile": "grande",
+   "sectors": [
+    "design & industrie créative",
+    "mécanique",
+    "santé",
+    "optique",
+    "sport business"
+   ],
+   "features": [
+    "Cité du Design",
+    "Pôle Optique Rhône-Alpes",
+    "AS Saint-Étienne"
+   ]
+  },
+  {
+   "slug": "toulon",
+   "name": "Toulon",
+   "prep": "à",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "regionSlug": "provence-alpes-cote-d-azur",
+   "departement": "Var (83)",
+   "population": 178000,
+   "profile": "grande",
+   "sectors": [
+    "défense & marine",
+    "tourisme",
+    "commerce",
+    "BTP",
+    "logistique portuaire"
+   ],
+   "features": [
+    "Base navale",
+    "Mont Faron",
+    "Rade de Toulon"
+   ]
+  },
+  {
+   "slug": "grenoble",
+   "name": "Grenoble",
+   "prep": "à",
+   "region": "Auvergne-Rhône-Alpes",
+   "regionSlug": "auvergne-rhone-alpes",
+   "departement": "Isère (38)",
+   "population": 158000,
+   "profile": "grande",
+   "sectors": [
+    "microélectronique",
+    "recherche & R&D",
+    "tourisme alpin",
+    "industrie pharmaceutique",
+    "numérique"
+   ],
+   "features": [
+    "CEA Grenoble",
+    "Minatec",
+    "Massif des Alpes"
+   ]
+  },
+  {
+   "slug": "dijon",
+   "name": "Dijon",
+   "prep": "à",
+   "region": "Bourgogne-Franche-Comté",
+   "regionSlug": "bourgogne-franche-comte",
+   "departement": "Côte-d'Or (21)",
+   "population": 158000,
+   "profile": "grande",
+   "sectors": [
+    "gastronomie & moutarde",
+    "viticulture",
+    "agroalimentaire",
+    "pharmacie",
+    "tourisme"
+   ],
+   "features": [
+    "Vignobles de Bourgogne",
+    "Cité internationale de la Gastronomie",
+    "Vitagora"
+   ]
+  },
+  {
+   "slug": "angers",
+   "name": "Angers",
+   "prep": "à",
+   "region": "Pays de la Loire",
+   "regionSlug": "pays-de-la-loire",
+   "departement": "Maine-et-Loire (49)",
+   "population": 155000,
+   "profile": "grande",
+   "sectors": [
+    "horticulture & végétal",
+    "numérique",
+    "électronique",
+    "tourisme",
+    "enseignement supérieur"
+   ],
+   "features": [
+    "Pôle Végépolys",
+    "Cité de l'Objet Connecté",
+    "Châteaux de la Loire"
+   ]
+  },
+  {
+   "slug": "nimes",
+   "name": "Nîmes",
+   "prep": "à",
+   "region": "Occitanie",
+   "regionSlug": "occitanie",
+   "departement": "Gard (30)",
+   "population": 149000,
+   "profile": "grande",
+   "sectors": [
+    "tourisme patrimonial",
+    "agroalimentaire",
+    "BTP",
+    "logistique",
+    "commerce"
+   ],
+   "features": [
+    "Arènes romaines",
+    "Pont du Gard",
+    "Costières"
+   ]
+  },
+  {
+   "slug": "villeurbanne",
+   "name": "Villeurbanne",
+   "prep": "à",
+   "region": "Auvergne-Rhône-Alpes",
+   "regionSlug": "auvergne-rhone-alpes",
+   "departement": "Rhône (69)",
+   "population": 151000,
+   "profile": "grande",
+   "sectors": [
+    "numérique",
+    "industrie",
+    "biotech",
+    "enseignement supérieur",
+    "commerce"
+   ],
+   "features": [
+    "Campus de la Doua",
+    "Carré de Soie",
+    "Métropole Lyonnaise"
+   ]
+  },
+  {
+   "slug": "aix-en-provence",
+   "name": "Aix-en-Provence",
+   "prep": "à",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "regionSlug": "provence-alpes-cote-d-azur",
+   "departement": "Bouches-du-Rhône (13)",
+   "population": 145000,
+   "profile": "grande",
+   "sectors": [
+    "tourisme",
+    "enseignement supérieur",
+    "cabinets de conseil",
+    "immobilier de prestige",
+    "agroalimentaire"
+   ],
+   "features": [
+    "Cours Mirabeau",
+    "Cézanne & art",
+    "Quartier des Milles"
+   ]
+  },
+  {
+   "slug": "clermont-ferrand",
+   "name": "Clermont-Ferrand",
+   "prep": "à",
+   "region": "Auvergne-Rhône-Alpes",
+   "regionSlug": "auvergne-rhone-alpes",
+   "departement": "Puy-de-Dôme (63)",
+   "population": 147000,
+   "profile": "grande",
+   "sectors": [
+    "industrie pneumatique (Michelin)",
+    "agriculture",
+    "recherche",
+    "santé",
+    "tourisme volcanique"
+   ],
+   "features": [
+    "Siège Michelin",
+    "Volcans d'Auvergne",
+    "Plateau de Gergovie"
+   ]
+  },
+  {
+   "slug": "brest",
+   "name": "Brest",
+   "prep": "à",
+   "region": "Bretagne",
+   "regionSlug": "bretagne",
+   "departement": "Finistère (29)",
+   "population": 138000,
+   "profile": "grande",
+   "sectors": [
+    "marine & défense",
+    "recherche océanographique",
+    "numérique",
+    "logistique portuaire",
+    "agroalimentaire"
+   ],
+   "features": [
+    "Ifremer",
+    "Arsenal de Brest",
+    "Technopôle Brest-Iroise"
+   ]
+  },
+  {
+   "slug": "le-mans",
+   "name": "Le Mans",
+   "prep": "au",
+   "region": "Pays de la Loire",
+   "regionSlug": "pays-de-la-loire",
+   "departement": "Sarthe (72)",
+   "population": 146000,
+   "profile": "grande",
+   "sectors": [
+    "automobile & sport mécanique",
+    "assurance",
+    "logistique",
+    "agroalimentaire",
+    "tourisme événementiel"
+   ],
+   "features": [
+    "24 Heures du Mans",
+    "Mutualité MMA",
+    "Cité Plantagenêt"
+   ]
+  },
+  {
+   "slug": "tours",
+   "name": "Tours",
+   "prep": "à",
+   "region": "Centre-Val de Loire",
+   "regionSlug": "centre-val-de-loire",
+   "departement": "Indre-et-Loire (37)",
+   "population": 137000,
+   "profile": "grande",
+   "sectors": [
+    "tourisme patrimonial",
+    "pharmacie",
+    "agroalimentaire",
+    "enseignement supérieur",
+    "viticulture"
+   ],
+   "features": [
+    "Châteaux de la Loire",
+    "Cité de la Gastronomie",
+    "Vignobles Touraine"
+   ]
+  },
+  {
+   "slug": "amiens",
+   "name": "Amiens",
+   "prep": "à",
+   "region": "Hauts-de-France",
+   "regionSlug": "hauts-de-france",
+   "departement": "Somme (80)",
+   "population": 134000,
+   "profile": "grande",
+   "sectors": [
+    "agroalimentaire",
+    "industrie automobile",
+    "logistique",
+    "santé",
+    "tourisme"
+   ],
+   "features": [
+    "Cathédrale UNESCO",
+    "Hortillonnages",
+    "Pôle Industries Agro-Ressources"
+   ]
+  },
+  {
+   "slug": "limoges",
+   "name": "Limoges",
+   "prep": "à",
+   "region": "Nouvelle-Aquitaine",
+   "regionSlug": "nouvelle-aquitaine",
+   "departement": "Haute-Vienne (87)",
+   "population": 130000,
+   "profile": "grande",
+   "sectors": [
+    "porcelaine & arts du feu",
+    "cuir & ganterie",
+    "électronique",
+    "agroalimentaire",
+    "santé"
+   ],
+   "features": [
+    "Porcelaine de Limoges",
+    "Pôle Européen de la Céramique",
+    "Cluster ELOPSYS"
+   ]
+  },
+  {
+   "slug": "annecy",
+   "name": "Annecy",
+   "prep": "à",
+   "region": "Auvergne-Rhône-Alpes",
+   "regionSlug": "auvergne-rhone-alpes",
+   "departement": "Haute-Savoie (74)",
+   "population": 128000,
+   "profile": "grande",
+   "sectors": [
+    "tourisme alpin & lacustre",
+    "industrie sportive (outdoor)",
+    "mécatronique",
+    "numérique",
+    "horlogerie"
+   ],
+   "features": [
+    "Lac d'Annecy",
+    "Mont Blanc voisin",
+    "Pôle Mont-Blanc Industries"
+   ]
+  },
+  {
+   "slug": "perpignan",
+   "name": "Perpignan",
+   "prep": "à",
+   "region": "Occitanie",
+   "regionSlug": "occitanie",
+   "departement": "Pyrénées-Orientales (66)",
+   "population": 119000,
+   "profile": "grande",
+   "sectors": [
+    "agriculture (fruits & légumes)",
+    "tourisme",
+    "logistique transfrontalière",
+    "BTP",
+    "commerce"
+   ],
+   "features": [
+    "Marché Saint-Charles",
+    "Frontière espagnole",
+    "Côte Vermeille"
+   ]
+  },
+  {
+   "slug": "boulogne-billancourt",
+   "name": "Boulogne-Billancourt",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Hauts-de-Seine (92)",
+   "population": 121000,
+   "profile": "grande",
+   "sectors": [
+    "médias & audiovisuel",
+    "sièges sociaux",
+    "tech",
+    "finance",
+    "communication"
+   ],
+   "features": [
+    "Île Seguin",
+    "TF1, Canal+, M6",
+    "Boulogne-Pont de Sèvres"
+   ]
+  },
+  {
+   "slug": "metz",
+   "name": "Metz",
+   "prep": "à",
+   "region": "Grand Est",
+   "regionSlug": "grand-est",
+   "departement": "Moselle (57)",
+   "population": 117000,
+   "profile": "grande",
+   "sectors": [
+    "logistique transfrontalière",
+    "industrie",
+    "tourisme culturel",
+    "enseignement supérieur",
+    "santé"
+   ],
+   "features": [
+    "Centre Pompidou-Metz",
+    "Frontière Luxembourg",
+    "Tech Mineur Lorrain"
+   ]
+  },
+  {
+   "slug": "besancon",
+   "name": "Besançon",
+   "prep": "à",
+   "region": "Bourgogne-Franche-Comté",
+   "regionSlug": "bourgogne-franche-comte",
+   "departement": "Doubs (25)",
+   "population": 117000,
+   "profile": "grande",
+   "sectors": [
+    "horlogerie & microtechniques",
+    "biotech & santé",
+    "industrie pharmaceutique",
+    "tourisme",
+    "enseignement supérieur"
+   ],
+   "features": [
+    "Pôle des Microtechniques",
+    "Citadelle Vauban",
+    "TEMIS"
+   ]
+  },
+  {
+   "slug": "orleans",
+   "name": "Orléans",
+   "prep": "à",
+   "region": "Centre-Val de Loire",
+   "regionSlug": "centre-val-de-loire",
+   "departement": "Loiret (45)",
+   "population": 116000,
+   "profile": "grande",
+   "sectors": [
+    "cosmétique & pharma",
+    "logistique",
+    "agroalimentaire",
+    "numérique",
+    "enseignement supérieur"
+   ],
+   "features": [
+    "Cosmetic Valley",
+    "Pôle DREAM",
+    "Loire à Vélo"
+   ]
+  },
+  {
+   "slug": "rouen",
+   "name": "Rouen",
+   "prep": "à",
+   "region": "Normandie",
+   "regionSlug": "normandie",
+   "departement": "Seine-Maritime (76)",
+   "population": 114000,
+   "profile": "grande",
+   "sectors": [
+    "logistique portuaire",
+    "pharmacie",
+    "industrie chimique",
+    "agroalimentaire",
+    "tourisme patrimonial"
+   ],
+   "features": [
+    "Port de Rouen",
+    "Vieille ville médiévale",
+    "Axe Seine"
+   ]
+  },
+  {
+   "slug": "mulhouse",
+   "name": "Mulhouse",
+   "prep": "à",
+   "region": "Grand Est",
+   "regionSlug": "grand-est",
+   "departement": "Haut-Rhin (68)",
+   "population": 109000,
+   "profile": "grande",
+   "sectors": [
+    "industrie automobile",
+    "textile",
+    "logistique",
+    "mécanique",
+    "transfrontalier (Suisse, Allemagne)"
+   ],
+   "features": [
+    "Cité de l'automobile",
+    "PSA Mulhouse",
+    "Tri-rhénan"
+   ]
+  },
+  {
+   "slug": "caen",
+   "name": "Caen",
+   "prep": "à",
+   "region": "Normandie",
+   "regionSlug": "normandie",
+   "departement": "Calvados (14)",
+   "population": 105000,
+   "profile": "grande",
+   "sectors": [
+    "recherche (CHU, Ganil)",
+    "agroalimentaire",
+    "numérique",
+    "tourisme mémoriel",
+    "santé"
+   ],
+   "features": [
+    "Mémorial de Caen",
+    "Ganil",
+    "Plages du Débarquement"
+   ]
+  },
+  {
+   "slug": "nancy",
+   "name": "Nancy",
+   "prep": "à",
+   "region": "Grand Est",
+   "regionSlug": "grand-est",
+   "departement": "Meurthe-et-Moselle (54)",
+   "population": 104000,
+   "profile": "grande",
+   "sectors": [
+    "santé & biotech",
+    "recherche",
+    "enseignement supérieur",
+    "industrie",
+    "tourisme Art Nouveau"
+   ],
+   "features": [
+    "Place Stanislas UNESCO",
+    "École de Nancy",
+    "CHRU de Nancy"
+   ]
+  },
+  {
+   "slug": "argenteuil",
+   "name": "Argenteuil",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Val-d'Oise (95)",
+   "population": 110000,
+   "profile": "grande",
+   "sectors": [
+    "logistique",
+    "BTP",
+    "commerce",
+    "industrie aéronautique",
+    "services"
+   ],
+   "features": [
+    "Aérospatiale Dassault",
+    "Boucle de la Seine",
+    "Banlieue Nord-Ouest"
+   ]
+  },
+  {
+   "slug": "roubaix",
+   "name": "Roubaix",
+   "prep": "à",
+   "region": "Hauts-de-France",
+   "regionSlug": "hauts-de-france",
+   "departement": "Nord (59)",
+   "population": 99000,
+   "profile": "grande",
+   "sectors": [
+    "e-commerce & VPC",
+    "textile",
+    "numérique",
+    "mode",
+    "logistique"
+   ],
+   "features": [
+    "OVHcloud",
+    "La Redoute",
+    "Cluster e-commerce"
+   ]
+  },
+  {
+   "slug": "tourcoing",
+   "name": "Tourcoing",
+   "prep": "à",
+   "region": "Hauts-de-France",
+   "regionSlug": "hauts-de-france",
+   "departement": "Nord (59)",
+   "population": 98000,
+   "profile": "grande",
+   "sectors": [
+    "textile",
+    "numérique",
+    "logistique",
+    "commerce",
+    "enseignement supérieur"
+   ],
+   "features": [
+    "Plaine Image",
+    "Technopôle textile",
+    "Frontière belge"
+   ]
+  },
+  {
+   "slug": "montreuil",
+   "name": "Montreuil",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Seine-Saint-Denis (93)",
+   "population": 111000,
+   "profile": "grande",
+   "sectors": [
+    "ESS & associatif",
+    "industries créatives",
+    "numérique",
+    "BTP",
+    "commerce"
+   ],
+   "features": [
+    "Murs à pêches",
+    "BNP Paribas",
+    "Cluster numérique"
+   ]
+  },
+  {
+   "slug": "nanterre",
+   "name": "Nanterre",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Hauts-de-Seine (92)",
+   "population": 96000,
+   "profile": "grande",
+   "sectors": [
+    "sièges sociaux (CAC 40)",
+    "finance",
+    "tech",
+    "BTP (Vinci, Bouygues)",
+    "enseignement supérieur"
+   ],
+   "features": [
+    "La Défense",
+    "Vinci, Bouygues",
+    "Université Paris Nanterre"
+   ]
+  },
+  {
+   "slug": "avignon",
+   "name": "Avignon",
+   "prep": "à",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "regionSlug": "provence-alpes-cote-d-azur",
+   "departement": "Vaucluse (84)",
+   "population": 92000,
+   "profile": "grande",
+   "sectors": [
+    "tourisme & festivals",
+    "agroalimentaire",
+    "logistique",
+    "viticulture",
+    "commerce"
+   ],
+   "features": [
+    "Festival d'Avignon",
+    "Palais des Papes",
+    "MIN de Châteaurenard"
+   ]
+  },
+  {
+   "slug": "vitry-sur-seine",
+   "name": "Vitry-sur-Seine",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Val-de-Marne (94)",
+   "population": 95000,
+   "profile": "grande",
+   "sectors": [
+    "biotech & santé (Sanofi)",
+    "logistique",
+    "commerce",
+    "BTP",
+    "industrie"
+   ],
+   "features": [
+    "Sanofi Genzyme",
+    "Port de Vitry",
+    "Métropole Grand Paris"
+   ]
+  },
+  {
+   "slug": "creteil",
+   "name": "Créteil",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Val-de-Marne (94)",
+   "population": 92000,
+   "profile": "grande",
+   "sectors": [
+    "santé (CHU Henri-Mondor)",
+    "enseignement supérieur",
+    "commerce",
+    "logistique",
+    "services"
+   ],
+   "features": [
+    "CHU Henri-Mondor",
+    "Université Paris-Est",
+    "Préfecture du 94"
+   ]
+  },
+  {
+   "slug": "dunkerque",
+   "name": "Dunkerque",
+   "prep": "à",
+   "region": "Hauts-de-France",
+   "regionSlug": "hauts-de-france",
+   "departement": "Nord (59)",
+   "population": 87000,
+   "profile": "grande",
+   "sectors": [
+    "logistique portuaire",
+    "industrie sidérurgique",
+    "pétrochimie",
+    "tourisme balnéaire",
+    "logistique transfrontalière"
+   ],
+   "features": [
+    "Grand Port Maritime",
+    "ArcelorMittal",
+    "Frontière belge"
+   ]
+  },
+  {
+   "slug": "poitiers",
+   "name": "Poitiers",
+   "prep": "à",
+   "region": "Nouvelle-Aquitaine",
+   "regionSlug": "nouvelle-aquitaine",
+   "departement": "Vienne (86)",
+   "population": 90000,
+   "profile": "grande",
+   "sectors": [
+    "enseignement supérieur",
+    "santé",
+    "numérique",
+    "tourisme (Futuroscope)",
+    "agroalimentaire"
+   ],
+   "features": [
+    "Futuroscope",
+    "Université de Poitiers",
+    "Pôle SP2MI"
+   ]
+  },
+  {
+   "slug": "asnieres-sur-seine",
+   "name": "Asnières-sur-Seine",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Hauts-de-Seine (92)",
+   "population": 87000,
+   "profile": "grande",
+   "sectors": [
+    "tertiaire",
+    "BTP",
+    "commerce",
+    "logistique",
+    "services aux entreprises"
+   ],
+   "features": [
+    "Boucle Nord 92",
+    "Hauts-de-Seine",
+    "Quartier des Grésillons"
+   ]
+  },
+  {
+   "slug": "versailles",
+   "name": "Versailles",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Yvelines (78)",
+   "population": 85000,
+   "profile": "grande",
+   "sectors": [
+    "tourisme & patrimoine",
+    "cabinets de conseil",
+    "enseignement supérieur",
+    "commerce de luxe",
+    "événementiel"
+   ],
+   "features": [
+    "Château de Versailles",
+    "École nationale supérieure",
+    "Préfecture des Yvelines"
+   ]
+  },
+  {
+   "slug": "courbevoie",
+   "name": "Courbevoie",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Hauts-de-Seine (92)",
+   "population": 84000,
+   "profile": "moyenne",
+   "sectors": [
+    "sièges sociaux",
+    "finance",
+    "tech",
+    "tertiaire",
+    "communication"
+   ],
+   "features": [
+    "La Défense",
+    "Tour Total",
+    "Quartier des affaires"
+   ]
+  },
+  {
+   "slug": "colombes",
+   "name": "Colombes",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Hauts-de-Seine (92)",
+   "population": 86000,
+   "profile": "moyenne",
+   "sectors": [
+    "tertiaire",
+    "BTP",
+    "commerce",
+    "logistique",
+    "services"
+   ],
+   "features": [
+    "Stade Yves-du-Manoir",
+    "Boucle Nord 92",
+    "Hauts-de-Seine"
+   ]
+  },
+  {
+   "slug": "aulnay-sous-bois",
+   "name": "Aulnay-sous-Bois",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Seine-Saint-Denis (93)",
+   "population": 86000,
+   "profile": "moyenne",
+   "sectors": [
+    "logistique",
+    "industrie automobile (PSA héritage)",
+    "commerce",
+    "BTP",
+    "services"
+   ],
+   "features": [
+    "Aéroport CDG proche",
+    "Logistique Roissy",
+    "Plaine de France"
+   ]
+  },
+  {
+   "slug": "pau",
+   "name": "Pau",
+   "prep": "à",
+   "region": "Nouvelle-Aquitaine",
+   "regionSlug": "nouvelle-aquitaine",
+   "departement": "Pyrénées-Atlantiques (64)",
+   "population": 75000,
+   "profile": "moyenne",
+   "sectors": [
+    "énergie (TotalEnergies)",
+    "aéronautique",
+    "agroalimentaire",
+    "tourisme pyrénéen",
+    "santé"
+   ],
+   "features": [
+    "TotalEnergies CSTJF",
+    "Pôle Aéropolis",
+    "Pyrénées"
+   ]
+  },
+  {
+   "slug": "la-rochelle",
+   "name": "La Rochelle",
+   "prep": "à",
+   "region": "Nouvelle-Aquitaine",
+   "regionSlug": "nouvelle-aquitaine",
+   "departement": "Charente-Maritime (17)",
+   "population": 76000,
+   "profile": "moyenne",
+   "sectors": [
+    "nautisme & plaisance",
+    "tourisme",
+    "agroalimentaire",
+    "logistique portuaire",
+    "numérique"
+   ],
+   "features": [
+    "Port des Minimes",
+    "Vieux-Port",
+    "Pôle Atlantech"
+   ]
+  },
+  {
+   "slug": "champigny-sur-marne",
+   "name": "Champigny-sur-Marne",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Val-de-Marne (94)",
+   "population": 76000,
+   "profile": "moyenne",
+   "sectors": [
+    "BTP",
+    "commerce",
+    "logistique",
+    "services aux entreprises",
+    "industrie légère"
+   ],
+   "features": [
+    "Bord de Marne",
+    "Métropole Grand Paris",
+    "Val-de-Marne"
+   ]
+  },
+  {
+   "slug": "antibes",
+   "name": "Antibes",
+   "prep": "à",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "regionSlug": "provence-alpes-cote-d-azur",
+   "departement": "Alpes-Maritimes (06)",
+   "population": 74000,
+   "profile": "moyenne",
+   "sectors": [
+    "tourisme & nautisme",
+    "tech (Sophia Antipolis)",
+    "immobilier de prestige",
+    "événementiel",
+    "santé"
+   ],
+   "features": [
+    "Sophia Antipolis",
+    "Cap d'Antibes",
+    "Port Vauban"
+   ]
+  },
+  {
+   "slug": "saint-maur-des-fosses",
+   "name": "Saint-Maur-des-Fossés",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Val-de-Marne (94)",
+   "population": 76000,
+   "profile": "moyenne",
+   "sectors": [
+    "tertiaire",
+    "commerce de proximité",
+    "santé",
+    "services aux entreprises",
+    "enseignement"
+   ],
+   "features": [
+    "Boucle de la Marne",
+    "Centre-ville résidentiel",
+    "Métropole Grand Paris"
+   ]
+  },
+  {
+   "slug": "calais",
+   "name": "Calais",
+   "prep": "à",
+   "region": "Hauts-de-France",
+   "regionSlug": "hauts-de-france",
+   "departement": "Pas-de-Calais (62)",
+   "population": 71000,
+   "profile": "moyenne",
+   "sectors": [
+    "logistique transmanche",
+    "tourisme",
+    "dentelle & textile",
+    "industrie",
+    "commerce"
+   ],
+   "features": [
+    "Port de Calais",
+    "Tunnel sous la Manche",
+    "Cité internationale de la Dentelle"
+   ]
+  },
+  {
+   "slug": "cannes",
+   "name": "Cannes",
+   "prep": "à",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "regionSlug": "provence-alpes-cote-d-azur",
+   "departement": "Alpes-Maritimes (06)",
+   "population": 73000,
+   "profile": "moyenne",
+   "sectors": [
+    "événementiel & festivals",
+    "tourisme de luxe",
+    "immobilier de prestige",
+    "commerce",
+    "hôtellerie"
+   ],
+   "features": [
+    "Festival de Cannes",
+    "Croisette",
+    "Palais des Festivals"
+   ]
+  },
+  {
+   "slug": "beziers",
+   "name": "Béziers",
+   "prep": "à",
+   "region": "Occitanie",
+   "regionSlug": "occitanie",
+   "departement": "Hérault (34)",
+   "population": 78000,
+   "profile": "moyenne",
+   "sectors": [
+    "viticulture (Languedoc)",
+    "tourisme",
+    "agriculture",
+    "logistique",
+    "commerce"
+   ],
+   "features": [
+    "Canal du Midi",
+    "Vignobles du Languedoc",
+    "Pôle viticole"
+   ]
+  },
+  {
+   "slug": "colmar",
+   "name": "Colmar",
+   "prep": "à",
+   "region": "Grand Est",
+   "regionSlug": "grand-est",
+   "departement": "Haut-Rhin (68)",
+   "population": 70000,
+   "profile": "moyenne",
+   "sectors": [
+    "tourisme & gastronomie",
+    "viticulture (Alsace)",
+    "agroalimentaire",
+    "industrie",
+    "commerce"
+   ],
+   "features": [
+    "Petite Venise",
+    "Route des Vins d'Alsace",
+    "Marché de Noël"
+   ]
+  },
+  {
+   "slug": "bourges",
+   "name": "Bourges",
+   "prep": "à",
+   "region": "Centre-Val de Loire",
+   "regionSlug": "centre-val-de-loire",
+   "departement": "Cher (18)",
+   "population": 64000,
+   "profile": "moyenne",
+   "sectors": [
+    "armement & défense (Nexter)",
+    "aéronautique",
+    "agriculture",
+    "tourisme",
+    "enseignement supérieur"
+   ],
+   "features": [
+    "Nexter Munitions",
+    "Cathédrale UNESCO",
+    "Printemps de Bourges"
+   ]
+  },
+  {
+   "slug": "drancy",
+   "name": "Drancy",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Seine-Saint-Denis (93)",
+   "population": 73000,
+   "profile": "moyenne",
+   "sectors": [
+    "logistique",
+    "BTP",
+    "commerce",
+    "industrie légère",
+    "services"
+   ],
+   "features": [
+    "Aéroport Le Bourget",
+    "Aéroport CDG proche",
+    "Plaine de France"
+   ]
+  },
+  {
+   "slug": "merignac",
+   "name": "Mérignac",
+   "prep": "à",
+   "region": "Nouvelle-Aquitaine",
+   "regionSlug": "nouvelle-aquitaine",
+   "departement": "Gironde (33)",
+   "population": 72000,
+   "profile": "moyenne",
+   "sectors": [
+    "aéronautique & défense",
+    "logistique aérienne",
+    "tertiaire",
+    "industrie",
+    "commerce"
+   ],
+   "features": [
+    "Aéroport Bordeaux-Mérignac",
+    "Dassault Aviation",
+    "Bordeaux Métropole"
+   ]
+  },
+  {
+   "slug": "saint-nazaire",
+   "name": "Saint-Nazaire",
+   "prep": "à",
+   "region": "Pays de la Loire",
+   "regionSlug": "pays-de-la-loire",
+   "departement": "Loire-Atlantique (44)",
+   "population": 71000,
+   "profile": "moyenne",
+   "sectors": [
+    "industrie navale (Chantiers de l'Atlantique)",
+    "aéronautique (Airbus Atlantic)",
+    "énergies marines",
+    "tourisme",
+    "logistique portuaire"
+   ],
+   "features": [
+    "Chantiers de l'Atlantique",
+    "Airbus Atlantic",
+    "Port de Nantes-Saint-Nazaire"
+   ]
+  },
+  {
+   "slug": "issy-les-moulineaux",
+   "name": "Issy-les-Moulineaux",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Hauts-de-Seine (92)",
+   "population": 70000,
+   "profile": "moyenne",
+   "sectors": [
+    "tech & médias",
+    "sièges sociaux",
+    "finance",
+    "communication",
+    "tertiaire"
+   ],
+   "features": [
+    "Bouygues Telecom",
+    "Microsoft France",
+    "Cluster numérique"
+   ]
+  },
+  {
+   "slug": "noisy-le-grand",
+   "name": "Noisy-le-Grand",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Seine-Saint-Denis (93)",
+   "population": 70000,
+   "profile": "moyenne",
+   "sectors": [
+    "tertiaire",
+    "banque & assurance",
+    "IT",
+    "commerce",
+    "enseignement supérieur"
+   ],
+   "features": [
+    "Mont d'Est",
+    "Sièges bancaires",
+    "Marne-la-Vallée"
+   ]
+  },
+  {
+   "slug": "evry-courcouronnes",
+   "name": "Évry-Courcouronnes",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Essonne (91)",
+   "population": 69000,
+   "profile": "moyenne",
+   "sectors": [
+    "enseignement supérieur",
+    "recherche (Genopole)",
+    "biotech",
+    "commerce",
+    "logistique"
+   ],
+   "features": [
+    "Genopole",
+    "Université d'Évry",
+    "Préfecture de l'Essonne"
+   ]
+  },
+  {
+   "slug": "cergy",
+   "name": "Cergy",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Val-d'Oise (95)",
+   "population": 66000,
+   "profile": "moyenne",
+   "sectors": [
+    "enseignement supérieur",
+    "tertiaire",
+    "sièges sociaux",
+    "commerce",
+    "IT"
+   ],
+   "features": [
+    "CY Cergy Paris Université",
+    "Préfecture du Val-d'Oise",
+    "Cergy-Pontoise"
+   ]
+  },
+  {
+   "slug": "venissieux",
+   "name": "Vénissieux",
+   "prep": "à",
+   "region": "Auvergne-Rhône-Alpes",
+   "regionSlug": "auvergne-rhone-alpes",
+   "departement": "Rhône (69)",
+   "population": 65000,
+   "profile": "moyenne",
+   "sectors": [
+    "industrie automobile (Renault Trucks)",
+    "logistique",
+    "BTP",
+    "commerce",
+    "services"
+   ],
+   "features": [
+    "Renault Trucks",
+    "Vallée de la Chimie",
+    "Métropole de Lyon"
+   ]
+  },
+  {
+   "slug": "pessac",
+   "name": "Pessac",
+   "prep": "à",
+   "region": "Nouvelle-Aquitaine",
+   "regionSlug": "nouvelle-aquitaine",
+   "departement": "Gironde (33)",
+   "population": 64000,
+   "profile": "moyenne",
+   "sectors": [
+    "enseignement supérieur",
+    "recherche",
+    "viticulture (Pessac-Léognan)",
+    "tertiaire",
+    "santé"
+   ],
+   "features": [
+    "Université de Bordeaux",
+    "Vignobles Pessac-Léognan",
+    "Bordeaux Métropole"
+   ]
+  },
+  {
+   "slug": "levallois-perret",
+   "name": "Levallois-Perret",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Hauts-de-Seine (92)",
+   "population": 67000,
+   "profile": "moyenne",
+   "sectors": [
+    "sièges sociaux",
+    "finance",
+    "tertiaire",
+    "tech",
+    "commerce"
+   ],
+   "features": [
+    "Sièges Alstom, L'Oréal",
+    "Île de la Jatte",
+    "Hauts-de-Seine"
+   ]
+  },
+  {
+   "slug": "la-seyne-sur-mer",
+   "name": "La Seyne-sur-Mer",
+   "prep": "à La",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "regionSlug": "provence-alpes-cote-d-azur",
+   "departement": "Var (83)",
+   "population": 65000,
+   "profile": "moyenne",
+   "sectors": [
+    "nautisme & marine",
+    "défense",
+    "tourisme balnéaire",
+    "BTP",
+    "commerce"
+   ],
+   "features": [
+    "Rade de Toulon",
+    "Anciens Chantiers Navals",
+    "Côte Varoise"
+   ]
+  },
+  {
+   "slug": "ajaccio",
+   "name": "Ajaccio",
+   "prep": "à",
+   "region": "Corse",
+   "regionSlug": "corse",
+   "departement": "Corse-du-Sud (2A)",
+   "population": 71000,
+   "profile": "moyenne",
+   "sectors": [
+    "tourisme",
+    "BTP",
+    "commerce",
+    "agriculture",
+    "transport maritime"
+   ],
+   "features": [
+    "Maison Bonaparte",
+    "Golfe d'Ajaccio",
+    "Préfecture de Corse"
+   ]
+  },
+  {
+   "slug": "quimper",
+   "name": "Quimper",
+   "prep": "à",
+   "region": "Bretagne",
+   "regionSlug": "bretagne",
+   "departement": "Finistère (29)",
+   "population": 64000,
+   "profile": "moyenne",
+   "sectors": [
+    "agroalimentaire",
+    "tourisme",
+    "industrie",
+    "commerce",
+    "enseignement supérieur"
+   ],
+   "features": [
+    "Faïenceries",
+    "Cathédrale Saint-Corentin",
+    "Cornouaille"
+   ]
+  },
+  {
+   "slug": "valence",
+   "name": "Valence",
+   "prep": "à",
+   "region": "Auvergne-Rhône-Alpes",
+   "regionSlug": "auvergne-rhone-alpes",
+   "departement": "Drôme (26)",
+   "population": 64000,
+   "profile": "moyenne",
+   "sectors": [
+    "agroalimentaire (drôme provençale)",
+    "logistique vallée du Rhône",
+    "aéronautique",
+    "commerce",
+    "agriculture"
+   ],
+   "features": [
+    "Vallée du Rhône",
+    "Drôme provençale",
+    "Pôle Pôle Drôme"
+   ]
+  },
+  {
+   "slug": "antony",
+   "name": "Antony",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Hauts-de-Seine (92)",
+   "population": 63000,
+   "profile": "moyenne",
+   "sectors": [
+    "tertiaire",
+    "enseignement supérieur",
+    "commerce",
+    "sièges sociaux",
+    "santé"
+   ],
+   "features": [
+    "Sanofi siège",
+    "Sceaux & Antony",
+    "Vallée Sud Grand Paris"
+   ]
+  },
+  {
+   "slug": "troyes",
+   "name": "Troyes",
+   "prep": "à",
+   "region": "Grand Est",
+   "regionSlug": "grand-est",
+   "departement": "Aube (10)",
+   "population": 61000,
+   "profile": "moyenne",
+   "sectors": [
+    "textile & maroquinerie",
+    "magasins d'usine",
+    "agroalimentaire",
+    "tourisme",
+    "enseignement supérieur"
+   ],
+   "features": [
+    "Outlet Marques Avenue",
+    "Cité du Vitrail",
+    "Champagne-Ardenne"
+   ]
+  },
+  {
+   "slug": "clichy",
+   "name": "Clichy",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Hauts-de-Seine (92)",
+   "population": 63000,
+   "profile": "moyenne",
+   "sectors": [
+    "sièges sociaux (L'Oréal)",
+    "cosmétique",
+    "tertiaire",
+    "commerce",
+    "BTP"
+   ],
+   "features": [
+    "Siège L'Oréal",
+    "Boucle Nord 92",
+    "Mairie de Clichy"
+   ]
+  },
+  {
+   "slug": "ivry-sur-seine",
+   "name": "Ivry-sur-Seine",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Val-de-Marne (94)",
+   "population": 67000,
+   "profile": "moyenne",
+   "sectors": [
+    "logistique fluviale",
+    "industrie",
+    "arts & médias",
+    "commerce",
+    "BTP"
+   ],
+   "features": [
+    "Port d'Ivry",
+    "Sièges médias",
+    "Métropole Grand Paris"
+   ]
+  },
+  {
+   "slug": "lorient",
+   "name": "Lorient",
+   "prep": "à",
+   "region": "Bretagne",
+   "regionSlug": "bretagne",
+   "departement": "Morbihan (56)",
+   "population": 57000,
+   "profile": "moyenne",
+   "sectors": [
+    "pêche & agroalimentaire",
+    "défense navale",
+    "voile (course au large)",
+    "tourisme",
+    "logistique portuaire"
+   ],
+   "features": [
+    "Lorient La Base",
+    "Pêcheries de Keroman",
+    "Festival Interceltique"
+   ]
+  },
+  {
+   "slug": "niort",
+   "name": "Niort",
+   "prep": "à",
+   "region": "Nouvelle-Aquitaine",
+   "regionSlug": "nouvelle-aquitaine",
+   "departement": "Deux-Sèvres (79)",
+   "population": 58000,
+   "profile": "moyenne",
+   "sectors": [
+    "mutuelles & assurances",
+    "agroalimentaire",
+    "logistique",
+    "tourisme (Marais Poitevin)",
+    "numérique"
+   ],
+   "features": [
+    "MAIF, MAAF, MACIF",
+    "Marais Poitevin",
+    "Pôle Niort Numéric"
+   ]
+  },
+  {
+   "slug": "sarcelles",
+   "name": "Sarcelles",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Val-d'Oise (95)",
+   "population": 60000,
+   "profile": "moyenne",
+   "sectors": [
+    "logistique",
+    "commerce",
+    "BTP",
+    "industrie légère",
+    "services"
+   ],
+   "features": [
+    "Aéroport CDG proche",
+    "Plaine de France",
+    "Val-d'Oise"
+   ]
+  },
+  {
+   "slug": "villejuif",
+   "name": "Villejuif",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Val-de-Marne (94)",
+   "population": 59000,
+   "profile": "moyenne",
+   "sectors": [
+    "santé & cancérologie (Gustave Roussy)",
+    "biotech",
+    "recherche",
+    "tertiaire",
+    "commerce"
+   ],
+   "features": [
+    "Institut Gustave Roussy",
+    "CNRS Villejuif",
+    "Cancer Campus"
+   ]
+  },
+  {
+   "slug": "hyeres",
+   "name": "Hyères",
+   "prep": "à",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "regionSlug": "provence-alpes-cote-d-azur",
+   "departement": "Var (83)",
+   "population": 56000,
+   "profile": "moyenne",
+   "sectors": [
+    "tourisme balnéaire",
+    "horticulture",
+    "agroalimentaire",
+    "commerce",
+    "BTP"
+   ],
+   "features": [
+    "Îles d'Or (Porquerolles)",
+    "Aéroport Toulon-Hyères",
+    "Côte Varoise"
+   ]
+  },
+  {
+   "slug": "saint-quentin",
+   "name": "Saint-Quentin",
+   "prep": "à",
+   "region": "Hauts-de-France",
+   "regionSlug": "hauts-de-france",
+   "departement": "Aisne (02)",
+   "population": 53000,
+   "profile": "moyenne",
+   "sectors": [
+    "logistique",
+    "industrie",
+    "agroalimentaire",
+    "BTP",
+    "commerce"
+   ],
+   "features": [
+    "Pôle des Industries Agro-Ressources",
+    "A26 / A29",
+    "Picardie"
+   ]
+  },
+  {
+   "slug": "beauvais",
+   "name": "Beauvais",
+   "prep": "à",
+   "region": "Hauts-de-France",
+   "regionSlug": "hauts-de-france",
+   "departement": "Oise (60)",
+   "population": 56000,
+   "profile": "moyenne",
+   "sectors": [
+    "logistique aérienne",
+    "agroalimentaire",
+    "industrie",
+    "commerce",
+    "tourisme"
+   ],
+   "features": [
+    "Aéroport Beauvais-Tillé",
+    "Cathédrale Saint-Pierre",
+    "Picardie"
+   ]
+  },
+  {
+   "slug": "pantin",
+   "name": "Pantin",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Seine-Saint-Denis (93)",
+   "population": 60000,
+   "profile": "moyenne",
+   "sectors": [
+    "mode & luxe (BNP, Hermès)",
+    "tertiaire",
+    "industries créatives",
+    "logistique",
+    "commerce"
+   ],
+   "features": [
+    "Hermès Pantin",
+    "BNP Paribas",
+    "Canal de l'Ourcq"
+   ]
+  },
+  {
+   "slug": "cholet",
+   "name": "Cholet",
+   "prep": "à",
+   "region": "Pays de la Loire",
+   "regionSlug": "pays-de-la-loire",
+   "departement": "Maine-et-Loire (49)",
+   "population": 54000,
+   "profile": "moyenne",
+   "sectors": [
+    "textile & habillement",
+    "agroalimentaire",
+    "mécanique",
+    "logistique",
+    "commerce"
+   ],
+   "features": [
+    "Mode Grand Ouest",
+    "Vallée de la Sèvre",
+    "Pôle EMC2"
+   ]
+  },
+  {
+   "slug": "chambery",
+   "name": "Chambéry",
+   "prep": "à",
+   "region": "Auvergne-Rhône-Alpes",
+   "regionSlug": "auvergne-rhone-alpes",
+   "departement": "Savoie (73)",
+   "population": 60000,
+   "profile": "moyenne",
+   "sectors": [
+    "tourisme alpin",
+    "industrie outdoor",
+    "logistique alpine",
+    "commerce",
+    "enseignement supérieur"
+   ],
+   "features": [
+    "Préfecture de la Savoie",
+    "Massif des Bauges",
+    "Pôle Mont-Blanc Industries"
+   ]
+  },
+  {
+   "slug": "le-blanc-mesnil",
+   "name": "Le Blanc-Mesnil",
+   "prep": "au",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Seine-Saint-Denis (93)",
+   "population": 58000,
+   "profile": "moyenne",
+   "sectors": [
+    "logistique aéroportuaire",
+    "industrie",
+    "commerce",
+    "BTP",
+    "services"
+   ],
+   "features": [
+    "Aéroport Le Bourget",
+    "Plateforme CDG",
+    "Plaine de France"
+   ]
+  },
+  {
+   "slug": "maisons-alfort",
+   "name": "Maisons-Alfort",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Val-de-Marne (94)",
+   "population": 57000,
+   "profile": "moyenne",
+   "sectors": [
+    "santé vétérinaire",
+    "enseignement supérieur",
+    "tertiaire",
+    "commerce",
+    "services"
+   ],
+   "features": [
+    "École Nationale Vétérinaire",
+    "ANSES",
+    "Métropole Grand Paris"
+   ]
+  },
+  {
+   "slug": "meaux",
+   "name": "Meaux",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Seine-et-Marne (77)",
+   "population": 55000,
+   "profile": "moyenne",
+   "sectors": [
+    "agroalimentaire (Brie de Meaux)",
+    "logistique",
+    "commerce",
+    "tourisme",
+    "industrie"
+   ],
+   "features": [
+    "Brie de Meaux AOP",
+    "Cité épiscopale",
+    "Marne-la-Vallée"
+   ]
+  },
+  {
+   "slug": "chelles",
+   "name": "Chelles",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Seine-et-Marne (77)",
+   "population": 55000,
+   "profile": "moyenne",
+   "sectors": [
+    "logistique",
+    "commerce",
+    "BTP",
+    "services aux entreprises",
+    "industrie"
+   ],
+   "features": [
+    "Marne-la-Vallée",
+    "Ligne RER E",
+    "Seine-et-Marne"
+   ]
+  },
+  {
+   "slug": "bayonne",
+   "name": "Bayonne",
+   "prep": "à",
+   "region": "Nouvelle-Aquitaine",
+   "regionSlug": "nouvelle-aquitaine",
+   "departement": "Pyrénées-Atlantiques (64)",
+   "population": 52000,
+   "profile": "moyenne",
+   "sectors": [
+    "agroalimentaire (jambon, chocolat)",
+    "tourisme basque",
+    "logistique",
+    "commerce",
+    "pêche"
+   ],
+   "features": [
+    "Jambon de Bayonne",
+    "Pays Basque",
+    "Port de Bayonne"
+   ]
+  },
+  {
+   "slug": "fontenay-sous-bois",
+   "name": "Fontenay-sous-Bois",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Val-de-Marne (94)",
+   "population": 53000,
+   "profile": "moyenne",
+   "sectors": [
+    "tertiaire",
+    "banque (BNP, BPCE)",
+    "tech",
+    "commerce",
+    "services"
+   ],
+   "features": [
+    "BNP Paribas",
+    "BPCE",
+    "Bois de Vincennes"
+   ]
+  },
+  {
+   "slug": "frejus",
+   "name": "Fréjus",
+   "prep": "à",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "regionSlug": "provence-alpes-cote-d-azur",
+   "departement": "Var (83)",
+   "population": 53000,
+   "profile": "moyenne",
+   "sectors": [
+    "tourisme balnéaire",
+    "défense (École spécialisée)",
+    "BTP",
+    "commerce",
+    "agroalimentaire"
+   ],
+   "features": [
+    "Côte d'Azur",
+    "Base d'aviation",
+    "Vestiges romains"
+   ]
+  },
+  {
+   "slug": "saint-herblain",
+   "name": "Saint-Herblain",
+   "prep": "à",
+   "region": "Pays de la Loire",
+   "regionSlug": "pays-de-la-loire",
+   "departement": "Loire-Atlantique (44)",
+   "population": 47000,
+   "profile": "moyenne",
+   "sectors": [
+    "commerce (Atlantis)",
+    "tertiaire",
+    "logistique",
+    "industrie",
+    "BTP"
+   ],
+   "features": [
+    "Centre commercial Atlantis",
+    "Nantes Métropole",
+    "Zone d'activité de l'Armor"
+   ]
+  },
+  {
+   "slug": "sevran",
+   "name": "Sevran",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Seine-Saint-Denis (93)",
+   "population": 51000,
+   "profile": "moyenne",
+   "sectors": [
+    "logistique",
+    "BTP",
+    "commerce",
+    "industrie légère",
+    "services"
+   ],
+   "features": [
+    "Aéroport CDG proche",
+    "Plaine de France",
+    "Canal de l'Ourcq"
+   ]
+  },
+  {
+   "slug": "saint-denis",
+   "name": "Saint-Denis",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Seine-Saint-Denis (93)",
+   "population": 113000,
+   "profile": "grande",
+   "sectors": [
+    "événementiel & sport",
+    "tertiaire (sièges sociaux)",
+    "BTP",
+    "commerce",
+    "industries culturelles"
+   ],
+   "features": [
+    "Stade de France",
+    "Basilique cathédrale",
+    "Plaine Saint-Denis"
+   ]
+  },
+  {
+   "slug": "aubervilliers",
+   "name": "Aubervilliers",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Seine-Saint-Denis (93)",
+   "population": 87000,
+   "profile": "grande",
+   "sectors": [
+    "logistique",
+    "BTP",
+    "tertiaire",
+    "industries créatives",
+    "commerce"
+   ],
+   "features": [
+    "Campus Condorcet",
+    "Plaine Saint-Denis",
+    "Métropole Grand Paris"
+   ]
+  },
+  {
+   "slug": "rueil-malmaison",
+   "name": "Rueil-Malmaison",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Hauts-de-Seine (92)",
+   "population": 78000,
+   "profile": "grande",
+   "sectors": [
+    "sièges sociaux",
+    "finance",
+    "tertiaire",
+    "commerce",
+    "industries pharmaceutiques"
+   ],
+   "features": [
+    "Schneider Electric",
+    "Sanofi siège",
+    "Quartier Rueil 2000"
+   ]
+  },
+  {
+   "slug": "neuilly-sur-seine",
+   "name": "Neuilly-sur-Seine",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Hauts-de-Seine (92)",
+   "population": 62000,
+   "profile": "grande",
+   "sectors": [
+    "finance",
+    "cabinets de conseil",
+    "sièges sociaux",
+    "immobilier de prestige",
+    "communication"
+   ],
+   "features": [
+    "Avenue Charles-de-Gaulle",
+    "L'Oréal proche",
+    "Quartier d'affaires premium"
+   ]
+  },
+  {
+   "slug": "bobigny",
+   "name": "Bobigny",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Seine-Saint-Denis (93)",
+   "population": 54000,
+   "profile": "moyenne",
+   "sectors": [
+    "administration publique",
+    "santé",
+    "BTP",
+    "commerce",
+    "enseignement supérieur"
+   ],
+   "features": [
+    "Préfecture du 93",
+    "CHU Avicenne",
+    "Université Sorbonne Paris Nord"
+   ]
+  },
+  {
+   "slug": "bondy",
+   "name": "Bondy",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Seine-Saint-Denis (93)",
+   "population": 54000,
+   "profile": "moyenne",
+   "sectors": [
+    "logistique",
+    "BTP",
+    "commerce",
+    "recherche (IRD)",
+    "services"
+   ],
+   "features": [
+    "IRD Centre France-Nord",
+    "Canal de l'Ourcq",
+    "RER E"
+   ]
+  },
+  {
+   "slug": "sartrouville",
+   "name": "Sartrouville",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Yvelines (78)",
+   "population": 53000,
+   "profile": "moyenne",
+   "sectors": [
+    "logistique",
+    "tertiaire",
+    "commerce",
+    "BTP",
+    "services"
+   ],
+   "features": [
+    "Boucle de la Seine",
+    "RER A",
+    "Yvelines Nord"
+   ]
+  },
+  {
+   "slug": "massy",
+   "name": "Massy",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Essonne (91)",
+   "population": 52000,
+   "profile": "moyenne",
+   "sectors": [
+    "tertiaire",
+    "tech & R&D",
+    "logistique TGV",
+    "commerce",
+    "enseignement supérieur"
+   ],
+   "features": [
+    "Gare TGV Massy",
+    "Campus Paris-Saclay proche",
+    "Atos siège"
+   ]
+  },
+  {
+   "slug": "saint-ouen-sur-seine",
+   "name": "Saint-Ouen-sur-Seine",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Seine-Saint-Denis (93)",
+   "population": 51000,
+   "profile": "moyenne",
+   "sectors": [
+    "mode & luxe",
+    "antiquités (Marché aux Puces)",
+    "industries créatives",
+    "tertiaire",
+    "commerce"
+   ],
+   "features": [
+    "Marché aux Puces",
+    "Docks de Saint-Ouen",
+    "Sièges Veolia, Alstom"
+   ]
+  },
+  {
+   "slug": "vincennes",
+   "name": "Vincennes",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Val-de-Marne (94)",
+   "population": 50000,
+   "profile": "moyenne",
+   "sectors": [
+    "tertiaire",
+    "commerce de proximité",
+    "tourisme",
+    "services aux entreprises",
+    "enseignement"
+   ],
+   "features": [
+    "Château de Vincennes",
+    "Bois de Vincennes",
+    "Hippodrome de Vincennes"
+   ]
+  },
+  {
+   "slug": "suresnes",
+   "name": "Suresnes",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Hauts-de-Seine (92)",
+   "population": 49000,
+   "profile": "moyenne",
+   "sectors": [
+    "santé (Hôpital Foch)",
+    "tertiaire",
+    "sièges sociaux",
+    "commerce",
+    "industries pharmaceutiques"
+   ],
+   "features": [
+    "Hôpital Foch",
+    "Mont Valérien",
+    "Sièges Servier, Capgemini"
+   ]
+  },
+  {
+   "slug": "choisy-le-roi",
+   "name": "Choisy-le-Roi",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Val-de-Marne (94)",
+   "population": 47000,
+   "profile": "moyenne",
+   "sectors": [
+    "logistique fluviale",
+    "industrie",
+    "commerce",
+    "BTP",
+    "services"
+   ],
+   "features": [
+    "Port fluvial",
+    "Vallée de la Seine",
+    "Métropole Grand Paris"
+   ]
+  },
+  {
+   "slug": "rosny-sous-bois",
+   "name": "Rosny-sous-Bois",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Seine-Saint-Denis (93)",
+   "population": 47000,
+   "profile": "moyenne",
+   "sectors": [
+    "commerce (Rosny 2)",
+    "tertiaire",
+    "logistique",
+    "BTP",
+    "services"
+   ],
+   "features": [
+    "Centre commercial Rosny 2",
+    "Sièges Gendarmerie nationale",
+    "RER E"
+   ]
+  },
+  {
+   "slug": "mantes-la-jolie",
+   "name": "Mantes-la-Jolie",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Yvelines (78)",
+   "population": 45000,
+   "profile": "moyenne",
+   "sectors": [
+    "industrie automobile",
+    "logistique vallée de Seine",
+    "BTP",
+    "commerce",
+    "services"
+   ],
+   "features": [
+    "Renault Flins proche",
+    "Vallée de la Seine",
+    "Yvelines Ouest"
+   ]
+  },
+  {
+   "slug": "alfortville",
+   "name": "Alfortville",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Val-de-Marne (94)",
+   "population": 45000,
+   "profile": "moyenne",
+   "sectors": [
+    "industrie pharmaceutique (Sanofi)",
+    "logistique",
+    "tertiaire",
+    "commerce",
+    "BTP"
+   ],
+   "features": [
+    "Sanofi Pasteur",
+    "Bord de Seine",
+    "Métropole Grand Paris"
+   ]
+  },
+  {
+   "slug": "puteaux",
+   "name": "Puteaux",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Hauts-de-Seine (92)",
+   "population": 44000,
+   "profile": "moyenne",
+   "sectors": [
+    "finance & sièges sociaux",
+    "tertiaire premium",
+    "tech",
+    "communication",
+    "services aux entreprises"
+   ],
+   "features": [
+    "La Défense",
+    "Tours du quartier d'affaires",
+    "Vinci, Engie sièges"
+   ]
+  },
+  {
+   "slug": "bagneux",
+   "name": "Bagneux",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Hauts-de-Seine (92)",
+   "population": 43000,
+   "profile": "moyenne",
+   "sectors": [
+    "tertiaire",
+    "BTP",
+    "commerce",
+    "services aux entreprises",
+    "industrie légère"
+   ],
+   "features": [
+    "Sièges France Télécom héritage",
+    "Vallée Sud Grand Paris",
+    "Ligne 4 prolongée"
+   ]
+  },
+  {
+   "slug": "garges-les-gonesse",
+   "name": "Garges-lès-Gonesse",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Val-d'Oise (95)",
+   "population": 42000,
+   "profile": "moyenne",
+   "sectors": [
+    "logistique aéroportuaire",
+    "BTP",
+    "commerce",
+    "industrie",
+    "services"
+   ],
+   "features": [
+    "Aéroport Le Bourget proche",
+    "Plaine de France",
+    "CDG voisin"
+   ]
+  },
+  {
+   "slug": "stains",
+   "name": "Stains",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Seine-Saint-Denis (93)",
+   "population": 39000,
+   "profile": "moyenne",
+   "sectors": [
+    "logistique",
+    "BTP",
+    "industrie",
+    "commerce",
+    "services"
+   ],
+   "features": [
+    "Cité-jardin patrimoniale",
+    "Plaine Commune",
+    "Métropole Grand Paris"
+   ]
+  },
+  {
+   "slug": "poissy",
+   "name": "Poissy",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Yvelines (78)",
+   "population": 37000,
+   "profile": "moyenne",
+   "sectors": [
+    "industrie automobile (Stellantis)",
+    "logistique",
+    "tertiaire",
+    "commerce",
+    "tourisme"
+   ],
+   "features": [
+    "Usine Stellantis Poissy",
+    "Boucle de la Seine",
+    "Collégiale Notre-Dame"
+   ]
+  },
+  {
+   "slug": "conflans-sainte-honorine",
+   "name": "Conflans-Sainte-Honorine",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Yvelines (78)",
+   "population": 35000,
+   "profile": "moyenne",
+   "sectors": [
+    "logistique fluviale",
+    "tourisme fluvial",
+    "tertiaire",
+    "commerce",
+    "BTP"
+   ],
+   "features": [
+    "Capitale de la batellerie",
+    "Confluent Seine-Oise",
+    "Yvelines Nord"
+   ]
+  },
+  {
+   "slug": "bagnolet",
+   "name": "Bagnolet",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Seine-Saint-Denis (93)",
+   "population": 35000,
+   "profile": "moyenne",
+   "sectors": [
+    "tertiaire",
+    "industries créatives",
+    "logistique",
+    "commerce",
+    "services"
+   ],
+   "features": [
+    "BNP Paribas tours",
+    "Métro ligne 3",
+    "Porte de Bagnolet"
+   ]
+  },
+  {
+   "slug": "athis-mons",
+   "name": "Athis-Mons",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Essonne (91)",
+   "population": 34000,
+   "profile": "moyenne",
+   "sectors": [
+    "logistique aéroportuaire",
+    "aéronautique",
+    "BTP",
+    "commerce",
+    "services"
+   ],
+   "features": [
+    "Aéroport Orly proche",
+    "DGAC ENAC",
+    "Vallée de la Seine"
+   ]
+  },
+  {
+   "slug": "houilles",
+   "name": "Houilles",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Yvelines (78)",
+   "population": 32000,
+   "profile": "moyenne",
+   "sectors": [
+    "tertiaire",
+    "commerce de proximité",
+    "BTP",
+    "services aux entreprises",
+    "logistique"
+   ],
+   "features": [
+    "Boucle de la Seine",
+    "RER A",
+    "Yvelines Nord-Est"
+   ]
+  },
+  {
+   "slug": "saint-cloud",
+   "name": "Saint-Cloud",
+   "prep": "à",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Hauts-de-Seine (92)",
+   "population": 29000,
+   "profile": "moyenne",
+   "sectors": [
+    "tertiaire premium",
+    "sièges sociaux (Dassault)",
+    "finance",
+    "tourisme",
+    "enseignement"
+   ],
+   "features": [
+    "Dassault Aviation siège",
+    "Domaine national de Saint-Cloud",
+    "Hippodrome"
+   ]
+  },
+  {
+   "slug": "le-chesnay-rocquencourt",
+   "name": "Le Chesnay-Rocquencourt",
+   "prep": "au",
+   "region": "Île-de-France",
+   "regionSlug": "ile-de-france",
+   "departement": "Yvelines (78)",
+   "population": 29000,
+   "profile": "moyenne",
+   "sectors": [
+    "tertiaire",
+    "recherche (Inria)",
+    "commerce",
+    "santé",
+    "enseignement"
+   ],
+   "features": [
+    "Inria Saclay-Versailles",
+    "Parc Versailles proche",
+    "Centre commercial Parly 2"
+   ]
+  },
+  {
+   "slug": "saint-paul",
+   "name": "Saint-Paul",
+   "prep": "à",
+   "region": "La Réunion",
+   "regionSlug": null,
+   "departement": "La Réunion (974)",
+   "population": 105000,
+   "profile": "grande",
+   "sectors": [
+    "tourisme balnéaire",
+    "agriculture (canne à sucre)",
+    "BTP",
+    "commerce",
+    "agroalimentaire"
+   ],
+   "features": [
+    "Plage de Saint-Paul",
+    "Cirque de Mafate",
+    "Marché forain emblématique"
+   ]
+  },
+  {
+   "slug": "saint-pierre",
+   "name": "Saint-Pierre",
+   "prep": "à",
+   "region": "La Réunion",
+   "regionSlug": null,
+   "departement": "La Réunion (974)",
+   "population": 85000,
+   "profile": "grande",
+   "sectors": [
+    "tourisme",
+    "agriculture & agroalimentaire",
+    "commerce",
+    "BTP",
+    "enseignement supérieur"
+   ],
+   "features": [
+    "Aéroport Pierrefonds",
+    "Université de La Réunion sud",
+    "Côte sud-ouest"
+   ]
+  },
+  {
+   "slug": "le-tampon",
+   "name": "Le Tampon",
+   "prep": "au",
+   "region": "La Réunion",
+   "regionSlug": null,
+   "departement": "La Réunion (974)",
+   "population": 79000,
+   "profile": "grande",
+   "sectors": [
+    "agriculture (cultures d'altitude)",
+    "tourisme volcanique",
+    "BTP",
+    "commerce",
+    "services"
+   ],
+   "features": [
+    "Plaine des Cafres",
+    "Volcan Piton de la Fournaise",
+    "Plaine des Palmistes"
+   ]
+  },
+  {
+   "slug": "fort-de-france",
+   "name": "Fort-de-France",
+   "prep": "à",
+   "region": "Martinique",
+   "regionSlug": null,
+   "departement": "Martinique (972)",
+   "population": 76000,
+   "profile": "grande",
+   "sectors": [
+    "logistique portuaire",
+    "commerce",
+    "tourisme",
+    "agroalimentaire (rhum, banane)",
+    "BTP"
+   ],
+   "features": [
+    "Port de Fort-de-France",
+    "Préfecture de la Martinique",
+    "Capitale économique"
+   ]
+  },
+  {
+   "slug": "mamoudzou",
+   "name": "Mamoudzou",
+   "prep": "à",
+   "region": "Mayotte",
+   "regionSlug": null,
+   "departement": "Mayotte (976)",
+   "population": 71000,
+   "profile": "grande",
+   "sectors": [
+    "administration",
+    "commerce",
+    "BTP",
+    "agriculture",
+    "services"
+   ],
+   "features": [
+    "Préfecture de Mayotte",
+    "Lagon de Mayotte",
+    "Capitale économique"
+   ]
+  },
+  {
+   "slug": "cayenne",
+   "name": "Cayenne",
+   "prep": "à",
+   "region": "Guyane",
+   "regionSlug": null,
+   "departement": "Guyane (973)",
+   "population": 62000,
+   "profile": "grande",
+   "sectors": [
+    "administration",
+    "spatial (Centre Spatial Guyanais proche)",
+    "commerce",
+    "BTP",
+    "services"
+   ],
+   "features": [
+    "Préfecture de la Guyane",
+    "Capitale spatiale française",
+    "Forêt amazonienne"
+   ]
+  },
+  {
+   "slug": "saint-andre",
+   "name": "Saint-André",
+   "prep": "à",
+   "region": "La Réunion",
+   "regionSlug": null,
+   "departement": "La Réunion (974)",
+   "population": 57000,
+   "profile": "moyenne",
+   "sectors": [
+    "agriculture (canne à sucre)",
+    "agroalimentaire",
+    "BTP",
+    "commerce",
+    "services"
+   ],
+   "features": [
+    "Distilleries de rhum",
+    "Côte est",
+    "Diversité culturelle"
+   ]
+  },
+  {
+   "slug": "saint-louis",
+   "name": "Saint-Louis",
+   "prep": "à",
+   "region": "La Réunion",
+   "regionSlug": null,
+   "departement": "La Réunion (974)",
+   "population": 53000,
+   "profile": "moyenne",
+   "sectors": [
+    "agriculture",
+    "agroalimentaire",
+    "BTP",
+    "commerce",
+    "services"
+   ],
+   "features": [
+    "Cirque de Cilaos proche",
+    "Sud sauvage",
+    "Sucrerie historique"
+   ]
+  },
+  {
+   "slug": "les-abymes",
+   "name": "Les Abymes",
+   "prep": "aux",
+   "region": "Guadeloupe",
+   "regionSlug": null,
+   "departement": "Guadeloupe (971)",
+   "population": 53000,
+   "profile": "moyenne",
+   "sectors": [
+    "logistique aéroportuaire",
+    "commerce",
+    "santé",
+    "BTP",
+    "services"
+   ],
+   "features": [
+    "Aéroport Pôle Caraïbes",
+    "Centre hospitalier universitaire",
+    "Première commune de Guadeloupe"
+   ]
+  },
+  {
+   "slug": "le-lamentin",
+   "name": "Le Lamentin",
+   "prep": "au",
+   "region": "Martinique",
+   "regionSlug": null,
+   "departement": "Martinique (972)",
+   "population": 39000,
+   "profile": "moyenne",
+   "sectors": [
+    "logistique aéroportuaire",
+    "agroalimentaire (banane)",
+    "commerce",
+    "BTP",
+    "industrie"
+   ],
+   "features": [
+    "Aéroport Aimé Césaire",
+    "Plaine du Lamentin",
+    "Zone industrielle"
+   ]
+  },
+  {
+   "slug": "saint-joseph",
+   "name": "Saint-Joseph",
+   "prep": "à",
+   "region": "La Réunion",
+   "regionSlug": null,
+   "departement": "La Réunion (974)",
+   "population": 39000,
+   "profile": "moyenne",
+   "sectors": [
+    "agriculture (vanille, fruits)",
+    "tourisme",
+    "BTP",
+    "commerce",
+    "pêche"
+   ],
+   "features": [
+    "Sud sauvage",
+    "Cap Méchant",
+    "Vanille Bourbon"
+   ]
+  },
+  {
+   "slug": "le-port",
+   "name": "Le Port",
+   "prep": "au",
+   "region": "La Réunion",
+   "regionSlug": null,
+   "departement": "La Réunion (974)",
+   "population": 35000,
+   "profile": "moyenne",
+   "sectors": [
+    "logistique portuaire",
+    "industrie",
+    "BTP",
+    "commerce",
+    "services"
+   ],
+   "features": [
+    "Port Réunion",
+    "Zone industrielle ZIR",
+    "Premier port français de l'océan Indien"
+   ]
+  },
+  {
+   "slug": "cagnes-sur-mer",
+   "name": "Cagnes-sur-Mer",
+   "prep": "à",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "regionSlug": "provence-alpes-cote-d-azur",
+   "departement": "Alpes-Maritimes (06)",
+   "population": 52000,
+   "profile": "moyenne",
+   "sectors": [
+    "tourisme balnéaire",
+    "commerce",
+    "BTP",
+    "art (Renoir)",
+    "agriculture (fleurs)"
+   ],
+   "features": [
+    "Hippodrome de la Côte d'Azur",
+    "Musée Renoir",
+    "Haut-de-Cagnes médiéval"
+   ]
+  },
+  {
+   "slug": "grasse",
+   "name": "Grasse",
+   "prep": "à",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "regionSlug": "provence-alpes-cote-d-azur",
+   "departement": "Alpes-Maritimes (06)",
+   "population": 52000,
+   "profile": "moyenne",
+   "sectors": [
+    "parfumerie & cosmétique",
+    "tourisme",
+    "agriculture (fleurs)",
+    "commerce",
+    "industrie chimique"
+   ],
+   "features": [
+    "Capitale mondiale du parfum",
+    "Maisons Fragonard, Galimard, Molinard",
+    "Patrimoine UNESCO"
+   ]
+  },
+  {
+   "slug": "aubagne",
+   "name": "Aubagne",
+   "prep": "à",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "regionSlug": "provence-alpes-cote-d-azur",
+   "departement": "Bouches-du-Rhône (13)",
+   "population": 47000,
+   "profile": "moyenne",
+   "sectors": [
+    "céramique (santons)",
+    "industrie",
+    "tourisme (Pagnol)",
+    "logistique",
+    "commerce"
+   ],
+   "features": [
+    "Pays de Marcel Pagnol",
+    "Santons d'Aubagne",
+    "Légion étrangère"
+   ]
+  },
+  {
+   "slug": "salon-de-provence",
+   "name": "Salon-de-Provence",
+   "prep": "à",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "regionSlug": "provence-alpes-cote-d-azur",
+   "departement": "Bouches-du-Rhône (13)",
+   "population": 45000,
+   "profile": "moyenne",
+   "sectors": [
+    "agriculture (huile d'olive)",
+    "défense (Patrouille de France)",
+    "tourisme",
+    "commerce",
+    "agroalimentaire"
+   ],
+   "features": [
+    "Patrouille de France",
+    "Maison de Nostradamus",
+    "Crau et Alpilles"
+   ]
+  },
+  {
+   "slug": "le-cannet",
+   "name": "Le Cannet",
+   "prep": "au",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "regionSlug": "provence-alpes-cote-d-azur",
+   "departement": "Alpes-Maritimes (06)",
+   "population": 43000,
+   "profile": "moyenne",
+   "sectors": [
+    "tourisme",
+    "immobilier de prestige",
+    "commerce",
+    "art (Bonnard)",
+    "services"
+   ],
+   "features": [
+    "Musée Bonnard",
+    "Vue sur Cannes",
+    "Quartiers résidentiels prisés"
+   ]
+  },
+  {
+   "slug": "martigues",
+   "name": "Martigues",
+   "prep": "à",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "regionSlug": "provence-alpes-cote-d-azur",
+   "departement": "Bouches-du-Rhône (13)",
+   "population": 49000,
+   "profile": "moyenne",
+   "sectors": [
+    "pétrochimie",
+    "logistique portuaire (Lavera)",
+    "tourisme",
+    "commerce",
+    "BTP"
+   ],
+   "features": [
+    "« Venise provençale »",
+    "Pôle pétrochimique",
+    "Étang de Berre"
+   ]
+  },
+  {
+   "slug": "arles",
+   "name": "Arles",
+   "prep": "à",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "regionSlug": "provence-alpes-cote-d-azur",
+   "departement": "Bouches-du-Rhône (13)",
+   "population": 53000,
+   "profile": "moyenne",
+   "sectors": [
+    "tourisme patrimonial",
+    "agriculture (Camargue)",
+    "photographie (Rencontres)",
+    "commerce",
+    "agroalimentaire"
+   ],
+   "features": [
+    "Arènes romaines UNESCO",
+    "Rencontres d'Arles",
+    "Camargue"
+   ]
+  },
+  {
+   "slug": "istres",
+   "name": "Istres",
+   "prep": "à",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "regionSlug": "provence-alpes-cote-d-azur",
+   "departement": "Bouches-du-Rhône (13)",
+   "population": 44000,
+   "profile": "moyenne",
+   "sectors": [
+    "défense aérienne",
+    "logistique",
+    "pétrochimie",
+    "commerce",
+    "BTP"
+   ],
+   "features": [
+    "Base aérienne 125",
+    "Étang de Berre",
+    "Pôle aéronautique militaire"
+   ]
+  },
+  {
+   "slug": "six-fours-les-plages",
+   "name": "Six-Fours-les-Plages",
+   "prep": "à",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "regionSlug": "provence-alpes-cote-d-azur",
+   "departement": "Var (83)",
+   "population": 35000,
+   "profile": "moyenne",
+   "sectors": [
+    "tourisme balnéaire",
+    "nautisme",
+    "BTP",
+    "commerce",
+    "services"
+   ],
+   "features": [
+    "Plages de la Méditerranée",
+    "Île des Embiez",
+    "Côte Varoise"
+   ]
+  },
+  {
+   "slug": "la-ciotat",
+   "name": "La Ciotat",
+   "prep": "à",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "regionSlug": "provence-alpes-cote-d-azur",
+   "departement": "Bouches-du-Rhône (13)",
+   "population": 35000,
+   "profile": "moyenne",
+   "sectors": [
+    "nautisme & yachting (chantiers)",
+    "tourisme",
+    "tech (La Ciotat Shipyards)",
+    "commerce",
+    "BTP"
+   ],
+   "features": [
+    "Berceau du cinéma (frères Lumière)",
+    "Chantiers navals de yachts",
+    "Calanques"
+   ]
+  },
+  {
+   "slug": "marignane",
+   "name": "Marignane",
+   "prep": "à",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "regionSlug": "provence-alpes-cote-d-azur",
+   "departement": "Bouches-du-Rhône (13)",
+   "population": 33000,
+   "profile": "moyenne",
+   "sectors": [
+    "aéronautique (Airbus Helicopters)",
+    "logistique aéroportuaire",
+    "tertiaire",
+    "commerce",
+    "BTP"
+   ],
+   "features": [
+    "Airbus Helicopters siège",
+    "Aéroport Marseille-Provence",
+    "Étang de Berre"
+   ]
+  },
+  {
+   "slug": "vitrolles",
+   "name": "Vitrolles",
+   "prep": "à",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "regionSlug": "provence-alpes-cote-d-azur",
+   "departement": "Bouches-du-Rhône (13)",
+   "population": 33000,
+   "profile": "moyenne",
+   "sectors": [
+    "logistique aéroportuaire",
+    "industrie",
+    "commerce",
+    "BTP",
+    "services"
+   ],
+   "features": [
+    "Aéroport Marseille-Provence",
+    "Zone d'activité des Estroublans",
+    "Étang de Berre"
+   ]
+  },
+  {
+   "slug": "saint-raphael",
+   "name": "Saint-Raphaël",
+   "prep": "à",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "regionSlug": "provence-alpes-cote-d-azur",
+   "departement": "Var (83)",
+   "population": 35000,
+   "profile": "moyenne",
+   "sectors": [
+    "tourisme balnéaire",
+    "nautisme",
+    "commerce",
+    "BTP",
+    "agriculture (vignobles)"
+   ],
+   "features": [
+    "Côte d'Azur Esterel",
+    "Massif de l'Esterel",
+    "Port de plaisance"
+   ]
+  },
+  {
+   "slug": "narbonne",
+   "name": "Narbonne",
+   "prep": "à",
+   "region": "Occitanie",
+   "regionSlug": "occitanie",
+   "departement": "Aude (11)",
+   "population": 55000,
+   "profile": "moyenne",
+   "sectors": [
+    "viticulture (Languedoc)",
+    "tourisme",
+    "logistique",
+    "commerce",
+    "BTP"
+   ],
+   "features": [
+    "Cathédrale Saint-Just",
+    "Canal de la Robine",
+    "Vignobles AOC Corbières"
+   ]
+  },
+  {
+   "slug": "albi",
+   "name": "Albi",
+   "prep": "à",
+   "region": "Occitanie",
+   "regionSlug": "occitanie",
+   "departement": "Tarn (81)",
+   "population": 49000,
+   "profile": "moyenne",
+   "sectors": [
+    "tourisme patrimonial",
+    "enseignement supérieur",
+    "agriculture",
+    "commerce",
+    "BTP"
+   ],
+   "features": [
+    "Cité épiscopale UNESCO",
+    "Musée Toulouse-Lautrec",
+    "École des Mines"
+   ]
+  },
+  {
+   "slug": "carcassonne",
+   "name": "Carcassonne",
+   "prep": "à",
+   "region": "Occitanie",
+   "regionSlug": "occitanie",
+   "departement": "Aude (11)",
+   "population": 47000,
+   "profile": "moyenne",
+   "sectors": [
+    "tourisme patrimonial",
+    "viticulture",
+    "agriculture",
+    "commerce",
+    "BTP"
+   ],
+   "features": [
+    "Cité médiévale UNESCO",
+    "Canal du Midi",
+    "Vignobles Cabardès"
+   ]
+  },
+  {
+   "slug": "sete",
+   "name": "Sète",
+   "prep": "à",
+   "region": "Occitanie",
+   "regionSlug": "occitanie",
+   "departement": "Hérault (34)",
+   "population": 45000,
+   "profile": "moyenne",
+   "sectors": [
+    "logistique portuaire",
+    "pêche",
+    "tourisme",
+    "aquaculture (Étang de Thau)",
+    "commerce"
+   ],
+   "features": [
+    "Port de Sète",
+    "Étang de Thau",
+    "Mont Saint-Clair"
+   ]
+  },
+  {
+   "slug": "castres",
+   "name": "Castres",
+   "prep": "à",
+   "region": "Occitanie",
+   "regionSlug": "occitanie",
+   "departement": "Tarn (81)",
+   "population": 43000,
+   "profile": "moyenne",
+   "sectors": [
+    "industrie pharmaceutique (Pierre Fabre)",
+    "textile",
+    "agroalimentaire",
+    "commerce",
+    "enseignement supérieur"
+   ],
+   "features": [
+    "Siège Pierre Fabre",
+    "ISIS Toulouse École",
+    "Vallée de l'Agout"
+   ]
+  },
+  {
+   "slug": "tarbes",
+   "name": "Tarbes",
+   "prep": "à",
+   "region": "Occitanie",
+   "regionSlug": "occitanie",
+   "departement": "Hautes-Pyrénées (65)",
+   "population": 40000,
+   "profile": "moyenne",
+   "sectors": [
+    "aéronautique (Tarmac Aerosave)",
+    "agriculture",
+    "tourisme pyrénéen",
+    "commerce",
+    "défense"
+   ],
+   "features": [
+    "Tarmac Aerosave (déconstruction avions)",
+    "Pyrénées",
+    "Haras national"
+   ]
+  },
+  {
+   "slug": "montauban",
+   "name": "Montauban",
+   "prep": "à",
+   "region": "Occitanie",
+   "regionSlug": "occitanie",
+   "departement": "Tarn-et-Garonne (82)",
+   "population": 61000,
+   "profile": "grande",
+   "sectors": [
+    "agriculture (fruits)",
+    "agroalimentaire",
+    "logistique",
+    "commerce",
+    "tourisme"
+   ],
+   "features": [
+    "Place Nationale",
+    "Pôle agroalimentaire (Boyer)",
+    "Bassin du Tarn"
+   ]
+  },
+  {
+   "slug": "agen",
+   "name": "Agen",
+   "prep": "à",
+   "region": "Nouvelle-Aquitaine",
+   "regionSlug": "nouvelle-aquitaine",
+   "departement": "Lot-et-Garonne (47)",
+   "population": 33000,
+   "profile": "moyenne",
+   "sectors": [
+    "agriculture (pruneau d'Agen)",
+    "agroalimentaire",
+    "commerce",
+    "tourisme",
+    "BTP"
+   ],
+   "features": [
+    "Pruneau d'Agen IGP",
+    "Pont-canal d'Agen",
+    "Vallée de la Garonne"
+   ]
+  },
+  {
+   "slug": "vaulx-en-velin",
+   "name": "Vaulx-en-Velin",
+   "prep": "à",
+   "region": "Auvergne-Rhône-Alpes",
+   "regionSlug": "auvergne-rhone-alpes",
+   "departement": "Rhône (69)",
+   "population": 53000,
+   "profile": "moyenne",
+   "sectors": [
+    "ingénierie (ENTPE)",
+    "industrie",
+    "logistique",
+    "BTP",
+    "commerce"
+   ],
+   "features": [
+    "ENTPE école d'ingénieurs",
+    "Carré de Soie",
+    "Métropole de Lyon"
+   ]
+  },
+  {
+   "slug": "saint-priest",
+   "name": "Saint-Priest",
+   "prep": "à",
+   "region": "Auvergne-Rhône-Alpes",
+   "regionSlug": "auvergne-rhone-alpes",
+   "departement": "Rhône (69)",
+   "population": 46000,
+   "profile": "moyenne",
+   "sectors": [
+    "industrie (Volvo Trucks)",
+    "logistique",
+    "tertiaire",
+    "commerce",
+    "BTP"
+   ],
+   "features": [
+    "Renault Trucks-Volvo",
+    "Aéroport Saint-Exupéry proche",
+    "Métropole de Lyon"
+   ]
+  },
+  {
+   "slug": "caluire-et-cuire",
+   "name": "Caluire-et-Cuire",
+   "prep": "à",
+   "region": "Auvergne-Rhône-Alpes",
+   "regionSlug": "auvergne-rhone-alpes",
+   "departement": "Rhône (69)",
+   "population": 43000,
+   "profile": "moyenne",
+   "sectors": [
+    "tertiaire",
+    "santé",
+    "commerce",
+    "BTP",
+    "services"
+   ],
+   "features": [
+    "Confluent Saône-Rhône",
+    "Métropole de Lyon nord",
+    "Quartiers résidentiels"
+   ]
+  },
+  {
+   "slug": "bourg-en-bresse",
+   "name": "Bourg-en-Bresse",
+   "prep": "à",
+   "region": "Auvergne-Rhône-Alpes",
+   "regionSlug": "auvergne-rhone-alpes",
+   "departement": "Ain (01)",
+   "population": 42000,
+   "profile": "moyenne",
+   "sectors": [
+    "agroalimentaire (volaille de Bresse)",
+    "industrie automobile (Renault Trucks)",
+    "logistique",
+    "commerce",
+    "tourisme"
+   ],
+   "features": [
+    "Volaille de Bresse AOC",
+    "Monastère royal de Brou",
+    "Renault Trucks Bourg"
+   ]
+  },
+  {
+   "slug": "annemasse",
+   "name": "Annemasse",
+   "prep": "à",
+   "region": "Auvergne-Rhône-Alpes",
+   "regionSlug": "auvergne-rhone-alpes",
+   "departement": "Haute-Savoie (74)",
+   "population": 37000,
+   "profile": "moyenne",
+   "sectors": [
+    "logistique transfrontalière (Suisse)",
+    "tertiaire",
+    "commerce",
+    "BTP",
+    "services aux entreprises"
+   ],
+   "features": [
+    "Frontière avec Genève",
+    "Léman Express",
+    "Bassin franco-genevois"
+   ]
+  },
+  {
+   "slug": "echirolles",
+   "name": "Échirolles",
+   "prep": "à",
+   "region": "Auvergne-Rhône-Alpes",
+   "regionSlug": "auvergne-rhone-alpes",
+   "departement": "Isère (38)",
+   "population": 37000,
+   "profile": "moyenne",
+   "sectors": [
+    "microélectronique (STMicroelectronics)",
+    "industrie",
+    "commerce",
+    "BTP",
+    "recherche"
+   ],
+   "features": [
+    "STMicroelectronics",
+    "Métropole grenobloise",
+    "Massif du Vercors"
+   ]
+  },
+  {
+   "slug": "bron",
+   "name": "Bron",
+   "prep": "à",
+   "region": "Auvergne-Rhône-Alpes",
+   "regionSlug": "auvergne-rhone-alpes",
+   "departement": "Rhône (69)",
+   "population": 42000,
+   "profile": "moyenne",
+   "sectors": [
+    "santé (Hospices Civils Lyon)",
+    "tertiaire",
+    "enseignement supérieur",
+    "commerce",
+    "BTP"
+   ],
+   "features": [
+    "Hôpital neurologique",
+    "Université Lyon 2",
+    "Métropole de Lyon est"
+   ]
+  },
+  {
+   "slug": "vienne",
+   "name": "Vienne",
+   "prep": "à",
+   "region": "Auvergne-Rhône-Alpes",
+   "regionSlug": "auvergne-rhone-alpes",
+   "departement": "Isère (38)",
+   "population": 29000,
+   "profile": "moyenne",
+   "sectors": [
+    "tourisme patrimonial",
+    "jazz (Festival)",
+    "agriculture & viticulture",
+    "commerce",
+    "BTP"
+   ],
+   "features": [
+    "Théâtre antique",
+    "Jazz à Vienne festival",
+    "Côtes du Rhône"
+   ]
+  },
+  {
+   "slug": "vannes",
+   "name": "Vannes",
+   "prep": "à",
+   "region": "Bretagne",
+   "regionSlug": "bretagne",
+   "departement": "Morbihan (56)",
+   "population": 54000,
+   "profile": "moyenne",
+   "sectors": [
+    "tourisme",
+    "agroalimentaire",
+    "numérique",
+    "enseignement supérieur",
+    "nautisme"
+   ],
+   "features": [
+    "Golfe du Morbihan",
+    "Vieille ville à colombages",
+    "Université Bretagne Sud"
+   ]
+  },
+  {
+   "slug": "saint-brieuc",
+   "name": "Saint-Brieuc",
+   "prep": "à",
+   "region": "Bretagne",
+   "regionSlug": "bretagne",
+   "departement": "Côtes-d'Armor (22)",
+   "population": 44000,
+   "profile": "moyenne",
+   "sectors": [
+    "agroalimentaire (porcs, légumes)",
+    "tourisme",
+    "logistique portuaire",
+    "commerce",
+    "BTP"
+   ],
+   "features": [
+    "Baie de Saint-Brieuc",
+    "Préfecture des Côtes-d'Armor",
+    "Pôle agroalimentaire"
+   ]
+  },
+  {
+   "slug": "saint-malo",
+   "name": "Saint-Malo",
+   "prep": "à",
+   "region": "Bretagne",
+   "regionSlug": "bretagne",
+   "departement": "Ille-et-Vilaine (35)",
+   "population": 47000,
+   "profile": "moyenne",
+   "sectors": [
+    "tourisme balnéaire & patrimonial",
+    "logistique portuaire (transmanche)",
+    "agroalimentaire",
+    "pêche",
+    "commerce"
+   ],
+   "features": [
+    "Cité corsaire intra-muros",
+    "Liaisons transmanche (Brittany Ferries)",
+    "Baie du Mont-Saint-Michel"
+   ]
+  },
+  {
+   "slug": "reze",
+   "name": "Rezé",
+   "prep": "à",
+   "region": "Pays de la Loire",
+   "regionSlug": "pays-de-la-loire",
+   "departement": "Loire-Atlantique (44)",
+   "population": 44000,
+   "profile": "moyenne",
+   "sectors": [
+    "tertiaire",
+    "industrie",
+    "BTP",
+    "commerce",
+    "services"
+   ],
+   "features": [
+    "Maison Radieuse Le Corbusier",
+    "Nantes Métropole sud",
+    "Bord de Loire"
+   ]
+  },
+  {
+   "slug": "la-roche-sur-yon",
+   "name": "La Roche-sur-Yon",
+   "prep": "à",
+   "region": "Pays de la Loire",
+   "regionSlug": "pays-de-la-loire",
+   "departement": "Vendée (85)",
+   "population": 53000,
+   "profile": "moyenne",
+   "sectors": [
+    "agroalimentaire (Vendée)",
+    "industrie automobile",
+    "commerce",
+    "tourisme",
+    "logistique"
+   ],
+   "features": [
+    "Préfecture de la Vendée",
+    "Place Napoléon",
+    "Pôle agroalimentaire vendéen"
+   ]
+  },
+  {
+   "slug": "laval",
+   "name": "Laval",
+   "prep": "à",
+   "region": "Pays de la Loire",
+   "regionSlug": "pays-de-la-loire",
+   "departement": "Mayenne (53)",
+   "population": 50000,
+   "profile": "moyenne",
+   "sectors": [
+    "réalité virtuelle (Laval Virtual)",
+    "agroalimentaire",
+    "industrie",
+    "commerce",
+    "enseignement supérieur"
+   ],
+   "features": [
+    "Laval Virtual (RV/RA)",
+    "Château de Laval",
+    "Vallée de la Mayenne"
+   ]
+  },
+  {
+   "slug": "saumur",
+   "name": "Saumur",
+   "prep": "à",
+   "region": "Pays de la Loire",
+   "regionSlug": "pays-de-la-loire",
+   "departement": "Maine-et-Loire (49)",
+   "population": 27000,
+   "profile": "moyenne",
+   "sectors": [
+    "viticulture (Saumur-Champigny)",
+    "tourisme patrimonial",
+    "cavalerie (École Cadre Noir)",
+    "agroalimentaire",
+    "commerce"
+   ],
+   "features": [
+    "Cadre Noir de Saumur",
+    "Vignobles Saumur-Champigny",
+    "Châteaux de la Loire"
+   ]
+  },
+  {
+   "slug": "chartres",
+   "name": "Chartres",
+   "prep": "à",
+   "region": "Centre-Val de Loire",
+   "regionSlug": "centre-val-de-loire",
+   "departement": "Eure-et-Loir (28)",
+   "population": 39000,
+   "profile": "moyenne",
+   "sectors": [
+    "cosmétique (Cosmetic Valley)",
+    "pharmacie",
+    "tourisme patrimonial",
+    "agroalimentaire",
+    "commerce"
+   ],
+   "features": [
+    "Cathédrale UNESCO",
+    "Cosmetic Valley pôle",
+    "Beauce céréalière"
+   ]
+  },
+  {
+   "slug": "blois",
+   "name": "Blois",
+   "prep": "à",
+   "region": "Centre-Val de Loire",
+   "regionSlug": "centre-val-de-loire",
+   "departement": "Loir-et-Cher (41)",
+   "population": 46000,
+   "profile": "moyenne",
+   "sectors": [
+    "tourisme patrimonial",
+    "cosmétique",
+    "agroalimentaire (chocolat Poulain)",
+    "commerce",
+    "enseignement supérieur"
+   ],
+   "features": [
+    "Château de Blois",
+    "Châteaux de la Loire",
+    "Maison de la Magie"
+   ]
+  },
+  {
+   "slug": "chateauroux",
+   "name": "Châteauroux",
+   "prep": "à",
+   "region": "Centre-Val de Loire",
+   "regionSlug": "centre-val-de-loire",
+   "departement": "Indre (36)",
+   "population": 43000,
+   "profile": "moyenne",
+   "sectors": [
+    "logistique (centre de la France)",
+    "défense",
+    "industrie automobile (équipementiers)",
+    "commerce",
+    "BTP"
+   ],
+   "features": [
+    "Aéroport Châteauroux Centre",
+    "Centre logistique national",
+    "Berry"
+   ]
+  },
+  {
+   "slug": "vierzon",
+   "name": "Vierzon",
+   "prep": "à",
+   "region": "Centre-Val de Loire",
+   "regionSlug": "centre-val-de-loire",
+   "departement": "Cher (18)",
+   "population": 26000,
+   "profile": "moyenne",
+   "sectors": [
+    "logistique (carrefour autoroutier)",
+    "industrie",
+    "commerce",
+    "BTP",
+    "services"
+   ],
+   "features": [
+    "Carrefour A20/A71",
+    "Vallée du Cher",
+    "Berry"
+   ]
+  },
+  {
+   "slug": "joue-les-tours",
+   "name": "Joué-lès-Tours",
+   "prep": "à",
+   "region": "Centre-Val de Loire",
+   "regionSlug": "centre-val-de-loire",
+   "departement": "Indre-et-Loire (37)",
+   "population": 38000,
+   "profile": "moyenne",
+   "sectors": [
+    "tertiaire",
+    "industrie",
+    "commerce",
+    "BTP",
+    "services"
+   ],
+   "features": [
+    "Métropole de Tours sud",
+    "Vallée du Cher",
+    "Centre commercial régional"
+   ]
+  },
+  {
+   "slug": "dreux",
+   "name": "Dreux",
+   "prep": "à",
+   "region": "Centre-Val de Loire",
+   "regionSlug": "centre-val-de-loire",
+   "departement": "Eure-et-Loir (28)",
+   "population": 31000,
+   "profile": "moyenne",
+   "sectors": [
+    "industrie pharmaceutique",
+    "logistique",
+    "agroalimentaire",
+    "commerce",
+    "BTP"
+   ],
+   "features": [
+    "Beffroi historique",
+    "Pôle Pharma Centre-Val de Loire",
+    "Vallée de l'Eure"
+   ]
+  },
+  {
+   "slug": "valenciennes",
+   "name": "Valenciennes",
+   "prep": "à",
+   "region": "Hauts-de-France",
+   "regionSlug": "hauts-de-france",
+   "departement": "Nord (59)",
+   "population": 43000,
+   "profile": "moyenne",
+   "sectors": [
+    "industrie ferroviaire (Alstom)",
+    "industrie automobile (Toyota)",
+    "numérique (Serre Numérique)",
+    "logistique",
+    "enseignement supérieur"
+   ],
+   "features": [
+    "Alstom Valenciennes",
+    "Toyota Onnaing voisin",
+    "Serre Numérique campus"
+   ]
+  },
+  {
+   "slug": "lens",
+   "name": "Lens",
+   "prep": "à",
+   "region": "Hauts-de-France",
+   "regionSlug": "hauts-de-france",
+   "departement": "Pas-de-Calais (62)",
+   "population": 31000,
+   "profile": "moyenne",
+   "sectors": [
+    "tourisme culturel (Louvre-Lens)",
+    "sport business (RC Lens)",
+    "commerce",
+    "BTP",
+    "services"
+   ],
+   "features": [
+    "Louvre-Lens",
+    "RC Lens (Stade Bollaert)",
+    "Bassin minier UNESCO"
+   ]
+  },
+  {
+   "slug": "boulogne-sur-mer",
+   "name": "Boulogne-sur-Mer",
+   "prep": "à",
+   "region": "Hauts-de-France",
+   "regionSlug": "hauts-de-france",
+   "departement": "Pas-de-Calais (62)",
+   "population": 41000,
+   "profile": "moyenne",
+   "sectors": [
+    "pêche (1er port de pêche français)",
+    "agroalimentaire",
+    "logistique portuaire",
+    "tourisme",
+    "commerce"
+   ],
+   "features": [
+    "1er port de pêche français",
+    "Capécure pôle agroalimentaire",
+    "Nausicaá centre national mer"
+   ]
+  },
+  {
+   "slug": "arras",
+   "name": "Arras",
+   "prep": "à",
+   "region": "Hauts-de-France",
+   "regionSlug": "hauts-de-france",
+   "departement": "Pas-de-Calais (62)",
+   "population": 41000,
+   "profile": "moyenne",
+   "sectors": [
+    "tourisme patrimonial",
+    "agroalimentaire",
+    "logistique",
+    "commerce",
+    "enseignement supérieur"
+   ],
+   "features": [
+    "Places baroques UNESCO",
+    "Mémorial de Vimy",
+    "Boves souterraines"
+   ]
+  },
+  {
+   "slug": "bethune",
+   "name": "Béthune",
+   "prep": "à",
+   "region": "Hauts-de-France",
+   "regionSlug": "hauts-de-france",
+   "departement": "Pas-de-Calais (62)",
+   "population": 24000,
+   "profile": "moyenne",
+   "sectors": [
+    "logistique",
+    "industrie",
+    "commerce",
+    "BTP",
+    "services"
+   ],
+   "features": [
+    "Beffroi UNESCO",
+    "Bassin minier",
+    "Carrefour ferroviaire"
+   ]
+  },
+  {
+   "slug": "cambrai",
+   "name": "Cambrai",
+   "prep": "à",
+   "region": "Hauts-de-France",
+   "regionSlug": "hauts-de-france",
+   "departement": "Nord (59)",
+   "population": 32000,
+   "profile": "moyenne",
+   "sectors": [
+    "agroalimentaire (bêtises de Cambrai)",
+    "industrie textile",
+    "logistique",
+    "commerce",
+    "BTP"
+   ],
+   "features": [
+    "Bêtises de Cambrai",
+    "Cathédrale Notre-Dame",
+    "Cambrésis céréalier"
+   ]
+  },
+  {
+   "slug": "compiegne",
+   "name": "Compiègne",
+   "prep": "à",
+   "region": "Hauts-de-France",
+   "regionSlug": "hauts-de-france",
+   "departement": "Oise (60)",
+   "population": 40000,
+   "profile": "moyenne",
+   "sectors": [
+    "enseignement supérieur (UTC)",
+    "industrie pharmaceutique",
+    "logistique",
+    "tourisme",
+    "commerce"
+   ],
+   "features": [
+    "UTC Université de Technologie",
+    "Château impérial",
+    "Forêt de Compiègne"
+   ]
+  },
+  {
+   "slug": "chalons-en-champagne",
+   "name": "Châlons-en-Champagne",
+   "prep": "à",
+   "region": "Grand Est",
+   "regionSlug": "grand-est",
+   "departement": "Marne (51)",
+   "population": 44000,
+   "profile": "moyenne",
+   "sectors": [
+    "administration (préfecture région)",
+    "agriculture (champagne)",
+    "défense",
+    "commerce",
+    "enseignement supérieur"
+   ],
+   "features": [
+    "Préfecture Grand Est",
+    "École Nationale des Arts du Cirque",
+    "Cathédrale Saint-Étienne"
+   ]
+  },
+  {
+   "slug": "saint-dizier",
+   "name": "Saint-Dizier",
+   "prep": "à",
+   "region": "Grand Est",
+   "regionSlug": "grand-est",
+   "departement": "Haute-Marne (52)",
+   "population": 24000,
+   "profile": "moyenne",
+   "sectors": [
+    "fonderie & métallurgie",
+    "défense",
+    "logistique",
+    "commerce",
+    "BTP"
+   ],
+   "features": [
+    "Pôle fonderie historique",
+    "Lac du Der voisin",
+    "Vallée de la Marne"
+   ]
+  },
+  {
+   "slug": "charleville-mezieres",
+   "name": "Charleville-Mézières",
+   "prep": "à",
+   "region": "Grand Est",
+   "regionSlug": "grand-est",
+   "departement": "Ardennes (08)",
+   "population": 46000,
+   "profile": "moyenne",
+   "sectors": [
+    "métallurgie",
+    "agriculture",
+    "tourisme (Festival des Marionnettes)",
+    "commerce",
+    "BTP"
+   ],
+   "features": [
+    "Festival mondial des Marionnettes",
+    "Place Ducale",
+    "Pays Rimbaud"
+   ]
+  },
+  {
+   "slug": "epinal",
+   "name": "Épinal",
+   "prep": "à",
+   "region": "Grand Est",
+   "regionSlug": "grand-est",
+   "departement": "Vosges (88)",
+   "population": 32000,
+   "profile": "moyenne",
+   "sectors": [
+    "imprimerie & édition (image d'Épinal)",
+    "industrie textile",
+    "tourisme",
+    "commerce",
+    "BTP"
+   ],
+   "features": [
+    "Imagerie d'Épinal",
+    "Vallée de la Moselle",
+    "Massif des Vosges"
+   ]
+  },
+  {
+   "slug": "thionville",
+   "name": "Thionville",
+   "prep": "à",
+   "region": "Grand Est",
+   "regionSlug": "grand-est",
+   "departement": "Moselle (57)",
+   "population": 41000,
+   "profile": "moyenne",
+   "sectors": [
+    "logistique transfrontalière (Luxembourg)",
+    "industrie sidérurgique",
+    "tertiaire",
+    "commerce",
+    "BTP"
+   ],
+   "features": [
+    "Frontière luxembourgeoise",
+    "Vallée de la Moselle",
+    "Bassin sidérurgique"
+   ]
+  },
+  {
+   "slug": "evreux",
+   "name": "Évreux",
+   "prep": "à",
+   "region": "Normandie",
+   "regionSlug": "normandie",
+   "departement": "Eure (27)",
+   "population": 47000,
+   "profile": "moyenne",
+   "sectors": [
+    "industrie pharmaceutique (Glaxo)",
+    "logistique",
+    "défense aérienne",
+    "commerce",
+    "agroalimentaire"
+   ],
+   "features": [
+    "Cathédrale Notre-Dame",
+    "Base aérienne 105",
+    "Préfecture de l'Eure"
+   ]
+  },
+  {
+   "slug": "cherbourg-en-cotentin",
+   "name": "Cherbourg-en-Cotentin",
+   "prep": "à",
+   "region": "Normandie",
+   "regionSlug": "normandie",
+   "departement": "Manche (50)",
+   "population": 78000,
+   "profile": "grande",
+   "sectors": [
+    "marine & défense (sous-marins Naval Group)",
+    "énergies marines",
+    "logistique transmanche",
+    "tourisme",
+    "agroalimentaire"
+   ],
+   "features": [
+    "Naval Group (sous-marins nucléaires)",
+    "Cité de la Mer",
+    "Port transmanche"
+   ]
+  },
+  {
+   "slug": "lisieux",
+   "name": "Lisieux",
+   "prep": "à",
+   "region": "Normandie",
+   "regionSlug": "normandie",
+   "departement": "Calvados (14)",
+   "population": 20000,
+   "profile": "moyenne",
+   "sectors": [
+    "agroalimentaire (cidre, fromage)",
+    "tourisme religieux (Sainte-Thérèse)",
+    "commerce",
+    "BTP",
+    "services"
+   ],
+   "features": [
+    "Basilique Sainte-Thérèse",
+    "Pays d'Auge",
+    "Route du Cidre"
+   ]
+  },
+  {
+   "slug": "dieppe",
+   "name": "Dieppe",
+   "prep": "à",
+   "region": "Normandie",
+   "regionSlug": "normandie",
+   "departement": "Seine-Maritime (76)",
+   "population": 28000,
+   "profile": "moyenne",
+   "sectors": [
+    "logistique portuaire",
+    "pêche",
+    "tourisme balnéaire",
+    "agroalimentaire",
+    "commerce"
+   ],
+   "features": [
+    "Port de Dieppe",
+    "Falaises de la Côte d'Albâtre",
+    "Liaisons transmanche"
+   ]
+  },
+  {
+   "slug": "vernon",
+   "name": "Vernon",
+   "prep": "à",
+   "region": "Normandie",
+   "regionSlug": "normandie",
+   "departement": "Eure (27)",
+   "population": 24000,
+   "profile": "moyenne",
+   "sectors": [
+    "aérospatial (ArianeGroup)",
+    "tourisme (Giverny)",
+    "commerce",
+    "agriculture",
+    "BTP"
+   ],
+   "features": [
+    "ArianeGroup propulsion",
+    "Giverny (Monet)",
+    "Vallée de la Seine"
+   ]
+  },
+  {
+   "slug": "chalon-sur-saone",
+   "name": "Chalon-sur-Saône",
+   "prep": "à",
+   "region": "Bourgogne-Franche-Comté",
+   "regionSlug": "bourgogne-franche-comte",
+   "departement": "Saône-et-Loire (71)",
+   "population": 45000,
+   "profile": "moyenne",
+   "sectors": [
+    "photographie (berceau Niépce)",
+    "industrie (Kodak héritage)",
+    "logistique fluviale",
+    "viticulture",
+    "commerce"
+   ],
+   "features": [
+    "Musée Nicéphore Niépce",
+    "Port fluvial",
+    "Vignobles de la Côte Chalonnaise"
+   ]
+  },
+  {
+   "slug": "macon",
+   "name": "Mâcon",
+   "prep": "à",
+   "region": "Bourgogne-Franche-Comté",
+   "regionSlug": "bourgogne-franche-comte",
+   "departement": "Saône-et-Loire (71)",
+   "population": 33000,
+   "profile": "moyenne",
+   "sectors": [
+    "viticulture (Mâcon-Villages, Pouilly-Fuissé)",
+    "tourisme œnologique",
+    "agroalimentaire",
+    "commerce",
+    "BTP"
+   ],
+   "features": [
+    "Vignobles du Mâconnais",
+    "Pouilly-Fuissé AOC",
+    "Pont Saint-Laurent"
+   ]
+  },
+  {
+   "slug": "brive-la-gaillarde",
+   "name": "Brive-la-Gaillarde",
+   "prep": "à",
+   "region": "Nouvelle-Aquitaine",
+   "regionSlug": "nouvelle-aquitaine",
+   "departement": "Corrèze (19)",
+   "population": 47000,
+   "profile": "moyenne",
+   "sectors": [
+    "agroalimentaire (foie gras)",
+    "logistique",
+    "enseignement supérieur",
+    "commerce",
+    "BTP"
+   ],
+   "features": [
+    "Foire du Livre",
+    "CAB Brive rugby",
+    "Carrefour Limousin / Périgord"
+   ]
+  },
+  {
+   "slug": "angouleme",
+   "name": "Angoulême",
+   "prep": "à",
+   "region": "Nouvelle-Aquitaine",
+   "regionSlug": "nouvelle-aquitaine",
+   "departement": "Charente (16)",
+   "population": 41000,
+   "profile": "moyenne",
+   "sectors": [
+    "industries créatives (BD, animation)",
+    "imagerie numérique",
+    "tourisme",
+    "agroalimentaire (cognac)",
+    "commerce"
+   ],
+   "features": [
+    "Festival International de la BD",
+    "Cité de la BD et de l'Image",
+    "Pôle Magelis"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "slug": "ile-de-france",
+   "name": "Île-de-France",
+   "capital": "Paris",
+   "topSectors": [
+    "finance",
+    "tech & startups",
+    "conseil",
+    "luxe",
+    "médias"
+   ]
+  },
+  {
+   "slug": "auvergne-rhone-alpes",
+   "name": "Auvergne-Rhône-Alpes",
+   "capital": "Lyon",
+   "topSectors": [
+    "santé & biotech",
+    "numérique",
+    "industrie",
+    "tourisme alpin",
+    "gastronomie"
+   ]
+  },
+  {
+   "slug": "provence-alpes-cote-d-azur",
+   "name": "Provence-Alpes-Côte d'Azur",
+   "capital": "Marseille",
+   "topSectors": [
+    "tourisme",
+    "tech (Sophia Antipolis)",
+    "logistique portuaire",
+    "immobilier de prestige",
+    "santé"
+   ]
+  },
+  {
+   "slug": "occitanie",
+   "name": "Occitanie",
+   "capital": "Toulouse",
+   "topSectors": [
+    "aéronautique & spatial",
+    "santé",
+    "agroalimentaire",
+    "tourisme",
+    "viticulture"
+   ]
+  },
+  {
+   "slug": "nouvelle-aquitaine",
+   "name": "Nouvelle-Aquitaine",
+   "capital": "Bordeaux",
+   "topSectors": [
+    "viticulture",
+    "aéronautique",
+    "tourisme",
+    "agroalimentaire",
+    "numérique"
+   ]
+  },
+  {
+   "slug": "hauts-de-france",
+   "name": "Hauts-de-France",
+   "capital": "Lille",
+   "topSectors": [
+    "e-commerce (OVH, La Redoute)",
+    "logistique transfrontalière",
+    "industrie",
+    "textile",
+    "agroalimentaire"
+   ]
+  },
+  {
+   "slug": "grand-est",
+   "name": "Grand Est",
+   "capital": "Strasbourg",
+   "topSectors": [
+    "logistique transfrontalière",
+    "industrie pharmaceutique",
+    "champagne & viticulture",
+    "horlogerie",
+    "industrie automobile"
+   ]
+  },
+  {
+   "slug": "pays-de-la-loire",
+   "name": "Pays de la Loire",
+   "capital": "Nantes",
+   "topSectors": [
+    "numérique (Nantes)",
+    "agroalimentaire",
+    "industrie navale",
+    "tourisme",
+    "biotech"
+   ]
+  },
+  {
+   "slug": "bretagne",
+   "name": "Bretagne",
+   "capital": "Rennes",
+   "topSectors": [
+    "cybersécurité (Rennes)",
+    "agroalimentaire",
+    "marine & défense (Brest)",
+    "tourisme",
+    "numérique"
+   ]
+  },
+  {
+   "slug": "normandie",
+   "name": "Normandie",
+   "capital": "Rouen",
+   "topSectors": [
+    "logistique portuaire (Le Havre, Rouen)",
+    "industrie pharmaceutique",
+    "agroalimentaire",
+    "tourisme mémoriel",
+    "pétrochimie"
+   ]
+  },
+  {
+   "slug": "centre-val-de-loire",
+   "name": "Centre-Val de Loire",
+   "capital": "Orléans",
+   "topSectors": [
+    "cosmétique & pharma (Cosmetic Valley)",
+    "tourisme (châteaux de la Loire)",
+    "logistique",
+    "agroalimentaire",
+    "pharmacie"
+   ]
+  },
+  {
+   "slug": "bourgogne-franche-comte",
+   "name": "Bourgogne-Franche-Comté",
+   "capital": "Dijon",
+   "topSectors": [
+    "viticulture (Bourgogne)",
+    "horlogerie & microtechniques",
+    "industrie automobile",
+    "agroalimentaire",
+    "tourisme"
+   ]
+  },
+  {
+   "slug": "corse",
+   "name": "Corse",
+   "capital": "Ajaccio",
+   "topSectors": [
+    "tourisme",
+    "agroalimentaire (charcuterie, fromages)",
+    "BTP",
+    "commerce",
+    "viticulture"
+   ]
+  }
+ ],
+ "sizes": [
+  {
+   "slug": "10-49-salaries",
+   "label": "10 à 49 salariés",
+   "short": "petite entreprise"
+  },
+  {
+   "slug": "50-249-salaries",
+   "label": "50 à 249 salariés",
+   "short": "PME"
+  },
+  {
+   "slug": "250-salaries-et-plus",
+   "label": "250 salariés et plus",
+   "short": "ETI"
+  }
+ ],
+ "expertises": [
+  {
+   "slug": "react-native",
+   "name": "React Native",
+   "category": "mobile"
+  },
+  {
+   "slug": "flutter",
+   "name": "Flutter",
+   "category": "mobile"
+  },
+  {
+   "slug": "swift-ios",
+   "name": "Swift / iOS",
+   "category": "mobile"
+  },
+  {
+   "slug": "kotlin-android",
+   "name": "Kotlin / Android",
+   "category": "mobile"
+  },
+  {
+   "slug": "react",
+   "name": "React",
+   "category": "front"
+  },
+  {
+   "slug": "nextjs",
+   "name": "Next.js",
+   "category": "front"
+  },
+  {
+   "slug": "vuejs",
+   "name": "Vue.js",
+   "category": "front"
+  },
+  {
+   "slug": "angular",
+   "name": "Angular",
+   "category": "front"
+  },
+  {
+   "slug": "nodejs",
+   "name": "Node.js",
+   "category": "back"
+  },
+  {
+   "slug": "python-django",
+   "name": "Python / Django",
+   "category": "back"
+  },
+  {
+   "slug": "laravel",
+   "name": "Laravel (PHP)",
+   "category": "back"
+  },
+  {
+   "slug": "symfony",
+   "name": "Symfony (PHP)",
+   "category": "back"
+  },
+  {
+   "slug": "java-spring",
+   "name": "Java / Spring",
+   "category": "back"
+  },
+  {
+   "slug": "dotnet",
+   "name": ".NET / C#",
+   "category": "back"
+  },
+  {
+   "slug": "go-golang",
+   "name": "Go (Golang)",
+   "category": "back"
+  },
+  {
+   "slug": "nestjs",
+   "name": "NestJS",
+   "category": "back"
+  },
+  {
+   "slug": "webflow",
+   "name": "Webflow",
+   "category": "cms-nocode"
+  },
+  {
+   "slug": "wordpress-sur-mesure",
+   "name": "WordPress sur-mesure",
+   "category": "cms-nocode"
+  },
+  {
+   "slug": "strapi-headless-cms",
+   "name": "Strapi / CMS headless",
+   "category": "cms-nocode"
+  },
+  {
+   "slug": "low-code-retool-bubble",
+   "name": "Low-code (Retool, Bubble)",
+   "category": "cms-nocode"
+  },
+  {
+   "slug": "python-data",
+   "name": "Python pour la data",
+   "category": "data-ia"
+  },
+  {
+   "slug": "llm-rag-ia-generative",
+   "name": "IA générative & RAG",
+   "category": "data-ia"
+  },
+  {
+   "slug": "data-engineering",
+   "name": "Data engineering",
+   "category": "data-ia"
+  },
+  {
+   "slug": "power-bi-tableaux-de-bord",
+   "name": "Power BI & tableaux de bord",
+   "category": "data-ia"
+  },
+  {
+   "slug": "devops-ci-cd",
+   "name": "DevOps & CI/CD",
+   "category": "cloud-devops"
+  },
+  {
+   "slug": "aws",
+   "name": "AWS",
+   "category": "cloud-devops"
+  },
+  {
+   "slug": "azure",
+   "name": "Microsoft Azure",
+   "category": "cloud-devops"
+  },
+  {
+   "slug": "cloud-souverain-ovh-scaleway",
+   "name": "Cloud souverain (OVHcloud, Scaleway)",
+   "category": "cloud-devops"
+  },
+  {
+   "slug": "kubernetes-docker",
+   "name": "Docker & Kubernetes",
+   "category": "cloud-devops"
+  },
+  {
+   "slug": "odoo",
+   "name": "Odoo",
+   "category": "erp"
+  },
+  {
+   "slug": "salesforce-dev",
+   "name": "Salesforce (développement)",
+   "category": "erp"
+  },
+  {
+   "slug": "sap-business-one-integration",
+   "name": "SAP Business One (intégration)",
+   "category": "erp"
+  },
+  {
+   "slug": "dolibarr",
+   "name": "Dolibarr",
+   "category": "erp"
+  },
+  {
+   "slug": "api-rest-integration",
+   "name": "API REST & intégration SI",
+   "category": "integration"
+  },
+  {
+   "slug": "n8n-automatisation",
+   "name": "n8n (automatisation)",
+   "category": "integration"
+  },
+  {
+   "slug": "make-zapier-automatisation",
+   "name": "Make & Zapier",
+   "category": "integration"
+  },
+  {
+   "slug": "rpa-automatisation-processus",
+   "name": "RPA & automatisation de processus",
+   "category": "integration"
+  },
+  {
+   "slug": "cybersecurite-audit-applicatif",
+   "name": "Cybersécurité applicative",
+   "category": "securite-qualite"
+  },
+  {
+   "slug": "tests-qa-automatises",
+   "name": "Tests & QA automatisés",
+   "category": "securite-qualite"
+  },
+  {
+   "slug": "postgresql-modelisation-donnees",
+   "name": "PostgreSQL & modélisation de données",
+   "category": "securite-qualite"
+  }
+ ],
+ "tools": [
+  {
+   "slug": "sage-100",
+   "name": "Sage 100",
+   "category": "erp",
+   "vendor": "Sage"
+  },
+  {
+   "slug": "sage-x3",
+   "name": "Sage X3",
+   "category": "erp",
+   "vendor": "Sage"
+  },
+  {
+   "slug": "cegid",
+   "name": "Cegid",
+   "category": "erp",
+   "vendor": "Cegid"
+  },
+  {
+   "slug": "sap-business-one",
+   "name": "SAP Business One",
+   "category": "erp",
+   "vendor": "SAP"
+  },
+  {
+   "slug": "odoo",
+   "name": "Odoo",
+   "category": "erp",
+   "vendor": "Odoo"
+  },
+  {
+   "slug": "business-central",
+   "name": "Microsoft Dynamics 365 Business Central",
+   "category": "erp",
+   "vendor": "Microsoft"
+  },
+  {
+   "slug": "divalto",
+   "name": "Divalto",
+   "category": "erp",
+   "vendor": "Divalto"
+  },
+  {
+   "slug": "ebp",
+   "name": "EBP",
+   "category": "erp",
+   "vendor": "EBP"
+  },
+  {
+   "slug": "salesforce",
+   "name": "Salesforce",
+   "category": "crm",
+   "vendor": "Salesforce"
+  },
+  {
+   "slug": "hubspot",
+   "name": "HubSpot",
+   "category": "crm",
+   "vendor": "HubSpot"
+  },
+  {
+   "slug": "pipedrive",
+   "name": "Pipedrive",
+   "category": "crm",
+   "vendor": "Pipedrive"
+  },
+  {
+   "slug": "zoho-crm",
+   "name": "Zoho CRM",
+   "category": "crm",
+   "vendor": "Zoho"
+  },
+  {
+   "slug": "pennylane",
+   "name": "Pennylane",
+   "category": "compta",
+   "vendor": "Pennylane"
+  },
+  {
+   "slug": "quickbooks",
+   "name": "QuickBooks",
+   "category": "compta",
+   "vendor": "Intuit"
+  },
+  {
+   "slug": "sage-comptabilite",
+   "name": "Sage Comptabilité",
+   "category": "compta",
+   "vendor": "Sage"
+  },
+  {
+   "slug": "shopify",
+   "name": "Shopify",
+   "category": "ecommerce",
+   "vendor": "Shopify"
+  },
+  {
+   "slug": "prestashop",
+   "name": "PrestaShop",
+   "category": "ecommerce",
+   "vendor": "PrestaShop"
+  },
+  {
+   "slug": "woocommerce",
+   "name": "WooCommerce",
+   "category": "ecommerce",
+   "vendor": "Automattic"
+  },
+  {
+   "slug": "magento",
+   "name": "Adobe Commerce (Magento)",
+   "category": "ecommerce",
+   "vendor": "Adobe"
+  },
+  {
+   "slug": "stripe",
+   "name": "Stripe",
+   "category": "paiement",
+   "vendor": "Stripe"
+  },
+  {
+   "slug": "gocardless",
+   "name": "GoCardless",
+   "category": "paiement",
+   "vendor": "GoCardless"
+  },
+  {
+   "slug": "adyen",
+   "name": "Adyen",
+   "category": "paiement",
+   "vendor": "Adyen"
+  },
+  {
+   "slug": "payfit",
+   "name": "PayFit",
+   "category": "rh-paie",
+   "vendor": "PayFit"
+  },
+  {
+   "slug": "lucca",
+   "name": "Lucca",
+   "category": "rh-paie",
+   "vendor": "Lucca"
+  },
+  {
+   "slug": "silae",
+   "name": "Silae",
+   "category": "rh-paie",
+   "vendor": "Silae"
+  },
+  {
+   "slug": "factorial",
+   "name": "Factorial",
+   "category": "rh-paie",
+   "vendor": "Factorial"
+  },
+  {
+   "slug": "yousign",
+   "name": "Yousign",
+   "category": "signature",
+   "vendor": "Yousign"
+  },
+  {
+   "slug": "docusign",
+   "name": "DocuSign",
+   "category": "signature",
+   "vendor": "DocuSign"
+  },
+  {
+   "slug": "microsoft-365",
+   "name": "Microsoft 365",
+   "category": "collab",
+   "vendor": "Microsoft"
+  },
+  {
+   "slug": "google-workspace",
+   "name": "Google Workspace",
+   "category": "collab",
+   "vendor": "Google"
+  },
+  {
+   "slug": "slack",
+   "name": "Slack",
+   "category": "collab",
+   "vendor": "Salesforce"
+  },
+  {
+   "slug": "zendesk",
+   "name": "Zendesk",
+   "category": "ticketing",
+   "vendor": "Zendesk"
+  },
+  {
+   "slug": "jira",
+   "name": "Jira",
+   "category": "ticketing",
+   "vendor": "Atlassian"
+  },
+  {
+   "slug": "freshdesk",
+   "name": "Freshdesk",
+   "category": "ticketing",
+   "vendor": "Freshworks"
+  },
+  {
+   "slug": "power-bi",
+   "name": "Power BI",
+   "category": "bi",
+   "vendor": "Microsoft"
+  },
+  {
+   "slug": "metabase",
+   "name": "Metabase",
+   "category": "bi",
+   "vendor": "Metabase"
+  },
+  {
+   "slug": "looker-studio",
+   "name": "Looker Studio",
+   "category": "bi",
+   "vendor": "Google"
+  },
+  {
+   "slug": "brevo",
+   "name": "Brevo",
+   "category": "marketing",
+   "vendor": "Brevo"
+  },
+  {
+   "slug": "mailchimp",
+   "name": "Mailchimp",
+   "category": "marketing",
+   "vendor": "Intuit"
+  },
+  {
+   "slug": "sendcloud",
+   "name": "Sendcloud",
+   "category": "logistique",
+   "vendor": "Sendcloud"
+  },
+  {
+   "slug": "colissimo-api",
+   "name": "Colissimo (API)",
+   "category": "logistique",
+   "vendor": "La Poste"
+  },
+  {
+   "slug": "microsoft-entra-id",
+   "name": "Microsoft Entra ID",
+   "category": "identite",
+   "vendor": "Microsoft"
+  },
+  {
+   "slug": "okta",
+   "name": "Okta",
+   "category": "identite",
+   "vendor": "Okta"
+  },
+  {
+   "slug": "sharepoint",
+   "name": "SharePoint",
+   "category": "stockage",
+   "vendor": "Microsoft"
+  },
+  {
+   "slug": "google-drive",
+   "name": "Google Drive",
+   "category": "stockage",
+   "vendor": "Google"
+  }
+ ],
+ "regulations": [
+  {
+   "slug": "rgpd",
+   "name": "RGPD"
+  },
+  {
+   "slug": "nis2",
+   "name": "Directive NIS2"
+  },
+  {
+   "slug": "hds",
+   "name": "Hébergement de données de santé (HDS)"
+  },
+  {
+   "slug": "dora",
+   "name": "DORA"
+  },
+  {
+   "slug": "ai-act",
+   "name": "AI Act (règlement européen sur l'IA)"
+  },
+  {
+   "slug": "rgaa",
+   "name": "RGAA (accessibilité)"
+  },
+  {
+   "slug": "qualiopi",
+   "name": "Qualiopi"
+  },
+  {
+   "slug": "iso-27001",
+   "name": "ISO/IEC 27001"
+  },
+  {
+   "slug": "facturation-electronique",
+   "name": "Facturation électronique obligatoire (France)"
+  },
+  {
+   "slug": "dsp2",
+   "name": "DSP2"
+  },
+  {
+   "slug": "eidas",
+   "name": "eIDAS (signature électronique)"
+  },
+  {
+   "slug": "cyber-resilience-act",
+   "name": "Cyber Resilience Act"
+  },
+  {
+   "slug": "bpf-gmp",
+   "name": "Bonnes pratiques de fabrication pharmaceutiques (BPF / GMP)"
+  },
+  {
+   "slug": "haccp-tracabilite",
+   "name": "HACCP et traçabilité alimentaire"
+  },
+  {
+   "slug": "secnumcloud-rgs",
+   "name": "SecNumCloud et RGS"
+  }
+ ],
+ "toolCategoryPairs": [
+  [
+   "erp",
+   "crm"
+  ],
+  [
+   "erp",
+   "compta"
+  ],
+  [
+   "erp",
+   "ecommerce"
+  ],
+  [
+   "erp",
+   "paiement"
+  ],
+  [
+   "erp",
+   "logistique"
+  ],
+  [
+   "erp",
+   "bi"
+  ],
+  [
+   "erp",
+   "rh-paie"
+  ],
+  [
+   "erp",
+   "signature"
+  ],
+  [
+   "erp",
+   "ticketing"
+  ],
+  [
+   "erp",
+   "stockage"
+  ],
+  [
+   "crm",
+   "compta"
+  ],
+  [
+   "crm",
+   "marketing"
+  ],
+  [
+   "crm",
+   "signature"
+  ],
+  [
+   "crm",
+   "ticketing"
+  ],
+  [
+   "crm",
+   "bi"
+  ],
+  [
+   "crm",
+   "collab"
+  ],
+  [
+   "crm",
+   "ecommerce"
+  ],
+  [
+   "crm",
+   "paiement"
+  ],
+  [
+   "compta",
+   "paiement"
+  ],
+  [
+   "compta",
+   "rh-paie"
+  ],
+  [
+   "compta",
+   "ecommerce"
+  ],
+  [
+   "compta",
+   "bi"
+  ],
+  [
+   "compta",
+   "signature"
+  ],
+  [
+   "ecommerce",
+   "paiement"
+  ],
+  [
+   "ecommerce",
+   "logistique"
+  ],
+  [
+   "ecommerce",
+   "marketing"
+  ],
+  [
+   "ecommerce",
+   "bi"
+  ],
+  [
+   "rh-paie",
+   "signature"
+  ],
+  [
+   "rh-paie",
+   "collab"
+  ],
+  [
+   "rh-paie",
+   "identite"
+  ],
+  [
+   "rh-paie",
+   "bi"
+  ],
+  [
+   "ticketing",
+   "collab"
+  ],
+  [
+   "ticketing",
+   "bi"
+  ],
+  [
+   "collab",
+   "identite"
+  ],
+  [
+   "collab",
+   "stockage"
+  ],
+  [
+   "collab",
+   "signature"
+  ],
+  [
+   "marketing",
+   "bi"
+  ],
+  [
+   "identite",
+   "stockage"
+  ],
+  [
+   "logistique",
+   "bi"
+  ],
+  [
+   "paiement",
+   "bi"
+  ]
+ ],
+ "competitors": [
+  {
+   "slug": "sharepoint",
+   "name": "SharePoint",
+   "solutions": [
+    "intranet-entreprise",
+    "gestion-documentaire-ged"
+   ]
+  },
+  {
+   "slug": "lumapps",
+   "name": "LumApps",
+   "solutions": [
+    "intranet-entreprise"
+   ]
+  },
+  {
+   "slug": "talkspirit",
+   "name": "Talkspirit",
+   "solutions": [
+    "intranet-entreprise"
+   ]
+  },
+  {
+   "slug": "jamespot",
+   "name": "Jamespot",
+   "solutions": [
+    "intranet-entreprise"
+   ]
+  },
+  {
+   "slug": "jalios",
+   "name": "Jalios",
+   "solutions": [
+    "intranet-entreprise"
+   ]
+  },
+  {
+   "slug": "salesforce-experience-cloud",
+   "name": "Salesforce Experience Cloud",
+   "solutions": [
+    "portail-client-b2b"
+   ]
+  },
+  {
+   "slug": "zendesk",
+   "name": "Zendesk",
+   "solutions": [
+    "portail-client-b2b",
+    "application-sav-ticketing"
+   ]
+  },
+  {
+   "slug": "sap-commerce-cloud",
+   "name": "SAP Commerce Cloud",
+   "solutions": [
+    "portail-client-b2b"
+   ]
+  },
+  {
+   "slug": "oro-commerce",
+   "name": "OroCommerce",
+   "solutions": [
+    "portail-client-b2b"
+   ]
+  },
+  {
+   "slug": "magento-b2b",
+   "name": "Adobe Commerce B2B",
+   "solutions": [
+    "portail-client-b2b"
+   ]
+  },
+  {
+   "slug": "salesforce-prm",
+   "name": "Salesforce PRM",
+   "solutions": [
+    "extranet-partenaires"
+   ]
+  },
+  {
+   "slug": "impartner",
+   "name": "Impartner",
+   "solutions": [
+    "extranet-partenaires"
+   ]
+  },
+  {
+   "slug": "allbound",
+   "name": "Allbound",
+   "solutions": [
+    "extranet-partenaires"
+   ]
+  },
+  {
+   "slug": "zift-solutions",
+   "name": "Zift Solutions",
+   "solutions": [
+    "extranet-partenaires"
+   ]
+  },
+  {
+   "slug": "partnerstack",
+   "name": "PartnerStack",
+   "solutions": [
+    "extranet-partenaires"
+   ]
+  },
+  {
+   "slug": "salesforce",
+   "name": "Salesforce",
+   "solutions": [
+    "crm-b2b-sur-mesure"
+   ]
+  },
+  {
+   "slug": "hubspot",
+   "name": "HubSpot",
+   "solutions": [
+    "crm-b2b-sur-mesure",
+    "micro-crm-sur-mesure"
+   ]
+  },
+  {
+   "slug": "pipedrive",
+   "name": "Pipedrive",
+   "solutions": [
+    "crm-b2b-sur-mesure",
+    "micro-crm-sur-mesure"
+   ]
+  },
+  {
+   "slug": "sellsy",
+   "name": "Sellsy",
+   "solutions": [
+    "crm-b2b-sur-mesure",
+    "application-facturation",
+    "application-gestion-commerciale"
+   ]
+  },
+  {
+   "slug": "zoho-crm",
+   "name": "Zoho CRM",
+   "solutions": [
+    "crm-b2b-sur-mesure",
+    "micro-crm-sur-mesure"
+   ]
+  },
+  {
+   "slug": "zapier",
+   "name": "Zapier",
+   "solutions": [
+    "outil-automatisation-metier"
+   ]
+  },
+  {
+   "slug": "make",
+   "name": "Make",
+   "solutions": [
+    "outil-automatisation-metier"
+   ]
+  },
+  {
+   "slug": "n8n",
+   "name": "n8n",
+   "solutions": [
+    "outil-automatisation-metier"
+   ]
+  },
+  {
+   "slug": "power-automate",
+   "name": "Power Automate",
+   "solutions": [
+    "outil-automatisation-metier"
+   ]
+  },
+  {
+   "slug": "workato",
+   "name": "Workato",
+   "solutions": [
+    "outil-automatisation-metier"
+   ]
+  },
+  {
+   "slug": "power-bi",
+   "name": "Power BI",
+   "solutions": [
+    "dashboard-bi"
+   ]
+  },
+  {
+   "slug": "tableau",
+   "name": "Tableau",
+   "solutions": [
+    "dashboard-bi"
+   ]
+  },
+  {
+   "slug": "looker",
+   "name": "Looker",
+   "solutions": [
+    "dashboard-bi"
+   ]
+  },
+  {
+   "slug": "metabase",
+   "name": "Metabase",
+   "solutions": [
+    "dashboard-bi"
+   ]
+  },
+  {
+   "slug": "qlik",
+   "name": "Qlik",
+   "solutions": [
+    "dashboard-bi"
+   ]
+  },
+  {
+   "slug": "mendix",
+   "name": "Mendix",
+   "solutions": [
+    "application-metier"
+   ]
+  },
+  {
+   "slug": "outsystems",
+   "name": "OutSystems",
+   "solutions": [
+    "application-metier"
+   ]
+  },
+  {
+   "slug": "retool",
+   "name": "Retool",
+   "solutions": [
+    "application-metier"
+   ]
+  },
+  {
+   "slug": "appsheet",
+   "name": "AppSheet",
+   "solutions": [
+    "application-metier",
+    "application-mobile-metier"
+   ]
+  },
+  {
+   "slug": "power-apps",
+   "name": "Power Apps",
+   "solutions": [
+    "application-metier"
+   ]
+  },
+  {
+   "slug": "reflex-wms",
+   "name": "Reflex WMS",
+   "solutions": [
+    "application-logistique"
+   ]
+  },
+  {
+   "slug": "generix",
+   "name": "Generix",
+   "solutions": [
+    "application-logistique"
+   ]
+  },
+  {
+   "slug": "akanea",
+   "name": "Akanea",
+   "solutions": [
+    "application-logistique"
+   ]
+  },
+  {
+   "slug": "sap-tm",
+   "name": "SAP TM",
+   "solutions": [
+    "application-logistique"
+   ]
+  },
+  {
+   "slug": "shippeo",
+   "name": "Shippeo",
+   "solutions": [
+    "application-logistique"
+   ]
+  },
+  {
+   "slug": "sap-business-one",
+   "name": "SAP Business One",
+   "solutions": [
+    "application-gestion-metier"
+   ]
+  },
+  {
+   "slug": "sage",
+   "name": "Sage",
+   "solutions": [
+    "application-gestion-metier",
+    "application-gestion-commerciale"
+   ]
+  },
+  {
+   "slug": "cegid",
+   "name": "Cegid",
+   "solutions": [
+    "application-gestion-metier"
+   ]
+  },
+  {
+   "slug": "odoo",
+   "name": "Odoo",
+   "solutions": [
+    "application-gestion-metier",
+    "application-gestion-commerciale",
+    "erp-sur-mesure"
+   ]
+  },
+  {
+   "slug": "divalto",
+   "name": "Divalto",
+   "solutions": [
+    "application-gestion-metier"
+   ]
+  },
+  {
+   "slug": "workday",
+   "name": "Workday",
+   "solutions": [
+    "plateforme-rh"
+   ]
+  },
+  {
+   "slug": "lucca",
+   "name": "Lucca",
+   "solutions": [
+    "plateforme-rh"
+   ]
+  },
+  {
+   "slug": "payfit",
+   "name": "PayFit",
+   "solutions": [
+    "plateforme-rh"
+   ]
+  },
+  {
+   "slug": "factorial",
+   "name": "Factorial",
+   "solutions": [
+    "plateforme-rh"
+   ]
+  },
+  {
+   "slug": "bamboohr",
+   "name": "BambooHR",
+   "solutions": [
+    "plateforme-rh"
+   ]
+  },
+  {
+   "slug": "stripe-billing",
+   "name": "Stripe Billing",
+   "solutions": [
+    "plateforme-saas-abonnement"
+   ]
+  },
+  {
+   "slug": "chargebee",
+   "name": "Chargebee",
+   "solutions": [
+    "plateforme-saas-abonnement"
+   ]
+  },
+  {
+   "slug": "recurly",
+   "name": "Recurly",
+   "solutions": [
+    "plateforme-saas-abonnement"
+   ]
+  },
+  {
+   "slug": "paddle",
+   "name": "Paddle",
+   "solutions": [
+    "plateforme-saas-abonnement"
+   ]
+  },
+  {
+   "slug": "zuora",
+   "name": "Zuora",
+   "solutions": [
+    "plateforme-saas-abonnement"
+   ]
+  },
+  {
+   "slug": "intercom-fin",
+   "name": "Intercom Fin",
+   "solutions": [
+    "chatbot-ia-entreprise"
+   ]
+  },
+  {
+   "slug": "zendesk-ai",
+   "name": "Zendesk AI",
+   "solutions": [
+    "chatbot-ia-entreprise"
+   ]
+  },
+  {
+   "slug": "ada",
+   "name": "Ada",
+   "solutions": [
+    "chatbot-ia-entreprise"
+   ]
+  },
+  {
+   "slug": "dialogflow",
+   "name": "Dialogflow",
+   "solutions": [
+    "chatbot-ia-entreprise"
+   ]
+  },
+  {
+   "slug": "crisp",
+   "name": "Crisp",
+   "solutions": [
+    "chatbot-ia-entreprise"
+   ]
+  },
+  {
+   "slug": "bubble",
+   "name": "Bubble",
+   "solutions": [
+    "saas-startup"
+   ]
+  },
+  {
+   "slug": "flutterflow",
+   "name": "FlutterFlow",
+   "solutions": [
+    "saas-startup",
+    "application-mobile-metier"
+   ]
+  },
+  {
+   "slug": "adalo",
+   "name": "Adalo",
+   "solutions": [
+    "saas-startup"
+   ]
+  },
+  {
+   "slug": "softr",
+   "name": "Softr",
+   "solutions": [
+    "saas-startup"
+   ]
+  },
+  {
+   "slug": "offshore",
+   "name": "développement offshore",
+   "solutions": [
+    "saas-startup"
+   ]
+  },
+  {
+   "slug": "moodle",
+   "name": "Moodle",
+   "solutions": [
+    "plateforme-elearning"
+   ]
+  },
+  {
+   "slug": "360learning",
+   "name": "360Learning",
+   "solutions": [
+    "plateforme-elearning"
+   ]
+  },
+  {
+   "slug": "teachable",
+   "name": "Teachable",
+   "solutions": [
+    "plateforme-elearning"
+   ]
+  },
+  {
+   "slug": "thinkific",
+   "name": "Thinkific",
+   "solutions": [
+    "plateforme-elearning"
+   ]
+  },
+  {
+   "slug": "learnybox",
+   "name": "LearnyBox",
+   "solutions": [
+    "plateforme-elearning"
+   ]
+  },
+  {
+   "slug": "m-files",
+   "name": "M-Files",
+   "solutions": [
+    "gestion-documentaire-ged"
+   ]
+  },
+  {
+   "slug": "docuware",
+   "name": "DocuWare",
+   "solutions": [
+    "gestion-documentaire-ged"
+   ]
+  },
+  {
+   "slug": "zeendoc",
+   "name": "Zeendoc",
+   "solutions": [
+    "gestion-documentaire-ged"
+   ]
+  },
+  {
+   "slug": "alfresco",
+   "name": "Alfresco",
+   "solutions": [
+    "gestion-documentaire-ged"
+   ]
+  },
+  {
+   "slug": "mirakl",
+   "name": "Mirakl",
+   "solutions": [
+    "marketplace-sur-mesure"
+   ]
+  },
+  {
+   "slug": "sharetribe",
+   "name": "Sharetribe",
+   "solutions": [
+    "marketplace-sur-mesure"
+   ]
+  },
+  {
+   "slug": "izberg",
+   "name": "Izberg",
+   "solutions": [
+    "marketplace-sur-mesure"
+   ]
+  },
+  {
+   "slug": "cocorico",
+   "name": "Cocorico",
+   "solutions": [
+    "marketplace-sur-mesure"
+   ]
+  },
+  {
+   "slug": "kreezalid",
+   "name": "Kreezalid",
+   "solutions": [
+    "marketplace-sur-mesure"
+   ]
+  },
+  {
+   "slug": "calendly",
+   "name": "Calendly",
+   "solutions": [
+    "plateforme-reservation"
+   ]
+  },
+  {
+   "slug": "simplybook",
+   "name": "SimplyBook.me",
+   "solutions": [
+    "plateforme-reservation"
+   ]
+  },
+  {
+   "slug": "planity",
+   "name": "Planity",
+   "solutions": [
+    "plateforme-reservation"
+   ]
+  },
+  {
+   "slug": "bookeo",
+   "name": "Bookeo",
+   "solutions": [
+    "plateforme-reservation"
+   ]
+  },
+  {
+   "slug": "resmio",
+   "name": "resmio",
+   "solutions": [
+    "plateforme-reservation"
+   ]
+  },
+  {
+   "slug": "powerapps",
+   "name": "Microsoft Power Apps",
+   "solutions": [
+    "application-mobile-metier"
+   ]
+  },
+  {
+   "slug": "glide",
+   "name": "Glide",
+   "solutions": [
+    "application-mobile-metier"
+   ]
+  },
+  {
+   "slug": "kissflow",
+   "name": "Kissflow",
+   "solutions": [
+    "application-mobile-metier"
+   ]
+  },
+  {
+   "slug": "freshdesk",
+   "name": "Freshdesk",
+   "solutions": [
+    "application-sav-ticketing"
+   ]
+  },
+  {
+   "slug": "zoho-desk",
+   "name": "Zoho Desk",
+   "solutions": [
+    "application-sav-ticketing"
+   ]
+  },
+  {
+   "slug": "gorgias",
+   "name": "Gorgias",
+   "solutions": [
+    "application-sav-ticketing"
+   ]
+  },
+  {
+   "slug": "hubspot-service",
+   "name": "HubSpot Service Hub",
+   "solutions": [
+    "application-sav-ticketing"
+   ]
+  },
+  {
+   "slug": "monday",
+   "name": "monday.com",
+   "solutions": [
+    "application-gestion-projet"
+   ]
+  },
+  {
+   "slug": "asana",
+   "name": "Asana",
+   "solutions": [
+    "application-gestion-projet"
+   ]
+  },
+  {
+   "slug": "wrike",
+   "name": "Wrike",
+   "solutions": [
+    "application-gestion-projet"
+   ]
+  },
+  {
+   "slug": "jira",
+   "name": "Jira",
+   "solutions": [
+    "application-gestion-projet"
+   ]
+  },
+  {
+   "slug": "clickup",
+   "name": "ClickUp",
+   "solutions": [
+    "application-gestion-projet"
+   ]
+  },
+  {
+   "slug": "salesforce-cpq",
+   "name": "Salesforce CPQ",
+   "solutions": [
+    "configurateur-cpq"
+   ]
+  },
+  {
+   "slug": "tacton",
+   "name": "Tacton",
+   "solutions": [
+    "configurateur-cpq"
+   ]
+  },
+  {
+   "slug": "combeenation",
+   "name": "Combeenation",
+   "solutions": [
+    "configurateur-cpq"
+   ]
+  },
+  {
+   "slug": "configure-one",
+   "name": "Configure One",
+   "solutions": [
+    "configurateur-cpq"
+   ]
+  },
+  {
+   "slug": "oracle-cpq",
+   "name": "Oracle CPQ",
+   "solutions": [
+    "configurateur-cpq"
+   ]
+  },
+  {
+   "slug": "doctolib",
+   "name": "Doctolib",
+   "solutions": [
+    "portail-patient-sante"
+   ]
+  },
+  {
+   "slug": "maiia",
+   "name": "Maiia",
+   "solutions": [
+    "portail-patient-sante"
+   ]
+  },
+  {
+   "slug": "doctena",
+   "name": "Doctena",
+   "solutions": [
+    "portail-patient-sante"
+   ]
+  },
+  {
+   "slug": "keldoc",
+   "name": "KelDoc",
+   "solutions": [
+    "portail-patient-sante"
+   ]
+  },
+  {
+   "slug": "instamed",
+   "name": "Instamed",
+   "solutions": [
+    "portail-patient-sante"
+   ]
+  },
+  {
+   "slug": "pennylane",
+   "name": "Pennylane",
+   "solutions": [
+    "application-facturation"
+   ]
+  },
+  {
+   "slug": "axonaut",
+   "name": "Axonaut",
+   "solutions": [
+    "application-facturation"
+   ]
+  },
+  {
+   "slug": "quickbooks",
+   "name": "QuickBooks",
+   "solutions": [
+    "application-facturation"
+   ]
+  },
+  {
+   "slug": "ebp",
+   "name": "EBP",
+   "solutions": [
+    "application-gestion-commerciale"
+   ]
+  },
+  {
+   "slug": "sage-x3",
+   "name": "Sage X3",
+   "solutions": [
+    "erp-sur-mesure"
+   ]
+  },
+  {
+   "slug": "dynamics-365",
+   "name": "Microsoft Dynamics 365",
+   "solutions": [
+    "erp-sur-mesure"
+   ]
+  },
+  {
+   "slug": "dolibarr",
+   "name": "Dolibarr",
+   "solutions": [
+    "erp-sur-mesure"
+   ]
+  },
+  {
+   "slug": "nocrm",
+   "name": "noCRM.io",
+   "solutions": [
+    "micro-crm-sur-mesure"
+   ]
+  },
+  {
+   "slug": "batigest",
+   "name": "Batigest (EBP)",
+   "solutions": [
+    "application-chantier-btp"
+   ]
+  },
+  {
+   "slug": "graneet",
+   "name": "Graneet",
+   "solutions": [
+    "application-chantier-btp"
+   ]
+  },
+  {
+   "slug": "obat",
+   "name": "Obat",
+   "solutions": [
+    "application-chantier-btp"
+   ]
+  },
+  {
+   "slug": "costructor",
+   "name": "Costructor",
+   "solutions": [
+    "application-chantier-btp"
+   ]
+  }
+ ]
+}

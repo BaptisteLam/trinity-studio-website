@@ -1,0 +1,191 @@
+[
+ {
+  "slug": "sage-100",
+  "name": "Sage 100",
+  "kind": "erp-rigide",
+  "signals": "Sage 100 équipe un grand nombre de PME françaises pour la gestion commerciale et la comptabilité. Il reste solide sur la comptabilité, mais la gestion commerciale montre ses limites dès que les processus deviennent particuliers : champs libres empilés, développements spécifiques coûteux chez l'intégrateur, accès à distance laborieux et équipes terrain qui ressaisissent tout dans des tableurs à côté de l'application web.",
+  "problems": [
+   "Chaque adaptation passe par l'intégrateur, coûte cher et doit être revérifiée à chaque montée de version de l'application web.",
+   "Les équipes terrain et les commerciaux n'ont pas d'accès simple depuis leur téléphone aux stocks, aux tarifs et aux commandes.",
+   "Les processus propres à l'entreprise sont gérés dans des tableurs à côté, avec des ressaisies et des erreurs fréquentes.",
+   "Les écrans sont denses et peu intuitifs, ce qui allonge la formation des nouveaux arrivants et décourage les usages."
+  ],
+  "steps": [
+   {
+    "title": "Cartographier ce qui sort de Sage",
+    "text": "Identifier les processus gérés hors de l'application web, les tableurs à côté, les ressaisies et les développements spécifiques, pour savoir précisément ce qui doit changer et ce qui fonctionne déjà bien."
+   },
+   {
+    "title": "Garder la comptabilité en place",
+    "text": "Dans la plupart des cas, la comptabilité Sage reste en place et l'expert-comptable garde ses habitudes. Le nouvel outil prend en charge les processus métier et lui transmet les écritures."
+   },
+   {
+    "title": "Construire l'application métier",
+    "text": "Développer l'application qui couvre les devis, commandes, interventions ou production selon vos règles, accessible sur navigateur et mobile, avec des écrans simples pensés pour chaque métier."
+   },
+   {
+    "title": "Relier l'application à Sage",
+    "text": "Mettre en place les échanges avec Sage pour les clients, les articles, les factures et les règlements, afin d'éviter toute ressaisie et de garder une seule source fiable pour chaque donnée."
+   },
+   {
+    "title": "Déployer par service",
+    "text": "Basculer un service après l'autre, en commençant par celui qui souffre le plus des tableurs, puis supprimer les fichiers parallèles une fois les nouveaux écrans adoptés par les équipes."
+   }
+  ],
+  "dataExtraction": "Les données de Sage 100 se lisent dans sa base ou par les exports et interfaces prévus par l'éditeur. Clients, articles, tarifs et documents se reprennent, et les échanges continus passent par une interface dédiée.",
+  "risks": [
+   "Remplacer aussi la comptabilité sans nécessité alourdit le projet et perturbe le travail de l'expert-comptable.",
+   "Des échanges mal définis entre l'application et Sage créent des écarts de stock ou de facturation difficiles à corriger.",
+   "Laisser vivre les anciens tableurs en parallèle après la bascule recrée les ressaisies que le projet devait supprimer."
+  ],
+  "effortWeeks": {
+   "min": 4,
+   "max": 10
+  },
+  "relatedSolutions": [
+   "application-gestion-commerciale",
+   "erp-sur-mesure",
+   "application-mobile-metier"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il abandonner Sage 100 ?",
+    "a": "Pas forcément. La comptabilité reste souvent dans Sage. L'application web sur-mesure prend en charge les processus métier mal couverts et échange automatiquement les données avec Sage, sans ressaisie."
+   },
+   {
+    "q": "Que deviennent nos développements spécifiques ?",
+    "a": "Ils sont analysés un par un. Ceux qui servent encore sont repris dans le nouvel outil de façon plus simple à faire évoluer, les autres sont abandonnés avec votre accord."
+   },
+   {
+    "q": "Combien de temps dure ce type de projet ?",
+    "a": "Selon le périmètre, compter de quatre à dix semaines pour un premier service, puis un déploiement progressif aux autres services, sans interruption de l'activité ni de la comptabilité."
+   }
+  ]
+ },
+ {
+  "slug": "groupes-whatsapp",
+  "name": "des groupes WhatsApp",
+  "kind": "papier-email",
+  "signals": "Dans le bâtiment, la maintenance, la logistique ou les services, une grande partie du travail s'organise dans des groupes WhatsApp : photos de chantier, consignes, changements de planning, validations de devis. C'est immédiat et tout le monde l'utilise. Mais l'information se perd dans le fil, rien n'est rattaché au bon client ni au bon dossier, et l'entreprise ne garde aucune trace exploitable de ce qui a été fait.",
+  "problems": [
+   "Les photos, consignes et validations se perdent dans des centaines de messages, impossibles à retrouver quelques semaines plus tard.",
+   "Rien n'est rattaché au bon client, au bon chantier ou à la bonne intervention, ce qui complique la facturation et les litiges.",
+   "Les données de l'entreprise restent sur les téléphones personnels des salariés et partent avec eux quand ils quittent l'entreprise.",
+   "Le responsable ne voit pas d'un coup d'œil ce qui est fait, ce qui reste à faire et ce qui pose problème sur le terrain."
+  ],
+  "steps": [
+   {
+    "title": "Observer les usages réels",
+    "text": "Relire avec les équipes ce qui passe dans les groupes : photos, consignes, comptes rendus, plannings, demandes de matériel, pour identifier les informations vraiment utiles à structurer."
+   },
+   {
+    "title": "Définir les dossiers et formulaires",
+    "text": "Transformer chaque type d'échange en élément d'un dossier : photo rattachée à une intervention, consigne liée à un chantier, validation signée par le client, demande de matériel suivie jusqu'à la livraison."
+   },
+   {
+    "title": "Construire l'application mobile",
+    "text": "Développer une application aussi simple qu'une messagerie, qui fonctionne sans réseau, avec photos, notes vocales et signatures rattachées automatiquement au bon dossier et au bon client."
+   },
+   {
+    "title": "Garder la discussion utile",
+    "text": "Conserver un fil de discussion dans chaque dossier pour les échanges rapides, afin que la conversation reste possible tout en étant rangée au bon endroit et visible par les bonnes personnes."
+   },
+   {
+    "title": "Basculer équipe par équipe",
+    "text": "Démarrer avec une équipe volontaire, ajuster les écrans selon ses retours, puis étendre aux autres équipes et fermer progressivement les groupes WhatsApp devenus inutiles pour tous."
+   }
+  ],
+  "dataExtraction": "Les conversations WhatsApp s'exportent avec leurs photos, mais sans structure. Seuls les éléments encore utiles, comme les photos de chantiers en cours, sont repris et rattachés manuellement aux bons dossiers.",
+  "risks": [
+   "Une application plus lourde qu'une messagerie est délaissée par les équipes, qui reviennent aussitôt à WhatsApp.",
+   "Sans mode hors connexion, l'application devient inutilisable dans les sous-sols, chantiers ou zones mal couvertes.",
+   "Fermer les groupes trop tôt, avant l'adoption de l'outil, provoque une perte d'information pendant la transition."
+  ],
+  "effortWeeks": {
+   "min": 3,
+   "max": 8
+  },
+  "relatedSolutions": [
+   "application-mobile-metier",
+   "application-gestion-projet",
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Les équipes vont-elles vraiment abandonner WhatsApp ?",
+    "a": "Oui si l'application est aussi rapide à utiliser. Prendre une photo, laisser une note vocale ou poser une question doit prendre quelques secondes, et l'information se range seule au bon endroit."
+   },
+   {
+    "q": "Peut-on récupérer l'historique des groupes ?",
+    "a": "En partie. Les conversations s'exportent avec leurs photos, mais sans structure. On reprend les éléments encore utiles, par exemple pour les chantiers en cours, et le reste est archivé."
+   },
+   {
+    "q": "L'application fonctionne-t-elle sans réseau ?",
+    "a": "Oui. Les photos, notes et signatures sont enregistrées sur le téléphone puis envoyées automatiquement dès que la connexion revient, ce qui est indispensable sur les chantiers et dans les sous-sols."
+   }
+  ]
+ },
+ {
+  "slug": "pipedrive-limite",
+  "name": "un Pipedrive limité",
+  "kind": "saas-limite",
+  "signals": "Pipedrive séduit par sa simplicité : un pipeline visuel, des relances, des rapports. Pour une équipe commerciale qui démarre, c'est très efficace. Les limites apparaissent quand l'entreprise grandit : processus de vente particuliers, devis complexes, lien avec la production ou la facturation, données réparties entre plusieurs outils et coût par utilisateur qui grimpe à chaque recrutement et à chaque option.",
+  "problems": [
+   "Le pipeline standard ne colle plus aux étapes réelles de vente, avec des champs personnalisés empilés et des contournements.",
+   "Les devis complexes, les tarifs particuliers et les remises se gèrent hors de l'outil, dans des tableurs ou des documents.",
+   "Le lien avec la production, les stocks ou la facturation demande des automatisations fragiles entre plusieurs services en ligne.",
+   "Le coût par utilisateur et par option augmente à chaque recrutement, sans que l'outil s'adapte mieux à votre activité."
+  ],
+  "steps": [
+   {
+    "title": "Analyser le cycle de vente",
+    "text": "Décrire les étapes réelles de vos ventes, les informations nécessaires à chaque étape, les devis et les échanges avec les autres services, en partant du travail quotidien des commerciaux."
+   },
+   {
+    "title": "Comparer garder ou remplacer",
+    "text": "Évaluer s'il suffit de mieux paramétrer Pipedrive ou si un CRM sur-mesure se justifie, selon la complexité des devis, les intégrations nécessaires et le coût des licences sur trois ans."
+   },
+   {
+    "title": "Construire le CRM sur-mesure",
+    "text": "Développer un CRM avec vos étapes, vos fiches, vos devis et vos tableaux de bord, relié à la facturation, aux stocks ou à la production pour suivre chaque affaire jusqu'au bout."
+   },
+   {
+    "title": "Reprendre contacts et affaires",
+    "text": "Exporter organisations, contacts, affaires, activités et notes depuis Pipedrive, les nettoyer, dédoublonner et les charger en conservant l'historique et les responsables de chaque compte client."
+   },
+   {
+    "title": "Former et basculer",
+    "text": "Former l'équipe commerciale sur ses vrais dossiers, basculer à une date définie, vérifier les relances et les rapports la première semaine, puis résilier les licences devenues inutiles."
+   }
+  ],
+  "dataExtraction": "Pipedrive permet d'exporter organisations, contacts, affaires, activités et notes en tableur, et son API donne accès à l'historique complet. La reprise conserve fidèlement les liens entre comptes, contacts et affaires.",
+  "risks": [
+   "Reproduire à l'identique les contournements de Pipedrive transfère les mêmes défauts dans le nouvel outil.",
+   "Une reprise qui perd l'historique des échanges prive les commerciaux du contexte de leurs comptes clés.",
+   "Basculer en fin de trimestre perturbe les prévisions de vente et le suivi des objectifs de l'équipe."
+  ],
+  "effortWeeks": {
+   "min": 4,
+   "max": 9
+  },
+  "relatedSolutions": [
+   "crm-b2b-sur-mesure",
+   "configurateur-cpq",
+   "application-gestion-commerciale"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il forcément quitter Pipedrive ?",
+    "a": "Non. Si vos ventes restent simples, un meilleur paramétrage suffit souvent. Un CRM sur-mesure se justifie quand les devis, les intégrations ou le coût des licences deviennent un frein réel."
+   },
+   {
+    "q": "Peut-on récupérer tout l'historique ?",
+    "a": "Oui. Organisations, contacts, affaires, activités et notes s'exportent et se reprennent avec leurs liens, pour que chaque commercial retrouve le contexte complet de ses comptes."
+   },
+   {
+    "q": "Un CRM sur-mesure coûte-t-il plus cher ?",
+    "a": "Le projet se paie une fois, sans licence par utilisateur. Sur trois ans, il revient souvent moins cher qu'un abonnement avec options pour une équipe qui grandit, et il suit vos processus."
+   }
+  ]
+ }
+]

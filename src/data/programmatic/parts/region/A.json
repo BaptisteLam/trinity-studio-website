@@ -1,0 +1,93 @@
+[
+  {
+    "slug": "ile-de-france",
+    "name": "Île-de-France",
+    "costFactor": 1.16,
+    "overview": "L'Île-de-France concentre la plus forte densité de sièges sociaux, d'ESN et de startups du pays : La Défense pour les grands comptes, Paris intra-muros pour les éditeurs SaaS et la fintech, le plateau de Paris-Saclay pour la recherche publique et privée. Station F accueille des milliers de fondateurs sur un seul campus. Cette concurrence pour les profils seniors (data, cloud, cybersécurité) tire les taux journaliers vers le haut, avec un écart mesurable face aux autres régions.",
+    "poles": ["Systematic Paris-Region", "Cap Digital", "Medicen Paris Region", "Finance Innovation", "Station F"]
+  },
+  {
+    "slug": "auvergne-rhone-alpes",
+    "name": "Auvergne-Rhône-Alpes",
+    "costFactor": 1.04,
+    "overview": "Auvergne-Rhône-Alpes s'appuie sur deux moteurs distincts. Lyon combine santé, biotechnologies et chimie, avec un tissu dense d'ETI industrielles et de sociétés de services. Grenoble est un bassin historique de micro et nanoélectronique autour du CEA-Leti, de STMicroelectronics à Crolles et de Soitec à Bernin, ce qui y entretient une demande forte en outil embarqué. Clermont-Ferrand gravite autour de Michelin. Les tarifs restent proches de la moyenne nationale, un peu au-dessus à Lyon.",
+    "poles": ["Minalogic", "Lyonbiopôle", "Axelera", "CARA"]
+  },
+  {
+    "slug": "provence-alpes-cote-d-azur",
+    "name": "Provence-Alpes-Côte d'Azur",
+    "costFactor": 1.02,
+    "overview": "Provence-Alpes-Côte d'Azur présente un marché bipolaire. Sur la Côte d'Azur, la technopole de Sophia Antipolis réunit télécoms, outils de voyage (Amadeus y a un centre majeur) et laboratoires de recherche. Aix-Marseille mêle microélectronique autour de Rousset, économie portuaire et logistique méditerranéenne, et accueille plusieurs câbles sous-marins internationaux qui ont attiré des datacenters. Les profils embarqués, sécurité des communications et systèmes maritimes y sont recherchés ; les prix restent légèrement au-dessus de la moyenne.",
+    "poles": ["SCS", "Sophia Antipolis", "Pôle Mer Méditerranée", "Capenergies"]
+  },
+  {
+    "slug": "occitanie",
+    "name": "Occitanie",
+    "costFactor": 0.98,
+    "overview": "En Occitanie, Toulouse structure le marché autour de l'aéronautique et du spatial : Airbus, ses équipementiers et le CNES y génèrent une demande continue en outil critique, calcul scientifique et traitement de données satellitaires. Montpellier, deuxième pôle, s'oriente vers la santé, l'agronomie et le numérique grand public. Le reste de la région, plus rural, pèse peu dans la demande tech. Les tarifs toulousains sont tirés par l'aéronautique, mais la moyenne régionale reste légèrement sous le niveau national.",
+    "poles": ["Aerospace Valley", "Eurobiomed", "Agri Sud-Ouest Innovation"]
+  },
+  {
+    "slug": "nouvelle-aquitaine",
+    "name": "Nouvelle-Aquitaine",
+    "costFactor": 0.97,
+    "overview": "La Nouvelle-Aquitaine est la plus vaste région de France métropolitaine et son marché numérique se concentre surtout sur la métropole bordelaise. Mérignac accueille Dassault Aviation et Thales, ce qui ancre défense, aéronautique et systèmes embarqués. La photonique et les lasers forment une spécialité reconnue autour de Bordeaux, tandis que la filière forêt-bois des Landes et la viticulture génèrent des besoins de traçabilité. Limoges, Poitiers et La Rochelle forment des bassins plus modestes, aux tarifs inférieurs à ceux de Bordeaux.",
+    "poles": ["Aerospace Valley", "Alpha-RLH", "Xylofutur", "Bordeaux Technowest"]
+  },
+  {
+    "slug": "hauts-de-france",
+    "name": "Hauts-de-France",
+    "costFactor": 0.97,
+    "overview": "Les Hauts-de-France doivent leur poids numérique à la métropole lilloise, berceau de grands distributeurs et e-commerçants (Decathlon, Leroy Merlin, Auchan, La Redoute), d'où une forte culture retail, supply chain et omnicanal. OVHcloud, né à Roubaix, y a installé son siège et des datacenters. L'ancienne filature d'EuraTechnologies sert de vitrine aux startups, et Tourcoing accueille la filière image. Amiens, Valenciennes et le littoral restent en retrait. Les prix se situent un peu sous la moyenne nationale.",
+    "poles": ["EuraTechnologies", "Plaine Images", "Eurasanté", "i-Trans"]
+  },
+  {
+    "slug": "grand-est",
+    "name": "Grand Est",
+    "costFactor": 0.95,
+    "overview": "Le Grand Est est un marché polycentrique : Strasbourg, Nancy, Metz, Reims et Mulhouse ont chacun leur tissu d'entreprises sans qu'aucune métropole ne domine. La frontière avec l'Allemagne, la Suisse et le Luxembourg fait fuir une partie des développeurs vers des salaires étrangers plus élevés, ce qui tend certains recrutements. Industrie, santé en Alsace, bioéconomie en Champagne et logistique transfrontalière dessinent la demande. Les institutions européennes à Strasbourg ajoutent une composante multilingue aux projets.",
+    "poles": ["BioValley France", "Fibres-Energivie", "Industries & Agro-Ressources"]
+  },
+  {
+    "slug": "pays-de-la-loire",
+    "name": "Pays de la Loire",
+    "costFactor": 0.98,
+    "overview": "Les Pays de la Loire reposent sur Nantes, métropole en forte croissance où ESN, éditeurs et startups se côtoient, et sur Angers, spécialisée dans l'électronique et le végétal. L'industrie est très présente : chantiers navals à Saint-Nazaire, aéronautique autour d'Airbus, agroalimentaire vendéen et mayennais. Cette base manufacturière alimente des projets d'industrie 4.0, de suivi de production et de maintenance. Les tarifs nantais ont nettement monté ces dernières années mais restent sous ceux de Lyon et de Paris.",
+    "poles": ["EMC2", "Atlanpole", "Végépolys Valley"]
+  },
+  {
+    "slug": "bretagne",
+    "name": "Bretagne",
+    "costFactor": 0.96,
+    "overview": "La Bretagne est la région de référence en cybersécurité et télécoms. Rennes rassemble la DGA Maîtrise de l'information à Bruz, l'IRT b<>com et un écosystème de sociétés de sécurité informatique ; Lannion reste un site historique des télécoms avec Orange. Brest ajoute la défense navale et les technologies marines. L'agroalimentaire, premier employeur industriel régional, génère des besoins de traçabilité et de logistique du froid. Les tarifs sont modérés, avec une tension sur les profils cyber.",
+    "poles": ["Images & Réseaux", "Pôle d'excellence cyber", "Pôle Mer Bretagne Atlantique", "Valorial", "b<>com"]
+  },
+  {
+    "slug": "normandie",
+    "name": "Normandie",
+    "costFactor": 0.94,
+    "overview": "La Normandie a une économie industrielle et portuaire : l'axe Seine relie Le Havre et Rouen, avec pétrochimie, logistique maritime et automobile. Caen concentre une expertise historique dans les transactions électroniques sécurisées et la monétique. La proximité de Paris permet aux entreprises normandes de recruter des prestataires franciliens, mais le vivier local de développeurs reste restreint. Les projets portent souvent sur la logistique portuaire, la maintenance industrielle et la conformité. Les tarifs sont nettement sous la moyenne.",
+    "poles": ["Nextmove", "Normandie AeroEspace", "Pôle TES"]
+  },
+  {
+    "slug": "centre-val-de-loire",
+    "name": "Centre-Val de Loire",
+    "costFactor": 0.93,
+    "overview": "Le Centre-Val de Loire n'a pas de grande métropole numérique : Tours et Orléans portent l'essentiel de la demande, et la proximité de l'Île-de-France capte une partie des talents. La région se distingue par deux filières industrielles, la cosmétique autour de Chartres et la production pharmaceutique, où la réglementation impose traçabilité et validation des systèmes. La logistique le long de l'A10 et de l'A71 génère aussi des projets d'entrepôt. Le coût des prestations reste inférieur à la moyenne nationale.",
+    "poles": ["Cosmetic Valley", "Polepharma", "Lab'O Orléans"]
+  },
+  {
+    "slug": "bourgogne-franche-comte",
+    "name": "Bourgogne-Franche-Comté",
+    "costFactor": 0.93,
+    "overview": "La Bourgogne-Franche-Comté est une région industrielle à dominante PME. Le Nord Franche-Comté vit autour de l'usine Stellantis de Sochaux et de ses sous-traitants, Besançon hérite de l'horlogerie une compétence en microtechniques, et la Bourgogne s'appuie sur l'agroalimentaire et la viticulture autour de Dijon et Beaune. Le marché des développeurs y est étroit, souvent comblé par des prestataires lyonnais ou parisiens à distance. Les tarifs locaux sont parmi les plus bas de métropole.",
+    "poles": ["Vitagora", "Pôle des microtechniques", "Pôle Véhicule du Futur"]
+  },
+  {
+    "slug": "corse",
+    "name": "Corse",
+    "costFactor": 0.92,
+    "overview": "La Corse forme un petit marché insulaire, centré sur Ajaccio et Bastia, où tourisme, services publics et BTP dominent la demande. L'Université de Corse à Corte forme une partie des profils techniques, mais le vivier reste limité et beaucoup de projets sont confiés à des prestataires du continent travaillant à distance. La saisonnalité touristique impose des outils de réservation et de gestion de pics d'activité. Les tarifs affichés sont bas, avec un surcoût possible lié aux déplacements.",
+    "poles": ["Università di Corsica Pasquale Paoli", "ADEC", "Capenergies"]
+  }
+]

@@ -1,0 +1,191 @@
+[
+ {
+  "slug": "sellsy-limite",
+  "name": "un Sellsy limité",
+  "kind": "saas-limite",
+  "signals": "Sellsy réunit CRM, devis, facturation et suivi des encaissements dans un même service en ligne, ce qui convient très bien aux petites équipes commerciales. Les limites apparaissent quand l'activité se spécialise : devis à plusieurs niveaux, tarifs complexes, lien avec la production ou les interventions, processus propres à l'entreprise gérés à côté dans des tableurs et coût des licences qui augmente avec l'équipe.",
+  "problems": [
+   "Les devis complexes, avec options, variantes ou nomenclatures, se construisent hors de l'outil puis sont recopiés à la main.",
+   "Les processus propres à l'activité, comme la production ou les interventions, restent suivis dans des tableurs à côté de l'application web.",
+   "Les automatisations entre Sellsy et les autres outils de l'entreprise demandent des connecteurs fragiles et difficiles à maintenir.",
+   "Le coût des licences et des options augmente avec chaque recrutement, sans que l'outil colle davantage à votre façon de vendre."
+  ],
+  "steps": [
+   {
+    "title": "Repérer ce qui se fait à côté",
+    "text": "Lister les tableurs, documents et ressaisies qui entourent Sellsy, ainsi que les étapes de vente et de facturation qui ne rentrent pas dans l'outil, pour mesurer ce que coûte réellement le contournement."
+   },
+   {
+    "title": "Décider garder, compléter ou remplacer",
+    "text": "Selon les cas, garder Sellsy et ajouter une application métier reliée, ou le remplacer par un outil sur-mesure qui couvre vente, devis et facturation selon vos règles réelles."
+   },
+   {
+    "title": "Construire l'outil adapté",
+    "text": "Développer les écrans de devis, de suivi des affaires et de facturation dont l'équipe a besoin, reliés à la production, aux interventions ou aux stocks, avec des tableaux de bord utiles au quotidien."
+   },
+   {
+    "title": "Reprendre clients et documents",
+    "text": "Exporter contacts, sociétés, opportunités, devis, factures et règlements depuis Sellsy, les nettoyer puis les charger en conservant les numérotations et les liens entre documents et clients."
+   },
+   {
+    "title": "Basculer en début de mois",
+    "text": "Choisir une date de bascule en début de mois, former l'équipe sur ses propres dossiers, contrôler les premières factures émises, puis résilier les licences Sellsy devenues inutiles."
+   }
+  ],
+  "dataExtraction": "Sellsy permet d'exporter contacts, sociétés, opportunités, devis et factures en tableur, et son API donne accès aux données détaillées. Les factures émises restent archivées selon les obligations légales de conservation.",
+  "risks": [
+   "Une numérotation de factures mal reprise crée des trous ou des doublons qui posent problème lors d'un contrôle.",
+   "Reproduire tous les contournements de l'ancien outil alourdit le nouveau sans améliorer le travail de l'équipe.",
+   "Couper l'abonnement trop tôt empêche de consulter l'historique des documents pendant la période de transition."
+  ],
+  "effortWeeks": {
+   "min": 4,
+   "max": 9
+  },
+  "relatedSolutions": [
+   "application-gestion-commerciale",
+   "crm-b2b-sur-mesure",
+   "application-facturation"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il forcément quitter Sellsy ?",
+    "a": "Non. Si l'essentiel fonctionne, une application métier reliée à Sellsy peut suffire. Le remplacement complet se justifie quand les devis, les processus ou le coût des licences deviennent un vrai frein."
+   },
+   {
+    "q": "Peut-on récupérer devis et factures ?",
+    "a": "Oui. Contacts, opportunités, devis, factures et règlements s'exportent et se reprennent avec leurs liens. Les factures déjà émises restent conservées et consultables selon les obligations légales."
+   },
+   {
+    "q": "Le nouvel outil gérera-t-il la facture électronique ?",
+    "a": "Oui. La facturation sur-mesure est conçue pour émettre et recevoir des factures électroniques via une plateforme agréée, ce qui prépare l'entreprise aux obligations qui arrivent progressivement."
+   }
+  ]
+ },
+ {
+  "slug": "shopify-b2b",
+  "name": "Shopify en B2B",
+  "kind": "saas-limite",
+  "signals": "Beaucoup de fabricants et de distributeurs ont ouvert une boutique Shopify pour vendre aux professionnels. C'est rapide à lancer, mais Shopify est pensé pour le grand public : tarifs par client, conditions de paiement, commandes récurrentes, catalogues restreints et validation des comptes demandent des applications payantes empilées, et la boutique reste mal reliée à la gestion commerciale et aux stocks.",
+  "problems": [
+   "Les tarifs négociés par client, les remises par volume et les catalogues restreints demandent plusieurs applications payantes empilées.",
+   "Le paiement à trente jours, sur facture ou par prélèvement, et les encours autorisés sont difficiles à gérer correctement.",
+   "Les commandes ne remontent pas proprement dans la gestion commerciale et les stocks, ce qui oblige à ressaisir chaque commande.",
+   "Les acheteurs professionnels ne retrouvent ni leurs factures, ni leurs relevés, ni leurs commandes habituelles à renouveler simplement."
+  ],
+  "steps": [
+   {
+    "title": "Analyser les parcours acheteurs",
+    "text": "Comprendre comment vos clients professionnels commandent réellement, qui valide, à quels tarifs, avec quelles conditions de paiement, et quelles commandes reviennent chaque semaine ou chaque mois."
+   },
+   {
+    "title": "Choisir la bonne architecture",
+    "text": "Comparer un Shopify mieux paramétré, une solution B2B du marché et un portail de commande sur-mesure relié à votre gestion commerciale, selon la complexité des tarifs et des intégrations."
+   },
+   {
+    "title": "Construire le portail de commande",
+    "text": "Développer un espace de commande professionnel avec catalogue par compte, tarifs négociés, commandes rapides, conditions de paiement, factures et relevés, relié à vos stocks en temps réel."
+   },
+   {
+    "title": "Reprendre comptes et historique",
+    "text": "Importer les comptes clients, leurs contacts, leurs tarifs et l'historique des commandes depuis Shopify et la gestion commerciale, afin que chaque acheteur retrouve ses habitudes dès le premier jour."
+   },
+   {
+    "title": "Basculer les clients par vagues",
+    "text": "Inviter d'abord quelques clients fidèles, ajuster le portail selon leurs retours, puis basculer tous les comptes et rediriger proprement les anciennes adresses de la boutique pour garder le référencement."
+   }
+  ],
+  "dataExtraction": "Shopify exporte clients, commandes et produits en tableur, et son API donne accès à l'historique complet. Les tarifs particuliers gérés par des applications tierces demandent un export séparé à recouper.",
+  "risks": [
+   "Des redirections oubliées font perdre le référencement et les liens enregistrés par les acheteurs habituels.",
+   "Des tarifs négociés mal repris provoquent des commandes au mauvais prix et des avoirs à émettre.",
+   "Basculer tous les clients d'un coup, sans phase pilote, multiplie les appels au service client."
+  ],
+  "effortWeeks": {
+   "min": 5,
+   "max": 10
+  },
+  "relatedSolutions": [
+   "portail-client-b2b",
+   "application-gestion-commerciale",
+   "marketplace-sur-mesure"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on garder Shopify pour les particuliers ?",
+    "a": "Oui. Shopify peut continuer à servir la vente grand public, pendant que les professionnels commandent sur un portail dédié, les deux étant reliés aux mêmes stocks et à la même gestion commerciale."
+   },
+   {
+    "q": "Les tarifs négociés seront-ils gérés ?",
+    "a": "Oui. Chaque compte voit son catalogue, ses prix, ses remises et ses conditions de paiement, sans application tierce, et toute modification de tarif s'applique immédiatement aux commandes suivantes."
+   },
+   {
+    "q": "Le référencement de la boutique sera-t-il conservé ?",
+    "a": "Oui, à condition de rediriger proprement les anciennes adresses vers les nouvelles pages. Ce travail fait partie de la bascule et se vérifie avant l'ouverture du portail à tous les clients."
+   }
+  ]
+ },
+ {
+  "slug": "batigest",
+  "name": "Batigest",
+  "kind": "application-vieillissante",
+  "signals": "Batigest est très répandu chez les artisans et les PME du bâtiment pour les devis, les factures de situation et le suivi de chantier. Il reste efficace au bureau, mais s'adapte mal au terrain : les équipes n'ont pas d'accès simple depuis leur téléphone, les photos et comptes rendus vivent ailleurs, et le planning ou les interventions se gèrent à côté dans des tableurs ou des messageries.",
+  "problems": [
+   "Les équipes sur le terrain n'accèdent pas simplement aux chantiers, plans et consignes depuis leur téléphone ou leur tablette.",
+   "Les photos, comptes rendus et réserves sont dispersés entre téléphones, messageries et dossiers partagés, loin du chantier concerné.",
+   "Le planning des équipes et des interventions se tient dans des tableurs ou sur un tableau, sans lien avec les devis et la facturation.",
+   "Les adaptations aux processus propres à l'entreprise sont limitées et le partage à distance avec plusieurs utilisateurs reste compliqué."
+  ],
+  "steps": [
+   {
+    "title": "Faire la part des choses",
+    "text": "Identifier ce que Batigest fait bien, comme les devis et les situations, et ce qui se gère à côté, comme le planning, les photos, les comptes rendus ou les interventions de dépannage."
+   },
+   {
+    "title": "Compléter ou remplacer",
+    "text": "Le plus souvent, garder Batigest au bureau et ajouter une application terrain reliée. Si les limites touchent aussi les devis et la facturation, une application web complète sur-mesure prend le relais."
+   },
+   {
+    "title": "Construire l'application terrain",
+    "text": "Développer l'application mobile pour les équipes avec chantiers du jour, plans, consignes, photos, comptes rendus, réserves et signatures, utilisable sans réseau et reliée au bureau."
+   },
+   {
+    "title": "Relier au bureau",
+    "text": "Mettre en place les échanges avec Batigest pour les chantiers, clients et heures passées, afin que les informations du terrain alimentent le suivi et la facturation sans aucune ressaisie."
+   },
+   {
+    "title": "Déployer équipe par équipe",
+    "text": "Démarrer avec une équipe volontaire, ajuster selon ses retours, puis étendre à toutes les équipes et abandonner les tableurs et groupes de messagerie qui servaient de planning."
+   }
+  ],
+  "dataExtraction": "Les clients, chantiers, ouvrages et documents de Batigest s'exportent en formats tableur ou texte. Les bibliothèques d'ouvrages et les historiques de devis demandent un travail de recoupement avant d'être repris.",
+  "risks": [
+   "Remplacer tout l'application web alors que seul le terrain pose problème allonge le projet sans bénéfice réel.",
+   "Une application terrain trop chargée est délaissée par les équipes, qui reviennent à leurs habitudes de messagerie.",
+   "Des échanges mal définis avec Batigest créent des écarts d'heures ou de chantiers entre le bureau et le terrain."
+  ],
+  "effortWeeks": {
+   "min": 4,
+   "max": 9
+  },
+  "relatedSolutions": [
+   "application-mobile-metier",
+   "application-gestion-metier",
+   "application-gestion-projet"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il abandonner Batigest ?",
+    "a": "Pas forcément. Batigest peut rester l'outil du bureau pour les devis et la facturation, tandis qu'une application terrain reliée couvre le planning, les photos, les comptes rendus et les interventions."
+   },
+   {
+    "q": "L'application terrain fonctionne-t-elle sans réseau ?",
+    "a": "Oui. Les photos, comptes rendus et signatures sont enregistrés sur le téléphone, puis envoyés automatiquement au bureau dès que la connexion revient, ce qui est indispensable sur les chantiers."
+   },
+   {
+    "q": "Combien de temps faut-il pour équiper les équipes ?",
+    "a": "Compter de quatre à neuf semaines selon le périmètre pour une première version, puis un déploiement progressif équipe par équipe, sans interrompre les chantiers en cours."
+   }
+  ]
+ }
+]

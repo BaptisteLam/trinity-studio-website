@@ -1,0 +1,405 @@
+[
+ {
+  "slug": "silae",
+  "name": "Silae",
+  "vendor": "Silae",
+  "category": "rh-paie",
+  "whatItIs": "Silae est un outil de paie et de gestion des temps très utilisé par les cabinets d'expertise comptable et les entreprises qui gèrent leur paie en interne. Il calcule les bulletins, les déclarations sociales et suit les absences et les éléments variables.",
+  "integration": "Silae propose une API destinée aux partenaires pour lire les salariés, contrats et établissements, et pour transmettre des éléments variables de paie, sous réserve des accès ouverts par l'éditeur ou le cabinet. Les imports de fichiers de variables restent une option courante et fiable. Comme la paie est souvent tenue par l'expert-comptable, le circuit de validation et les droits d'accès se définissent avec lui avant de concevoir les échanges.",
+  "interfaces": [
+   "REST",
+   "SFTP/fichiers"
+  ],
+  "commonFlows": [
+   "Envoi des heures, primes et indemnités calculées par un outil de planning, de pointage ou de chantier.",
+   "Récupération des salariés et contrats pour créer les comptes et droits dans l'application métier.",
+   "Transmission des absences validées entre l'outil RH et la paie sans double saisie.",
+   "Extraction des coûts salariaux par affaire ou par chantier pour calculer la rentabilité."
+  ],
+  "pitfalls": [
+   "La paie tenue par le cabinet comptable impose de caler le calendrier d'envoi des variables sur sa clôture mensuelle.",
+   "Les codes de rubriques propres à chaque dossier doivent être paramétrés, sinon une prime part sur la mauvaise ligne du bulletin.",
+   "Les accès à l'API dépendent des droits ouverts par l'éditeur ou le cabinet et se demandent dès le cadrage."
+  ],
+  "effortDays": {
+   "min": 4,
+   "max": 9
+  },
+  "relatedSolutions": [
+   "plateforme-rh",
+   "application-chantier-btp",
+   "application-gestion-projet"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on envoyer les heures de chantier vers Silae ?",
+    "a": "Oui. L'outil de chantier ou de pointage calcule heures, paniers et déplacements, puis les transmet à Silae par API ou fichier de variables, avec les codes de rubriques du dossier de paie."
+   },
+   {
+    "q": "Notre paie est faite par l'expert-comptable : est-ce un problème ?",
+    "a": "Non, c'est le cas le plus fréquent. Le circuit est défini avec le cabinet : l'entreprise valide les variables, le connecteur les transmet, le cabinet produit les bulletins."
+   },
+   {
+    "q": "Peut-on calculer le coût salarial réel par affaire ?",
+    "a": "Oui. Les coûts issus de la paie sont répartis selon les temps saisis par affaire ou par chantier, ce qui donne une marge réelle et pas seulement estimée."
+   },
+   {
+    "q": "Combien coûte une intégration Silae ?",
+    "a": "Quatre à neuf jours de développement, soit environ 2 000 à 7 000 €, hors licences Silae. Le nombre de rubriques et le mode d'échange ouvert par l'éditeur expliquent l'écart. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "factorial",
+  "name": "Factorial",
+  "vendor": "Factorial",
+  "category": "rh-paie",
+  "whatItIs": "Factorial est un outil RH en ligne pour PME : dossiers salariés, congés et absences, temps de travail, notes de frais, entretiens et préparation de la paie. Il centralise les informations RH et propose un espace salarié en libre-service.",
+  "integration": "Factorial fournit une API REST authentifiée en OAuth, qui couvre salariés, équipes, établissements, absences, temps de travail et documents, ainsi que des webhooks pour les créations et modifications. Elle permet de faire de Factorial la référence des salariés et d'en alimenter les outils métier, ou à l'inverse d'y remonter les temps saisis ailleurs. Les champs personnalisés propres à chaque entreprise se cartographient au démarrage.",
+  "interfaces": [
+   "REST",
+   "Webhooks"
+  ],
+  "commonFlows": [
+   "Création automatique des comptes dans l'application métier à l'arrivée d'un salarié, et désactivation à son départ.",
+   "Remontée des absences validées dans le planning des équipes ou des interventions.",
+   "Envoi des temps de travail saisis dans un outil terrain vers Factorial pour la préparation de la paie.",
+   "Synchronisation des équipes et managers pour les circuits de validation de l'application."
+  ],
+  "pitfalls": [
+   "Un départ mal synchronisé laisse un compte actif dans l'outil métier, avec un risque de sécurité réel.",
+   "Les champs personnalisés diffèrent d'une entreprise à l'autre et doivent être inventoriés avant les flux.",
+   "Les absences modifiées après validation doivent aussi être mises à jour dans le planning, pas seulement créées."
+  ],
+  "effortDays": {
+   "min": 3,
+   "max": 7
+  },
+  "relatedSolutions": [
+   "plateforme-rh",
+   "application-metier",
+   "intranet-entreprise"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on utiliser Factorial comme référence des salariés ?",
+    "a": "Oui. Les arrivées, départs, équipes et managers sont lus dans Factorial et appliqués automatiquement aux comptes et aux droits de vos outils métier, ce qui évite les oublis."
+   },
+   {
+    "q": "Les absences de Factorial peuvent-elles apparaître dans notre planning ?",
+    "a": "Oui, par l'API et les webhooks : une absence validée bloque le créneau dans le planning, et sa modification ou son annulation est répercutée."
+   },
+   {
+    "q": "Peut-on remonter les temps d'une application terrain dans Factorial ?",
+    "a": "Oui. Les temps saisis sur le terrain sont transmis à Factorial pour la préparation de la paie, après validation par le responsable."
+   },
+   {
+    "q": "Combien coûte une intégration Factorial ?",
+    "a": "Trois à sept jours de développement, soit environ 1 500 à 5 000 €, hors licences Factorial. Le nombre d'objets synchronisés et les champs personnalisés expliquent l'écart. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "slack",
+  "name": "Slack",
+  "vendor": "Salesforce",
+  "category": "collab",
+  "whatItIs": "Slack est une messagerie d'équipe organisée en canaux, très utilisée par les entreprises de services, les éditeurs et les équipes projet. Elle centralise les échanges et accueille de nombreuses intégrations avec les outils du quotidien.",
+  "integration": "Slack permet de créer une application interne qui publie des messages dans des canaux, envoie des messages directs, propose des boutons d'action et des formulaires, et reçoit des événements. L'API Web et l'API Events couvrent ces usages, avec des webhooks entrants pour les notifications simples. Les droits demandés par l'application se limitent au strict nécessaire et sont validés par un administrateur de l'espace de travail.",
+  "interfaces": [
+   "REST",
+   "Webhooks",
+   "SDK"
+  ],
+  "commonFlows": [
+   "Notification dans un canal quand une commande, un ticket ou une demande importante arrive dans l'application métier.",
+   "Validation d'une demande d'achat ou d'un devis directement par un bouton dans un message Slack.",
+   "Alerte personnelle au responsable quand un seuil est dépassé : stock, retard, marge ou incident.",
+   "Récapitulatif quotidien des indicateurs clés publié automatiquement chaque matin."
+  ],
+  "pitfalls": [
+   "Trop de notifications automatiques finissent ignorées : il faut cibler les canaux et les personnes avec soin.",
+   "Une validation par bouton doit vérifier que l'utilisateur Slack a bien le droit d'approuver dans l'application métier.",
+   "Les jetons de l'application doivent être stockés et renouvelés de façon sécurisée, jamais dans le code."
+  ],
+  "effortDays": {
+   "min": 3,
+   "max": 6
+  },
+  "relatedSolutions": [
+   "outil-automatisation-metier",
+   "application-gestion-projet",
+   "application-sav-ticketing"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on valider des demandes directement depuis Slack ?",
+    "a": "Oui. Le message contient des boutons d'action ; l'application vérifie les droits de la personne, enregistre la décision et met à jour le message pour toute l'équipe."
+   },
+   {
+    "q": "Comment éviter que les notifications deviennent du bruit ?",
+    "a": "En choisissant peu d'événements vraiment utiles, en les envoyant au bon canal ou à la bonne personne, et en regroupant les informations moins urgentes dans un récapitulatif."
+   },
+   {
+    "q": "Faut-il un abonnement Slack payant ?",
+    "a": "Les applications internes fonctionnent sur la plupart des offres. Certaines limites d'historique ou d'administration dépendent de l'abonnement, à vérifier selon l'usage prévu."
+   },
+   {
+    "q": "Combien coûte une intégration Slack ?",
+    "a": "Trois à six jours de développement, soit environ 1 500 à 4 500 €, hors licences Slack. Le nombre de notifications et d'actions interactives explique l'écart. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "jira",
+  "noPairs": true,
+  "name": "Jira",
+  "vendor": "Atlassian",
+  "category": "ticketing",
+  "whatItIs": "Jira est l'outil de suivi de tickets et de projets d'Atlassian, très utilisé par les équipes de développement, de support technique et par des équipes métier qui suivent leurs demandes internes. Il organise le travail en tickets, flux de statuts et tableaux.",
+  "integration": "Jira Cloud expose une API REST complète pour créer, lire et modifier tickets, commentaires, pièces jointes, statuts et champs personnalisés, ainsi que des webhooks pour réagir aux changements. L'authentification se fait par OAuth ou par jetons d'API selon le contexte. Les flux de statuts et les champs personnalisés propres à chaque projet conditionnent la logique du connecteur et doivent être relevés au démarrage.",
+  "interfaces": [
+   "REST",
+   "Webhooks"
+  ],
+  "commonFlows": [
+   "Création d'un ticket Jira quand un client signale un problème dans un portail ou une application.",
+   "Retour du statut et de la date de résolution vers le client, sans qu'il ait accès à Jira.",
+   "Synchronisation des demandes d'évolution validées par le métier vers le backlog de l'équipe technique.",
+   "Extraction des temps et des tickets résolus pour le reporting client ou la facturation."
+  ],
+  "pitfalls": [
+   "Les flux de statuts diffèrent d'un projet Jira à l'autre et cassent le connecteur s'ils changent sans prévenir.",
+   "Exposer directement des commentaires internes au client peut divulguer des informations non destinées à être partagées.",
+   "Les champs personnalisés sont identifiés par des codes techniques qu'il faut documenter dès le départ."
+  ],
+  "effortDays": {
+   "min": 3,
+   "max": 7
+  },
+  "relatedSolutions": [
+   "application-sav-ticketing",
+   "portail-client-b2b",
+   "application-gestion-projet"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on offrir un suivi aux clients sans accès à Jira ?",
+    "a": "Oui. Un portail client crée les tickets dans Jira et affiche leur statut et les réponses destinées au client, sans exposer les échanges internes de l'équipe."
+   },
+   {
+    "q": "Jira peut-il servir de support client ?",
+    "a": "Oui avec Jira Service Management, ou en connectant un portail sur-mesure à Jira. Le choix dépend du nombre de clients et du niveau de personnalisation attendu."
+   },
+   {
+    "q": "Peut-on facturer à partir des tickets Jira ?",
+    "a": "Oui. Les temps enregistrés et les tickets résolus sont extraits pour préparer le reporting et la facturation par client ou par contrat."
+   },
+   {
+    "q": "Combien coûte une intégration Jira ?",
+    "a": "Trois à sept jours de développement, soit environ 1 500 à 5 000 €, hors licences Jira. Le nombre de projets, de statuts et de champs personnalisés explique l'écart. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "freshdesk",
+  "name": "Freshdesk",
+  "vendor": "Freshworks",
+  "category": "ticketing",
+  "whatItIs": "Freshdesk est un outil de support client en ligne de Freshworks : tickets multicanaux, base de connaissances, portail d'assistance, automatisations et accords de niveau de service. Il est apprécié des PME pour sa prise en main rapide.",
+  "integration": "Freshdesk fournit une API REST pour gérer tickets, contacts, entreprises, conversations, pièces jointes et champs personnalisés, et des automatisations capables d'appeler un webhook à chaque événement. L'authentification utilise une clé d'API par agent, avec des limites d'appels par minute qui dépendent de l'offre souscrite. Ces limites orientent la conception des synchronisations de masse.",
+  "interfaces": [
+   "REST",
+   "Webhooks"
+  ],
+  "commonFlows": [
+   "Affichage des commandes, contrats et équipements du client dans le ticket, depuis l'outil métier.",
+   "Création d'un retour, d'un avoir ou d'une intervention dans l'outil métier à partir d'un ticket.",
+   "Synchronisation des clients et entreprises entre le CRM et Freshdesk.",
+   "Remontée des indicateurs de support dans un tableau de bord avec les données commerciales."
+  ],
+  "pitfalls": [
+   "Les limites d'appels par minute bloquent une synchronisation de masse mal étalée.",
+   "Une clé d'API liée à un agent qui quitte l'entreprise coupe le connecteur sans avertissement.",
+   "Les doublons de contacts entre CRM et support se multiplient sans règle d'identification commune."
+  ],
+  "effortDays": {
+   "min": 3,
+   "max": 7
+  },
+  "relatedSolutions": [
+   "application-sav-ticketing",
+   "crm-b2b-sur-mesure",
+   "portail-client-b2b"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on afficher nos données métier dans les tickets Freshdesk ?",
+    "a": "Oui. Une application ou un appel à l'outil métier affiche commandes, contrats et équipements du client dans le ticket, ce qui évite aux agents de changer d'écran."
+   },
+   {
+    "q": "Freshdesk ou outil de SAV sur-mesure ?",
+    "a": "Freshdesk suffit pour un support classique. Le sur-mesure se justifie quand le SAV gère des garanties, retours, pièces et interventions liés étroitement à vos produits."
+   },
+   {
+    "q": "Comment éviter les coupures du connecteur ?",
+    "a": "En utilisant une clé d'API rattachée à un compte technique, en surveillant les erreurs et en étalant les synchronisations pour respecter les limites d'appels."
+   },
+   {
+    "q": "Combien coûte une intégration Freshdesk ?",
+    "a": "Trois à sept jours de développement, soit environ 1 500 à 5 000 €, hors licences Freshdesk. Les volumes et le nombre d'objets synchronisés expliquent l'écart. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "sendcloud",
+  "name": "Sendcloud",
+  "vendor": "Sendcloud",
+  "category": "logistique",
+  "whatItIs": "Sendcloud est une plateforme d'expédition qui connecte une entreprise à de nombreux transporteurs : comparaison des tarifs, création des étiquettes, suivi des colis, points relais et gestion des retours. Elle est très utilisée par les e-commerçants et les PME qui expédient en volume.",
+  "integration": "Sendcloud propose une API REST pour créer des colis et des étiquettes, choisir une méthode d'expédition, récupérer les points relais, suivre les statuts et gérer les retours, ainsi que des webhooks pour les changements de statut. Elle permet à un outil métier ou un outil logistique de produire les étiquettes au moment de la préparation, sans ressaisie dans l'interface Sendcloud.",
+  "interfaces": [
+   "REST",
+   "Webhooks"
+  ],
+  "commonFlows": [
+   "Création de l'étiquette et du numéro de suivi au moment où la commande est préparée dans l'entrepôt.",
+   "Retour du statut de livraison vers la commande, le portail client et le service client.",
+   "Choix automatique du transporteur selon le poids, la destination et le délai promis.",
+   "Gestion des retours avec étiquette prépayée et suivi jusqu'à la réception."
+  ],
+  "pitfalls": [
+   "Les poids et dimensions mal renseignés dans le catalogue faussent le choix du transporteur et le coût réel.",
+   "Les règles d'expédition codées dans l'outil et dans Sendcloud à la fois finissent par se contredire.",
+   "Un webhook non traité laisse les statuts de livraison figés côté client."
+  ],
+  "effortDays": {
+   "min": 3,
+   "max": 7
+  },
+  "relatedSolutions": [
+   "application-logistique",
+   "application-gestion-commerciale",
+   "portail-client-b2b"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on imprimer les étiquettes Sendcloud depuis notre outil d'entrepôt ?",
+    "a": "Oui. À la fin de la préparation, l'outil crée le colis par l'API, imprime l'étiquette et enregistre le numéro de suivi sur la commande."
+   },
+   {
+    "q": "Le client peut-il suivre son colis dans notre portail ?",
+    "a": "Oui. Les statuts arrivent par webhook et s'affichent dans le portail ou l'espace client, avec le lien de suivi du transporteur."
+   },
+   {
+    "q": "Peut-on choisir automatiquement le meilleur transporteur ?",
+    "a": "Oui, selon des règles de poids, destination, délai et coût, définies une fois et appliquées à chaque commande."
+   },
+   {
+    "q": "Combien coûte une intégration Sendcloud ?",
+    "a": "Trois à sept jours de développement, soit environ 1 500 à 5 000 €, hors licences Sendcloud. Le nombre de règles d'expédition et la gestion des retours expliquent l'écart. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "sharepoint",
+  "name": "SharePoint",
+  "vendor": "Microsoft",
+  "category": "stockage",
+  "whatItIs": "SharePoint est la plateforme documentaire et intranet de Microsoft 365. Elle héberge des sites d'équipe, des bibliothèques de documents versionnés et des listes, et sert souvent de base aux intranets et aux espaces documentaires des PME et ETI.",
+  "integration": "SharePoint est accessible par l'API Microsoft Graph, qui permet de lire et déposer des documents, gérer les métadonnées, les dossiers et les droits, et lire ou écrire dans les listes. L'authentification passe par une application enregistrée dans Microsoft Entra ID, avec des permissions limitées aux sites concernés. Une application métier peut ainsi classer automatiquement ses documents dans SharePoint sans que les utilisateurs changent d'habitudes.",
+  "interfaces": [
+   "REST",
+   "SDK"
+  ],
+  "commonFlows": [
+   "Dépôt automatique des devis, contrats et rapports générés par l'application dans la bonne bibliothèque.",
+   "Affichage des documents d'un client ou d'un dossier dans l'application métier, sans quitter l'écran.",
+   "Lecture de listes SharePoint existantes pour alimenter une application qui les remplace progressivement.",
+   "Application des droits d'accès d'un dossier selon le rôle de l'utilisateur dans l'application."
+  ],
+  "pitfalls": [
+   "Des permissions trop larges accordées à l'application donnent accès à tous les sites de l'entreprise.",
+   "Les listes volumineuses atteignent des seuils d'affichage qui ralentissent ou bloquent certaines requêtes.",
+   "Des métadonnées saisies librement rendent la recherche et le classement automatique peu fiables."
+  ],
+  "effortDays": {
+   "min": 3,
+   "max": 8
+  },
+  "relatedSolutions": [
+   "intranet-entreprise",
+   "gestion-documentaire-ged",
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on classer automatiquement nos documents dans SharePoint ?",
+    "a": "Oui. L'application dépose chaque document généré dans la bonne bibliothèque, avec ses métadonnées, et les utilisateurs le retrouvent dans SharePoint et Teams comme d'habitude."
+   },
+   {
+    "q": "Faut-il remplacer SharePoint par une GED sur-mesure ?",
+    "a": "Rarement. SharePoint reste un bon stockage. Le sur-mesure ajoute les circuits de validation, le classement automatique et les écrans métier qui manquent."
+   },
+   {
+    "q": "Les droits SharePoint sont-ils respectés ?",
+    "a": "Oui. L'application n'obtient que les permissions sur les sites nécessaires, et l'affichage tient compte du rôle de l'utilisateur."
+   },
+   {
+    "q": "Combien coûte une intégration SharePoint ?",
+    "a": "Trois à huit jours de développement, soit environ 1 500 à 6 000 €, hors licences SharePoint. Le nombre de bibliothèques, de métadonnées et de règles de droits explique l'écart. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "microsoft-entra-id",
+  "name": "Microsoft Entra ID",
+  "vendor": "Microsoft",
+  "category": "identite",
+  "whatItIs": "Microsoft Entra ID, anciennement Azure Active Directory, est le service d'identité de Microsoft 365. Il gère les comptes des collaborateurs, les groupes, l'authentification forte et l'accès unique aux applications de l'entreprise.",
+  "integration": "Une application sur-mesure s'appuie sur Entra ID par les protocoles standards OpenID Connect et OAuth 2.0 pour la connexion unique, et par l'API Microsoft Graph pour lire les utilisateurs, groupes et responsables. Les droits de l'application peuvent ainsi découler des groupes Entra ID, et un collaborateur qui quitte l'entreprise perd automatiquement l'accès dès que son compte est désactivé.",
+  "interfaces": [
+   "REST",
+   "SDK"
+  ],
+  "commonFlows": [
+   "Connexion unique des collaborateurs à l'application avec leur compte Microsoft et l'authentification forte existante.",
+   "Attribution des rôles de l'application selon l'appartenance aux groupes Entra ID.",
+   "Désactivation automatique de l'accès quand le compte du collaborateur est désactivé.",
+   "Lecture de l'organigramme pour les circuits de validation par responsable."
+  ],
+  "pitfalls": [
+   "Mélanger comptes locaux et comptes Microsoft crée des doublons et des accès oubliés.",
+   "Des groupes mal entretenus dans Entra ID donnent des droits à des personnes qui ont changé de poste.",
+   "Les invités externes demandent une configuration spécifique pour partenaires et clients."
+  ],
+  "effortDays": {
+   "min": 3,
+   "max": 6
+  },
+  "relatedSolutions": [
+   "intranet-entreprise",
+   "application-metier",
+   "portail-client-b2b",
+   "extranet-partenaires"
+  ],
+  "questions": [
+   {
+    "q": "Nos collaborateurs peuvent-ils se connecter avec leur compte Microsoft ?",
+    "a": "Oui. La connexion unique par Entra ID reprend l'authentification forte existante : pas de nouveau mot de passe, et l'accès disparaît avec le compte à son départ."
+   },
+   {
+    "q": "Peut-on gérer les droits de l'application par groupes ?",
+    "a": "Oui. Les rôles de l'application découlent des groupes Entra ID, gérés par votre service informatique au même endroit que le reste."
+   },
+   {
+    "q": "Et pour les partenaires externes ?",
+    "a": "Ils peuvent être invités dans Entra ID ou disposer de comptes dédiés selon le volume. Le choix se fait selon le nombre de partenaires et le niveau de contrôle souhaité."
+   },
+   {
+    "q": "Combien coûte une intégration Microsoft Entra ID ?",
+    "a": "Trois à six jours de développement, soit environ 1 500 à 4 500 €, hors licences Microsoft Entra ID. La gestion des rôles par groupes et des invités externes explique l'écart. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ }
+]

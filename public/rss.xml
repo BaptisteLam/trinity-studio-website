@@ -1,0 +1,1723 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Trinity Studio — Création de site web &amp; SEO</title>
+    <link>https://trinitystudio.fr/blog</link>
+    <description>Articles, guides et conseils pour créer un site web qui rapporte des clients : design, performance, SEO, IA.</description>
+    <language>fr-FR</language>
+    <lastBuildDate>Thu, 01 Oct 2026 09:00:00 GMT</lastBuildDate>
+    <atom:link href="https://trinitystudio.fr/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Application web sur-mesure à moins de 10 000 € : ce que vous pouvez vraiment obtenir en 2026</title>
+      <link>https://trinitystudio.fr/blog/application-web-sur-mesure-moins-de-10000-euros</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-sur-mesure-moins-de-10000-euros</guid>
+      <description>Application métier, micro-CRM, facturation, tableau de bord : ce qu&apos;un budget de 5 000 à 10 000 € permet de développer sur-mesure, ce qui fait grimper la facture et comment cadrer le premier lot.</description>
+      <category>Prix</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Prix d&apos;un CRM sur-mesure pour PME en 2026 : de 10 000 à 18 000 €, poste par poste</title>
+      <link>https://trinitystudio.fr/blog/prix-crm-sur-mesure-pme-2026</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/prix-crm-sur-mesure-pme-2026</guid>
+      <description>Combien coûte un CRM sur-mesure ? Détail poste par poste, comparaison avec Salesforce et HubSpot sur 3 ans, et micro-CRM à partir de 5 000 €.</description>
+      <category>Prix</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>ERP sur-mesure pour PME : prix, périmètre, et quand Odoo ou Sage ne suffisent plus</title>
+      <link>https://trinitystudio.fr/blog/erp-sur-mesure-pme-prix-quand-odoo-ne-suffit-plus</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/erp-sur-mesure-pme-prix-quand-odoo-ne-suffit-plus</guid>
+      <description>ERP léger sur-mesure de 8 000 à 20 000 € : modules, planning par lots, comparaison avec Odoo et Sage, et méthode pour migrer sans casser l&apos;existant.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Plateforme de réservation sur-mesure : prix, fonctionnalités et quand quitter les outils du marché</title>
+      <link>https://trinitystudio.fr/blog/plateforme-reservation-sur-mesure-prise-rendez-vous</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/plateforme-reservation-sur-mesure-prise-rendez-vous</guid>
+      <description>Prise de rendez-vous, location de salles ou de matériel : ce que coûte une plateforme de réservation sur-mesure (6 000 à 12 000 €) et comment réduire les absences et les commissions.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Agents IA en PME : 9 cas d&apos;usage rentables à moins de 15 000 €</title>
+      <link>https://trinitystudio.fr/blog/agents-ia-pme-cas-usage-rentables</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/agents-ia-pme-cas-usage-rentables</guid>
+      <description>Support client, devis, tri des e-mails, recherche documentaire : 9 cas d&apos;usage d&apos;agents IA rentables pour une PME, avec budget, calcul du retour sur investissement et garde-fous.</description>
+      <category>IA &amp; Automatisation</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web de chantier BTP sur-mesure : fonctionnalités, prix et retour terrain</title>
+      <link>https://trinitystudio.fr/blog/application-web-chantier-btp-sur-mesure-prix-fonctionnalites</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-chantier-btp-sur-mesure-prix-fonctionnalites</guid>
+      <description>Devis et métrés, situations de travaux, planning des équipes, application terrain hors ligne : ce que coûte une application web de chantier BTP sur-mesure (8 000 à 16 000 €).</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Facture électronique obligatoire : faut-il une application web de facturation sur-mesure ?</title>
+      <link>https://trinitystudio.fr/blog/facture-electronique-2026-application-web-facturation-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/facture-electronique-2026-application-web-facturation-sur-mesure</guid>
+      <description>Réforme de la facturation électronique : calendrier pour les PME, formats, plateformes agréées, nouvelles mentions, et quand une application web de facturation sur-mesure (5 000 à 10 000 €) est la meilleure réponse.</description>
+      <category>Conformité &amp; DSI</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web de gestion commerciale sur-mesure : devis, commandes, stocks et factures dans un seul outil</title>
+      <link>https://trinitystudio.fr/blog/application-web-gestion-commerciale-sur-mesure-devis-commandes-stocks</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-gestion-commerciale-sur-mesure-devis-commandes-stocks</guid>
+      <description>Gestion commerciale sur-mesure de 6 000 à 12 000 € : tarifs négociés, devis, commandes, stocks multi-dépôts, facturation, et méthode pour sortir des tableurs.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web de SAV sur-mesure : tickets, garanties et retours produits pour PME industrielles</title>
+      <link>https://trinitystudio.fr/blog/application-web-sav-ticketing-sur-mesure-garanties-retours</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-sav-ticketing-sur-mesure-garanties-retours</guid>
+      <description>Application web de SAV et ticketing sur-mesure de 6 000 à 12 000 € : parc installé, SLA par contrat, retours produits, portail client. Quand elle bat Zendesk ou Freshdesk.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Extranet revendeurs et partenaires sur-mesure : vendre plus via votre réseau</title>
+      <link>https://trinitystudio.fr/blog/extranet-revendeurs-partenaires-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/extranet-revendeurs-partenaires-sur-mesure</guid>
+      <description>Extranet partenaires sur-mesure de 10 000 à 16 000 € : enregistrement d&apos;affaires, leads, supports co-brandés, commande aux conditions du revendeur. Alternative aux PRM du marché.</description>
+      <category>Portail B2B</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Lancer une offre SaaS par abonnement : architecture, facturation récurrente et budget réaliste</title>
+      <link>https://trinitystudio.fr/blog/plateforme-abonnement-saas-facturation-recurrente</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/plateforme-abonnement-saas-facturation-recurrente</guid>
+      <description>Transformer un savoir-faire en application web vendue par abonnement : multi-tenant, grille tarifaire, facturation récurrente, indicateurs. Budget de 8 000 à 15 000 €, MVP dès 5 000 €.</description>
+      <category>SaaS &amp; Startup</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Devis de développement d&apos;applications web : comment le lire, le comparer et éviter les mauvaises surprises</title>
+      <link>https://trinitystudio.fr/blog/devis-developpement-application-web-lire-comparer</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/devis-developpement-application-web-lire-comparer</guid>
+      <description>Pourquoi deux devis d&apos;application web sur-mesure varient du simple au triple, les 12 lignes à vérifier, forfait ou régie, et une grille de comparaison prête à l&apos;emploi.</description>
+      <category>Guide décision</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Propriété du code source et réversibilité : ce que votre contrat d&apos;application web sur-mesure doit prévoir</title>
+      <link>https://trinitystudio.fr/blog/propriete-code-source-reversibilite-application-web-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/propriete-code-source-reversibilite-application-web-sur-mesure</guid>
+      <description>Qui possède le code d&apos;une application web sur-mesure ? Cession des droits, livraison du code, documentation, technologies et données : la checklist pour ne pas dépendre de votre prestataire.</description>
+      <category>Guide décision</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Héberger une application métier en France : options, sécurité et coûts réels</title>
+      <link>https://trinitystudio.fr/blog/hebergement-application-metier-france-cout</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/hebergement-application-metier-france-cout</guid>
+      <description>Où et comment héberger une application métier : hébergeurs français, cloud souverain, HDS, sauvegardes, plan de reprise, et coûts mensuels réels pour une PME.</description>
+      <category>Conformité &amp; DSI</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web de gestion des interventions sur-mesure : planning, application technicien et rapports automatiques</title>
+      <link>https://trinitystudio.fr/blog/application-web-gestion-interventions-techniciens-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-gestion-interventions-techniciens-sur-mesure</guid>
+      <description>Planifier les techniciens, digitaliser les bons d&apos;intervention, faire signer le client sur tablette et facturer le jour même. Fonctions, budget de 8 000 à 16 000 € et méthode.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web de gestion de stock sur-mesure pour PME : fonctions, budget et quand quitter Excel</title>
+      <link>https://trinitystudio.fr/blog/application-web-gestion-stock-sur-mesure-pme</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-gestion-stock-sur-mesure-pme</guid>
+      <description>Multi-dépôts, lots et numéros de série, inventaires tournants, réapprovisionnement, connexion à la boutique et à la comptabilité. Budget de 6 000 à 16 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Cahier des charges d&apos;une application web sur-mesure : modèle gratuit et méthode en 9 rubriques</title>
+      <link>https://trinitystudio.fr/blog/cahier-des-charges-application-web-sur-mesure-modele</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/cahier-des-charges-application-web-sur-mesure-modele</guid>
+      <description>Rédiger le cahier des charges d&apos;une application métier en une semaine : les 9 rubriques, les erreurs qui faussent les devis et des modèles gratuits par type d&apos;application web.</description>
+      <category>Guide décision</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web de location de matériel sur-mesure : réservation en ligne, contrats, cautions et états des lieux</title>
+      <link>https://trinitystudio.fr/blog/application-web-location-materiel-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-location-materiel-sur-mesure</guid>
+      <description>Location d&apos;engins, de véhicules ou de matériel événementiel : planning du parc, réservation en ligne, contrat signé, caution, état des lieux sur tablette. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Freelance, agence ou studio : qui choisir pour développer votre application web sur-mesure ?</title>
+      <link>https://trinitystudio.fr/blog/freelance-agence-studio-developpement-application-web-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/freelance-agence-studio-developpement-application-web-sur-mesure</guid>
+      <description>Comparatif honnête pour une PME : coût réel, continuité, compétences, risques et contrat. Les questions à poser avant de signer.</description>
+      <category>Guide décision</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>GMAO sur-mesure : gérer la maintenance de vos équipements sans tableur ni application web surdimensionnée</title>
+      <link>https://trinitystudio.fr/blog/gmao-sur-mesure-application-web-maintenance-pme</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/gmao-sur-mesure-application-web-maintenance-pme</guid>
+      <description>Parc d&apos;équipements, demandes d&apos;intervention, préventif, application technicien, pièces détachées et indicateurs. Une GMAO sur-mesure pour 8 000 à 16 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Portail fournisseurs sur-mesure : consultations, documents, factures et paiements au même endroit</title>
+      <link>https://trinitystudio.fr/blog/portail-fournisseurs-sur-mesure-achats</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/portail-fournisseurs-sur-mesure-achats</guid>
+      <description>Référencer les fournisseurs, suivre les attestations, lancer des consultations, recevoir confirmations et factures, afficher le statut de paiement. Budget de 10 000 à 18 000 €.</description>
+      <category>Portail B2B</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web de gestion pour organisme de formation : sessions, émargement, Qualiopi et facturation sur-mesure</title>
+      <link>https://trinitystudio.fr/blog/application-web-organisme-formation-qualiopi-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-organisme-formation-qualiopi-sur-mesure</guid>
+      <description>Inscriptions, convocations, émargement numérique, évaluations, preuves Qualiopi, conventions et facturation aux financeurs. De 6 000 à 18 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web de planning des équipes sur-mesure : postes, règles de temps de travail et application salariés</title>
+      <link>https://trinitystudio.fr/blog/application-web-planning-equipes-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-planning-equipes-sur-mesure</guid>
+      <description>Construire des plannings conformes en quelques minutes, gérer absences et échanges de créneaux, exporter vers la paie. Budget de 5 000 à 10 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web de gestion locative sur-mesure : baux, loyers, espace locataire et propriétaire</title>
+      <link>https://trinitystudio.fr/blog/application-web-gestion-locative-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-gestion-locative-sur-mesure</guid>
+      <description>Foncières, bailleurs de locaux professionnels, résidences et coworkings : baux, loyers, relances, charges, interventions et portails. Budget de 10 000 à 18 000 €.</description>
+      <category>Portail B2B</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web de gestion de flotte sur-mesure : véhicules, entretiens, sinistres et coût total</title>
+      <link>https://trinitystudio.fr/blog/application-web-gestion-flotte-vehicules-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-gestion-flotte-vehicules-sur-mesure</guid>
+      <description>Suivre véhicules et engins, échéances d&apos;entretien et de contrôle, sinistres, amendes et carburant, avec une application conducteur. Budget de 5 000 à 10 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web de suivi de production sur-mesure : ordres de fabrication, temps et rebuts en temps réel</title>
+      <link>https://trinitystudio.fr/blog/application-web-suivi-production-atelier-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-suivi-production-atelier-sur-mesure</guid>
+      <description>PME industrielles et ateliers : saisie sur tablette, suivi de chaque ordre de fabrication, des temps et des rebuts. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web qualité et traçabilité sur-mesure : lots, non-conformités et actions correctives</title>
+      <link>https://trinitystudio.fr/blog/application-web-qualite-tracabilite-non-conformites-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-qualite-tracabilite-non-conformites-sur-mesure</guid>
+      <description>Tracer chaque lot de la réception à la livraison, traiter les non-conformités et préparer les audits. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web de gestion des adhérents sur-mesure : fédérations, réseaux et organisations professionnelles</title>
+      <link>https://trinitystudio.fr/blog/application-web-gestion-adherents-federation-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-gestion-adherents-federation-sur-mesure</guid>
+      <description>Adhésions et cotisations en ligne, espace membre, structures locales, événements. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web de gestion du transport (TMS) sur-mesure : tournées, chauffeurs et preuve de livraison</title>
+      <link>https://trinitystudio.fr/blog/application-web-tms-gestion-transport-tournees-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-tms-gestion-transport-tournees-sur-mesure</guid>
+      <description>Commandes, tournées, application chauffeur, preuve de livraison, suivi client et facturation. Budget de 8 000 à 16 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application de prise de commande pour commerciaux terrain : catalogue, tarifs clients et saisie hors ligne</title>
+      <link>https://trinitystudio.fr/blog/application-prise-de-commande-commerciaux-terrain</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-prise-de-commande-commerciaux-terrain</guid>
+      <description>Une application tablette pour vos commerciaux, avec tarifs négociés, stock, historique client et commandes envoyées à l&apos;ERP. Budget de 8 000 à 16 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web de recrutement (ATS) sur-mesure : candidatures, entretiens et intégration des nouveaux arrivants</title>
+      <link>https://trinitystudio.fr/blog/application-web-recrutement-ats-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-recrutement-ats-sur-mesure</guid>
+      <description>Un outil de recrutement adapté à vos étapes : page carrière, tri des candidatures, entretiens, managers et intégration. Budget de 10 000 à 18 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web de gestion de réseau de franchise sur-mesure : extranet franchisés, redevances et audits</title>
+      <link>https://trinitystudio.fr/blog/application-web-gestion-reseau-franchise-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-gestion-reseau-franchise-sur-mesure</guid>
+      <description>Espace franchisé, manuel opératoire, commandes à la centrale, redevances automatiques, audits et indicateurs par point de vente. Budget de 10 000 à 16 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web de courtage en assurance sur-mesure : contrats, commissions, sinistres et devoir de conseil</title>
+      <link>https://trinitystudio.fr/blog/application-web-courtage-assurance-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-courtage-assurance-sur-mesure</guid>
+      <description>Clients et contrats, échéances, devis multi-compagnies, rapprochement des commissions, sinistres, devoir de conseil et espace client. Budget de 10 000 à 18 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Automatiser le traitement des factures fournisseurs : lecture, rapprochement, validation et export comptable</title>
+      <link>https://trinitystudio.fr/blog/automatiser-traitement-factures-fournisseurs</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/automatiser-traitement-factures-fournisseurs</guid>
+      <description>Réception, lecture automatique, rapprochement avec les commandes, circuit de validation et export comptable. Budget de 5 000 à 12 000 €.</description>
+      <category>IA &amp; Automatisation</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour cabinet d&apos;avocats : dossiers, temps passés, honoraires et espace client</title>
+      <link>https://trinitystudio.fr/blog/application-web-cabinet-avocats-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-cabinet-avocats-sur-mesure</guid>
+      <description>Dossiers, conflits d&apos;intérêts, temps passés, conventions d&apos;honoraires, échéances, modèles d&apos;actes et espace client sécurisé. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>LIMS sur-mesure : application web de gestion de laboratoire, échantillons, résultats et rapports</title>
+      <link>https://trinitystudio.fr/blog/lims-application-web-gestion-laboratoire-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/lims-application-web-gestion-laboratoire-sur-mesure</guid>
+      <description>Réception des échantillons, demandes, import des résultats des appareils, validation, rapports et portail client. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web de gestion d&apos;événements sur-mesure : inscriptions, billetterie, exposants et contrôle d&apos;accès</title>
+      <link>https://trinitystudio.fr/blog/application-web-gestion-evenements-billetterie-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-gestion-evenements-billetterie-sur-mesure</guid>
+      <description>Inscriptions, tarifs, badges, exposants, programme et bilan, sans frais par billet. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web de gestion pour bureau d&apos;études et cabinet d&apos;architecture : affaires, temps, honoraires et rentabilité</title>
+      <link>https://trinitystudio.fr/blog/application-web-gestion-bureau-etudes-architecte-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-gestion-bureau-etudes-architecte-sur-mesure</guid>
+      <description>Phases de mission, temps passés, plan de charge, facturation à l&apos;avancement et rentabilité par affaire. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web pour entreprise de propreté et de services sur sites : planning, pointage mobile et contrôles qualité</title>
+      <link>https://trinitystudio.fr/blog/application-web-entreprise-proprete-services-multi-sites</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-entreprise-proprete-services-multi-sites</guid>
+      <description>Contrats, planning des agents, pointage mobile, remplacements, contrôles qualité, espace client et facturation. Budget de 8 000 à 16 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web de gestion pour restaurants multi-sites et cuisine centrale : coût matière, commandes et traçabilité</title>
+      <link>https://trinitystudio.fr/blog/application-web-restaurants-multi-sites-cuisine-centrale</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-restaurants-multi-sites-cuisine-centrale</guid>
+      <description>Fiches techniques, coût matière, commandes, inventaires, production et plan de maîtrise sanitaire. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour coopérative agricole et négoce : apports, adhérents, portail et traçabilité</title>
+      <link>https://trinitystudio.fr/blog/application-web-cooperative-agricole-negoce-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-cooperative-agricole-negoce-sur-mesure</guid>
+      <description>Apports et collecte, contrats, approvisionnements, portail adhérent mobile et traçabilité. Premier périmètre de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web pour service d&apos;aide à domicile : planning des intervenants, pointage mobile et facturation</title>
+      <link>https://trinitystudio.fr/blog/application-web-aide-a-domicile-planning-pointage-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-aide-a-domicile-planning-pointage-sur-mesure</guid>
+      <description>Bénéficiaires, plans d&apos;aide, planning, pointage mobile, transmissions, facturation multi-financeurs et paie. Budget de 8 000 à 16 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web de gestion des contrats sur-mesure : échéances, renouvellements, validation et signature</title>
+      <link>https://trinitystudio.fr/blog/application-web-gestion-contrats-echeances-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-gestion-contrats-echeances-sur-mesure</guid>
+      <description>Référentiel des contrats, modèles, circuit de validation, signature électronique et alertes d&apos;échéance. Budget de 5 000 à 12 000 €.</description>
+      <category>IA &amp; Automatisation</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web de gestion pour école privée et enseignement supérieur : admissions, scolarité et portail</title>
+      <link>https://trinitystudio.fr/blog/application-web-gestion-ecole-privee-enseignement-superieur</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-gestion-ecole-privee-enseignement-superieur</guid>
+      <description>Candidatures, inscriptions, frais de scolarité, emplois du temps, notes et portail étudiants. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web pour agence d&apos;intérim et de recrutement : commandes, contrats de mission, heures et facturation</title>
+      <link>https://trinitystudio.fr/blog/application-web-agence-interim-travail-temporaire-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-agence-interim-travail-temporaire-sur-mesure</guid>
+      <description>Vivier, commandes clients, appariement, contrats signés en ligne, relevés d&apos;heures, paie et facturation. Budget de 10 000 à 18 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour agence immobilière : mandats, rapprochement acquéreurs, visites et suivi des ventes</title>
+      <link>https://trinitystudio.fr/blog/application-web-agence-immobiliere-transaction-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-agence-immobiliere-transaction-sur-mesure</guid>
+      <description>Mandats, biens, rapprochement acquéreurs, visites, offres, suivi jusqu&apos;à l&apos;acte, espace vendeur et commissions. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web de réservation sur-mesure pour camping et village de vacances : plan, tarifs et réservations directes</title>
+      <link>https://trinitystudio.fr/blog/application-web-reservation-camping-village-vacances-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-reservation-camping-village-vacances-sur-mesure</guid>
+      <description>Plan interactif, réservation directe sans commission, tarifs saisonniers, acomptes, check-in, ménage et maintenance. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour salle de sport, studio et club : abonnements, réservations de cours et accès</title>
+      <link>https://trinitystudio.fr/blog/application-web-salle-de-sport-club-abonnements-reservations</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-salle-de-sport-club-abonnements-reservations</guid>
+      <description>Abonnements et prélèvements, réservation des cours et terrains, contrôle d&apos;accès, application membre et fidélisation. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour imprimerie et signalétique : chiffrage des devis, BAT en ligne et planning des machines</title>
+      <link>https://trinitystudio.fr/blog/application-web-imprimerie-signaletique-devis-bat-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-imprimerie-signaletique-devis-bat-sur-mesure</guid>
+      <description>Chiffrage automatique, commandes, bons à tirer en ligne, planning machines, suivi de production et facturation. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour garage et atelier de réparation : rendez-vous, ordres de réparation et pièces</title>
+      <link>https://trinitystudio.fr/blog/application-web-garage-atelier-reparation-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-garage-atelier-reparation-sur-mesure</guid>
+      <description>Rendez-vous en ligne, ordres de réparation, devis validés par SMS, stock de pièces, planning et espace flotte. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour grossiste et distributeur B2B : tarifs clients, commandes en ligne et reliquats</title>
+      <link>https://trinitystudio.fr/blog/application-web-grossiste-distributeur-b2b-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-grossiste-distributeur-b2b-sur-mesure</guid>
+      <description>Tarifs par client, commandes en ligne et par les commerciaux, préparation, reliquats, remises de fin d&apos;année et portail client. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour la collecte et la gestion des déchets : bennes, tournées, pesées et traçabilité</title>
+      <link>https://trinitystudio.fr/blog/application-web-collecte-gestion-dechets-bennes-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-collecte-gestion-dechets-bennes-sur-mesure</guid>
+      <description>Contrats, points de collecte, tournées, application chauffeur, pesées, traçabilité, espace client et facturation. Budget de 8 000 à 16 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour syndic de copropriété : signalements, travaux, prestataires et extranet</title>
+      <link>https://trinitystudio.fr/blog/application-web-syndic-copropriete-extranet-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-syndic-copropriete-extranet-sur-mesure</guid>
+      <description>Signalements avec photo, sinistres et travaux, ordres de service aux prestataires, extranet copropriétaires et préparation des AG. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour entreprise de sécurité privée : planning des agents, rondes et main courante</title>
+      <link>https://trinitystudio.fr/blog/application-web-securite-privee-gardiennage-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-securite-privee-gardiennage-sur-mesure</guid>
+      <description>Planning des agents, pointage mobile, rondes, main courante numérique, rapports clients et préparation de la paie. Budget de 8 000 à 16 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour installateur photovoltaïque et pompes à chaleur : leads, devis, démarches et SAV</title>
+      <link>https://trinitystudio.fr/blog/application-web-installateur-photovoltaique-pompe-a-chaleur</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-installateur-photovoltaique-pompe-a-chaleur</guid>
+      <description>Leads, visites techniques, devis, dossiers d&apos;aides, démarches administratives, planning des poses, maintenance et SAV. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour hôtel indépendant : réservation directe, séminaires, extras et relation client</title>
+      <link>https://trinitystudio.fr/blog/application-web-hotel-independant-reservation-directe</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-hotel-independant-reservation-directe</guid>
+      <description>Moteur de réservation directe, tarifs et offres, paiements, extras, pré-arrivée, séminaires et fidélisation. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour paysagiste et entreprise d&apos;espaces verts : devis, contrats d&apos;entretien et équipes</title>
+      <link>https://trinitystudio.fr/blog/application-web-paysagiste-espaces-verts-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-paysagiste-espaces-verts-sur-mesure</guid>
+      <description>Devis et métrés, contrats d&apos;entretien récurrents, planning des équipes, application chantier, matériel et facturation. Budget de 8 000 à 16 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour auto-école : inscriptions en ligne, réservation des leçons et planning des moniteurs</title>
+      <link>https://trinitystudio.fr/blog/application-web-auto-ecole-reservation-lecons-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-auto-ecole-reservation-lecons-sur-mesure</guid>
+      <description>Inscription et paiement en ligne, réservation des leçons, planning des moniteurs et véhicules, livret d&apos;apprentissage et examens. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour diagnostiqueur immobilier et cabinet d&apos;expertise : commandes, tournées et rapports</title>
+      <link>https://trinitystudio.fr/blog/application-web-diagnostiqueur-immobilier-expertise-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-diagnostiqueur-immobilier-expertise-sur-mesure</guid>
+      <description>Commande en ligne, devis automatiques, planning, relevés sur tablette, rapports et espace prescripteurs. Budget de 8 000 à 16 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour traiteur événementiel : devis, production, personnel et logistique</title>
+      <link>https://trinitystudio.fr/blog/application-web-traiteur-evenementiel-devis-production</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-traiteur-evenementiel-devis-production</guid>
+      <description>Devis automatiques à partir des menus, acomptes, fiches de production, personnel et matériel, logistique et facturation. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour déménageur : calcul du volume, devis, planning des équipes et garde-meubles</title>
+      <link>https://trinitystudio.fr/blog/application-web-demenagement-devis-volume-planning</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-demenagement-devis-volume-planning</guid>
+      <description>Demande en ligne, calcul du volume, devis, visite technique, planning des équipes et camions, garde-meubles et facturation. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>CRM donateurs sur-mesure pour association et fondation : dons en ligne, reçus fiscaux et fidélisation</title>
+      <link>https://trinitystudio.fr/blog/crm-donateurs-association-fondation-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/crm-donateurs-association-fondation-sur-mesure</guid>
+      <description>Dons ponctuels et réguliers, prélèvements, reçus fiscaux automatiques, campagnes, grands donateurs et mécénat. Budget de 10 000 à 18 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour crèche et micro-crèche : inscriptions, pointage, transmissions et facturation</title>
+      <link>https://trinitystudio.fr/blog/application-web-creche-micro-creche-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-creche-micro-creche-sur-mesure</guid>
+      <description>Liste d&apos;attente, contrats, pointage, transmissions aux parents, taux d&apos;encadrement et facturation aux heures réelles. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour agence de voyage et réceptif : devis de circuits, prestataires et carnet de voyage</title>
+      <link>https://trinitystudio.fr/blog/application-web-agence-voyage-receptif-devis-circuits</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-agence-voyage-receptif-devis-circuits</guid>
+      <description>Devis de circuits assemblés, catalogue de prestataires, acomptes, réservations fournisseurs, carnet de voyage et marge par dossier. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour menuiserie et fabricant sur-mesure : configurateur, débits, atelier et pose</title>
+      <link>https://trinitystudio.fr/blog/application-web-menuiserie-fabricant-sur-mesure-configurateur</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-menuiserie-fabricant-sur-mesure-configurateur</guid>
+      <description>Configurateur de devis, prise de cotes, débits et matières, ordres de fabrication, planning d&apos;atelier, pose et facturation. Budget de 10 000 à 18 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour domaine viticole et négoce de vins : vente directe, cavistes, stocks et expéditions</title>
+      <link>https://trinitystudio.fr/blog/application-web-domaine-viticole-negoce-vins-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-domaine-viticole-negoce-vins-sur-mesure</guid>
+      <description>Vente au caveau et en ligne, commandes des cavistes et restaurateurs, stocks par millésime, expéditions et club de clients. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour clinique vétérinaire : rendez-vous en ligne, dossiers, rappels et réseau de cliniques</title>
+      <link>https://trinitystudio.fr/blog/application-web-clinique-veterinaire-rendez-vous-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-clinique-veterinaire-rendez-vous-sur-mesure</guid>
+      <description>Prise de rendez-vous en ligne, dossiers des animaux, rappels de vaccins, espace propriétaire, stocks et pilotage multi-sites. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour ambulances et transport sanitaire : régulation, planning des équipages et facturation</title>
+      <link>https://trinitystudio.fr/blog/application-web-ambulance-transport-sanitaire-regulation</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-ambulance-transport-sanitaire-regulation</guid>
+      <description>Prise de commande, régulation, planning des équipages et véhicules, application mobile, préparation de la facturation et indicateurs. Budget de 8 000 à 16 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour conciergerie et location saisonnière : réservations, ménage, check-in et reversements</title>
+      <link>https://trinitystudio.fr/blog/application-web-conciergerie-location-saisonniere-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-conciergerie-location-saisonniere-sur-mesure</guid>
+      <description>Réservations multi-plateformes, planning du ménage, arrivées, interventions, espace propriétaire et reversements. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour pompes funèbres : devis obsèques, organisation des cérémonies et suivi des familles</title>
+      <link>https://trinitystudio.fr/blog/application-web-pompes-funebres-devis-obseques-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-pompes-funebres-devis-obseques-sur-mesure</guid>
+      <description>Devis conformes, dossier de la famille, démarches, cérémonies, planning des équipes et véhicules, contrats obsèques. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour port de plaisance : anneaux, escales, contrats annuels, facturation et services</title>
+      <link>https://trinitystudio.fr/blog/application-web-port-de-plaisance-marina-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-port-de-plaisance-marina-sur-mesure</guid>
+      <description>Réservation des escales en ligne, plan des pontons, contrats annuels, liste d&apos;attente, facturation et services. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour boulangerie-pâtisserie multi-boutiques : production, commandes, click and collect et pertes</title>
+      <link>https://trinitystudio.fr/blog/application-web-boulangerie-patisserie-multi-boutiques</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-boulangerie-patisserie-multi-boutiques</guid>
+      <description>Commandes des boutiques, plan de production du fournil, click and collect, commandes spéciales, pertes et marges. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour centre équestre et poney-club : réservation des reprises, forfaits, chevaux et stages</title>
+      <link>https://trinitystudio.fr/blog/application-web-centre-equestre-poney-club-reservation</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-centre-equestre-poney-club-reservation</guid>
+      <description>Réservation des reprises, forfaits et rattrapages, planning des moniteurs et des chevaux, stages, pensions et facturation. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour géomètre-expert et cabinet de topographie : dossiers, relevés terrain, plans et facturation</title>
+      <link>https://trinitystudio.fr/blog/application-web-geometre-expert-topographie-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-geometre-expert-topographie-sur-mesure</guid>
+      <description>Demandes et devis, dossiers, planning des équipes terrain, relevés sur tablette, suivi des plans, espace client et facturation. Budget de 8 000 à 16 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour fleuriste multi-boutiques : commandes en ligne, livraisons, événements et abonnements</title>
+      <link>https://trinitystudio.fr/blog/application-web-fleuriste-multi-boutiques-livraison</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-fleuriste-multi-boutiques-livraison</guid>
+      <description>Commandes en ligne et par téléphone, tournées de livraison, devis événements, abonnements entreprises, stocks périssables et facturation. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour blanchisserie industrielle : collecte, traçabilité du linge, tournées et facturation</title>
+      <link>https://trinitystudio.fr/blog/application-web-blanchisserie-industrielle-tracabilite-linge</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-blanchisserie-industrielle-tracabilite-linge</guid>
+      <description>Commandes, collecte et livraison, traçabilité des articles, production, inventaires chez le client et facturation. Budget de 8 000 à 16 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour centre de santé et maison de santé pluridisciplinaire : rendez-vous, coordination et pilotage</title>
+      <link>https://trinitystudio.fr/blog/application-web-centre-de-sante-maison-de-sante-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-centre-de-sante-maison-de-sante-sur-mesure</guid>
+      <description>Prise de rendez-vous, plannings des praticiens et des salles, coordination, espace patient et indicateurs d&apos;activité. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour autocariste et transport de voyageurs : devis, planning des cars et des conducteurs</title>
+      <link>https://trinitystudio.fr/blog/application-web-autocariste-transport-voyageurs-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-autocariste-transport-voyageurs-sur-mesure</guid>
+      <description>Demandes et devis en ligne, planning des véhicules et des conducteurs, temps de conduite, lignes, feuilles de route et facturation. Budget de 8 000 à 16 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour espace de coworking et centre d&apos;affaires : réservations, abonnements, accès et facturation</title>
+      <link>https://trinitystudio.fr/blog/application-web-coworking-centre-affaires-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-coworking-centre-affaires-sur-mesure</guid>
+      <description>Réservation des bureaux, postes et salles, abonnements, contrôle d&apos;accès, domiciliation, services et facturation. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour loueur de véhicules : réservation en ligne, contrats, états des lieux et flotte</title>
+      <link>https://trinitystudio.fr/blog/application-web-loueur-vehicules-location-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-loueur-vehicules-location-sur-mesure</guid>
+      <description>Réservation et paiement en ligne, contrats et cautions, états des lieux sur mobile, planning de la flotte, entretien et facturation. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour école de musique et de danse : inscriptions, plannings des cours, salles et facturation</title>
+      <link>https://trinitystudio.fr/blog/application-web-ecole-musique-danse-inscriptions-planning</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-ecole-musique-danse-inscriptions-planning</guid>
+      <description>Inscriptions en ligne, plannings des cours et des professeurs, salles, tarifs familiaux, échéanciers, présences et espace famille. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour pisciniste : devis de construction, chantiers, contrats d&apos;entretien et tournées</title>
+      <link>https://trinitystudio.fr/blog/application-web-pisciniste-construction-entretien-piscines</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-pisciniste-construction-entretien-piscines</guid>
+      <description>Devis de construction, suivi des chantiers, contrats d&apos;entretien, tournées, analyses d&apos;eau, boutique et facturation. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour opticien et réseau de magasins d&apos;optique : rendez-vous, dossiers, commandes et tiers payant</title>
+      <link>https://trinitystudio.fr/blog/application-web-opticien-reseau-magasins-optique</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-opticien-reseau-magasins-optique</guid>
+      <description>Prise de rendez-vous, dossiers clients, suivi des commandes et de l&apos;atelier, relances de renouvellement et pilotage multi-magasins. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour cabinet d&apos;expertise sinistres : missions, expertises terrain, rapports et suivi des délais</title>
+      <link>https://trinitystudio.fr/blog/application-web-cabinet-expertise-sinistres-assurance</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-cabinet-expertise-sinistres-assurance</guid>
+      <description>Réception des missions, planning des expertises, constat sur mobile, chiffrage, rapports, suivi des délais et facturation. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour maintenance sécurité incendie : contrats, vérifications périodiques, rapports et tournées</title>
+      <link>https://trinitystudio.fr/blog/application-web-maintenance-securite-incendie-extincteurs</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-maintenance-securite-incendie-extincteurs</guid>
+      <description>Contrats, parc d&apos;équipements par site, vérifications périodiques, tournées, rapports sur mobile, devis de remplacement et facturation. Budget de 8 000 à 16 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour laboratoire de prothèse dentaire : commandes des cabinets, production, livraisons et traçabilité</title>
+      <link>https://trinitystudio.fr/blog/application-web-laboratoire-prothese-dentaire-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-laboratoire-prothese-dentaire-sur-mesure</guid>
+      <description>Prescriptions en ligne, fichiers d&apos;empreintes, production, essayages, traçabilité des matériaux, livraisons et facturation. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour producteur et maraîcher en vente directe : paniers, abonnements, points de retrait et restaurateurs</title>
+      <link>https://trinitystudio.fr/blog/application-web-producteur-maraicher-vente-directe-paniers</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-producteur-maraicher-vente-directe-paniers</guid>
+      <description>Boutique en ligne, paniers et abonnements, points de retrait, commandes des restaurateurs, préparation et facturation. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour brasserie artisanale : brassins, stocks, fûts consignés, commandes des bars et boutique</title>
+      <link>https://trinitystudio.fr/blog/application-web-brasserie-artisanale-brassins-futs</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-brasserie-artisanale-brassins-futs</guid>
+      <description>Suivi des brassins, stocks, fûts consignés, commandes des bars et cavistes, boutique en ligne et facturation. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour plombier-chauffagiste : dépannages, entretiens de chaudières, devis et interventions mobiles</title>
+      <link>https://trinitystudio.fr/blog/application-web-plombier-chauffagiste-depannage-entretien</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-plombier-chauffagiste-depannage-entretien</guid>
+      <description>Dépannages, contrats d&apos;entretien, planning des techniciens, intervention sur mobile, devis, stock véhicule et facturation. Budget de 8 000 à 16 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour ascensoriste : maintenance des ascenseurs, pannes, visites réglementaires et techniciens mobiles</title>
+      <link>https://trinitystudio.fr/blog/application-web-ascensoriste-maintenance-ascenseurs-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-ascensoriste-maintenance-ascenseurs-sur-mesure</guid>
+      <description>Parc d&apos;appareils, contrats, visites périodiques, pannes et astreinte, application technicien, devis de travaux et portail syndics. Budget de 8 000 à 16 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour magasin de vélos et atelier cycles : ventes, réparations, location et vélos électriques</title>
+      <link>https://trinitystudio.fr/blog/application-web-magasin-velo-atelier-cycles-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-magasin-velo-atelier-cycles-sur-mesure</guid>
+      <description>Caisse et stock, boutique en ligne, rendez-vous d&apos;atelier, fiches de réparation, location et flottes d&apos;entreprise. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour entreprise d&apos;électricité : devis, chantiers, équipes, consuels et maintenance</title>
+      <link>https://trinitystudio.fr/blog/application-web-entreprise-electricite-devis-chantiers-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-entreprise-electricite-devis-chantiers-sur-mesure</guid>
+      <description>Bibliothèque d&apos;ouvrages et devis, chantiers, planning des équipes, rapports mobiles, situations de travaux et maintenance. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour entreprise d&apos;assainissement : vidanges, curages, tournées des camions et bordereaux</title>
+      <link>https://trinitystudio.fr/blog/application-web-assainissement-vidange-curage-tournees</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-assainissement-vidange-curage-tournees</guid>
+      <description>Demandes en ligne, tournées des camions, application chauffeur, bordereaux de suivi des matières, contrats et facturation. Budget de 8 000 à 16 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour cuisiniste et agenceur : projets 3D, devis, commandes fournisseurs et pose</title>
+      <link>https://trinitystudio.fr/blog/application-web-cuisiniste-agenceur-devis-pose-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-cuisiniste-agenceur-devis-pose-sur-mesure</guid>
+      <description>Rendez-vous, configurateur et devis, commandes fournisseurs, métré, planning de pose et SAV. Budget de 10 000 à 18 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour institut de beauté et spa : réservation en ligne, cabines, forfaits et boutique</title>
+      <link>https://trinitystudio.fr/blog/application-web-institut-beaute-spa-reservation-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-institut-beaute-spa-reservation-sur-mesure</guid>
+      <description>Réservation en ligne, planning des praticiennes et des cabines, fiches clientes, forfaits, cartes cadeaux et boutique. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour centre de contrôle technique : rendez-vous en ligne, flottes professionnelles et contre-visites</title>
+      <link>https://trinitystudio.fr/blog/application-web-centre-controle-technique-rendez-vous-flottes</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-centre-controle-technique-rendez-vous-flottes</guid>
+      <description>Réservation en ligne, planning des lignes, comptes flottes, rappels de contre-visite et pilotage du réseau. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour pressing et laverie : dépôts, tickets, collecte à domicile et clients professionnels</title>
+      <link>https://trinitystudio.fr/blog/application-web-pressing-laverie-collecte-domicile-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-pressing-laverie-collecte-domicile-sur-mesure</guid>
+      <description>Dépôts et étiquettes, suivi des articles, collecte et livraison à domicile, comptes professionnels et abonnements. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour transitaire et commissionnaire en douane : dossiers, cotations, documents et suivi des expéditions</title>
+      <link>https://trinitystudio.fr/blog/application-web-transitaire-commissionnaire-douane-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-transitaire-commissionnaire-douane-sur-mesure</guid>
+      <description>Cotations, dossiers, documents, suivi des expéditions, portail clients, rapprochement des achats et marge. Budget de 8 000 à 16 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour bureau de contrôle et organisme d&apos;inspection : missions, rapports sur tablette et suivi des observations</title>
+      <link>https://trinitystudio.fr/blog/application-web-bureau-controle-organisme-inspection-rapports</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-bureau-controle-organisme-inspection-rapports</guid>
+      <description>Missions et contrats, planning des inspecteurs, rapports sur tablette, suivi des observations et portail clients. Budget de 8 000 à 16 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>CRM sur-mesure pour conseiller en gestion de patrimoine : clients, connaissance client, rendez-vous et suivi des placements</title>
+      <link>https://trinitystudio.fr/blog/crm-conseiller-gestion-patrimoine-cgp-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/crm-conseiller-gestion-patrimoine-cgp-sur-mesure</guid>
+      <description>Fiches familles, connaissance client, documents réglementaires, contrats et encours, revues annuelles et espace client. Budget de 10 000 à 18 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour agence de traduction : devis, projets, traducteurs, délais et facturation</title>
+      <link>https://trinitystudio.fr/blog/application-web-agence-traduction-projets-traducteurs</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-agence-traduction-projets-traducteurs</guid>
+      <description>Devis au mot, projets multilingues, affectation des traducteurs, espaces clients et traducteurs, facturation. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour concessionnaire de matériel agricole : ventes, parc d&apos;occasions, atelier et pièces</title>
+      <link>https://trinitystudio.fr/blog/application-web-concessionnaire-materiel-agricole-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-concessionnaire-materiel-agricole-sur-mesure</guid>
+      <description>Ventes et reprises, parc d&apos;occasions, atelier et interventions au champ, magasin de pièces. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour installateur d&apos;alarme et de vidéosurveillance : devis, installations, contrats et maintenance</title>
+      <link>https://trinitystudio.fr/blog/application-web-installateur-alarme-videosurveillance-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-installateur-alarme-videosurveillance-sur-mesure</guid>
+      <description>Devis, chantiers, parc par site, contrats de maintenance, interventions sur mobile et abonnements. Budget de 8 000 à 16 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour société de portage salarial : consultants, missions, comptes d&apos;activité et frais</title>
+      <link>https://trinitystudio.fr/blog/application-web-portage-salarial-consultants-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-portage-salarial-consultants-sur-mesure</guid>
+      <description>Simulateur, adhésion, missions, saisie d&apos;activité, frais, comptes d&apos;activité et export paie. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour prestataire logistique e-commerce : réception, préparation, expéditions et portail des marques</title>
+      <link>https://trinitystudio.fr/blog/application-web-prestataire-logistique-e-commerce-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-prestataire-logistique-e-commerce-sur-mesure</guid>
+      <description>Connexion des boutiques, réception, préparation, expéditions, retours, portail des marques et facturation. Budget de 8 000 à 16 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour carrosserie : sinistres, expertises, assureurs, atelier et véhicules de prêt</title>
+      <link>https://trinitystudio.fr/blog/application-web-carrosserie-sinistres-atelier-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-carrosserie-sinistres-atelier-sur-mesure</guid>
+      <description>Sinistres, expertises, assureurs, suivi atelier, pièces, véhicules de prêt et facturation. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour centre de loisirs indoor : réservation en ligne, créneaux, anniversaires et groupes</title>
+      <link>https://trinitystudio.fr/blog/application-web-centre-loisirs-indoor-reservation-anniversaires</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-centre-loisirs-indoor-reservation-anniversaires</guid>
+      <description>Réservation par créneau, formules, anniversaires, groupes, cartes cadeaux et accueil. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour PME agroalimentaire : recettes, production, lots, traçabilité et étiquetage</title>
+      <link>https://trinitystudio.fr/blog/application-web-pme-agroalimentaire-tracabilite-lots-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-pme-agroalimentaire-tracabilite-lots-sur-mesure</guid>
+      <description>Recettes et allergènes, ordres de fabrication, lots et DLC, traçabilité, étiquetage et commandes. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application métier sur-mesure par secteur : le guide de plus de 70 métiers, prix et fonctionnalités</title>
+      <link>https://trinitystudio.fr/blog/application-web-metier-sur-mesure-par-secteur-guide</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-metier-sur-mesure-par-secteur-guide</guid>
+      <description>Le sommaire de nos guides par métier, avec fonctions, intégrations et prix de 6 000 à 18 000 € par lot.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour cabinet de kinésithérapie et centre paramédical : rendez-vous, séances, cures et patients</title>
+      <link>https://trinitystudio.fr/blog/application-web-cabinet-kinesitherapie-paramedical-rendez-vous</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-cabinet-kinesitherapie-paramedical-rendez-vous</guid>
+      <description>Rendez-vous en ligne, séries de séances, planning des praticiens et des salles, rappels et espace patient. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour atelier d&apos;usinage et d&apos;impression 3D : devis en ligne depuis un fichier, production et suivi</title>
+      <link>https://trinitystudio.fr/blog/devis-en-ligne-atelier-usinage-impression-3d-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/devis-en-ligne-atelier-usinage-impression-3d-sur-mesure</guid>
+      <description>Devis instantané depuis un fichier, matières, finitions, ordres de fabrication et portail clients. Budget de 10 000 à 18 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour résidence services seniors : logements, services, animations et lien avec les familles</title>
+      <link>https://trinitystudio.fr/blog/application-web-residence-services-seniors-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-residence-services-seniors-sur-mesure</guid>
+      <description>Logements, contrats, services à la carte, repas, animations, interventions, espace familles et facturation. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour organisateur de courses et d&apos;épreuves sportives : inscriptions, certificats, dossards et résultats</title>
+      <link>https://trinitystudio.fr/blog/application-web-organisateur-courses-inscriptions-dossards</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-organisateur-courses-inscriptions-dossards</guid>
+      <description>Inscriptions par vague, certificats et licences, équipes, dossards, bénévoles et résultats. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour couvreur et charpentier : visites, devis toiture, chantiers, photos et entretien</title>
+      <link>https://trinitystudio.fr/blog/application-web-couvreur-charpentier-devis-chantiers-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-couvreur-charpentier-devis-chantiers-sur-mesure</guid>
+      <description>Visites sur tablette, devis à partir d&apos;ouvrages, planning selon la météo, photos et contrats d&apos;entretien. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour constructeur de maisons individuelles : configurateur, projets clients, chantiers et suivi</title>
+      <link>https://trinitystudio.fr/blog/application-web-constructeur-maisons-individuelles-configurateur</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-constructeur-maisons-individuelles-configurateur</guid>
+      <description>Configurateur de modèles et d&apos;options, chiffrage, chantier par lots, appels de fonds et espace client. Budget de 10 000 à 18 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour négoce de matériaux et scierie : devis comptoir, stocks, débits, livraisons et comptes pros</title>
+      <link>https://trinitystudio.fr/blog/application-web-negoce-materiaux-scierie-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-negoce-materiaux-scierie-sur-mesure</guid>
+      <description>Comptoir, tarifs par compte, stocks multi-dépôts, débits, livraisons et espace professionnel. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour installateur de bornes de recharge : études, devis, installations, mises en service et maintenance</title>
+      <link>https://trinitystudio.fr/blog/application-web-installateur-bornes-recharge-irve-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-installateur-bornes-recharge-irve-sur-mesure</guid>
+      <description>Demandes, études sur téléphone, devis et aides, installation, mise en service et maintenance du parc. Budget de 8 000 à 16 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour entreprise de terrassement et travaux publics : chantiers, engins, pointage et bons</title>
+      <link>https://trinitystudio.fr/blog/application-web-terrassement-travaux-publics-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-terrassement-travaux-publics-sur-mesure</guid>
+      <description>Devis, planning des chantiers et des engins, pointage sur téléphone, bons et coûts par chantier. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour entreprise de dératisation et désinsectisation : contrats, passages, rapports et plans</title>
+      <link>https://trinitystudio.fr/blog/application-web-deratisation-desinsectisation-rapports-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-deratisation-desinsectisation-rapports-sur-mesure</guid>
+      <description>Contrats, tournées de passages, plans de postes, rapports sur téléphone et espace client. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour infogérance et maintenance informatique : tickets, contrats, parc clients et temps passé</title>
+      <link>https://trinitystudio.fr/blog/application-web-infogerance-maintenance-informatique-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-infogerance-maintenance-informatique-sur-mesure</guid>
+      <description>Tickets, forfaits d&apos;heures, temps passé, parc des clients, renouvellements et portail. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour self-stockage et garde-meubles : réservation en ligne, contrats, accès et facturation</title>
+      <link>https://trinitystudio.fr/blog/application-web-self-stockage-garde-meuble-reservation</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-self-stockage-garde-meuble-reservation</guid>
+      <description>Réservation et paiement en ligne, plan des box, contrats, codes d&apos;accès, loyers et relances. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour golf : départs en ligne, abonnements, compétitions, école et pro-shop</title>
+      <link>https://trinitystudio.fr/blog/application-web-golf-reservation-departs-abonnements</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-golf-reservation-departs-abonnements</guid>
+      <description>Départs en ligne, abonnements, green-fees, compétitions, école et pro-shop. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour compagnie de taxis et VTC : réservations, dispatch, chauffeurs et comptes entreprises</title>
+      <link>https://trinitystudio.fr/blog/application-web-taxi-vtc-reservation-dispatch-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-taxi-vtc-reservation-dispatch-sur-mesure</guid>
+      <description>Réservation en ligne, dispatch, application chauffeur, comptes entreprises et facturation. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour réparateur électroménager et SAV multimarque : demandes, diagnostics, pièces et garanties</title>
+      <link>https://trinitystudio.fr/blog/application-web-reparateur-electromenager-sav-multimarque</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-reparateur-electromenager-sav-multimarque</guid>
+      <description>Demandes multi-sources, interventions, diagnostic, pièces, garanties et suivi client. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour ramoneur et installateur de poêles : contrats, tournées, certificats et entretiens</title>
+      <link>https://trinitystudio.fr/blog/application-web-ramoneur-installateur-poeles-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-ramoneur-installateur-poeles-sur-mesure</guid>
+      <description>Rendez-vous, tournées, certificats sur téléphone, contrats d&apos;entretien et relances annuelles. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour ESAT et entreprise adaptée : sous-traitance, ateliers, travailleurs et accompagnement</title>
+      <link>https://trinitystudio.fr/blog/application-web-esat-entreprise-adaptee-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-esat-entreprise-adaptee-sur-mesure</guid>
+      <description>Sous-traitance, planning des ateliers, compétences et parcours, accompagnement et reporting. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour maître d&apos;œuvre et économiste de la construction : projets, chiffrages, chantiers et comptes rendus</title>
+      <link>https://trinitystudio.fr/blog/application-web-maitre-oeuvre-economiste-construction</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-maitre-oeuvre-economiste-construction</guid>
+      <description>Projets, chiffrages, consultations, comptes rendus de chantier, situations et réserves. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour CFA et centre de formation d&apos;apprentis : candidatures, contrats, entreprises et suivi</title>
+      <link>https://trinitystudio.fr/blog/application-web-cfa-centre-formation-apprentis-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-cfa-centre-formation-apprentis-sur-mesure</guid>
+      <description>Candidatures, mise en relation, contrats, financements, assiduité et suivi des apprentis. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour fabricant de cosmétiques et façonnier : formules, lots, conformité et commandes clients</title>
+      <link>https://trinitystudio.fr/blog/application-web-fabricant-cosmetiques-faconnier-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-fabricant-cosmetiques-faconnier-sur-mesure</guid>
+      <description>Formules, devis de fabrication, lots et traçabilité, conformité et portail des marques. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour entreprise d&apos;échafaudage : devis, location, montage, parc et vérifications</title>
+      <link>https://trinitystudio.fr/blog/application-web-echafaudage-location-montage-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-echafaudage-location-montage-sur-mesure</guid>
+      <description>Devis au métré, location, planning de montage, parc par chantier, vérifications et facturation. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour frigoriste et climaticien : contrats, interventions, fluides frigorigènes et devis</title>
+      <link>https://trinitystudio.fr/blog/application-web-frigoriste-climaticien-maintenance-fluides</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-frigoriste-climaticien-maintenance-fluides</guid>
+      <description>Contrats, planning des techniciens, fluides frigorigènes, contrôles d&apos;étanchéité, devis et facturation. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour entreprise de désamiantage : chantiers, modes opératoires, exposition et déchets</title>
+      <link>https://trinitystudio.fr/blog/application-web-desamiantage-depollution-chantiers-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-desamiantage-depollution-chantiers-sur-mesure</guid>
+      <description>Plans de retrait, planning, vacations des opérateurs, mesures, déchets et dossiers de fin de chantier. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour lieu de réception et domaine de mariage : disponibilités, devis, prestataires et événements</title>
+      <link>https://trinitystudio.fr/blog/application-web-lieu-reception-domaine-mariage-reservation</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-lieu-reception-domaine-mariage-reservation</guid>
+      <description>Disponibilités, visites, devis, contrats et acomptes, prestataires et jour J. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour vitrier et miroitier : métrés, devis, découpe, pose et dépannage</title>
+      <link>https://trinitystudio.fr/blog/application-web-vitrier-miroitier-devis-pose-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-vitrier-miroitier-devis-pose-sur-mesure</guid>
+      <description>Prises de cotes, devis de vitrages, commandes, atelier, poses et dépannages. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour distillerie et producteur de spiritueux : production, chais, droits et ventes</title>
+      <link>https://trinitystudio.fr/blog/application-web-distillerie-spiritueux-chai-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-distillerie-spiritueux-chai-sur-mesure</guid>
+      <description>Distillations, fûts, chai, comptabilité matières, ventes et boutique. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour pépinière et horticulteur : cultures, stocks vivants, commandes et livraisons</title>
+      <link>https://trinitystudio.fr/blog/application-web-pepiniere-horticulteur-stocks-commandes</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-pepiniere-horticulteur-stocks-commandes</guid>
+      <description>Cultures, stocks vivants, disponibilités en ligne, commandes et livraisons. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour agence événementielle : séminaires, devis, prestataires, participants et budgets</title>
+      <link>https://trinitystudio.fr/blog/application-web-agence-evenementielle-seminaires-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-agence-evenementielle-seminaires-sur-mesure</guid>
+      <description>Devis, prestataires, inscriptions, logistique, budgets et marges. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour transporteur frigorifique : tournées, températures, traçabilité et clients</title>
+      <link>https://trinitystudio.fr/blog/application-web-transport-frigorifique-temperature-dirigee</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-transport-frigorifique-temperature-dirigee</guid>
+      <description>Commandes, tournées multi-températures, relevés, preuves de livraison et facturation. Budget de 8 000 à 16 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour toilettage et pension animale : réservations, fiches animaux, rappels et paiements</title>
+      <link>https://trinitystudio.fr/blog/application-web-toilettage-pension-animaux-reservation</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-toilettage-pension-animaux-reservation</guid>
+      <description>Réservation en ligne, fiches animaux, vaccins, planning, rappels et acomptes. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour cordiste et travaux en hauteur : devis, chantiers, habilitations et EPI</title>
+      <link>https://trinitystudio.fr/blog/application-web-cordiste-travaux-hauteur-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-cordiste-travaux-hauteur-sur-mesure</guid>
+      <description>Devis, chantiers, habilitations, contrôles des EPI, rapports et facturation. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour parc de loisirs indoor : réservations, anniversaires, groupes et billetterie</title>
+      <link>https://trinitystudio.fr/blog/application-web-parc-loisirs-indoor-escape-game-reservation</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-parc-loisirs-indoor-escape-game-reservation</guid>
+      <description>Créneaux, anniversaires, groupes, billetterie, caisse et fidélité. Budget de 6 000 à 12 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>CRM sur-mesure pour PME industrielle : visites terrain, opportunités, devis techniques et lien avec l&apos;ERP</title>
+      <link>https://trinitystudio.fr/blog/crm-sur-mesure-pme-industrielle-commerciaux-terrain</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/crm-sur-mesure-pme-industrielle-commerciaux-terrain</guid>
+      <description>Comptes et sites, visites terrain, opportunités longues, devis techniques et lien ERP. Budget de 10 000 à 18 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Intranet sur-mesure pour réseau de magasins : consignes, remontées terrain, check-lists et formation</title>
+      <link>https://trinitystudio.fr/blog/intranet-reseau-magasins-multi-sites-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/intranet-reseau-magasins-multi-sites-sur-mesure</guid>
+      <description>Consignes, opérations, check-lists, remontées terrain, formation et indicateurs. Budget de 10 000 à 18 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>ERP sur-mesure pour sous-traitant industriel : devis, ordres de fabrication, planning machines et traçabilité</title>
+      <link>https://trinitystudio.fr/blog/erp-sur-mesure-sous-traitant-industriel-usinage</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/erp-sur-mesure-sous-traitant-industriel-usinage</guid>
+      <description>Devis techniques, ordres de fabrication, planning machines, achats, traçabilité et facturation. Budget de 8 000 à 20 000 €.</description>
+      <category>B2B Industrie</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Transformer son expertise en SaaS vertical : de l&apos;outil interne à l&apos;abonnement vendu à son secteur</title>
+      <link>https://trinitystudio.fr/blog/transformer-expertise-saas-vertical-metier</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/transformer-expertise-saas-vertical-metier</guid>
+      <description>Multi-clients, abonnements, onboarding, support et premiers clients. MVP de 8 000 à 15 000 €.</description>
+      <category>SaaS &amp; Startup</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Intranet sur-mesure pour collectivité : agents, services, procédures, demandes internes et annuaire</title>
+      <link>https://trinitystudio.fr/blog/intranet-collectivite-mairie-agents-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/intranet-collectivite-mairie-agents-sur-mesure</guid>
+      <description>Actualités, annuaire, procédures, demandes internes et RH des agents. Budget de 10 000 à 18 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>CRM sur-mesure pour cabinet de conseil : prospects, propositions, missions, staffing et facturation</title>
+      <link>https://trinitystudio.fr/blog/crm-sur-mesure-cabinet-conseil-missions-staffing</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/crm-sur-mesure-cabinet-conseil-missions-staffing</guid>
+      <description>Prospects, propositions, missions, staffing, temps et rentabilité. Budget de 10 000 à 18 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>SaaS en marque blanche : revendre votre application web à vos partenaires sous leur propre marque</title>
+      <link>https://trinitystudio.fr/blog/saas-marque-blanche-revendre-application-partenaires</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/saas-marque-blanche-revendre-application-partenaires</guid>
+      <description>Marques, domaines, espaces partenaires, formules et facturation. MVP de 8 000 à 15 000 €.</description>
+      <category>SaaS &amp; Startup</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>ERP sur-mesure pour entreprise de maintenance multitechnique : contrats, interventions, stocks et facturation</title>
+      <link>https://trinitystudio.fr/blog/erp-sur-mesure-maintenance-multitechnique-contrats</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/erp-sur-mesure-maintenance-multitechnique-contrats</guid>
+      <description>Contrats, préventif, dépannages, planning, stocks et facturation. Budget de 8 000 à 20 000 €.</description>
+      <category>B2B Industrie</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Intranet sur-mesure pour clinique et établissement de santé : protocoles, plannings, qualité et communication</title>
+      <link>https://trinitystudio.fr/blog/intranet-clinique-etablissement-sante-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/intranet-clinique-etablissement-sante-sur-mesure</guid>
+      <description>Protocoles, plannings, événements indésirables et qualité. Budget de 10 000 à 18 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>CRM sur-mesure pour réseau d&apos;agents commerciaux : mandants, tournées, commandes et commissions</title>
+      <link>https://trinitystudio.fr/blog/crm-sur-mesure-agents-commerciaux-multicartes</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/crm-sur-mesure-agents-commerciaux-multicartes</guid>
+      <description>Mandants, tournées, commandes et calcul des commissions. Budget de 10 000 à 18 000 €.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>SaaS facturé à l&apos;usage : crédits, paliers et compteurs pour une tarification qui suit la valeur</title>
+      <link>https://trinitystudio.fr/blog/saas-facturation-usage-credits-paliers</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/saas-facturation-usage-credits-paliers</guid>
+      <description>Compteurs, crédits, paliers, alertes et factures. MVP de 8 000 à 15 000 €.</description>
+      <category>SaaS &amp; Startup</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>ERP sur-mesure pour PME agroalimentaire : recettes, lots, traçabilité, DLC et production</title>
+      <link>https://trinitystudio.fr/blog/erp-sur-mesure-pme-agroalimentaire-tracabilite</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/erp-sur-mesure-pme-agroalimentaire-tracabilite</guid>
+      <description>Recettes, lots, DLC, production, traçabilité et facturation. Budget de 8 000 à 20 000 €.</description>
+      <category>B2B Industrie</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Baromètre 2026 des prix des applications web sur-mesure en PME et ETI</title>
+      <link>https://trinitystudio.fr/blog/barometre-prix-application-web-sur-mesure-2026</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/barometre-prix-application-web-sur-mesure-2026</guid>
+      <description>Prix de 27 types d&apos;applications web sur-mesure selon la taille de l&apos;entreprise, délais et repères du marché. Données ouvertes.</description>
+      <category>Application métier</category>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Combien coûte un intranet d&apos;entreprise sur-mesure en 2026 ?</title>
+      <link>https://trinitystudio.fr/blog/cout-intranet-entreprise-sur-mesure-2026</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/cout-intranet-entreprise-sur-mesure-2026</guid>
+      <description>Intranet sur-mesure à 10 000–18 000 € ou SharePoint à 400 €/mois ? Comparatif honnête des coûts sur 5 ans, ROI mesuré et critères de décision pour PME.</description>
+      <category>Prix</category>
+      <pubDate>Mon, 01 Jun 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Développement Odoo sur-mesure : développer ou configurer son ERP ?</title>
+      <link>https://trinitystudio.fr/blog/developpement-odoo-sur-mesure-vs-configuration</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/developpement-odoo-sur-mesure-vs-configuration</guid>
+      <description>Odoo sur-mesure ou configuration standard ? Coûts du marché (18 000 à 70 000 €), pièges des mises à jour, et alternative : un ERP léger sur-mesure de 8 000 à 20 000 €.</description>
+      <category>Comparatif</category>
+      <pubDate>Mon, 01 Jun 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web sur-mesure pour cabinet comptable &amp; expert-comptable</title>
+      <link>https://trinitystudio.fr/blog/application-web-sur-mesure-cabinet-comptable-expert-comptable</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-sur-mesure-cabinet-comptable-expert-comptable</guid>
+      <description>Portail client, GED, signature électronique, intégration Pennylane/Cegid/Sage : application web sur-mesure pour cabinet comptable à partir de 5 000 € chez Trinity Studio. Guide 2026.</description>
+      <category>B2B Cabinets</category>
+      <pubDate>Mon, 01 Jun 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>SIRH sur-mesure vs PayFit &amp; Lucca : quand développer sa plateforme RH ?</title>
+      <link>https://trinitystudio.fr/blog/sirh-sur-mesure-vs-payfit-lucca</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/sirh-sur-mesure-vs-payfit-lucca</guid>
+      <description>SIRH sur-mesure vs PayFit, Lucca, Factorial : 10 000 à 18 000 € chez Trinity Studio (20 000 à 80 000 € sur le marché), build vs buy, RGPD RH, ROI et délais.</description>
+      <category>Comparatif</category>
+      <pubDate>Mon, 01 Jun 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web logistique &amp; WMS sur-mesure : coût, ROI et alternatives</title>
+      <link>https://trinitystudio.fr/blog/application-web-logistique-wms-sur-mesure-cout-roi</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-logistique-wms-sur-mesure-cout-roi</guid>
+      <description>WMS ou TMS sur-mesure : 8 000 à 16 000 € chez Trinity Studio (25 000 à 90 000 € sur le marché), ROI, délais et alternatives aux éditeurs pour PME logistique et e-commerce.</description>
+      <category>Application métier</category>
+      <pubDate>Mon, 01 Jun 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Portail patient sur-mesure &amp; e-santé : HDS, RGPD et coût en 2026</title>
+      <link>https://trinitystudio.fr/blog/portail-patient-sur-mesure-e-sante-hds-rgpd</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/portail-patient-sur-mesure-e-sante-hds-rgpd</guid>
+      <description>Portail patient sur-mesure : 12 000 à 20 000 € chez Trinity Studio (20 000 à 70 000 € sur le marché), conformité HDS et RGPD santé, intégrations SIH/Doctolib, ROI.</description>
+      <category>Industries</category>
+      <pubDate>Mon, 01 Jun 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Configurateur CPQ sur-mesure : automatiser vos devis complexes</title>
+      <link>https://trinitystudio.fr/blog/configurateur-cpq-sur-mesure-devis-complexes</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/configurateur-cpq-sur-mesure-devis-complexes</guid>
+      <description>Configurateur CPQ sur-mesure : 10 000 à 18 000 € chez Trinity Studio (20 000 à 60 000 € sur le marché), fonctionnement, ROI, comparatif Salesforce CPQ/Tacton, intégration CRM/ERP.</description>
+      <category>Application métier</category>
+      <pubDate>Mon, 01 Jun 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Plateforme e-learning / LMS sur-mesure vs Moodle &amp; 360Learning</title>
+      <link>https://trinitystudio.fr/blog/plateforme-elearning-lms-sur-mesure-vs-moodle</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/plateforme-elearning-lms-sur-mesure-vs-moodle</guid>
+      <description>LMS sur-mesure vs Moodle et 360Learning : 10 000 à 18 000 € chez Trinity Studio (18 000 à 60 000 € sur le marché), fonctionnalités, Qualiopi et ROI pour organismes de formation.</description>
+      <category>Comparatif</category>
+      <pubDate>Mon, 01 Jun 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Application web de gestion de projet sur-mesure pour ESN &amp; agences</title>
+      <link>https://trinitystudio.fr/blog/application-web-gestion-projet-sur-mesure-esn-agences</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/application-web-gestion-projet-sur-mesure-esn-agences</guid>
+      <description>Gestion de projet sur-mesure pour ESN et agences : 6 000 à 12 000 € chez Trinity Studio (15 000 à 50 000 € sur le marché), comparatif Jira/Notion, rentabilité des missions.</description>
+      <category>Application métier</category>
+      <pubDate>Mon, 01 Jun 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>GED sur-mesure : gestion documentaire &amp; conformité pour PME/ETI</title>
+      <link>https://trinitystudio.fr/blog/ged-sur-mesure-gestion-documentaire-pme-eti</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/ged-sur-mesure-gestion-documentaire-pme-eti</guid>
+      <description>GED sur-mesure : 8 000 à 15 000 € chez Trinity Studio (15 000 à 55 000 € sur le marché), fonctions, comparatif SharePoint, conformité RGPD, archivage légal et ROI.</description>
+      <category>Conformité &amp; DSI</category>
+      <pubDate>Mon, 01 Jun 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Pourquoi votre entreprise aéronautique Toulouse-Occitanie a besoin d&apos;un site web stratégique en 2026</title>
+      <link>https://trinitystudio.fr/blog/strategie-digitale-pme-aeronautique-toulouse-occitanie-2026</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/strategie-digitale-pme-aeronautique-toulouse-occitanie-2026</guid>
+      <description>Découvrez comment un site web professionnel positionne votre PME aéronautique toulousaine dans la supply chain Airbus, Safran et ATR. Insights sectoriels, chiffres 2026 et stratégie SEO locale.</description>
+      <category>Industries</category>
+      <pubDate>Fri, 01 May 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Créer un site web professionnel en 2026 : structure, tendances et erreurs à éviter</title>
+      <link>https://trinitystudio.fr/blog/creer-site-web-professionnel-2026-guide-tendances-erreurs</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/creer-site-web-professionnel-2026-guide-tendances-erreurs</guid>
+      <description>Guide complet de création de site professionnel 2026. Structure optimale, 10 éléments essentiels de conversion, erreurs fatales et tendances design pour performer sur Google.</description>
+      <category>Guide</category>
+      <pubDate>Fri, 01 May 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Dropshipping en 2026 : taux de réussite réels, défis concrets et stratégies gagnantes</title>
+      <link>https://trinitystudio.fr/blog/dropshipping-2026-strategies-gagnantes-guide-complet</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/dropshipping-2026-strategies-gagnantes-guide-complet</guid>
+      <description>Dropshipping 2026 : statistiques honnêtes, taux de réussite réels (10-20 %), défis à anticiper et 4 stratégies éprouvées pour réussir. Guide complet sans hype, données sourcées.</description>
+      <category>E-commerce</category>
+      <pubDate>Fri, 01 May 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Landing pages 2026 : les chiffres et leviers qui font passer votre conversion de 2 % à 10 %</title>
+      <link>https://trinitystudio.fr/blog/landing-pages-2026-optimisation-conversion-leviers</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/landing-pages-2026-optimisation-conversion-leviers</guid>
+      <description>Benchmark landing pages 2026 : conversion médiane 6,6 %, 8 éléments essentiels, tests A/B gagnants, erreurs fatales. Guide pour atteindre le top 25 % et multiplier vos leads.</description>
+      <category>Conversion</category>
+      <pubDate>Fri, 01 May 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Combien coûte un site web professionnel en 2026 ? Tarifs, facteurs et ROI réel</title>
+      <link>https://trinitystudio.fr/blog/cout-site-web-professionnel-2026-tarifs-facteurs-roi</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/cout-site-web-professionnel-2026-tarifs-facteurs-roi</guid>
+      <description>Prix site web 2026 : landing page 200-2 500 €, vitrine 2 000-4 000 €, e-commerce 5 000-12 000 €. Coûts cachés, ROI SEO 748 %, guide complet des tarifs transparents.</description>
+      <category>Prix</category>
+      <pubDate>Fri, 01 May 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Comment créer un site web pour son entreprise en 2026 : guide complet</title>
+      <link>https://trinitystudio.fr/blog/creer-site-web-entreprise-2026-guide-complet</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/creer-site-web-entreprise-2026-guide-complet</guid>
+      <description>Guide complet pour créer un site web professionnel en 2026. Étapes, technologies, SEO et bonnes pratiques pour lancer votre présence en ligne et générer des clients.</description>
+      <category>Guide</category>
+      <pubDate>Fri, 01 May 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Créer un site web à Rennes ou Nantes : guide SEO local complet 2026</title>
+      <link>https://trinitystudio.fr/blog/creer-site-web-rennes-nantes-seo-local-2026</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/creer-site-web-rennes-nantes-seo-local-2026</guid>
+      <description>Guide complet pour créer un site web à Rennes ou Nantes et dominer le SEO local. Google Business Profile, mots-clés locaux, avis clients et stratégie digitale pour PME bretonnes.</description>
+      <category>Guide</category>
+      <pubDate>Fri, 01 May 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Comment créer un site web professionnel en 2026 (guide complet)</title>
+      <link>https://trinitystudio.fr/blog/comment-creer-site-web-professionnel</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/comment-creer-site-web-professionnel</guid>
+      <description>Guide complet pour créer un site web professionnel, même sans compétences techniques. Étapes, outils, et conseils SEO.</description>
+      <category>Guide</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Combien coûte un site web en 2026 ? Prix détaillé + comparatif</title>
+      <link>https://trinitystudio.fr/blog/combien-coute-site-web</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/combien-coute-site-web</guid>
+      <description>Découvrez les vrais tarifs en 2026, ce qui fait varier le prix, et le meilleur rapport qualité/prix pour votre site web.</description>
+      <category>Prix</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Créer un site web qui rapporte des clients : les 7 éléments indispensables</title>
+      <link>https://trinitystudio.fr/blog/site-web-qui-rapporte-clients</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/site-web-qui-rapporte-clients</guid>
+      <description>85% des sites web ne génèrent aucun client. Découvrez les 7 éléments qui font la différence entre un site inutile et une machine à clients.</description>
+      <category>Conversion</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Les 10 erreurs fatales qui coûtent des milliers € chaque mois à votre site web</title>
+      <link>https://trinitystudio.fr/blog/10-erreurs-fatales-site-web</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/10-erreurs-fatales-site-web</guid>
+      <description>Chaque erreur coûte de l&apos;argent. Découvrez les 10 erreurs les plus coûteuses et comment les corriger rapidement.</description>
+      <category>Audit</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Comment obtenir vos 10 premiers clients en freelance</title>
+      <link>https://trinitystudio.fr/blog/freelance-obtenir-premiers-clients</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/freelance-obtenir-premiers-clients</guid>
+      <description>Guide complet pour freelances : stratégie éprouvée pour attirer vos premiers 10 clients et lancer votre activité.</description>
+      <category>Freelance</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>5 modèles de sites web rentables en 2026 : lequel choisir ?</title>
+      <link>https://trinitystudio.fr/blog/modeles-sites-web-rentables-2026</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/modeles-sites-web-rentables-2026</guid>
+      <description>Les 5 modèles de sites web qui génèrent vraiment du revenu. E-commerce, SaaS, lead generation, affiliate, membership.</description>
+      <category>Stratégie</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>10 questions essentielles avant de créer un site web</title>
+      <link>https://trinitystudio.fr/blog/10-questions-avant-creer-site-web</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/10-questions-avant-creer-site-web</guid>
+      <description>Checklist des 10 questions à se poser avant de créer votre site web. Stratégie, budget, objectifs.</description>
+      <category>Stratégie</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>5 erreurs qui détruisent 90% de votre trafic web</title>
+      <link>https://trinitystudio.fr/blog/erreurs-apres-lancement-site-web</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/erreurs-apres-lancement-site-web</guid>
+      <description>Votre site ne rapporte rien ? Ces 5 erreurs post-lancement détruisent 90% du trafic potentiel.</description>
+      <category>Optimisation</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Les 10 meilleurs outils pour créer un site web en 2026</title>
+      <link>https://trinitystudio.fr/blog/meilleurs-outils-creer-site-web-2026</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/meilleurs-outils-creer-site-web-2026</guid>
+      <description>Classement complet des 10 meilleurs outils de création de site en 2026. Webflow, Framer, WordPress, Wix, Squarespace.</description>
+      <category>Outils</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Guide complet du SEO pour sites modernes en 2026</title>
+      <link>https://trinitystudio.fr/blog/guide-seo-sites-2026</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/guide-seo-sites-2026</guid>
+      <description>Guide SEO complet 2026. Core Web Vitals, meta tags, backlinks, contenu. Webflow, WordPress, Framer.</description>
+      <category>SEO</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Webflow vs WordPress vs Framer en 2026 : comparatif complet</title>
+      <link>https://trinitystudio.fr/blog/webflow-vs-wordpress-vs-framer-2026</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/webflow-vs-wordpress-vs-framer-2026</guid>
+      <description>Comparatif détaillé Webflow vs WordPress vs Framer 2026. Pricing, features, SEO, vitesse, facilité.</description>
+      <category>Comparatif</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Comment configurer WordPress pour le SEO en 2026</title>
+      <link>https://trinitystudio.fr/blog/comment-configurer-wordpress-seo-2026</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/comment-configurer-wordpress-seo-2026</guid>
+      <description>Guide complet WordPress SEO 2026. Configuration RankMath, vitesse, Core Web Vitals, backlinks.</description>
+      <category>Guide</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Freelance web designer : combien ça rapporte VRAIMENT en 2026 (+ données France)</title>
+      <link>https://trinitystudio.fr/blog/freelance-web-designer-salaire-2026-france</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/freelance-web-designer-salaire-2026-france</guid>
+      <description>Combien gagne un freelance web designer en France ? Données 2026, salaires réels, comment augmenter ses revenus.</description>
+      <category>Freelance</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Dropshipping en 2026 : 90% échouent. Comment être dans les 10% qui gagnent</title>
+      <link>https://trinitystudio.fr/blog/dropshipping-2026-reussir-taux-succes</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/dropshipping-2026-reussir-taux-succes</guid>
+      <description>Dropshipping 2026 : données réelles, taux de succès, combien gagne-t-on vraiment. Guide honnête.</description>
+      <category>E-commerce</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Site web lent = perte de clients. Comment gagner 3x plus avec un site rapide</title>
+      <link>https://trinitystudio.fr/blog/vitesse-site-web-impact-revenue-2026</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/vitesse-site-web-impact-revenue-2026</guid>
+      <description>Vitesse site web impact revenue. Core Web Vitals, combien vous perdez avec un site lent, comment optimiser.</description>
+      <category>Performance</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Votre site web a 3 secondes pour convaincre : voici ce que vos visiteurs regardent vraiment</title>
+      <link>https://trinitystudio.fr/blog/3-secondes-site-web-2026</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/3-secondes-site-web-2026</guid>
+      <description>94% des premières impressions sont liées au design. Découvrez ce que vos visiteurs jugent en 3 secondes et les 5 leviers pour convertir.</description>
+      <category>UX Design</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Faut-il utiliser l&apos;IA pour créer son site en 2026 ? La réponse honnête</title>
+      <link>https://trinitystudio.fr/blog/ia-creation-site-web-2026</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/ia-creation-site-web-2026</guid>
+      <description>IA vs développement professionnel pour créer un site web : limites, avantages, et l&apos;approche hybride qui donne les meilleurs résultats.</description>
+      <category>IA &amp; Web</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Combien coûte vraiment un site web en 2026 ? Ce que personne ne vous dit</title>
+      <link>https://trinitystudio.fr/blog/combien-coute-vraiment-site-web-2026</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/combien-coute-vraiment-site-web-2026</guid>
+      <description>Grille tarifaire complète 2026 : site vitrine, e-commerce, SaaS. Coûts cachés, calcul du ROI et conseils pour optimiser votre budget.</description>
+      <category>Prix</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Refonte de site web en 2026 : quand c&apos;est rentable (et quand c&apos;est jeter 15 000 € par la fenêtre)</title>
+      <link>https://trinitystudio.fr/blog/refonte-site-web-2026-rentable</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/refonte-site-web-2026-rentable</guid>
+      <description>Refonte site web en 2026 : signaux déclencheurs, budget réel, pièges SEO à éviter et ROI attendu. Le guide honnête par Trinity Studio, agence web Paris.</description>
+      <category>Guide stratégique</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Agence web à Paris en 2026 : le guide honnête pour choisir (sans se faire arnaquer)</title>
+      <link>https://trinitystudio.fr/blog/agence-web-paris-2026-guide-honnete</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/agence-web-paris-2026-guide-honnete</guid>
+      <description>Comment choisir son agence web à Paris en 2026 : red flags, vrais tarifs, questions à poser avant de signer. Guide franc par Trinity Studio.</description>
+      <category>Guide décision</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Créer un SaaS en 2026 : coût, stack et MVP en 6 semaines</title>
+      <link>https://trinitystudio.fr/blog/creer-saas-2026-cout-stack-mvp</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/creer-saas-2026-cout-stack-mvp</guid>
+      <description>Budget MVP SaaS 2026 : 8 000 € à 18 000 €, stack Next.js/Supabase/Stripe, livraison 6 à 8 semaines. Playbook complet pour founders. Devis gratuit sous 24h.</description>
+      <category>SaaS &amp; Startup</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Landing page qui convertit à 10 % : la structure testée qui fonctionne en 2026</title>
+      <link>https://trinitystudio.fr/blog/landing-page-conversion-2026-structure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/landing-page-conversion-2026-structure</guid>
+      <description>Landing page haute conversion 2026 : structure testée, benchmarks par secteur, éléments qui doublent le taux de conversion. Guide Trinity Studio.</description>
+      <category>Conversion &amp; CRO</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Automatiser son business avec l&apos;IA en 2026 : le playbook concret pour TPE et PME françaises</title>
+      <link>https://trinitystudio.fr/blog/automatiser-business-ia-2026-pme</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/automatiser-business-ia-2026-pme</guid>
+      <description>Automatiser son business avec l&apos;IA en 2026 : outils, cas d&apos;usage ROI, stack PME. Le playbook concret par Trinity Studio, agence web Paris spécialisée IA.</description>
+      <category>IA &amp; Automatisation</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Remplacer Excel par une appli web sur-mesure : quand c&apos;est rentable et combien ça coûte (2026)</title>
+      <link>https://trinitystudio.fr/blog/remplacer-excel-application-web-sur-mesure</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/remplacer-excel-application-web-sur-mesure</guid>
+      <description>Excel plante, doublons, heures perdues ? Application de remplacement sur-mesure à partir de 8 000 €. ROI calculé, 3 cas PME réels, délais et étapes. Devis 24h.</description>
+      <category>Application métier</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Espace client B2B sur-mesure : prix, fonctionnalités et ROI en 2026</title>
+      <link>https://trinitystudio.fr/blog/espace-client-b2b-sur-mesure-prix-roi</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/espace-client-b2b-sur-mesure-prix-roi</guid>
+      <description>Espace client sur-mesure B2B : prix, fonctionnalités, ROI, SaaS vs custom. Le guide complet 2026 pour dirigeants B2B qui veulent fidéliser et automatiser.</description>
+      <category>Portail B2B</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Créer un calculateur ou simulateur en ligne : la machine à leads que 90 % des PME ignorent</title>
+      <link>https://trinitystudio.fr/blog/calculateur-simulateur-en-ligne-leads</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/calculateur-simulateur-en-ligne-leads</guid>
+      <description>Un calculateur en ligne convertit jusqu&apos;à 2,4x plus qu&apos;une landing page. Prix, exemples, ROI : le guide 2026 pour créer un simulateur générateur de leads.</description>
+      <category>Lead Generation</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Cahier des charges refonte de site web ETI : le guide complet 2026</title>
+      <link>https://trinitystudio.fr/blog/cahier-des-charges-refonte-site-web-eti</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/cahier-des-charges-refonte-site-web-eti</guid>
+      <description>Cahier des charges refonte site web ETI 2026 : structure, rubriques, budget, SLA, RGAA, NIS2. Le template décideur pour lancer un appel d&apos;offres réussi.</description>
+      <category>Refonte corporate</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>EAA, RGAA 4.1.2, WCAG 2.2 : la feuille de route accessibilité pour ETI en 2026</title>
+      <link>https://trinitystudio.fr/blog/eaa-rgaa-wcag-accessibilite-eti-2026</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/eaa-rgaa-wcag-accessibilite-eti-2026</guid>
+      <description>EAA, RGAA, WCAG 2.2 pour ETI : obligations, sanctions jusqu&apos;à 50 k€, feuille de route 2026 et intégration dans votre refonte de site web corporate.</description>
+      <category>Conformité &amp; DSI</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>NIS2 et refonte de site corporate : ce que votre DSI exigera en 2026</title>
+      <link>https://trinitystudio.fr/blog/nis2-refonte-site-corporate-dsi</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/nis2-refonte-site-corporate-dsi</guid>
+      <description>NIS2 et site web corporate ETI : obligations DSI/RSSI, hébergement souverain, MFA, supply chain CMS, sanctions jusqu&apos;à 10 M€. Le guide complet 2026.</description>
+      <category>Conformité &amp; DSI</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Refonte de site carrière pour ETI : attirer les talents rares en 2026</title>
+      <link>https://trinitystudio.fr/blog/refonte-site-carriere-eti-talents</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/refonte-site-carriere-eti-talents</guid>
+      <description>Refonte site carrière ETI 2026 : intégration ATS, marque employeur, RGAA, Google for Jobs, budget 40-120 k€. Le guide pour DRH et DirCom.</description>
+      <category>ETI &amp; grands comptes</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Headless, composable, MACH : la stack gagnante pour ETI multi-sites en 2026</title>
+      <link>https://trinitystudio.fr/blog/headless-composable-mach-eti-multisite</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/headless-composable-mach-eti-multisite</guid>
+      <description>Headless CMS, composable, MACH pour ETI 2026 : TCO, choix Contentful vs Strapi vs Hygraph, multi-sites, multi-marques. Le guide pour DSI et CDO.</description>
+      <category>Architecture &amp; refonte</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Site industriel dépassé : pourquoi vous perdez des appels d&apos;offres (et comment l&apos;arrêter)</title>
+      <link>https://trinitystudio.fr/blog/site-industriel-perdre-appels-offres</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/site-industriel-perdre-appels-offres</guid>
+      <description>Votre site industriel date d&apos;avant 2018 et les donneurs d&apos;ordres vous snobent ? Voici les 7 signaux qui disqualifient une PME industrielle B2B en 30 secondes et la méthode pour inverser la tendance.</description>
+      <category>B2B Industrie</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Votre landing SaaS convertit à 1 % : voilà pourquoi (et comment passer à 4 %)</title>
+      <link>https://trinitystudio.fr/blog/landing-saas-ne-convertit-pas</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/landing-saas-ne-convertit-pas</guid>
+      <description>Votre landing SaaS brûle du CAC sans convertir ? Voici les 5 vraies causes (message, preuve, friction, CTA, Core Web Vitals) et un plan d&apos;action concret pour passer de 1 % à 4 % en 6 semaines.</description>
+      <category>SaaS &amp; Startup</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Votre cabinet perd des clients à cause d&apos;un site qui ne rassure pas</title>
+      <link>https://trinitystudio.fr/blog/site-cabinet-conseil-avocat-expert-comptable-qui-ne-rassure-pas</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/site-cabinet-conseil-avocat-expert-comptable-qui-ne-rassure-pas</guid>
+      <description>Avocats, experts-comptables, cabinets de conseil : votre site ne rassure pas vos prospects B2B ? Voici les 8 signaux de défiance et comment transformer votre site en machine à valider les recommandations.</description>
+      <category>B2B Cabinets</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Site web bilingue FR/DE pour fournisseurs industriels alsaciens</title>
+      <link>https://trinitystudio.fr/blog/site-web-bilingue-industrie-alsace-bas-rhin</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/site-web-bilingue-industrie-alsace-bas-rhin</guid>
+      <description>Structurez votre site pour les acheteurs allemands : architecture SEO, hreflang, Wer liefert was, Impressum allemand. Guide complet pour fournisseurs bas-rhin.</description>
+      <category>Industries</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Site web pour sous-traitants aéronautiques Toulouse &amp; Occitanie</title>
+      <link>https://trinitystudio.fr/blog/site-web-sous-traitant-aeronautique-toulouse-occitanie</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/site-web-sous-traitant-aeronautique-toulouse-occitanie</guid>
+      <description>Certifications EN 9100, NADCAP, programs Airbus/Safran/Thales : structurez votre site pour ces acheteurs qualifiés. Guide pour aerospace valley.</description>
+      <category>Industries</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Site web premium château &amp; négoce viticole Bordeaux (B2B/B2C)</title>
+      <link>https://trinitystudio.fr/blog/site-web-chateau-negoce-bordeaux-premium</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/site-web-chateau-negoce-bordeaux-premium</guid>
+      <description>Loi Evin, DTC strategy, multilingue EN/ZH/JA pour Asie. Guide complet pour vignerons, châteaux et négociants face à la crise des primeurs.</description>
+      <category>Premium</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Agroalimentaire breton : la niche SEO orpheline qui explose en 2026</title>
+      <link>https://trinitystudio.fr/blog/agroalimentaire-breton-niche-seo-agence-web-2026</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/agroalimentaire-breton-niche-seo-agence-web-2026</guid>
+      <description>L&apos;agroalimentaire breton génère 21,6 Md€ et reste la niche digitale la plus inexploitée de France. CSRD, Agro-Digital Ready, urgence réglementaire : pourquoi agir maintenant.</description>
+      <category>Industries</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tourisme &amp; hôtellerie Bretagne : l&apos;urgence EAA qui débloque les budgets en 2026</title>
+      <link>https://trinitystudio.fr/blog/tourisme-hotellerie-bretagne-eaa-conformite-2026</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/tourisme-hotellerie-bretagne-eaa-conformite-2026</guid>
+      <description>L&apos;Acte sur l&apos;Accessibilité Européenne (EAA) est entré en vigueur le 28 juin 2025. Pour les hôtels et restaurants bretons, c&apos;est une obligation légale et une opportunité de refonte digitale.</description>
+      <category>Industries</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Industrie navale &amp; B2B technique Bretagne : la niche à fort ticket sans concurrence</title>
+      <link>https://trinitystudio.fr/blog/industrie-navale-b2b-technique-bretagne-agence-web-2026</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/industrie-navale-b2b-technique-bretagne-agence-web-2026</guid>
+      <description>Naval Group, Chantiers de l&apos;Atlantique, LPM 413 Md€ : 200-400 PME bretonnes de sous-traitance navale sont en hyper-croissance et cherchent une agence qui comprend leur métier.</description>
+      <category>B2B Industrie</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Refonte de site web pour les industriels : le guide complet 2025-2026 pour les entreprises de +200 salariés</title>
+      <link>https://trinitystudio.fr/blog/refonte-site-web-industrie-manufacturing-eti-2026</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/refonte-site-web-industrie-manufacturing-eti-2026</guid>
+      <description>84 % des acheteurs industriels jugent le site web fournisseur extrêmement important. Guide complet de refonte web pour ETI industrielles : ROI, fonctionnalités, budget, SEO, EAA.</description>
+      <category>B2B Industrie</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Refonte de site web pour les banques et institutions financières : guide 2025-2026</title>
+      <link>https://trinitystudio.fr/blog/refonte-site-web-banque-assurance-finance-2026</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/refonte-site-web-banque-assurance-finance-2026</guid>
+      <description>94 % des clients bancaires français utilisent le site ou l&apos;app pour gérer leurs comptes. Guide complet de refonte web pour banques et assurances : conformité, ROI, fonctionnalités, budget.</description>
+      <category>Banque &amp; Finance</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Refonte de site web pour les cabinets de conseil et entreprises de services B2B : guide 2025-2026</title>
+      <link>https://trinitystudio.fr/blog/refonte-site-web-cabinet-conseil-services-b2b-2026</link>
+      <guid isPermaLink="true">https://trinitystudio.fr/blog/refonte-site-web-cabinet-conseil-services-b2b-2026</guid>
+      <description>92 % des acheteurs B2B ont déjà un prestataire en tête avant d&apos;évaluer. Guide complet pour cabinets de conseil et ESN : SEO, conversion, intégration CRM, ROI et budget de refonte web.</description>
+      <category>B2B Cabinets</category>
+      <pubDate>Wed, 01 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

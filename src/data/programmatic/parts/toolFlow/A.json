@@ -1,0 +1,119 @@
+[
+ {
+  "a": "erp",
+  "b": "ecommerce",
+  "overview": "Relier l'ERP à la boutique en ligne évite la double saisie des commandes et la vente de produits épuisés. L'ERP reste la référence pour les articles, les prix et les stocks ; la boutique transmet les commandes et les clients, puis reçoit les statuts d'expédition et les numéros de suivi. Le connecteur doit absorber les pics de commandes, gérer les retours et rester cohérent quand un produit change de prix pendant une promotion.",
+  "flows": [
+   {
+    "name": "Articles et prix",
+    "direction": "A→B",
+    "frequency": "quotidien ou à la modification",
+    "note": "Les fiches enrichies pour le web restent dans la boutique, seuls prix et références viennent de l'ERP."
+   },
+   {
+    "name": "Stocks disponibles",
+    "direction": "A→B",
+    "frequency": "toutes les quelques minutes",
+    "note": "Publier le stock disponible moins une marge de sécurité, pas le stock physique brut."
+   },
+   {
+    "name": "Commandes et clients",
+    "direction": "B→A",
+    "frequency": "à chaque commande",
+    "note": "Reconnaître une commande reçue deux fois pour ne pas la créer en double dans l'ERP."
+   },
+   {
+    "name": "Expéditions et suivi",
+    "direction": "A→B",
+    "frequency": "à l'expédition",
+    "note": "Le numéro de suivi déclenche l'e-mail d'expédition envoyé au client par la boutique."
+   },
+   {
+    "name": "Retours et avoirs",
+    "direction": "bidirectionnel",
+    "frequency": "à chaque retour",
+    "note": "Le remboursement en ligne et l'avoir comptable doivent rester rapprochables par une référence commune."
+   }
+  ],
+  "risks": [
+   "Un stock publié sans marge de sécurité entraîne des ventes de produits déjà réservés par un autre canal.",
+   "Des remises calculées différemment dans la boutique et dans l'ERP créent des écarts de facturation à chaque promotion.",
+   "Une panne du connecteur pendant un pic de ventes accumule des commandes non transmises si aucune file de reprise n'existe."
+  ],
+  "pattern": "Un service intermédiaire hébergé reçoit les webhooks de la boutique, les place dans une file d'attente, puis crée les pièces dans l'ERP avec un identifiant de rapprochement. Une tâche planifiée publie stocks et prix, et un tableau de suivi signale toute commande en échec."
+ },
+ {
+  "a": "erp",
+  "b": "crm",
+  "overview": "Connecter l'ERP et le CRM donne aux commerciaux la vision des commandes, factures et encours sans quitter leur outil, et transforme une affaire gagnée en commande sans ressaisie. Il faut décider quel outil fait foi pour chaque donnée : en général l'ERP pour les clients facturés, les articles et les prix, le CRM pour les prospects, les contacts et le pipeline. Sans cette règle, les fiches divergent en quelques semaines.",
+  "flows": [
+   {
+    "name": "Clients et contacts",
+    "direction": "bidirectionnel",
+    "frequency": "à la modification",
+    "note": "Le numéro de compte ERP sert de clé commune et évite les doublons de sociétés."
+   },
+   {
+    "name": "Articles et tarifs",
+    "direction": "A→B",
+    "frequency": "quotidien",
+    "note": "Les commerciaux construisent leurs devis avec les prix et remises réellement appliqués."
+   },
+   {
+    "name": "Affaire gagnée vers commande",
+    "direction": "B→A",
+    "frequency": "à la signature",
+    "note": "La commande créée dans l'ERP reprend les lignes du devis et le contact de facturation."
+   },
+   {
+    "name": "Commandes, factures et encours",
+    "direction": "A→B",
+    "frequency": "quotidien",
+    "note": "Afficher l'encours sur la fiche société alerte le commercial avant une nouvelle offre."
+   }
+  ],
+  "risks": [
+   "Deux outils qui modifient l'adresse de facturation sans règle de priorité produisent des factures envoyées à la mauvaise adresse.",
+   "Des prospects synchronisés trop tôt dans l'ERP encombrent le fichier clients et faussent les statistiques de vente.",
+   "Un devis modifié après la création de la commande laisse les deux outils avec des montants différents."
+  ],
+  "pattern": "Un connecteur dédié synchronise les sociétés par une clé commune, publie articles et prix chaque nuit, et réagit aux affaires gagnées par webhook. Les conflits sont tranchés par une règle écrite par donnée, et un journal permet de rejouer un échange en échec."
+ },
+ {
+  "a": "crm",
+  "b": "compta",
+  "overview": "Relier le CRM à l'outil comptable permet de facturer dès qu'une affaire est gagnée et de montrer aux commerciaux qui a payé. Le CRM transmet le client et les éléments de facturation ; l'outil comptable émet la facture, suit les paiements et renvoie le statut. Cette boucle réduit le délai entre la signature et l'encaissement, et évite les relances commerciales auprès d'un client qui a déjà réglé sa facture.",
+  "flows": [
+   {
+    "name": "Client de facturation",
+    "direction": "A→B",
+    "frequency": "à la première facture",
+    "note": "Le numéro de TVA et l'adresse de facturation doivent être vérifiés avant l'envoi."
+   },
+   {
+    "name": "Facture à émettre",
+    "direction": "A→B",
+    "frequency": "à l'affaire gagnée",
+    "note": "Seul l'outil comptable numérote et émet la facture, pour respecter la chronologie légale."
+   },
+   {
+    "name": "Statut de paiement",
+    "direction": "B→A",
+    "frequency": "quotidien",
+    "note": "Afficher payé, en retard ou partiellement réglé sur l'affaire et sur la fiche société."
+   },
+   {
+    "name": "Chiffre d'affaires encaissé",
+    "direction": "B→A",
+    "frequency": "mensuel",
+    "note": "Comparer le chiffre signé et le chiffre encaissé par commercial et par segment."
+   }
+  ],
+  "risks": [
+   "Une facture créée à la fois dans le CRM et dans l'outil comptable casse la numérotation et crée des doublons.",
+   "Un taux de TVA ou un compte de produit mal mappé oblige le cabinet à corriger chaque écriture à la clôture.",
+   "Les avoirs et remboursements oubliés dans la synchronisation laissent des affaires marquées impayées à tort."
+  ],
+  "pattern": "Le CRM déclenche la création de la facture dans l'outil comptable par son API, avec un identifiant d'affaire conservé dans la facture. Une tâche quotidienne relit les statuts de paiement et met à jour le CRM. Le plan de comptes est validé avec l'expert-comptable avant la mise en service."
+ }
+]

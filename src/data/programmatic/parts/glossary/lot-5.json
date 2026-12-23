@@ -1,0 +1,596 @@
+[
+ {
+  "slug": "bfr",
+  "term": "Besoin en fonds de roulement",
+  "category": "Finance",
+  "definition": "Le besoin en fonds de roulement (BFR) est l’argent immobilisé par le cycle d’exploitation : stocks et créances clients, diminués des dettes fournisseurs. Il mesure ce qu’il faut financer entre le paiement des achats et l’encaissement des ventes.",
+  "whyItMatters": "Un BFR qui grossit absorbe la trésorerie même quand l’entreprise est rentable. Délais de paiement et rotation du stock sont les leviers principaux.",
+  "example": "Une entreprise qui paie ses fournisseurs à 30 jours et encaisse ses clients à 60 jours finance 30 jours d’activité.",
+  "commonMistake": "Regarder seulement le résultat et ignorer l’évolution du BFR.",
+  "related": [
+   "dso",
+   "rotation-du-stock",
+   "tableau-de-bord"
+  ],
+  "relatedSolutions": [
+   "dashboard-bi"
+  ],
+  "questions": [
+   {
+    "q": "Comment réduire le BFR ?",
+    "a": "En raccourcissant les délais d’encaissement, en optimisant les stocks et en négociant les délais fournisseurs."
+   },
+   {
+    "q": "Un outil peut-il suivre le BFR ?",
+    "a": "Oui, un tableau de bord relie stocks, créances et dettes pour suivre son évolution."
+   }
+  ]
+ },
+ {
+  "slug": "marge-brute",
+  "term": "Marge brute",
+  "category": "Finance",
+  "definition": "La marge brute est la différence entre le chiffre d’affaires et le coût direct des produits ou services vendus. Elle ne tient pas compte des frais généraux.",
+  "whyItMatters": "Elle indique la capacité d’un produit ou d’un client à contribuer aux charges fixes et au résultat.",
+  "example": "Pour un chiffre d’affaires de 100 000 € et des coûts directs de 60 000 €, la marge brute est de 40 000 €, soit 40 %.",
+  "commonMistake": "Oublier d’inclure le temps passé dans le coût direct d’un service.",
+  "related": [
+   "taux-de-marge",
+   "cout-horaire-charge",
+   "indicateur-de-performance"
+  ],
+  "relatedSolutions": [
+   "application-gestion-commerciale"
+  ],
+  "questions": [
+   {
+    "q": "Marge brute et marge nette : quelle différence ?",
+    "a": "La marge nette déduit aussi les frais généraux, impôts et charges financières."
+   },
+   {
+    "q": "Comment suivre la marge par client ?",
+    "a": "En rattachant coûts et heures à chaque client dans un outil de suivi."
+   }
+  ]
+ },
+ {
+  "slug": "point-mort",
+  "term": "Seuil de rentabilité",
+  "category": "Finance",
+  "definition": "Le seuil de rentabilité, ou point mort, est le niveau d’activité à partir duquel les ventes couvrent l’ensemble des coûts. Il se calcule en divisant les charges fixes par le taux de marge sur coûts variables.",
+  "whyItMatters": "Il aide à décider d’un investissement, d’un recrutement ou d’un prix, en sachant combien il faut vendre pour ne pas perdre d’argent.",
+  "example": "Avec 120 000 € de charges fixes et un taux de marge sur coûts variables de 40 %, le seuil est de 300 000 € de chiffre d’affaires.",
+  "commonMistake": "Ne pas le recalculer quand les coûts ou les prix évoluent.",
+  "related": [
+   "marge-brute",
+   "taux-de-marge",
+   "retour-sur-investissement"
+  ],
+  "relatedSolutions": [
+   "dashboard-bi"
+  ],
+  "questions": [
+   {
+    "q": "Le seuil de rentabilité change-t-il ?",
+    "a": "Oui, à chaque évolution des charges, des prix ou du mix de ventes."
+   },
+   {
+    "q": "Comment l’intégrer au pilotage ?",
+    "a": "En le suivant dans un tableau de bord mensuel avec le chiffre d’affaires réalisé."
+   }
+  ]
+ },
+ {
+  "slug": "bon-de-livraison",
+  "term": "Bon de livraison",
+  "category": "Processus",
+  "definition": "Le bon de livraison est le document qui accompagne une livraison et en liste le contenu. Signé par le destinataire, il prouve la réception et alimente la facturation.",
+  "whyItMatters": "Un bon de livraison mal suivi retarde la facture et nourrit les litiges. Sa numérisation accélère le cycle commande-facture.",
+  "example": "Un chauffeur fait signer un bon sur tablette ; la facture est générée dès la validation.",
+  "commonMistake": "Laisser les bons signés sur papier sans les rattacher à la commande.",
+  "related": [
+   "bon-de-commande",
+   "tracabilite",
+   "ressaisie"
+  ],
+  "relatedSolutions": [
+   "application-logistique"
+  ],
+  "questions": [
+   {
+    "q": "Un bon de livraison peut-il être électronique ?",
+    "a": "Oui, avec signature sur écran et conservation sécurisée."
+   },
+   {
+    "q": "Faut-il rapprocher bon et facture ?",
+    "a": "Oui, c’est l’objet du rapprochement à trois points."
+   }
+  ]
+ },
+ {
+  "slug": "ordre-de-fabrication",
+  "term": "Ordre de fabrication",
+  "category": "Processus",
+  "definition": "Un ordre de fabrication est l’instruction de produire une quantité donnée d’un article, avec ses composants, ses étapes et ses délais.",
+  "whyItMatters": "Il relie la commande, les stocks de matières et la charge de l’atelier ; son suivi donne la vision de l’avancement.",
+  "example": "Un ordre pour 200 pièces liste matières, postes de travail et date de fin prévue.",
+  "commonMistake": "Ne pas enregistrer les consommations réelles, ce qui fausse les coûts.",
+  "related": [
+   "gestion-de-stock",
+   "tracabilite",
+   "goulot-d-etranglement"
+  ],
+  "relatedSolutions": [
+   "application-gestion-metier"
+  ],
+  "questions": [
+   {
+    "q": "Qui crée les ordres de fabrication ?",
+    "a": "Le planning ou le responsable de production, souvent à partir des commandes."
+   },
+   {
+    "q": "Peut-on les suivre sur tablette ?",
+    "a": "Oui, l’atelier peut déclarer l’avancement directement."
+   }
+  ]
+ },
+ {
+  "slug": "nomenclature",
+  "term": "Nomenclature",
+  "category": "Données",
+  "definition": "Une nomenclature est la liste des composants et des quantités nécessaires pour fabriquer ou assembler un produit, avec ses niveaux de sous-ensembles.",
+  "whyItMatters": "Elle conditionne le calcul des besoins en matières, le coût de revient et la planification des achats.",
+  "example": "Un meuble comprend des panneaux, des charnières et des vis, chacun avec sa quantité.",
+  "commonMistake": "Ne pas gérer les versions quand un composant change.",
+  "related": [
+   "gestion-de-stock",
+   "ordre-de-fabrication",
+   "donnee-de-reference"
+  ],
+  "relatedSolutions": [
+   "application-gestion-metier"
+  ],
+  "questions": [
+   {
+    "q": "Pourquoi versionner une nomenclature ?",
+    "a": "Pour savoir quelle composition a servi à fabriquer un lot donné."
+   },
+   {
+    "q": "Une nomenclature peut-elle servir au chiffrage ?",
+    "a": "Oui, elle alimente le calcul du coût de revient."
+   }
+  ]
+ },
+ {
+  "slug": "lot-et-numero-de-serie",
+  "term": "Lot et numéro de série",
+  "category": "Données",
+  "definition": "Un numéro de lot identifie un groupe de produits fabriqués ou reçus ensemble ; un numéro de série identifie un exemplaire unique. Tous deux permettent de retrouver l’historique d’un produit.",
+  "whyItMatters": "Ils rendent possibles les rappels ciblés, les garanties et la traçabilité réglementaire.",
+  "example": "Un lot de médicaments est retiré après signalement : le numéro permet d’identifier les clients concernés.",
+  "commonMistake": "Saisir les numéros à la main, avec un risque d’erreur élevé.",
+  "related": [
+   "tracabilite",
+   "gestion-de-stock",
+   "journal-d-audit"
+  ],
+  "relatedSolutions": [
+   "application-logistique"
+  ],
+  "questions": [
+   {
+    "q": "Quand suivre par lot ?",
+    "a": "Quand des dates, des rappels ou des exigences réglementaires l’imposent."
+   },
+   {
+    "q": "Le scan réduit-il les erreurs ?",
+    "a": "Oui, il évite la saisie manuelle des numéros."
+   }
+  ]
+ },
+ {
+  "slug": "devis-en-ligne",
+  "term": "Devis en ligne",
+  "category": "Processus",
+  "definition": "Un devis en ligne permet au client d’obtenir une proposition chiffrée depuis un formulaire ou un configurateur, sans attendre un échange avec un commercial.",
+  "whyItMatters": "Il réduit le délai de réponse, qualifie la demande et libère du temps commercial pour les dossiers complexes.",
+  "example": "Un client choisit ses options et reçoit un prix indicatif immédiat, suivi d’un devis validé.",
+  "commonMistake": "Promettre un prix ferme sans règles de validation derrière.",
+  "related": [
+   "configurateur-produit",
+   "pipeline-commercial",
+   "relance-automatique"
+  ],
+  "relatedSolutions": [
+   "configurateur-cpq"
+  ],
+  "questions": [
+   {
+    "q": "Le prix affiché engage-t-il ?",
+    "a": "Cela dépend de vos conditions : prix indicatif ou ferme, à préciser clairement."
+   },
+   {
+    "q": "Que devient la demande ensuite ?",
+    "a": "Elle alimente le suivi commercial avec toutes les informations saisies."
+   }
+  ]
+ },
+ {
+  "slug": "configurateur-produit",
+  "term": "Configurateur de produit",
+  "category": "Processus",
+  "definition": "Un configurateur de produit guide le client ou le commercial dans le choix d’options compatibles et calcule automatiquement le prix et la fiche de fabrication.",
+  "whyItMatters": "Il évite les combinaisons impossibles, accélère le chiffrage et réduit les erreurs de commande.",
+  "example": "Un fabricant de portes choisit dimensions, matériau et finition, et obtient prix et délai.",
+  "commonMistake": "Coder les règles de compatibilité sans les faire valider par la production.",
+  "related": [
+   "devis-en-ligne",
+   "nomenclature",
+   "bon-de-commande"
+  ],
+  "relatedSolutions": [
+   "configurateur-cpq"
+  ],
+  "questions": [
+   {
+    "q": "Qui maintient les règles ?",
+    "a": "Un responsable métier, via une interface prévue à cet effet."
+   },
+   {
+    "q": "Un configurateur remplace-t-il le commercial ?",
+    "a": "Il le soulage sur les cas standards ; les cas complexes restent humains."
+   }
+  ]
+ },
+ {
+  "slug": "taux-de-conversion",
+  "term": "Taux de conversion",
+  "category": "Finance",
+  "definition": "Le taux de conversion est la part des visiteurs, contacts ou devis qui franchissent l’étape suivante, par exemple de la demande de devis à la signature.",
+  "whyItMatters": "Il révèle où se perdent les opportunités et mesure l’effet d’une amélioration du parcours.",
+  "example": "Sur 50 devis envoyés, 10 sont signés : le taux de conversion est de 20 %.",
+  "commonMistake": "Comparer des périodes ou des étapes qui ne sont pas définies de la même façon.",
+  "related": [
+   "pipeline-commercial",
+   "indicateur-de-performance",
+   "tableau-de-bord"
+  ],
+  "relatedSolutions": [
+   "crm-b2b-sur-mesure"
+  ],
+  "questions": [
+   {
+    "q": "Comment l’améliorer ?",
+    "a": "En raccourcissant les délais de réponse et en relançant systématiquement."
+   },
+   {
+    "q": "Où le mesurer ?",
+    "a": "Dans le suivi commercial, étape par étape."
+   }
+  ]
+ },
+ {
+  "slug": "cycle-de-vente",
+  "term": "Cycle de vente",
+  "category": "Processus",
+  "definition": "Le cycle de vente est la durée et la suite d’étapes entre le premier contact avec un prospect et la signature. Il varie fortement selon le montant et le nombre de décideurs.",
+  "whyItMatters": "Le connaître permet de prévoir le chiffre d’affaires, de dimensionner l’équipe commerciale et de repérer les dossiers qui stagnent.",
+  "example": "Un cycle de 45 jours en moyenne, avec un blocage fréquent à l’étape de validation interne du client.",
+  "commonMistake": "Suivre uniquement le résultat final sans mesurer la durée de chaque étape.",
+  "related": [
+   "pipeline-commercial",
+   "taux-de-conversion",
+   "relance-automatique"
+  ],
+  "relatedSolutions": [
+   "crm-b2b-sur-mesure"
+  ],
+  "questions": [
+   {
+    "q": "Comment le raccourcir ?",
+    "a": "En identifiant les étapes d’attente et en automatisant relances et documents."
+   },
+   {
+    "q": "Comment le mesurer ?",
+    "a": "En datant chaque changement d’étape dans l’outil de suivi."
+   }
+  ]
+ },
+ {
+  "slug": "qualification-des-demandes",
+  "term": "Qualification des demandes",
+  "category": "Processus",
+  "definition": "La qualification des demandes consiste à évaluer chaque contact entrant (besoin, budget, délai) pour décider de son traitement et de son attribution à la bonne personne.",
+  "whyItMatters": "Elle concentre l’énergie commerciale sur les demandes les plus mûres et évite de laisser des demandes sans réponse.",
+  "example": "Une demande avec budget et échéance est attribuée immédiatement ; une simple curiosité reçoit un contenu informatif.",
+  "commonMistake": "Attribuer les demandes à tour de rôle sans tenir compte du sujet.",
+  "related": [
+   "pipeline-commercial",
+   "taux-de-conversion",
+   "crm"
+  ],
+  "relatedSolutions": [
+   "crm-b2b-sur-mesure"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on automatiser la qualification ?",
+    "a": "Partiellement, avec des règles sur les réponses du formulaire, validées par une personne."
+   },
+   {
+    "q": "Quels critères retenir ?",
+    "a": "Besoin, budget, échéance et rôle du contact."
+   }
+  ]
+ },
+ {
+  "slug": "plan-de-charge",
+  "term": "Plan de charge",
+  "category": "Gestion de projet",
+  "definition": "Le plan de charge compare le travail à réaliser aux capacités disponibles de l’équipe, période par période, pour repérer les surcharges et les creux.",
+  "whyItMatters": "Il évite de promettre des délais impossibles et d’épuiser les équipes.",
+  "example": "Une équipe de cinq a 25 jours disponibles par semaine pour 32 jours de travail demandés.",
+  "commonMistake": "Oublier les congés, les réunions et les imprévus dans les capacités.",
+  "related": [
+   "goulot-d-etranglement",
+   "backlog",
+   "kanban"
+  ],
+  "relatedSolutions": [
+   "application-gestion-projet"
+  ],
+  "questions": [
+   {
+    "q": "À quelle fréquence le revoir ?",
+    "a": "Chaque semaine, ou à chaque nouvelle demande importante."
+   },
+   {
+    "q": "Peut-on l’automatiser ?",
+    "a": "Oui, à partir des plannings et des estimations saisies."
+   }
+  ]
+ },
+ {
+  "slug": "suivi-des-temps",
+  "term": "Suivi des temps",
+  "category": "Gestion de projet",
+  "definition": "Le suivi des temps consiste à enregistrer les heures passées par projet, client ou tâche, pour mesurer la rentabilité et refacturer au réel.",
+  "whyItMatters": "Sans lui, les dépassements restent invisibles et les devis suivants reposent sur des impressions.",
+  "example": "Chaque collaborateur déclare ses heures en fin de journée en quelques clics.",
+  "commonMistake": "Imposer une saisie trop détaillée que personne ne remplit.",
+  "related": [
+   "cout-horaire-charge",
+   "plan-de-charge",
+   "indicateur-de-performance"
+  ],
+  "relatedSolutions": [
+   "application-gestion-projet"
+  ],
+  "questions": [
+   {
+    "q": "Quel niveau de détail ?",
+    "a": "Le plus simple qui permette d’analyser : projet et type d’activité."
+   },
+   {
+    "q": "Le suivi sert-il à la paie ?",
+    "a": "Il peut y être relié, selon vos règles internes."
+   }
+  ]
+ },
+ {
+  "slug": "refacturation",
+  "term": "Refacturation",
+  "category": "Finance",
+  "definition": "La refacturation consiste à facturer à un client ou à une entité des coûts engagés pour son compte : frais, matériel, heures ou prestations de tiers.",
+  "whyItMatters": "Elle protège la marge quand des coûts annexes sont engagés. Mal suivie, elle est oubliée ou contestée.",
+  "example": "Des frais de déplacement et du matériel achetés pour un chantier sont ajoutés à la facture du client.",
+  "commonMistake": "Ne pas rattacher les justificatifs aux lignes refacturées.",
+  "related": [
+   "suivi-des-temps",
+   "bon-de-commande",
+   "tracabilite"
+  ],
+  "relatedSolutions": [
+   "application-facturation"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il joindre les justificatifs ?",
+    "a": "C’est recommandé, et parfois exigé par le contrat."
+   },
+   {
+    "q": "Peut-on automatiser ?",
+    "a": "Oui, en transformant les dépenses validées en lignes de facture."
+   }
+  ]
+ },
+ {
+  "slug": "note-de-frais",
+  "term": "Note de frais",
+  "category": "Processus",
+  "definition": "Une note de frais récapitule les dépenses professionnelles avancées par un collaborateur, avec leurs justificatifs, en vue de leur remboursement.",
+  "whyItMatters": "Son traitement manuel est long et source d’erreurs ; un circuit numérique accélère la validation et le remboursement.",
+  "example": "Un collaborateur photographie son reçu, l’outil lit le montant et le manager valide.",
+  "commonMistake": "Accepter des justificatifs illisibles ou des plafonds non contrôlés.",
+  "related": [
+   "ocr",
+   "validation-multi-niveaux",
+   "ressaisie"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "La photo du reçu suffit-elle ?",
+    "a": "Les règles de conservation des justificatifs numériques sont à vérifier avec votre expert-comptable."
+   },
+   {
+    "q": "Comment contrôler les plafonds ?",
+    "a": "Par des règles paramétrées dans l’outil."
+   }
+  ]
+ },
+ {
+  "slug": "onboarding-collaborateur",
+  "term": "Intégration des nouveaux collaborateurs",
+  "category": "Processus",
+  "definition": "L’intégration d’un nouveau collaborateur regroupe les étapes de son arrivée : documents, accès, matériel, formations et rencontres.",
+  "whyItMatters": "Un parcours suivi réduit les oublis, accélère la montée en compétence et améliore l’image de l’entreprise.",
+  "example": "Une liste d’actions se déclenche à la signature du contrat : accès, matériel, présentation à l’équipe.",
+  "commonMistake": "Gérer l’arrivée par e-mails dispersés sans suivi de ce qui a été fait.",
+  "related": [
+   "workflow",
+   "onboarding-utilisateur",
+   "gestion-des-droits"
+  ],
+  "relatedSolutions": [
+   "plateforme-rh"
+  ],
+  "questions": [
+   {
+    "q": "Qui pilote l’intégration ?",
+    "a": "Les ressources humaines coordonnent, chaque service réalise ses actions."
+   },
+   {
+    "q": "Comment retirer les accès au départ ?",
+    "a": "Par un parcours de sortie symétrique, avec suppression des droits."
+   }
+  ]
+ },
+ {
+  "slug": "matrice-de-competences",
+  "term": "Suivi des entretiens et des compétences",
+  "category": "Processus",
+  "definition": "Le suivi des entretiens et des compétences conserve, pour chaque collaborateur, les objectifs, les bilans, les formations suivies et les compétences acquises.",
+  "whyItMatters": "Il rend visibles les besoins de formation et facilite les remplacements et les évolutions internes.",
+  "example": "Une matrice indique qui maîtrise quelle machine ou quel outil métier de l’équipe.",
+  "commonMistake": "Stocker ces informations dans des fichiers dispersés sans droits d’accès adaptés.",
+  "related": [
+   "gestion-des-droits",
+   "rgpd",
+   "tableau-de-bord"
+  ],
+  "relatedSolutions": [
+   "plateforme-rh"
+  ],
+  "questions": [
+   {
+    "q": "Ces données sont-elles sensibles ?",
+    "a": "Oui : limitez l’accès aux personnes concernées et respectez le RGPD."
+   },
+   {
+    "q": "À quoi sert la matrice de compétences ?",
+    "a": "À planifier les remplacements et les formations."
+   }
+  ]
+ },
+ {
+  "slug": "contrat-de-maintenance",
+  "term": "Contrat de maintenance",
+  "category": "Gestion de projet",
+  "definition": "Un contrat de maintenance définit ce que le prestataire assure après la livraison : corrections, mises à jour, surveillance, délais d’intervention et coût annuel.",
+  "whyItMatters": "Il garantit la continuité de l’application. Notre modèle publié retient 14 à 20 % du coût initial par an.",
+  "example": "Un contrat prévoit un délai de prise en charge des incidents bloquants et deux évolutions mineures par an.",
+  "commonMistake": "Signer sans définir ce qui relève de la correction et de l’évolution.",
+  "related": [
+   "maintenance-applicative",
+   "sla",
+   "reversibilite"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Que couvre-t-il ?",
+    "a": "Corrections, mises à jour de sécurité, supervision et support, selon le contrat."
+   },
+   {
+    "q": "Les évolutions sont-elles incluses ?",
+    "a": "Rarement : elles se chiffrent à part ou via un forfait d’heures."
+   }
+  ]
+ },
+ {
+  "slug": "test-de-restauration",
+  "term": "Test de restauration",
+  "category": "Résilience",
+  "definition": "Un test de restauration vérifie qu’une sauvegarde peut réellement être remise en service, dans un temps acceptable et avec des données complètes.",
+  "whyItMatters": "Une sauvegarde jamais testée n’offre aucune garantie. Le test mesure aussi le temps de reprise réel.",
+  "example": "Chaque trimestre, la base est restaurée sur un environnement de test et contrôlée.",
+  "commonMistake": "Considérer qu’une sauvegarde qui s’exécute sans erreur est forcément restaurable.",
+  "related": [
+   "sauvegarde-3-2-1",
+   "rpo-rto",
+   "pra-pca"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "À quelle fréquence tester ?",
+    "a": "Au moins une fois par trimestre pour les données critiques."
+   },
+   {
+    "q": "Qui réalise le test ?",
+    "a": "Le prestataire ou l’équipe informatique, avec un compte rendu écrit."
+   }
+  ]
+ },
+ {
+  "slug": "gestion-des-incidents",
+  "term": "Gestion des incidents",
+  "category": "Processus",
+  "definition": "La gestion des incidents est le processus qui permet de signaler, qualifier, traiter et clôturer les pannes ou anomalies, en tirant des enseignements pour éviter leur retour.",
+  "whyItMatters": "Elle réduit la durée des interruptions et fait apparaître les causes récurrentes.",
+  "example": "Une panne est déclarée, classée par priorité, traitée puis analysée en fin de mois.",
+  "commonMistake": "Corriger sans consigner la cause, donc sans apprendre.",
+  "related": [
+   "sla",
+   "journal-d-audit",
+   "maintenance-applicative"
+  ],
+  "relatedSolutions": [
+   "application-sav-ticketing"
+  ],
+  "questions": [
+   {
+    "q": "Comment prioriser ?",
+    "a": "Selon l’impact sur l’activité et le nombre de personnes touchées."
+   },
+   {
+    "q": "Faut-il un bilan ?",
+    "a": "Oui, pour les incidents importants, avec des actions correctives."
+   }
+  ]
+ },
+ {
+  "slug": "experience-utilisateur",
+  "term": "Expérience utilisateur",
+  "category": "Développement",
+  "definition": "L’expérience utilisateur (UX) désigne la facilité et le confort avec lesquels une personne accomplit une tâche dans une application : clarté des écrans, rapidité, absence d’erreurs.",
+  "whyItMatters": "Dans un outil métier, une bonne UX réduit la formation, les erreurs et les contournements.",
+  "example": "Un formulaire de saisie est réduit de douze à cinq champs obligatoires.",
+  "commonMistake": "Concevoir les écrans sans observer les utilisateurs réels.",
+  "related": [
+   "maquette",
+   "prototype",
+   "onboarding-utilisateur"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Comment l’évaluer ?",
+    "a": "En observant des utilisateurs réaliser leurs tâches courantes."
+   },
+   {
+    "q": "Est-ce coûteux ?",
+    "a": "Une maquette testée tôt coûte peu au regard des corrections tardives."
+   }
+  ]
+ }
+]

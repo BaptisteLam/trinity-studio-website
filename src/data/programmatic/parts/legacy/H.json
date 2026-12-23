@@ -1,0 +1,191 @@
+[
+ {
+  "slug": "visual-foxpro",
+  "name": "une application Visual FoxPro",
+  "kind": "application-vieillissante",
+  "signals": "Visual FoxPro a équipé des milliers de PME dans les années 1990 et 2000 pour la gestion commerciale, la production ou la facturation. Microsoft a arrêté son support depuis longtemps, les développeurs qui le maîtrisent partent à la retraite, et l'application tourne sur des postes Windows qu'on n'ose plus mettre à jour, sans accès mobile ni connexion simple aux outils actuels.",
+  "problems": [
+   "Plus personne en interne ne sait modifier l'application, et les développeurs FoxPro disponibles se font très rares.",
+   "L'application impose des postes Windows anciens, ce qui bloque les mises à jour de sécurité et le télétravail.",
+   "Les fichiers de données partagés sur le réseau se corrompent parfois et demandent des réparations manuelles délicates.",
+   "Relier l'application à la comptabilité en ligne, au site ou aux outils actuels demande des exports manuels quotidiens."
+  ],
+  "steps": [
+   {
+    "title": "Recenser écrans et traitements",
+    "text": "Lister les écrans, les états imprimés, les traitements de nuit et les règles de calcul réellement utilisés, avec les utilisateurs clés, pour savoir précisément ce que la nouvelle application doit reproduire ou simplifier."
+   },
+   {
+    "title": "Lire le code et les règles",
+    "text": "Relire les programmes FoxPro pour retrouver les règles métier cachées, comme les calculs de prix, les remises ou les numérotations, et les documenter avant toute réécriture pour ne rien perdre."
+   },
+   {
+    "title": "Construire l'application web",
+    "text": "Développer une application web accessible depuis tout navigateur, avec les mêmes objets métier, des écrans repensés pour aller plus vite et des connexions aux outils actuels de l'entreprise."
+   },
+   {
+    "title": "Convertir les tables DBF",
+    "text": "Extraire les tables DBF et leurs mémos, corriger les encodages et les doublons, puis charger les données dans une base moderne en comparant les totaux clés avec l'ancien système."
+   },
+   {
+    "title": "Faire tourner les deux en parallèle",
+    "text": "Utiliser les deux applications quelques semaines sur un périmètre limité, comparer les résultats des calculs et des factures, puis arrêter FoxPro une fois les écarts expliqués."
+   }
+  ],
+  "dataExtraction": "Les données Visual FoxPro sont rangées dans des fichiers DBF, avec des fichiers mémo et des index à côté. Ces formats se lisent avec des outils standards, mais les encodages anciens et les champs mémo demandent une conversion soignée et vérifiée.",
+  "risks": [
+   "Une règle de calcul codée dans un programme oublié disparaît si le code n'est pas relu avant la réécriture.",
+   "Les accents mal convertis depuis les anciens encodages abîment les noms de clients et les libellés d'articles.",
+   "Arrêter FoxPro trop tôt prive l'équipe d'une référence pour vérifier les premiers résultats de la nouvelle application."
+  ],
+  "effortWeeks": {
+   "min": 6,
+   "max": 14
+  },
+  "relatedSolutions": [
+   "application-gestion-commerciale",
+   "application-metier",
+   "erp-sur-mesure"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on récupérer toutes les données FoxPro ?",
+    "a": "Oui. Les fichiers DBF et leurs mémos se lisent avec des outils standards. Le travail porte surtout sur les encodages, les doublons et le contrôle des totaux avant la bascule vers la nouvelle base."
+   },
+   {
+    "q": "Faut-il retrouver le développeur d'origine ?",
+    "a": "Ce n'est pas indispensable. Le code FoxPro se relit pour en extraire les règles métier, et les utilisateurs clés complètent ce que le code ne dit pas, comme les exceptions et les habitudes."
+   },
+   {
+    "q": "Combien de temps dure une migration depuis FoxPro ?",
+    "a": "Il faut compter de six à quatorze semaines selon le nombre d'écrans, de traitements et d'états imprimés à reprendre, avec une période de fonctionnement en parallèle avant l'arrêt définitif."
+   }
+  ]
+ },
+ {
+  "slug": "dynamics-nav",
+  "name": "un Dynamics NAV vieillissant",
+  "kind": "erp-rigide",
+  "signals": "Dynamics NAV, ex-Navision, a longtemps été l'ERP de référence des PME industrielles et de négoce. Beaucoup tournent encore sur une version ancienne, très personnalisée, hébergée sur un serveur interne. Le passage vers Business Central est présenté comme naturel, mais il oblige à reprendre chaque développement spécifique, et le partenaire historique chiffre souvent un projet lourd et long.",
+  "problems": [
+   "La version installée n'est plus maintenue par l'éditeur, avec des risques croissants de sécurité et de compatibilité.",
+   "Les développements spécifiques en C/AL ne passent pas tels quels vers Business Central et doivent être réécrits.",
+   "Les utilisateurs terrain et les clients n'ont pas d'accès simple, ce qui multiplie les ressaisies et les exports.",
+   "Chaque évolution passe par un partenaire rare et coûteux, avec des délais qui freinent les projets métier."
+  ],
+  "steps": [
+   {
+    "title": "Cartographier l'existant NAV",
+    "text": "Lister les modules utilisés, les développements spécifiques, les interfaces et les états, puis mesurer ce qui est vraiment utilisé pour éviter de reprendre des fonctions mortes dans la future architecture."
+   },
+   {
+    "title": "Choisir le cœur standard",
+    "text": "Décider ce qui reste dans un ERP standard, comme Business Central pour la comptabilité et les stocks, et ce qui relève d'un processus propre au métier à traiter à part."
+   },
+   {
+    "title": "Sortir le spécifique en application",
+    "text": "Développer les processus métier propres à l'entreprise dans une application dédiée, reliée à l'ERP par son API, pour que les futures montées de version restent simples et prévisibles."
+   },
+   {
+    "title": "Reprendre données et historiques",
+    "text": "Extraire les tables de la base SQL Server, nettoyer les articles, les tiers et les historiques utiles, puis charger les données dans l'ERP cible et l'application, avec des contrôles de totaux."
+   },
+   {
+    "title": "Basculer à une date comptable",
+    "text": "Choisir une date de bascule alignée sur une clôture, figer l'ancien système en lecture seule et former les équipes avant l'ouverture, avec un accompagnement renforcé les premières semaines."
+   }
+  ],
+  "dataExtraction": "Dynamics NAV stocke ses données dans SQL Server, avec une table par objet et par société. Les tables standards sont bien connues, mais les champs ajoutés par les développements spécifiques demandent une analyse pour comprendre leur usage réel.",
+  "risks": [
+   "Reprendre tous les développements spécifiques à l'identique recrée la même rigidité dans le nouvel ERP.",
+   "Une bascule en cours d'exercice complique les clôtures et les déclarations si elle n'est pas préparée avec l'expert-comptable.",
+   "Les interfaces avec le site, la logistique ou les banques sont oubliées dans le cadrage et cassent le jour de la bascule."
+  ],
+  "effortWeeks": {
+   "min": 8,
+   "max": 16
+  },
+  "relatedSolutions": [
+   "erp-sur-mesure",
+   "application-gestion-commerciale",
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il forcément passer à Business Central ?",
+    "a": "Non. Business Central est une option solide pour le cœur comptable et logistique. Les processus propres au métier peuvent vivre dans une application dédiée, reliée à l'ERP choisi, pour garder des montées de version simples."
+   },
+   {
+    "q": "Peut-on reprendre l'historique de NAV ?",
+    "a": "Oui. Les données sont dans SQL Server et s'extraient table par table. On reprend en général les tiers, les articles, les encours et quelques années d'historique, le reste restant consultable en lecture seule."
+   },
+   {
+    "q": "Que deviennent nos développements spécifiques ?",
+    "a": "Ils sont triés un par un. Certains sont remplacés par le standard, d'autres disparaissent car ils ne servent plus, et les vraiment utiles sont réécrits dans une application dédiée connectée à l'ERP."
+   }
+  ]
+ },
+ {
+  "slug": "boite-mail-partagee",
+  "name": "une boîte mail partagée",
+  "kind": "papier-email",
+  "signals": "Dans beaucoup d'entreprises, une boîte mail partagée sert d'outil de travail : demandes clients, commandes, réclamations ou dossiers arrivent dans contact@ ou commandes@, et l'équipe se répartit les messages avec des dossiers, des couleurs et des transferts. Tant que les volumes restent faibles, cela fonctionne. Ensuite, des demandes se perdent, personne ne sait qui traite quoi, et les délais de réponse dérivent.",
+  "problems": [
+   "Deux personnes répondent au même message pendant que d'autres demandes restent sans réponse pendant plusieurs jours.",
+   "Aucun indicateur fiable ne mesure le volume, les délais de réponse ou les motifs les plus fréquents des demandes.",
+   "L'historique d'un client est éparpillé entre plusieurs boîtes, dossiers et transferts, et se perd au départ d'un salarié.",
+   "Les pièces jointes et informations utiles sont ressaisies à la main dans d'autres outils, avec des erreurs et des oublis."
+  ],
+  "steps": [
+   {
+    "title": "Analyser les demandes reçues",
+    "text": "Classer un échantillon de messages par type, urgence et parcours de traitement, puis mesurer les volumes et les délais réels pour savoir quels types de demandes structurer en priorité."
+   },
+   {
+    "title": "Structurer les demandes en dossiers",
+    "text": "Transformer chaque message entrant en dossier avec un type, un responsable, un statut et une échéance, et proposer des formulaires en ligne pour les demandes les plus fréquentes."
+   },
+   {
+    "title": "Garder l'e-mail comme canal",
+    "text": "Laisser les clients écrire à la même adresse : les messages entrants créent ou complètent un dossier, et les réponses partent depuis l'application en conservant le fil de la conversation."
+   },
+   {
+    "title": "Reprendre l'historique utile",
+    "text": "Importer les échanges récents et les dossiers encore ouverts depuis la boîte partagée, rattachés aux bons clients, pour que l'équipe démarre avec un historique complet et exploitable."
+   },
+   {
+    "title": "Piloter délais et volumes",
+    "text": "Mettre en place un tableau de bord des demandes par type, responsable et délai, avec des alertes avant échéance, puis ajuster les règles de répartition avec l'équipe."
+   }
+  ],
+  "dataExtraction": "Les messages d'une boîte partagée se lisent par les API de Microsoft 365 ou de Google Workspace, avec leurs pièces jointes, dossiers et expéditeurs. Un tri automatique par expéditeur et par objet aide à rattacher l'historique aux bons clients.",
+  "risks": [
+   "Une adresse e-mail oubliée continue de recevoir des demandes qui échappent au nouvel outil après la bascule.",
+   "Des règles de répartition trop complexes au départ découragent l'équipe et la poussent à revenir à la boîte mail.",
+   "Reprendre tout l'historique sans tri surcharge l'outil de messages inutiles et rend les recherches moins efficaces."
+  ],
+  "effortWeeks": {
+   "min": 3,
+   "max": 7
+  },
+  "relatedSolutions": [
+   "application-sav-ticketing",
+   "crm-b2b-sur-mesure",
+   "outil-automatisation-metier"
+  ],
+  "questions": [
+   {
+    "q": "Les clients doivent-ils changer d'adresse pour nous écrire ?",
+    "a": "Non. Ils continuent d'écrire à la même adresse. Chaque message crée ou complète un dossier dans l'application, et les réponses partent avec le fil de conversation habituel."
+   },
+   {
+    "q": "Peut-on garder Outlook ou Gmail ?",
+    "a": "Oui. L'application se branche sur Microsoft 365 ou Google Workspace, et chacun peut continuer à consulter ses e-mails, tout en suivant les demandes partagées dans un outil commun avec statut et responsable."
+   },
+   {
+    "q": "Combien coûte la sortie d'une boîte mail partagée ?",
+    "a": "Le projet se situe en général sur trois à sept semaines de travail selon les volumes et les types de demandes, et le simulateur de prix donne une fourchette adaptée à votre situation."
+   }
+  ]
+ }
+]

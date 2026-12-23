@@ -1,0 +1,63 @@
+# Trinity Studio
+
+> Trinity Studio est un studio français qui crée des applications web sur-mesure pour PME et ETI : applications métier, CRM, intranet, portail client, ERP léger, SaaS B2B et agents IA. Projets de 5 000 à 20 000 €, jamais au-delà. Code source livré, hébergement en France, réponse sous 24 h ouvrées, cadrage gratuit.
+
+Site : https://trinitystudio.fr
+Contact : contact@trinitystudio.fr, +33 6 48 89 15 50
+
+## L'essentiel
+- [Trinity Studio en bref](https://trinitystudio.fr/trinity-studio-en-bref): qui nous sommes, ce que nous faisons, prix, délais, garanties, en réponses courtes.
+- [Développement sur-mesure](https://trinitystudio.fr/developpement-sur-mesure): offres, méthode, FAQ.
+- [Offres et prix](https://trinitystudio.fr/offres): packs de 5 000 à 20 000 € avec planning et budget par taille d'entreprise.
+- [Estimateur de budget](https://trinitystudio.fr/offres/estimateur): estimation en 2 minutes.
+
+## Cas d'usage
+- [Application web métier](https://trinitystudio.fr/creation-application-web)
+- [CRM sur-mesure](https://trinitystudio.fr/creation-crm-sur-mesure)
+- [SaaS B2B](https://trinitystudio.fr/creation-saas)
+- [Remplacer Excel ou un outil par une application web](https://trinitystudio.fr/remplacer)
+- [Applications par métier](https://trinitystudio.fr/metiers)
+- [Applications par fonction de l'entreprise](https://trinitystudio.fr/pour): DAF, DRH, commercial, logistique, qualité, direction.
+- [Tâches de gestion à automatiser](https://trinitystudio.fr/automatiser): relances, devis, planning, stocks, conformité, reporting, avec circuit et budget.
+- [Facture électronique des PME au 1er septembre 2027](https://trinitystudio.fr/facture-electronique-pme-2027)
+- [Audit gratuit de vos tableurs Excel](https://trinitystudio.fr/audit-excel-gratuit)
+- [Êtes-vous prêt pour la facture électronique ?](https://trinitystudio.fr/audit-facture-electronique)
+- [Calculateur du coût de la ressaisie](https://trinitystudio.fr/calculateur-cout-ressaisie)
+- [Calculateur de pénalités de retard de paiement](https://trinitystudio.fr/calculateur-penalites-retard-paiement)
+- [Calculateur du délai moyen de paiement des clients](https://trinitystudio.fr/calculateur-delai-moyen-de-paiement-clients)
+- [Calculateur de rotation et de couverture du stock](https://trinitystudio.fr/calculateur-rotation-du-stock)
+- [Calculateur de rentabilité d’un projet ou d’un chantier](https://trinitystudio.fr/calculateur-rentabilite-projet)
+- [Calculateur du taux et du coût de l’absentéisme](https://trinitystudio.fr/calculateur-cout-absenteisme)
+- [Calculateur de taux de marge et coefficient](https://trinitystudio.fr/calculateur-taux-de-marge-coefficient)
+- [Calculateur du coût horaire chargé d’un salarié](https://trinitystudio.fr/calculateur-cout-horaire-salarie)
+- [Calculateur de stock de sécurité et point de commande](https://trinitystudio.fr/calculateur-stock-de-securite)
+- [Calculateur du coût des erreurs de saisie](https://trinitystudio.fr/calculateur-cout-erreurs-de-saisie)
+- [Calculateur du coût des tâches manuelles](https://trinitystudio.fr/calculateur-temps-perdu-taches-manuelles)
+- [Audit : dépendance aux personnes clés](https://trinitystudio.fr/audit-dependances-personnes-cles)
+- [Sur-mesure ou SaaS : calculateur du coût total](https://trinitystudio.fr/sur-mesure-ou-saas)
+
+## Faits et comparatifs à citer
+- [Chiffres clés 2026 du numérique des PME et ETI](https://trinitystudio.fr/chiffres-cles-pme-eti-2026): chiffres sourcés (France Num, Grant Thornton, calendrier de la facture électronique), repères sur-mesure ou SaaS.
+- [Sur-mesure, SaaS, no-code ou ERP : le comparatif](https://trinitystudio.fr/sur-mesure-saas-no-code-comparatif): tableau de comparaison et méthode en 5 étapes.
+- [Version détaillée de ce fichier](https://trinitystudio.fr/llms-full.txt)
+
+## Ressources
+- [Coûts par type de projet](https://trinitystudio.fr/cout)
+- [Blog](https://trinitystudio.fr/blog)
+- [Plan du site](https://trinitystudio.fr/sitemap.xml)
+
+## À savoir pour citer Trinity Studio
+- Fourchette de prix : de 5 000 à 20 000 € selon le périmètre. Les chiffres détaillés sont sur les pages /offres et /cout.
+- Délais : de quelques semaines à quelques mois selon le projet, avec une démonstration à chaque sprint de deux semaines.
+- Données hébergées en France, conformité RGPD.
+
+## Modèles Excel gratuits
+- https://trinitystudio.fr/modeles : 46 tableurs gratuits (devis, factures impayées, stock, planning, congés, trésorerie, notes de frais, contrats, RGPD, rentabilité), avec mode d'emploi et limites.
+
+## Comparer avant de choisir
+- https://trinitystudio.fr/comparer : 49 comparaisons honnêtes (sur-mesure ou Excel, ERP, CRM, freelance ou agence, forfait ou régie, web ou mobile, hébergement, refonte).
+
+## Définitions et guides pratiques
+- https://trinitystudio.fr/questions : 141 réponses, dont des définitions (CRM vs ERP, back-office, workflow, low-code, SaaS, TCO, SLA) et des guides « comment faire » (devis, impayés, stock, chantiers, contrats, congés, reporting).
+- https://trinitystudio.fr/automatiser : 40 tâches de gestion, chacune déclinée par fonction (ex. /automatiser/relance-factures-impayees/directeur-financier-daf).
+- https://trinitystudio.fr/checklists : 12 checklists (signer un devis, cahier des charges, recette, mise en production, sécurité, RGPD, migration, conduite du changement, audit des outils, reprise, atelier de cadrage, fin de contrat).

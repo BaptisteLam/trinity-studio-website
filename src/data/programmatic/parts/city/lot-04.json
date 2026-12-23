@@ -1,0 +1,243 @@
+[
+  {
+    "slug": "metz",
+    "digitalEcosystem": "L'écosystème numérique messin s'organise autour de Metz Technopôle, à l'est de la ville, où cohabitent entreprises, laboratoires et établissements d'enseignement supérieur. On y trouve Georgia Tech Europe, antenne de l'université américaine, ainsi que les campus messins de CentraleSupélec et d'Arts et Métiers. L'Université de Lorraine y ajoute ses formations en informatique et en ingénierie. Cette densité d'écoles d'ingénieurs sur un même site facilite l'accès à des stagiaires et à des profils techniques pour des projets d’application web.",
+    "employers": [
+      { "name": "CHR Metz-Thionville (hôpital de Mercy)", "sector": "Santé" },
+      { "name": "Université de Lorraine", "sector": "Enseignement supérieur et recherche" },
+      { "name": "Stellantis (sites de Metz-Borny et de Trémery)", "sector": "Automobile" },
+      { "name": "Préfecture de la Moselle", "sector": "Administration publique" },
+      { "name": "Centre Pompidou-Metz", "sector": "Culture" }
+    ],
+    "fabric": "Metz, préfecture de la Moselle, combine une forte présence d'administrations et de services publics avec un tissu industriel hérité de la sidérurgie lorraine et reconverti en partie vers l'automobile, autour des sites Stellantis de Borny et de Trémery. La position sur la Moselle et l'axe autoroutier A31 entre Luxembourg et Nancy soutient des activités de logistique et de négoce. Les PME locales travaillent souvent en sous-traitance pour ces donneurs d'ordres ou pour la clientèle transfrontalière.",
+    "talentPool": "Le vivier messin repose sur l'Université de Lorraine (campus du Saulcy et du Technopôle), CentraleSupélec, Arts et Métiers et Georgia Tech Europe. Ces écoles forment des ingénieurs en informatique, mécanique et systèmes, dont une partie est captée par le marché luxembourgeois voisin.",
+    "industries": [
+      {
+        "industry": "automobile-mobilite",
+        "strength": "forte",
+        "hook": "Autour de Metz, Stellantis exploite l'usine de boîtes de vitesses de Metz-Borny et le site de Trémery, spécialisé dans les moteurs et désormais l'électrification. Les sous-traitants de rang 2 qui les servent doivent tracer lots, cadences et non-conformités selon les exigences du constructeur, ce qui justifie des outils de suivi de production dédiés.",
+        "entities": ["Stellantis Metz-Borny", "Stellantis Trémery"]
+      },
+      {
+        "industry": "secteur-public",
+        "strength": "moyenne",
+        "hook": "Préfecture de la Moselle et siège de l'Eurométropole de Metz, la ville concentre services de l'État, collectivités et le CHR Metz-Thionville. Ces acheteurs publics passent par la commande publique et imposent hébergement conforme, accessibilité RGAA et interopérabilité avec leurs progiciels existants.",
+        "entities": ["Préfecture de la Moselle", "Eurométropole de Metz", "CHR Metz-Thionville"]
+      }
+    ],
+    "costFactor": 0.97,
+    "collaboration": "Depuis Paris, Metz est à environ 1 h 30 en TGV : Trinity Studio conduit le projet à distance, en sprints courts avec démonstrations en visio, et se rend sur place pour le cadrage initial et la recette avec les équipes messines.",
+    "verified": false
+  },
+  {
+    "slug": "mulhouse",
+    "digitalEcosystem": "À Mulhouse, l'écosystème numérique s'appuie d'abord sur l'Université de Haute-Alsace, dont le siège est en ville, et sur ses écoles d'ingénieurs internes : l'ENSISA pour l'informatique, l'automatique et le textile, l'ENSCMu pour la chimie. La proximité immédiate de Bâle et de Fribourg-en-Brisgau crée un marché trinational où les entreprises recrutent et vendent des deux côtés de la frontière. L'EuroAirport, exploité conjointement par la France et la Suisse, relie l'agglomération aux grandes places européennes.",
+    "employers": [
+      { "name": "Stellantis (usine de Mulhouse)", "sector": "Automobile" },
+      { "name": "GHRMSA (hôpital Émile-Muller)", "sector": "Santé" },
+      { "name": "Université de Haute-Alsace", "sector": "Enseignement supérieur et recherche" },
+      { "name": "EuroAirport Bâle-Mulhouse-Fribourg", "sector": "Transport aérien" }
+    ],
+    "fabric": "Ancienne capitale alsacienne du textile et de la chimie, Mulhouse reste une ville industrielle dont le principal site est l'usine automobile Stellantis. Sous-préfecture du Haut-Rhin mais première agglomération du département, elle vit au rythme du Rhin supérieur : flux transfrontaliers vers la Suisse, fret aérien et fluvial, PME mécaniques et chimiques liées aux groupes bâlois. Le patrimoine industriel alimente aussi un tourisme de musées techniques.",
+    "talentPool": "L'Université de Haute-Alsace forme sur place des ingénieurs via l'ENSISA et l'ENSCMu, ainsi que des techniciens en IUT. La difficulté locale est la rétention : les salaires suisses, à quelques kilomètres, attirent une partie des développeurs et ingénieurs formés à Mulhouse.",
+    "industries": [
+      {
+        "industry": "logistique-transport",
+        "strength": "moyenne",
+        "hook": "L'EuroAirport, aéroport binational franco-suisse, et le Port de Mulhouse-Rhin font de l'agglomération un nœud de fret entre Alsace, Suisse et Allemagne. Les transitaires locaux jonglent avec deux régimes douaniers et trois langues, ce qui complique leurs outils de suivi d'expéditions et de dédouanement.",
+        "entities": ["EuroAirport Bâle-Mulhouse-Fribourg", "Port de Mulhouse-Rhin"]
+      },
+      {
+        "industry": "hotellerie-tourisme",
+        "strength": "moyenne",
+        "hook": "La Cité de l'Automobile, la Cité du Train et le Parc zoologique et botanique attirent à Mulhouse un tourisme de musées techniques et de familles. Ces équipements gèrent billetterie, groupes scolaires et privatisations d'espaces, souvent avec des outils disjoints qu'un développement ciblé peut réunir.",
+        "entities": ["Cité de l'Automobile", "Cité du Train", "Parc zoologique et botanique de Mulhouse"]
+      }
+    ],
+    "costFactor": 0.95,
+    "collaboration": "Trinity Studio suit les projets mulhousiens depuis Paris, relié à Mulhouse en TGV, avec des points hebdomadaires en visio. Un atelier sur site est prévu pour la cartographie des processus et un second avant la mise en production.",
+    "verified": false
+  },
+  {
+    "slug": "nancy",
+    "digitalEcosystem": "Nancy héberge le siège de l'Université de Lorraine et un pôle de recherche en informatique de premier plan : le LORIA, laboratoire commun au CNRS, à l'université et à Inria, installé sur le campus scientifique de Vandœuvre-lès-Nancy aux côtés du centre Inria de l'Université de Lorraine. TELECOM Nancy et Mines Nancy forment des ingénieurs en informatique, tandis que le campus Artem rapproche Mines Nancy, ICN Business School et l'École nationale supérieure d'art et de design. Ce socle académique irrigue les éditeurs et ESN locales.",
+    "employers": [
+      { "name": "CHRU de Nancy (hôpitaux de Brabois et Central)", "sector": "Santé" },
+      { "name": "Université de Lorraine (siège)", "sector": "Enseignement supérieur et recherche" },
+      { "name": "Institut de cancérologie de Lorraine", "sector": "Santé" },
+      { "name": "Préfecture de Meurthe-et-Moselle", "sector": "Administration publique" },
+      { "name": "Centre Inria de l'Université de Lorraine", "sector": "Recherche en informatique" }
+    ],
+    "fabric": "Préfecture de Meurthe-et-Moselle, Nancy a une économie tertiaire dominée par la santé, l'enseignement supérieur et les administrations. Le CHRU et l'Institut de cancérologie de Lorraine structurent un pôle hospitalier régional, et l'université pèse lourd dans l'emploi. Le tissu privé compte surtout des PME de services, d'ingénierie et de numérique, souvent issues des laboratoires ou gravitant autour des grands établissements publics.",
+    "talentPool": "Nancy concentre l'un des plus gros viviers d'ingénieurs du Grand Est : TELECOM Nancy, Mines Nancy, ENSEM, ENSIC et les masters informatiques de l'Université de Lorraine, adossés au LORIA. ICN Business School complète avec des profils de gestion.",
+    "industries": [
+      {
+        "industry": "sante-cliniques",
+        "strength": "forte",
+        "hook": "Le CHRU de Nancy et l'Institut de cancérologie de Lorraine, tous deux à Vandœuvre-lès-Nancy pour l'essentiel, font de l'agglomération un centre de recours hospitalier. Les structures de soins et prestataires qui gravitent autour doivent échanger avec des dossiers patients hospitaliers et respecter l'hébergement de données de santé certifié.",
+        "entities": ["CHRU de Nancy", "Institut de cancérologie de Lorraine"]
+      },
+      {
+        "industry": "education-formation",
+        "strength": "forte",
+        "hook": "Avec le siège de l'Université de Lorraine, Mines Nancy, TELECOM Nancy et ICN Business School, Nancy vit en partie de la formation supérieure. Écoles et organismes de formation continue y gèrent candidatures, alternance et suivi Qualiopi, des flux que les ERP universitaires couvrent mal pour les petites structures.",
+        "entities": ["Université de Lorraine", "Mines Nancy", "TELECOM Nancy", "ICN Business School"]
+      }
+    ],
+    "costFactor": 0.96,
+    "collaboration": "Pour un client nancéien, Trinity Studio travaille en remote depuis Paris, à 1 h 30 de TGV, avec un backlog partagé et des revues bimensuelles. Les ateliers de conception avec les futurs utilisateurs se tiennent à Nancy.",
+    "verified": false
+  },
+  {
+    "slug": "colmar",
+    "digitalEcosystem": "Colmar n'a pas d'écosystème numérique de la taille de Strasbourg ou Mulhouse, mais dispose d'un campus universitaire : l'Université de Haute-Alsace y implante un campus avec un IUT et des formations de licence et de master. Les entreprises colmariennes s'appuient donc sur ces formations de proximité et sur les écoles d'ingénieurs mulhousiennes et strasbourgeoises, accessibles en train régional. La numérisation locale est surtout portée par le tourisme, le vin et l'industrie mécanique plutôt que par des start-up.",
+    "employers": [
+      { "name": "Hôpitaux civils de Colmar", "sector": "Santé" },
+      { "name": "Liebherr-France (pelles hydrauliques)", "sector": "Industrie mécanique" },
+      { "name": "Préfecture du Haut-Rhin", "sector": "Administration publique" },
+      { "name": "Conseil interprofessionnel des vins d'Alsace", "sector": "Viticulture" }
+    ],
+    "fabric": "Préfecture du Haut-Rhin, Colmar se situe au cœur du vignoble alsacien et vit de trois moteurs : le tourisme patrimonial, la filière vin et une industrie mécanique solide dont l'usine Liebherr de pelles hydrauliques est l'emblème. Les PME colmariennes sont souvent familiales, qu'il s'agisse de domaines viticoles, de négociants, d'hôtels ou d'ateliers de sous-traitance, avec des besoins de gestion très saisonniers.",
+    "talentPool": "L'IUT de Colmar, rattaché à l'Université de Haute-Alsace, forme des techniciens en informatique, gestion et génie. Pour les profils d'ingénieurs, les entreprises recrutent à Mulhouse ou à Strasbourg, à une demi-heure environ en TER.",
+    "industries": [
+      {
+        "industry": "hotellerie-tourisme",
+        "strength": "forte",
+        "hook": "La Petite Venise, le musée Unterlinden et son retable d'Issenheim, puis les marchés de Noël font affluer les visiteurs à Colmar, avec un pic très marqué en décembre. Hôtels et gîtes doivent absorber ce pic de réservations sans surbooking, en synchronisant plannings et canaux de distribution.",
+        "entities": ["Musée Unterlinden", "Petite Venise", "Marchés de Noël de Colmar"]
+      },
+      {
+        "industry": "agroalimentaire",
+        "strength": "moyenne",
+        "hook": "Colmar se présente comme capitale des vins d'Alsace et accueille le Conseil interprofessionnel des vins d'Alsace. Domaines et négociants y gèrent déclarations de récolte, stocks sous douane et traçabilité par appellation, des obligations que les outils viticoles génériques couvrent inégalement.",
+        "entities": ["Conseil interprofessionnel des vins d'Alsace", "AOC Alsace"]
+      }
+    ],
+    "costFactor": 0.91,
+    "collaboration": "Les projets colmariens sont menés à distance depuis Paris : échanges en visio calés hors des pics saisonniers du client, maquettes validées en ligne, et un déplacement en Alsace pour l'atelier de lancement et la formation des utilisateurs.",
+    "verified": false
+  },
+  {
+    "slug": "troyes",
+    "digitalEcosystem": "Troyes dispose d'un atout rare pour une ville moyenne : l'Université de technologie de Troyes, école d'ingénieurs publique qui forme en informatique, systèmes d'information et sécurité numérique. À proximité, la Technopole de l'Aube en Champagne accueille et accompagne les jeunes entreprises innovantes, souvent issues de l'UTT. Y SCHOOLS, ancien groupe ESC Troyes, complète l'offre avec des formations en management et en numérique. Cet ensemble fournit stagiaires, alternants et partenaires de recherche aux entreprises auboises.",
+    "employers": [
+      { "name": "Centre hospitalier de Troyes", "sector": "Santé" },
+      { "name": "Université de technologie de Troyes", "sector": "Enseignement supérieur et recherche" },
+      { "name": "Petit Bateau", "sector": "Textile" },
+      { "name": "Préfecture de l'Aube", "sector": "Administration publique" }
+    ],
+    "fabric": "Troyes, préfecture de l'Aube, est historiquement la capitale française de la bonneterie. Le textile a fortement reculé mais a laissé des marques restées ancrées localement, comme Petit Bateau, et un modèle commercial singulier : les magasins d'usine, devenus des centres de marques qui attirent une clientèle venue de loin. Le reste du tissu mêle PME industrielles, commerce, administrations et une activité champenoise dans le sud du département.",
+    "talentPool": "L'Université de technologie de Troyes forme chaque année des ingénieurs en informatique et systèmes d'information, en sûreté et en matériaux. Y SCHOOLS et l'IUT de Troyes apportent des profils de gestion, de commerce et de techniciens.",
+    "industries": [
+      {
+        "industry": "retail-commerce",
+        "strength": "forte",
+        "hook": "Héritiers des magasins d'usine de la bonneterie, les centres McArthurGlen Troyes et Marques Avenue font de l'agglomération une destination de shopping. Les enseignes y gèrent des stocks de fins de séries et de déstockage, avec des réassorts irréguliers qu'un outil d'allocation spécifique aide à piloter.",
+        "entities": ["McArthurGlen Troyes", "Marques Avenue"]
+      },
+      {
+        "industry": "industrie-manufacturing",
+        "strength": "moyenne",
+        "hook": "La tradition textile troyenne survit à travers des marques qui produisent encore ou conçoivent dans l'Aube, comme Petit Bateau et Lacoste. Ces ateliers gèrent collections saisonnières, nomenclatures par taille et coloris, et ordres de fabrication courts.",
+        "entities": ["Petit Bateau", "Lacoste"]
+      }
+    ],
+    "costFactor": 0.93,
+    "collaboration": "Troyes est à environ 1 h 30 de Paris en train : Trinity Studio pilote le développement depuis la capitale, livre des versions testables toutes les deux semaines et vient dans l'Aube pour les ateliers métier décisifs.",
+    "verified": false
+  },
+  {
+    "slug": "charleville-mezieres",
+    "digitalEcosystem": "L'offre numérique de Charleville-Mézières reste modeste et surtout universitaire : l'Université de Reims Champagne-Ardenne y dispose d'un campus avec un IUT et des formations technologiques. La ville est plus connue pour son rayonnement culturel, avec l'Institut international de la marionnette et l'École nationale supérieure des arts de la marionnette, qui font d'elle une référence mondiale dans ce domaine. Les entreprises ardennaises cherchent souvent leurs compétences informatiques à Reims ou en télétravail.",
+    "employers": [
+      { "name": "Centre hospitalier de Charleville-Mézières", "sector": "Santé" },
+      { "name": "Préfecture des Ardennes", "sector": "Administration publique" },
+      { "name": "Université de Reims Champagne-Ardenne (campus de Charleville)", "sector": "Enseignement supérieur" },
+      { "name": "Institut international de la marionnette", "sector": "Culture" }
+    ],
+    "fabric": "Préfecture des Ardennes, Charleville-Mézières appartient à un département de tradition métallurgique : fonderie, forge et travail des métaux ont longtemps structuré l'emploi dans la vallée de la Meuse. Ce tissu s'est contracté mais conserve des PME de sous-traitance mécanique, souvent tournées vers l'automobile. La ville vit aussi de l'administration départementale, de la santé et d'un tourisme culturel lié à Rimbaud et à la marionnette.",
+    "talentPool": "Le campus carolomacérien de l'Université de Reims Champagne-Ardenne forme des techniciens et quelques ingénieurs. Pour des profils de développeurs confirmés, le bassin est étroit et les entreprises recrutent à Reims ou recourent à des prestataires extérieurs.",
+    "industries": [],
+    "costFactor": 0.88,
+    "collaboration": "Faute de vivier local de développeurs, les entreprises ardennaises externalisent souvent : Trinity Studio travaille alors depuis Paris, en visio et sur un outil de suivi partagé, et se déplace à Charleville pour les ateliers de recueil des besoins.",
+    "verified": false
+  },
+  {
+    "slug": "chalons-en-champagne",
+    "digitalEcosystem": "Châlons-en-Champagne n'a pas de technopôle numérique de grande taille ; son principal atout technique est le campus Arts et Métiers, l'un des plus anciens de l'école, qui forme des ingénieurs en génie mécanique et industriel. Les entreprises locales s'appuient aussi sur la proximité de Reims, à une quarantaine de kilomètres, où se concentrent l'Université de Reims Champagne-Ardenne et davantage d'entreprises du numérique. Le marché local est porté par les administrations et les exploitations agricoles de la Marne.",
+    "employers": [
+      { "name": "Préfecture de la Marne", "sector": "Administration publique" },
+      { "name": "Conseil départemental de la Marne", "sector": "Collectivité territoriale" },
+      { "name": "Centre hospitalier de Châlons-en-Champagne", "sector": "Santé" },
+      { "name": "Arts et Métiers, campus de Châlons-en-Champagne", "sector": "Enseignement supérieur" }
+    ],
+    "fabric": "Préfecture de la Marne alors que Reims est plus peuplée, Châlons-en-Champagne a une économie à forte composante administrative : services de l'État, département, hôpital et présence militaire historique. Elle est entourée de grandes exploitations céréalières de la Champagne crayeuse et accueille chaque fin d'été la Foire de Châlons, grand rendez-vous agricole. Les PME locales sont surtout des entreprises de services, de négoce agricole et de BTP.",
+    "talentPool": "Le campus Arts et Métiers de Châlons forme des ingénieurs en mécanique et production. Pour les compétences en développement d’applications web, le bassin châlonnais dépend largement de Reims et de ses formations universitaires.",
+    "industries": [
+      {
+        "industry": "secteur-public",
+        "strength": "forte",
+        "hook": "Préfecture de la Marne et siège du conseil départemental, Châlons concentre des services publics dont les agents instruisent dossiers, aides et autorisations. Leurs outils métiers doivent s'insérer dans la commande publique, respecter le RGAA et dialoguer avec des applications nationales imposées.",
+        "entities": ["Préfecture de la Marne", "Conseil départemental de la Marne"]
+      }
+    ],
+    "costFactor": 0.9,
+    "collaboration": "Trinity Studio accompagne les organisations châlonnaises à distance, depuis Paris, en respectant leurs contraintes de marchés publics : jalons contractuels, comptes rendus écrits, et réunions de lancement et de recette tenues à Châlons.",
+    "verified": false
+  },
+  {
+    "slug": "thionville",
+    "digitalEcosystem": "Thionville n'est pas un pôle numérique en soi : son marché technologique est aspiré par le Luxembourg, à une quinzaine de kilomètres, où une grande partie des actifs du bassin travaille comme frontaliers. Les entreprises thionvilloises recrutent donc sur un marché où les salaires luxembourgeois servent de référence. Pour les formations, elles puisent à Metz, à une trentaine de kilomètres, dans l'Université de Lorraine et les écoles d'ingénieurs du Technopôle. Cette tension sur les talents pousse à externaliser une partie des développements.",
+    "employers": [
+      { "name": "CHR Metz-Thionville (hôpital Bel-Air)", "sector": "Santé" },
+      { "name": "Centrale nucléaire de Cattenom (EDF)", "sector": "Énergie" },
+      { "name": "ArcelorMittal (site de Florange)", "sector": "Sidérurgie" },
+      { "name": "Sous-préfecture de Thionville", "sector": "Administration publique" }
+    ],
+    "fabric": "Thionville, sous-préfecture de la Moselle, est le cœur d'un ancien bassin sidérurgique de la vallée de la Fensch, dont ArcelorMittal Florange reste un témoin industriel. La centrale nucléaire de Cattenom, à proximité, est un employeur majeur. L'économie locale est surtout façonnée par le travail frontalier vers le Luxembourg : commerce, logement et services suivent les revenus des frontaliers, tandis que les PME peinent à garder leurs salariés.",
+    "talentPool": "Le bassin thionvillois compte peu de formations supérieures en informatique ; les diplômés viennent surtout de l'Université de Lorraine à Metz. Beaucoup de profils techniques choisissent ensuite un emploi au Luxembourg, mieux rémunéré.",
+    "industries": [],
+    "costFactor": 0.95,
+    "collaboration": "Pour une entreprise thionvilloise qui ne peut pas rivaliser avec les salaires luxembourgeois, Trinity Studio constitue une équipe externe pilotée depuis Paris, avec démonstrations régulières en visio et ateliers en Moselle aux étapes importantes.",
+    "verified": false
+  },
+  {
+    "slug": "epinal",
+    "digitalEcosystem": "Épinal accueille l'ENSTIB, École nationale supérieure des technologies et industries du bois, rattachée à l'Université de Lorraine, qui en fait un lieu de référence pour l'ingénierie de la filière bois. Le campus universitaire spinalien propose aussi des formations en IUT et en sciences. L'écosystème numérique reste de taille modeste, tourné vers les besoins de l'industrie vosgienne, de la santé et des services publics plutôt que vers les start-up. Les compétences applicatives pointues se trouvent surtout à Nancy.",
+    "employers": [
+      { "name": "Centre hospitalier Émile-Durkheim", "sector": "Santé" },
+      { "name": "Préfecture des Vosges", "sector": "Administration publique" },
+      { "name": "Norske Skog Golbey (papeterie)", "sector": "Papier" },
+      { "name": "ENSTIB (Université de Lorraine)", "sector": "Enseignement supérieur" },
+      { "name": "Imagerie d'Épinal", "sector": "Industrie graphique et patrimoine" }
+    ],
+    "fabric": "Préfecture des Vosges, Épinal s'inscrit dans un département forestier où la filière bois, de l'exploitation à la papeterie, structure une part importante de l'industrie. La papeterie Norske Skog de Golbey, en limite d'agglomération, en est le site le plus visible. Le tissu local comprend aussi des scieries, menuiseries industrielles, entreprises du textile vosgien et PME de services, souvent familiales et implantées dans les vallées alentour.",
+    "talentPool": "L'ENSTIB forme à Épinal des ingénieurs du bois, complétés par l'IUT et les licences du campus spinalien de l'Université de Lorraine. Pour des développeurs confirmés, les entreprises recrutent plutôt à Nancy, à environ une heure.",
+    "industries": [
+      {
+        "industry": "industrie-manufacturing",
+        "strength": "moyenne",
+        "hook": "La filière bois vosgienne, de la papeterie Norske Skog de Golbey aux scieries et fabricants de produits en bois, trouve à Épinal ses ingénieurs grâce à l'ENSTIB. Ces industriels suivent volumes de grumes, rendements matière et ordres de fabrication que les ERP généralistes modélisent rarement bien.",
+        "entities": ["Norske Skog Golbey", "ENSTIB"]
+      }
+    ],
+    "costFactor": 0.88,
+    "collaboration": "Trinity Studio travaille pour les entreprises spinaliennes en télétravail depuis Paris, avec un chef de projet dédié et des revues en visio, et organise dans les Vosges l'atelier de cadrage puis la mise en service.",
+    "verified": false
+  },
+  {
+    "slug": "saint-dizier",
+    "digitalEcosystem": "Saint-Dizier ne dispose pas d'un écosystème numérique structuré ni d'école d'ingénieurs en informatique. Les besoins technologiques locaux sont portés par quelques grands établissements, dont la base aérienne 113, par l'hôpital et par les PME industrielles du nord de la Haute-Marne. Les formations supérieures les plus proches se trouvent à Reims, Troyes ou Nancy, ce qui rend le recours à des prestataires extérieurs et au travail à distance fréquent pour les projets d’application web.",
+    "employers": [
+      { "name": "Base aérienne 113 Saint-Dizier-Robinson", "sector": "Défense" },
+      { "name": "Centre hospitalier Geneviève-de-Gaulle-Anthonioz", "sector": "Santé" },
+      { "name": "Sous-préfecture de Saint-Dizier", "sector": "Administration publique" }
+    ],
+    "fabric": "Première ville de la Haute-Marne par la population sans en être la préfecture, Saint-Dizier est marquée par une tradition métallurgique et de fonderie ancienne dans la vallée de la Marne. La base aérienne 113, qui accueille des escadrons de Rafale, pèse lourdement dans l'emploi et l'économie locale. Le reste du tissu se compose de PME industrielles, d'artisans du bâtiment, de commerces et de services à la population.",
+    "talentPool": "Saint-Dizier ne forme pas de développeurs sur place ; les entreprises s'appuient sur des techniciens issus des lycées professionnels et BTS locaux, et recrutent à Reims, Troyes ou Nancy pour les profils de l'informatique.",
+    "industries": [],
+    "costFactor": 0.86,
+    "collaboration": "Sans ESN de taille à Saint-Dizier, Trinity Studio intervient depuis Paris, à distance pour l'essentiel du développement, et se rend en Haute-Marne pour comprendre le terrain lors du cadrage et pour former les équipes au démarrage.",
+    "verified": false
+  }
+]

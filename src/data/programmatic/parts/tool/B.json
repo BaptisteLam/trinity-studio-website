@@ -1,0 +1,356 @@
+[
+ {
+  "slug": "prestashop",
+  "noPairs": true,
+  "name": "PrestaShop",
+  "vendor": "PrestaShop",
+  "category": "ecommerce",
+  "whatItIs": "PrestaShop est une solution de boutique en ligne open source d'origine française, installée sur l'hébergement de l'entreprise. Très répandue chez les commerçants et les PME, elle s'enrichit de modules et de thèmes et reste entièrement maîtrisée par son propriétaire.",
+  "integration": "PrestaShop propose un webservice activable dans le back-office, protégé par une clé d'accès, qui expose les produits, déclinaisons, stocks, commandes, clients et adresses en XML ou en JSON. Les droits sont définis ressource par ressource. Pour réagir aux événements, un module spécifique peut utiliser les points d'accroche de PrestaShop et prévenir un service externe à chaque commande.",
+  "interfaces": [
+   "REST",
+   "SDK"
+  ],
+  "commonFlows": [
+   "Transmission des nouvelles commandes vers l'ERP ou l'outil de préparation logistique.",
+   "Mise à jour des stocks et des prix depuis l'outil de gestion, déclinaison par déclinaison.",
+   "Retour des statuts d'expédition et des numéros de suivi sur la commande de la boutique.",
+   "Synchronisation des clients professionnels et de leurs groupes de prix spécifiques."
+  ],
+  "pitfalls": [
+   "Les modules installés modifient parfois les commandes ou les prix : il faut les inventorier avant de concevoir les flux.",
+   "Le webservice interrogé trop souvent ralentit la boutique sur un hébergement modeste pendant les pics de trafic.",
+   "Les déclinaisons de produits multiplient les références à synchroniser et compliquent la gestion des stocks."
+  ],
+  "effortDays": {
+   "min": 4,
+   "max": 9
+  },
+  "relatedSolutions": [
+   "erp-sur-mesure",
+   "application-gestion-commerciale",
+   "application-logistique"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on connecter PrestaShop à notre ERP ?",
+    "a": "Oui, par le webservice de PrestaShop. Les commandes partent vers l'ERP et les stocks et prix reviennent vers la boutique, avec une règle claire pour chaque donnée."
+   },
+   {
+    "q": "Faut-il développer un module PrestaShop ?",
+    "a": "Pas toujours. Le webservice suffit pour la plupart des flux. Un petit module devient utile pour prévenir l'ERP en temps réel à chaque commande au lieu d'interroger la boutique régulièrement."
+   },
+   {
+    "q": "Peut-on garder PrestaShop et construire un portail B2B à côté ?",
+    "a": "Oui. La boutique reste pour les particuliers, et un portail sur-mesure sert les clients professionnels avec leurs tarifs, leurs validations et leurs commandes répétitives."
+   },
+   {
+    "q": "Combien coûte une intégration PrestaShop ?",
+    "a": "Quatre à neuf jours de développement selon les flux et les déclinaisons, soit environ 2 000 à 7 000 €, intégré au lot de l'outil connecté. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "woocommerce",
+  "noPairs": true,
+  "name": "WooCommerce",
+  "vendor": "Automattic",
+  "category": "ecommerce",
+  "whatItIs": "WooCommerce est l'extension de commerce en ligne de WordPress. Gratuite à la base, elle transforme un site WordPress en boutique, avec de nombreuses extensions pour le paiement, la livraison et les abonnements. Elle est très utilisée par les petites et moyennes boutiques.",
+  "integration": "WooCommerce fournit une API REST authentifiée par clés, qui couvre produits, variations, stocks, commandes, clients et coupons, ainsi que des webhooks configurables pour les créations et mises à jour de commandes ou de produits. Les extensions ajoutent parfois leurs propres données, accessibles par des champs supplémentaires ou par leurs propres routes d'API.",
+  "interfaces": [
+   "REST",
+   "Webhooks"
+  ],
+  "commonFlows": [
+   "Envoi des commandes payées vers l'outil de gestion, l'ERP ou l'outil logistique.",
+   "Mise à jour des stocks et des prix de la boutique depuis l'outil de gestion.",
+   "Ajout du numéro de suivi et passage au statut terminé lors de l'expédition.",
+   "Création des clients dans le CRM avec leur historique d'achats et leurs coupons."
+  ],
+  "pitfalls": [
+   "Les extensions de paiement ou d'abonnement stockent des données à part qu'il faut identifier avant la synchronisation.",
+   "Un hébergement mutualisé limite le nombre d'appels et peut couper les traitements longs pendant une reprise de catalogue.",
+   "Les webhooks désactivés automatiquement après des erreurs répétées interrompent les flux sans alerte visible."
+  ],
+  "effortDays": {
+   "min": 3,
+   "max": 8
+  },
+  "relatedSolutions": [
+   "application-gestion-commerciale",
+   "erp-sur-mesure",
+   "crm-b2b-sur-mesure"
+  ],
+  "questions": [
+   {
+    "q": "WooCommerce a-t-il une API exploitable ?",
+    "a": "Oui, une API REST documentée et des webhooks. Elle permet de relier la boutique à un ERP, à un outil logistique ou à un CRM sans modifier le site."
+   },
+   {
+    "q": "Comment éviter que les webhooks s'arrêtent ?",
+    "a": "En surveillant leur statut et en recevant une alerte, et en complétant par une vérification planifiée des commandes récentes pour rattraper un échange manqué."
+   },
+   {
+    "q": "WooCommerce suffit-il pour vendre en B2B ?",
+    "a": "Pour un catalogue simple, oui avec des extensions. Pour des tarifs négociés, des validations ou des commandes complexes, un portail sur-mesure connecté est souvent plus robuste."
+   },
+   {
+    "q": "Combien coûte une intégration WooCommerce ?",
+    "a": "Trois à huit jours de développement selon les flux et les extensions installées, soit environ 1 500 à 6 000 €. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "gocardless",
+  "name": "GoCardless",
+  "vendor": "GoCardless",
+  "category": "paiement",
+  "whatItIs": "GoCardless est un service de paiement par prélèvement bancaire, notamment le prélèvement SEPA en Europe. Il est utilisé pour encaisser des abonnements, des factures récurrentes ou des échéanciers, avec des frais par transaction généralement plus faibles que la carte.",
+  "integration": "GoCardless propose une API REST et des bibliothèques officielles pour créer des mandats de prélèvement, programmer des paiements ponctuels ou des abonnements, et suivre leur statut. Les webhooks signalent chaque événement : mandat actif, paiement confirmé, échec ou rejet. Un environnement de test permet de valider tout le parcours avant production.",
+  "interfaces": [
+   "REST",
+   "Webhooks",
+   "SDK"
+  ],
+  "commonFlows": [
+   "Signature du mandat de prélèvement par le client lors de son inscription ou de la signature du contrat.",
+   "Création automatique des prélèvements à l'émission de chaque facture récurrente.",
+   "Mise à jour du statut de la facture lorsque le paiement est confirmé ou rejeté.",
+   "Relance et suspension du service en cas d'échecs de prélèvement répétés."
+  ],
+  "pitfalls": [
+   "Un prélèvement SEPA n'est pas instantané : l'outil doit gérer un statut en attente pendant plusieurs jours.",
+   "Les rejets et contestations peuvent arriver après la confirmation : prévoir un retour en arrière sur la facture.",
+   "Changer de prestataire de prélèvement impose de reprendre les mandats, ce qui se prépare avec l'éditeur."
+  ],
+  "effortDays": {
+   "min": 3,
+   "max": 7
+  },
+  "relatedSolutions": [
+   "plateforme-saas-abonnement",
+   "application-facturation",
+   "portail-client-b2b"
+  ],
+  "questions": [
+   {
+    "q": "Prélèvement ou carte bancaire pour un abonnement B2B ?",
+    "a": "Pour des clients professionnels et des montants réguliers, le prélèvement SEPA est souvent préféré : moins d'échecs liés aux cartes expirées et des frais plus faibles. La carte reste utile pour un paiement immédiat."
+   },
+   {
+    "q": "Combien de temps prend un prélèvement ?",
+    "a": "Plusieurs jours ouvrés entre la demande et la confirmation. L'outil affiche un statut en attente et ne considère la facture payée qu'à la confirmation."
+   },
+   {
+    "q": "Peut-on combiner GoCardless et Stripe ?",
+    "a": "Oui. Certains clients paient par carte, d'autres par prélèvement ; l'outil choisit le bon prestataire et rapproche tous les paiements des factures."
+   },
+   {
+    "q": "Combien coûte une intégration GoCardless ?",
+    "a": "Trois à sept jours de développement, soit environ 1 500 à 5 500 €, hors frais de transaction du prestataire. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "docusign",
+  "name": "DocuSign",
+  "vendor": "DocuSign",
+  "category": "signature",
+  "whatItIs": "DocuSign est un service de signature électronique très répandu dans les grandes entreprises et à l'international. Il permet d'envoyer des documents à signer, de définir l'ordre des signataires et de conserver un certificat de signature, avec plusieurs niveaux de vérification d'identité.",
+  "integration": "DocuSign propose une API REST eSignature pour créer des enveloppes, y joindre des documents, positionner les champs, définir les signataires et leur ordre, puis récupérer les documents signés et le certificat. Le service Connect envoie des notifications à chaque changement de statut. L'authentification passe par OAuth avec une application déclarée dans un compte développeur.",
+  "interfaces": [
+   "REST",
+   "Webhooks",
+   "SDK"
+  ],
+  "commonFlows": [
+   "Envoi en signature des contrats générés par le CRM ou le configurateur de devis.",
+   "Signature en plusieurs étapes, par exemple commercial, client puis direction, dans un ordre défini.",
+   "Récupération du document signé et du certificat dans le dossier client.",
+   "Déclenchement de la commande ou de l'onboarding dès la signature de toutes les parties."
+  ],
+  "pitfalls": [
+   "Le passage de l'environnement de démonstration à la production demande une validation de l'application par l'éditeur.",
+   "Les modèles de documents doivent être stables pour placer automatiquement les champs de signature.",
+   "Les plafonds d'envois dépendent de l'abonnement : vérifier le volume prévu avant de lancer la signature automatique."
+  ],
+  "effortDays": {
+   "min": 3,
+   "max": 7
+  },
+  "relatedSolutions": [
+   "configurateur-cpq",
+   "crm-b2b-sur-mesure",
+   "plateforme-rh"
+  ],
+  "questions": [
+   {
+    "q": "DocuSign ou Yousign ?",
+    "a": "Les deux proposent une API complète. DocuSign est souvent déjà en place dans les grands groupes et à l'international ; Yousign est un acteur français apprécié des PME. Le choix dépend de vos clients et de votre abonnement actuel."
+   },
+   {
+    "q": "Peut-on faire signer plusieurs personnes dans un ordre précis ?",
+    "a": "Oui. L'enveloppe définit l'ordre des signataires et les champs de chacun ; l'outil suit l'avancement et relance la personne attendue."
+   },
+   {
+    "q": "Où sont conservés les contrats signés ?",
+    "a": "Chez DocuSign, et l'outil sur-mesure récupère une copie avec le certificat pour l'archiver dans le dossier client ou la gestion documentaire."
+   },
+   {
+    "q": "Combien coûte une intégration DocuSign ?",
+    "a": "Trois à sept jours de développement, soit environ 1 500 à 5 500 €, hors abonnement DocuSign. Une signature à plusieurs étapes avec archivage automatique se situe dans le haut de la fourchette. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "google-workspace",
+  "name": "Google Workspace",
+  "vendor": "Google",
+  "category": "collab",
+  "whatItIs": "Google Workspace regroupe Gmail, Agenda, Drive, Docs, Sheets et Meet, avec les comptes Google de l'entreprise. Il est l'environnement de travail de nombreuses PME, startups et organismes qui ont choisi les outils collaboratifs en ligne de Google.",
+  "integration": "Les API de Google donnent accès à l'annuaire de l'entreprise, aux agendas, aux fichiers de Drive, aux feuilles de calcul et à la messagerie, avec des autorisations précises accordées par l'administrateur. La connexion des salariés avec leur compte Google évite un nouveau mot de passe. Les notifications de changement permettent de réagir à une modification d'agenda ou de fichier.",
+  "interfaces": [
+   "REST",
+   "Webhooks"
+  ],
+  "commonFlows": [
+   "Connexion unique des salariés à l'application métier avec leur compte Google.",
+   "Création de rendez-vous dans les agendas à partir d'une réservation ou d'un planning d'intervention.",
+   "Classement automatique des documents générés dans les dossiers partagés de Drive.",
+   "Import ou export de données vers une feuille de calcul utilisée par la direction."
+  ],
+  "pitfalls": [
+   "Les autorisations demandées doivent rester minimales : l'administrateur refusera un accès à toutes les boîtes de messagerie.",
+   "Certaines autorisations sensibles exigent une vérification de l'application par Google avant un usage hors de l'organisation.",
+   "Les quotas d'appels par utilisateur imposent de regrouper les synchronisations d'agenda pour une grande équipe."
+  ],
+  "effortDays": {
+   "min": 3,
+   "max": 7
+  },
+  "relatedSolutions": [
+   "intranet-entreprise",
+   "application-metier",
+   "plateforme-reservation"
+  ],
+  "questions": [
+   {
+    "q": "Les salariés peuvent-ils se connecter avec leur compte Google ?",
+    "a": "Oui. La connexion unique utilise leur compte d'entreprise, et la désactivation d'un compte coupe aussi l'accès à l'application métier."
+   },
+   {
+    "q": "Peut-on remplir les agendas Google automatiquement ?",
+    "a": "Oui, l'application crée et met à jour les événements dans les agendas concernés, par exemple pour les rendez-vous clients ou les interventions planifiées."
+   },
+   {
+    "q": "Peut-on continuer à utiliser Google Sheets pour les analyses ?",
+    "a": "Oui. L'application devient la source de vérité et alimente une feuille de calcul de consultation, au lieu que la feuille serve de base de données."
+   },
+   {
+    "q": "Combien coûte une intégration Google Workspace ?",
+    "a": "Trois à sept jours de développement selon les services utilisés, soit environ 1 500 à 5 500 €. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "zendesk",
+  "name": "Zendesk",
+  "vendor": "Zendesk",
+  "category": "ticketing",
+  "whatItIs": "Zendesk est une plateforme de service client en ligne : tickets multicanaux, base de connaissances, messagerie instantanée et statistiques. Elle est utilisée par des équipes support de toutes tailles, avec une facturation par agent selon les fonctions choisies.",
+  "integration": "Zendesk offre une API REST qui couvre tickets, utilisateurs, organisations, champs personnalisés et articles d'aide, ainsi que des webhooks déclenchés par ses règles d'automatisation. Des applications peuvent afficher, dans l'interface de l'agent, des informations venues d'un autre outil, comme les commandes ou les contrats du client.",
+  "interfaces": [
+   "REST",
+   "Webhooks"
+  ],
+  "commonFlows": [
+   "Affichage des commandes, garanties et contrats du client dans la fiche ticket de l'agent.",
+   "Création automatique d'un ticket lors d'un retour produit ou d'une panne signalée dans l'outil métier.",
+   "Remontée du statut des tickets dans l'espace client ou le portail B2B.",
+   "Déclenchement d'une intervention sur site quand un ticket nécessite un déplacement."
+  ],
+  "pitfalls": [
+   "Les champs personnalisés et les règles existantes doivent être cartographiés pour éviter des automatisations en boucle.",
+   "Les limites d'appels dépendent de l'offre : un affichage en temps réel dans la fiche agent doit rester léger.",
+   "Un client présent sous plusieurs adresses e-mail crée des doublons d'utilisateurs difficiles à rapprocher."
+  ],
+  "effortDays": {
+   "min": 3,
+   "max": 8
+  },
+  "relatedSolutions": [
+   "application-sav-ticketing",
+   "portail-client-b2b",
+   "crm-b2b-sur-mesure"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il remplacer Zendesk par un outil SAV sur-mesure ?",
+    "a": "Pas forcément. Si Zendesk convient au support, on y connecte vos données métier. Le sur-mesure se justifie pour des garanties, des retours ou des interventions très spécifiques."
+   },
+   {
+    "q": "Les agents peuvent-ils voir les commandes du client ?",
+    "a": "Oui, par une application intégrée à Zendesk qui interroge l'ERP ou l'outil métier et affiche commandes, garanties et contrats dans le ticket."
+   },
+   {
+    "q": "Les clients peuvent-ils suivre leurs tickets dans un portail ?",
+    "a": "Oui. Le portail lit les tickets de l'organisation du client par l'API et affiche leur statut avec les autres informations de son compte."
+   },
+   {
+    "q": "Combien coûte une intégration Zendesk ?",
+    "a": "Trois à huit jours de développement selon les flux, soit environ 1 500 à 6 000 €. L'application affichée dans la fiche de l'agent représente souvent la moitié de l'effort. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "brevo",
+  "name": "Brevo",
+  "vendor": "Brevo",
+  "category": "marketing",
+  "whatItIs": "Brevo, anciennement Sendinblue, est une plateforme française d'e-mails marketing et transactionnels, de SMS et d'automatisation. Elle est utilisée par de nombreuses PME pour leurs newsletters, leurs relances et les e-mails envoyés automatiquement par leurs applications.",
+  "integration": "Brevo propose une API REST pour gérer les contacts et leurs attributs, les listes, les e-mails et SMS transactionnels, et déclencher des scénarios d'automatisation par événements. Les webhooks signalent les ouvertures, clics, rebonds et désinscriptions. L'envoi transactionnel peut aussi passer par un relais SMTP authentifié.",
+  "interfaces": [
+   "REST",
+   "Webhooks"
+  ],
+  "commonFlows": [
+   "Envoi des e-mails transactionnels de l'application : confirmation, rappel, facture, mot de passe.",
+   "Synchronisation des contacts et de leurs attributs métier pour segmenter les campagnes.",
+   "Déclenchement d'un scénario de relance quand un devis reste sans réponse dans l'outil commercial.",
+   "Remontée des désinscriptions et des rebonds pour respecter le consentement dans l'outil métier."
+  ],
+  "pitfalls": [
+   "Le consentement marketing doit être suivi séparément des e-mails transactionnels, qui n'ont pas la même base légale.",
+   "Un domaine d'envoi mal authentifié fait tomber les e-mails de l'application dans les indésirables.",
+   "Des attributs de contact créés sans règle finissent par rendre la segmentation inutilisable."
+  ],
+  "effortDays": {
+   "min": 3,
+   "max": 6
+  },
+  "relatedSolutions": [
+   "crm-b2b-sur-mesure",
+   "plateforme-reservation",
+   "plateforme-saas-abonnement"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on envoyer les e-mails de notre application par Brevo ?",
+    "a": "Oui, par l'API transactionnelle ou le relais SMTP. Les e-mails partent de votre domaine, avec un suivi des ouvertures et des rebonds."
+   },
+   {
+    "q": "Comment respecter le RGPD avec Brevo ?",
+    "a": "En séparant consentement marketing et e-mails transactionnels, en synchronisant les désinscriptions vers l'outil métier, et en ne transmettant que les attributs utiles à la segmentation."
+   },
+   {
+    "q": "Peut-on relancer automatiquement les devis non signés ?",
+    "a": "Oui. L'outil commercial envoie un événement à Brevo, qui déclenche un scénario de relance, arrêté dès que le devis est signé."
+   },
+   {
+    "q": "Combien coûte une intégration Brevo ?",
+    "a": "Trois à six jours de développement, soit environ 1 500 à 4 500 €, hors abonnement Brevo. Les scénarios de relance plus élaborés et la synchronisation des attributs augmentent l'effort. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ }
+]

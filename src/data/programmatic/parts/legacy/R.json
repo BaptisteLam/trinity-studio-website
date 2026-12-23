@@ -1,0 +1,191 @@
+[
+ {
+  "slug": "business-central-limite",
+  "name": "un Business Central limité",
+  "kind": "erp-rigide",
+  "signals": "Microsoft Dynamics 365 Business Central a souvent remplacé une ancienne version de Navision ou une application web de gestion devenu trop petit. Elle couvre bien la finance, les achats, les ventes et les stocks. Mais les besoins propres au métier passent par des extensions coûteuses chez le partenaire, et les équipes terrain comme les clients n'y ont pas d'accès simple.",
+  "problems": [
+   "Chaque adaptation passe par une extension développée chez le partenaire, avec des délais et un coût qui freinent les évolutions.",
+   "Les équipes terrain n'ont pas d'écran simple et mobile pour consulter les stocks, saisir une commande ou remonter une intervention.",
+   "Les clients professionnels ne peuvent pas commander en ligne ni retrouver leurs documents sans passer par le service commercial.",
+   "Les licences par utilisateur rendent coûteux l'accès des collaborateurs occasionnels qui ont seulement besoin de consulter ou saisir."
+  ],
+  "steps": [
+   {
+    "title": "Lister les besoins mal couverts",
+    "text": "Recenser les tableurs, ressaisies et demandes des équipes terrain et des clients qui ne trouvent pas de réponse dans l'ERP, puis les classer selon le temps perdu et l'impact commercial."
+   },
+   {
+    "title": "Garder l'ERP comme socle",
+    "text": "Business Central reste la référence pour la finance, les achats, les ventes et les stocks. Les besoins particuliers sont traités par des applications reliées plutôt que par de nouvelles extensions."
+   },
+   {
+    "title": "Construire les applications reliées",
+    "text": "Développer un portail de commande client, une application terrain ou un outil métier, accessibles sur navigateur et mobile, sans licence ERP pour les utilisateurs occasionnels."
+   },
+   {
+    "title": "Relier par l'API",
+    "text": "Échanger clients, articles, tarifs, stocks et commandes avec Business Central par son API, afin que chaque information soit saisie une seule fois et partagée automatiquement entre les outils de l'entreprise."
+   },
+   {
+    "title": "Mesurer puis étendre",
+    "text": "Mesurer le temps gagné et les erreurs évitées sur le premier besoin traité, supprimer les tableurs remplacés, puis étendre la démarche aux besoins suivants selon les priorités fixées par la direction."
+   }
+  ],
+  "dataExtraction": "Business Central expose clients, articles, tarifs, stocks et commandes par son API et ses exports. Les applications reliées lisent et écrivent ces données en continu, avec un journal des échanges pour chaque flux.",
+  "risks": [
+   "Vouloir remplacer tout l'ERP pour un besoin ciblé allonge le projet et augmente fortement les risques.",
+   "Des échanges mal conçus entre l'ERP et les applications créent des écarts de stock ou de tarifs.",
+   "Multiplier les extensions dans l'ERP en parallèle complique ses mises à jour et le support du partenaire."
+  ],
+  "effortWeeks": {
+   "min": 4,
+   "max": 10
+  },
+  "relatedSolutions": [
+   "erp-sur-mesure",
+   "portail-client-b2b",
+   "application-mobile-metier"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il remplacer Business Central ?",
+    "a": "Rarement. L'ERP reste le socle de la gestion. Les besoins mal couverts sont traités par des applications reliées par l'API, plus rapides à livrer et plus simples à faire évoluer que des extensions."
+   },
+   {
+    "q": "Les utilisateurs occasionnels ont-ils besoin d'une licence ?",
+    "a": "Non pour les applications reliées. Les équipes terrain et les clients utilisent leurs propres écrans, et seules les personnes qui travaillent dans l'ERP gardent une licence Business Central."
+   },
+   {
+    "q": "Combien de temps faut-il pour un premier besoin ?",
+    "a": "Un premier besoin, comme un portail de commande ou une application terrain reliée à l'ERP, se livre en quatre à dix semaines selon les échanges nécessaires, à prix ferme."
+   }
+  ]
+ },
+ {
+  "slug": "teamleader-limite",
+  "name": "un Teamleader limité",
+  "kind": "saas-limite",
+  "signals": "Teamleader séduit les agences et les sociétés de services avec un CRM, des devis, des projets et une facturation réunis. Quand l'activité se spécialise, ses écrans génériques deviennent étroits : étapes de projet propres au métier, calculs de prix particuliers, portail client, reporting détaillé. Les équipes complètent alors avec des tableurs et des outils annexes.",
+  "problems": [
+   "Les étapes propres au métier ne trouvent pas leur place dans les écrans génériques des projets et des affaires.",
+   "Les calculs de prix particuliers se font dans des tableurs avant d'être recopiés dans les devis.",
+   "Le reporting sur la rentabilité des projets et du temps passé reste trop sommaire pour piloter.",
+   "Les clients n'ont pas d'espace pour suivre l'avancement, valider les livrables ou retrouver leurs documents."
+  ],
+  "steps": [
+   {
+    "title": "Cartographier les usages",
+    "text": "Recenser ce qui est fait dans Teamleader et ce qui est fait à côté, dans les tableurs et les messageries, pour repérer les étapes, les calculs et les rapports qui manquent aux équipes."
+   },
+   {
+    "title": "Concevoir le cycle complet",
+    "text": "Décrire le parcours de la demande au devis, du projet au temps passé, puis à la facture, avec les validations et les indicateurs dont la direction a réellement besoin pour piloter."
+   },
+   {
+    "title": "Construire l'outil sur-mesure",
+    "text": "Développer CRM, devis, projets, temps et facturation dans un seul outil, avec vos calculs de prix, vos étapes de projet et un portail pour suivre l'avancement côté client."
+   },
+   {
+    "title": "Reprendre les données",
+    "text": "Exporter sociétés, contacts, affaires, projets, temps et factures depuis Teamleader, les nettoyer et les charger en gardant les liens entre clients, projets et documents déjà émis."
+   },
+   {
+    "title": "Basculer et piloter",
+    "text": "Former les équipes, basculer à une date définie, contrôler les premières factures et les rapports de rentabilité, puis résilier l'abonnement une fois les données vérifiées."
+   }
+  ],
+  "dataExtraction": "Teamleader exporte sociétés, contacts, affaires et factures en tableur, et son API donne accès aux projets et au temps passé. Chaque objet est relié à son client lors de la reprise.",
+  "risks": [
+   "Copier tous les écrans de Teamleader sans les revoir prive l'équipe des gains attendus du sur-mesure.",
+   "Une reprise qui perd les liens entre projets, temps et factures fausse les premiers rapports de rentabilité.",
+   "Oublier les modèles de documents existants oblige à refaire les devis et factures dans l'urgence."
+  ],
+  "effortWeeks": {
+   "min": 4,
+   "max": 9
+  },
+  "relatedSolutions": [
+   "crm-b2b-sur-mesure",
+   "application-gestion-projet",
+   "application-facturation"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il quitter Teamleader ?",
+    "a": "Pas toujours. Si les écrans standards suffisent, un meilleur paramétrage peut aider. Le sur-mesure se justifie quand les calculs, les étapes et le reporting propres au métier restent dans des tableurs."
+   },
+   {
+    "q": "Le temps passé est-il repris ?",
+    "a": "Oui. Les temps, les projets et les factures sont repris avec leurs liens, ce qui permet de garder l'historique de rentabilité par client et par projet dès le premier jour."
+   },
+   {
+    "q": "Les clients auront-ils un espace dédié ?",
+    "a": "Oui. Un portail leur montre l'avancement, les livrables à valider, les devis et les factures, et réduit nettement les échanges d'e-mails pour obtenir une simple information."
+   }
+  ]
+ },
+ {
+  "slug": "retool",
+  "name": "Retool",
+  "kind": "no-code-limite",
+  "signals": "Retool permet de monter vite des outils internes au-dessus d'une base de données ou d'API. Beaucoup d'équipes s'en servent pour leurs back-offices, puis l'outil devient central : les écrans se multiplient, les requêtes et le code s'empilent, la facture par utilisateur grimpe, et il devient délicat d'ouvrir ces outils à des clients ou des partenaires externes.",
+  "problems": [
+   "Le coût par utilisateur augmente vite à mesure que de nouvelles équipes ont besoin des outils internes.",
+   "Les requêtes et le code dispersés dans les écrans deviennent difficiles à relire, tester et faire évoluer sans risque.",
+   "Ouvrir les outils à des clients ou des partenaires externes demande des contournements et une offre plus chère.",
+   "L'entreprise dépend d'une plateforme tierce pour des processus devenus critiques, sans maîtrise complète du code."
+  ],
+  "steps": [
+   {
+    "title": "Inventorier les outils internes",
+    "text": "Recenser les applications, les requêtes, les ressources connectées et les utilisateurs de chaque outil, pour repérer ceux qui sont critiques, coûteux ou bloqués par les limites de la plateforme."
+   },
+   {
+    "title": "Extraire les règles métier",
+    "text": "Relire les requêtes et le code de chaque écran pour en extraire les règles métier, les validations et les droits d'accès, afin de les centraliser dans une application unique et testée."
+   },
+   {
+    "title": "Construire le nouveau back-office",
+    "text": "Développer un back-office web avec une architecture claire, des droits par rôle, des tests automatisés et un code source livré, prêt à être ouvert aux clients ou partenaires si nécessaire."
+   },
+   {
+    "title": "Brancher les mêmes données",
+    "text": "Relier la nouvelle application aux bases de données et aux API déjà utilisées par Retool, ce qui évite une reprise lourde et permet de comparer les deux outils sur des données identiques."
+   },
+   {
+    "title": "Basculer et résilier",
+    "text": "Former les équipes, basculer outil par outil en commençant par le plus critique, vérifier les usages pendant quelques jours, puis réduire et résilier les licences devenues inutiles."
+   }
+  ],
+  "dataExtraction": "Retool ne stocke généralement pas les données métier : elles restent dans vos bases et vos API. La reprise porte surtout sur les requêtes, les règles et les droits, à documenter écran par écran.",
+  "risks": [
+   "Oublier une règle cachée dans une requête ou un script supprime un contrôle sans que personne ne s'en aperçoive.",
+   "Reconstruire tous les outils d'un coup allonge le projet et complique la conduite du changement.",
+   "Laisser les anciens écrans ouverts après la bascule crée deux façons de modifier les mêmes données."
+  ],
+  "effortWeeks": {
+   "min": 3,
+   "max": 8
+  },
+  "relatedSolutions": [
+   "application-metier",
+   "outil-automatisation-metier",
+   "portail-client-b2b"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il quitter Retool ?",
+    "a": "Pas toujours. Pour quelques outils internes simples, il reste efficace. Le sur-mesure se justifie quand le coût par utilisateur grimpe, que les outils deviennent critiques ou qu'il faut les ouvrir à l'extérieur."
+   },
+   {
+    "q": "Les données doivent-elles être migrées ?",
+    "a": "Rarement. Les données restent dans vos bases et vos API ; la nouvelle application s'y connecte directement, et seules les règles et les droits sont reconstruits puis testés."
+   },
+   {
+    "q": "Le code source nous appartient-il ?",
+    "a": "Oui. Le code source de l'application est livré à l'entreprise, documenté et hébergé en France, ce qui supprime la dépendance à une plateforme tierce pour des processus critiques."
+   }
+  ]
+ }
+]

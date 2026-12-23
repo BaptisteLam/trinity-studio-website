@@ -1,0 +1,282 @@
+[
+  {
+    "slug": "lille",
+    "digitalEcosystem": "Lille porte le label Capitale French Tech et concentre une large part de l'écosystème numérique régional. EuraTechnologies, installé dans une ancienne filature du quartier des Bois-Blancs, accueille incubateur, accélérateur et entreprises du numérique. Le parc Eurasanté, au sud de la ville près du CHU, fédère acteurs de la santé et des biotechnologies. Plusieurs écoles d'ingénieurs et de commerce de la métropole fournissent chaque année développeurs, data analysts et chefs de projet.",
+    "employers": [
+      { "name": "CHU de Lille", "sector": "Santé" },
+      { "name": "Université de Lille", "sector": "Enseignement supérieur et recherche" },
+      { "name": "Région Hauts-de-France (hôtel de Région)", "sector": "Administration régionale" },
+      { "name": "Métropole européenne de Lille", "sector": "Collectivité" },
+      { "name": "Crédit Mutuel Nord Europe (siège)", "sector": "Banque et assurance" }
+    ],
+    "fabric": "Capitale régionale, Lille est le cœur d'une métropole d'environ un million d'habitants où se côtoient sièges de grands distributeurs, banques régionales, cabinets de conseil et un dense tissu de PME de services. La position entre Paris, Londres et Bruxelles, desservie par Lille-Europe, attire des fonctions de direction et des plateformes de relation client. La commande publique régionale et hospitalière pèse aussi dans la demande en applications métier.",
+    "talentPool": "Le vivier combine l'Université de Lille, Centrale Lille, l'Université catholique de Lille, l'IÉSEG, l'EDHEC et SKEMA. Profils techniques et fonctionnels se trouvent donc sur place, mais la concurrence entre employeurs de la métropole pour les développeurs expérimentés reste vive.",
+    "industries": [
+      {
+        "industry": "retail-commerce",
+        "strength": "forte",
+        "hook": "La métropole lilloise héberge les sièges d'Auchan à Croix, de Decathlon à Villeneuve-d'Ascq et de Leroy Merlin à Lezennes. Leurs fournisseurs et prestataires régionaux doivent s'interfacer avec des référentiels produits exigeants, des flux EDI et des portails fournisseurs, ce qui justifie des outils de synchronisation et de suivi robustes.",
+        "entities": ["Auchan", "Decathlon", "Leroy Merlin", "Boulanger"]
+      },
+      {
+        "industry": "sante-cliniques",
+        "strength": "moyenne",
+        "hook": "Le CHU de Lille, l'Institut Pasteur de Lille et le parc Eurasanté forment un pôle hospitalo-universitaire dense. Les laboratoires, start-up de la santé et prestataires qui gravitent autour ont besoin d'applications traçant échantillons, protocoles et données sensibles hébergées selon les règles HDS.",
+        "entities": ["CHU de Lille", "Institut Pasteur de Lille", "Eurasanté"]
+      },
+      {
+        "industry": "finance-assurance",
+        "strength": "moyenne",
+        "hook": "Crédit Mutuel Nord Europe a son siège à Lille et Cofidis est installé à Villeneuve-d'Ascq. Autour de ces établissements, courtiers, cabinets comptables et sociétés de crédit travaillent sur des dossiers réglementés où l'historisation, les contrôles d'accès et les pistes d'audit priment sur l'ergonomie.",
+        "entities": ["Crédit Mutuel Nord Europe", "Cofidis"]
+      }
+    ],
+    "costFactor": 1.02,
+    "collaboration": "Depuis Paris, Lille est à une heure de TGV : Trinity Studio pilote le projet à distance et organise à Lille les ateliers de cadrage et de recette, souvent dans la journée, sans implantation locale.",
+    "verified": false
+  },
+  {
+    "slug": "amiens",
+    "digitalEcosystem": "L'écosystème numérique amiénois s'appuie surtout sur l'enseignement supérieur. L'Université de Picardie Jules Verne regroupe formations en informatique et laboratoires, et ESIEE Amiens forme des ingénieurs en systèmes numériques. Le Hub de l'Énergie accueille le Laboratoire de réactivité et chimie des solides, reconnu pour ses recherches sur les batteries. La demande locale en développement vient davantage des industriels, des établissements de santé et des collectivités que de start-up applicatives.",
+    "employers": [
+      { "name": "CHU Amiens-Picardie", "sector": "Santé" },
+      { "name": "Université de Picardie Jules Verne", "sector": "Enseignement supérieur et recherche" },
+      { "name": "Préfecture de la Somme", "sector": "Administration de l'État" },
+      { "name": "Amiens Métropole", "sector": "Collectivité" },
+      { "name": "Valeo (site d'Amiens)", "sector": "Équipementier automobile" }
+    ],
+    "fabric": "Préfecture de la Somme, Amiens combine un poids important de l'emploi public, hospitalier et universitaire avec une industrie qui a traversé plusieurs fermetures marquantes, dont celles de Goodyear et de Whirlpool. Les établissements industriels restants cohabitent avec des PME de services, de négoce et de BTP qui rayonnent sur un département à dominante agricole. Les projets d’application web y sont souvent portés par des structures de taille moyenne aux équipes informatiques réduites.",
+    "talentPool": "L'UPJV, ESIEE Amiens et l'IUT d'Amiens alimentent le marché en techniciens et ingénieurs. Une partie des diplômés part vers Lille ou Paris, ce qui rend la fidélisation des profils seniors difficile pour les PME amiénoises.",
+    "industries": [
+      {
+        "industry": "industrie-manufacturing",
+        "strength": "moyenne",
+        "hook": "Valeo et Procter & Gamble exploitent des usines à Amiens, dans une zone industrielle marquée par des restructurations. Les sous-traitants qui les servent doivent répondre à des exigences de traçabilité et d'indicateurs qualité, souvent avec des outils bricolés qu'une application métier ciblée peut remplacer.",
+        "entities": ["Valeo", "Procter & Gamble"]
+      },
+      {
+        "industry": "energie-environnement",
+        "strength": "moyenne",
+        "hook": "Le Hub de l'Énergie d'Amiens réunit chercheurs du Laboratoire de réactivité et chimie des solides et partenaires autour du stockage électrochimique. Les jeunes pousses issues de ces travaux ont besoin d'outils de gestion d'essais, de données de cyclage et de suivi de prototypes.",
+        "entities": ["Hub de l'Énergie", "Laboratoire de réactivité et chimie des solides", "Université de Picardie Jules Verne"]
+      }
+    ],
+    "costFactor": 0.95,
+    "collaboration": "Amiens se rejoint en un peu plus d'une heure de train depuis Paris-Nord. L'équipe Trinity Studio travaille à distance au quotidien et vient sur place pour le lancement, les ateliers utilisateurs et la mise en production.",
+    "verified": false
+  },
+  {
+    "slug": "roubaix",
+    "digitalEcosystem": "Roubaix fait partie de la Métropole européenne de Lille et profite de son label Capitale French Tech plutôt que d'un écosystème isolé. La ville a cependant une identité numérique propre : OVHcloud y a son siège, et Blanchemaille, lieu dédié au commerce en ligne rattaché à EuraTechnologies, accompagne des marques et start-up du e-commerce. L'héritage de la vente à distance fait de Roubaix un terrain naturel pour les projets de logistique client et de catalogue.",
+    "employers": [
+      { "name": "OVHcloud (siège)", "sector": "Cloud et hébergement" },
+      { "name": "La Redoute (siège)", "sector": "Commerce en ligne" },
+      { "name": "Damartex (siège)", "sector": "Vente à distance et textile" },
+      { "name": "Centre hospitalier de Roubaix", "sector": "Santé" },
+      { "name": "Ville de Roubaix", "sector": "Collectivité" }
+    ],
+    "fabric": "Ancienne capitale lainière, Roubaix a reconverti une partie de ses friches textiles en sièges de vente à distance, en lieux d'incubation et en équipements culturels comme La Piscine. Le tissu mêle des entreprises historiques de la VAD, des PME du textile technique et de nombreuses petites structures de services. La ville reste marquée par un taux de pauvreté élevé, ce qui pèse sur la demande locale mais pas sur les acteurs tournés vers le marché national.",
+    "talentPool": "L'ENSAIT, école d'ingénieurs spécialisée dans le textile, et le campus roubaisien de l'EDHEC sont implantés dans la ville. Pour les développeurs, Roubaix puise dans le bassin de toute la métropole lilloise, accessible en métro et en tramway.",
+    "industries": [
+      {
+        "industry": "retail-commerce",
+        "strength": "forte",
+        "hook": "La Redoute et Damartex ont leur siège à Roubaix, et Blanchemaille incube des marques en ligne. Ces acteurs vivent de catalogues volumineux, de retours clients et de promotions multicanales, ce qui crée un besoin d'outils de gestion de l'information produit et de pilotage des commandes.",
+        "entities": ["La Redoute", "Damartex", "Blanchemaille"]
+      },
+      {
+        "industry": "industrie-manufacturing",
+        "strength": "moyenne",
+        "hook": "L'héritage textile subsiste à Roubaix à travers l'ENSAIT et des entreprises de textile technique. Les fabricants de petites séries doivent suivre lots, fiches techniques matière et essais de conformité, un suivi que les ERP génériques couvrent mal sans développement spécifique.",
+        "entities": ["ENSAIT", "Damartex"]
+      }
+    ],
+    "costFactor": 0.97,
+    "collaboration": "Roubaix est à une vingtaine de minutes de la gare Lille-Flandres en métro. Trinity Studio, basé à Paris et sans bureau dans le Nord, mène le développement à distance et combine souvent ses ateliers roubaisiens avec d'autres rendez-vous métropolitains.",
+    "verified": false
+  },
+  {
+    "slug": "tourcoing",
+    "digitalEcosystem": "Tourcoing appartient à la Métropole européenne de Lille, dont elle partage le label Capitale French Tech ; son écosystème se lit donc à l'échelle métropolitaine. Sa spécialité est l'image : la Plaine Images, installée dans une ancienne friche textile, rassemble studios d'animation, entreprises du jeu vidéo et de la réalité virtuelle. Le Fresnoy – Studio national des arts contemporains y forme des artistes aux technologies de création. Pictanovo, structure régionale de soutien à l'image, accompagne une partie de ces entreprises.",
+    "employers": [
+      { "name": "Centre hospitalier de Tourcoing", "sector": "Santé" },
+      { "name": "Vertbaudet (siège)", "sector": "Vente à distance" },
+      { "name": "Blancheporte (siège)", "sector": "Vente à distance" },
+      { "name": "Le Fresnoy – Studio national des arts contemporains", "sector": "Enseignement artistique" },
+      { "name": "Ville de Tourcoing", "sector": "Collectivité" }
+    ],
+    "fabric": "Frontalière de la Belgique, Tourcoing partage avec Roubaix un passé lainier et une forte présence de la vente à distance, avec les sièges de Vertbaudet et de Blancheporte. S'y ajoutent les entreprises créatives de la Plaine Images et des PME de services qui travaillent des deux côtés de la frontière. La proximité de Mouscron et de Courtrai crée des relations commerciales transfrontalières où factures, TVA et documents doivent parfois être gérés en deux langues.",
+    "talentPool": "Le Fresnoy et les formations présentes à la Plaine Images attirent des profils en animation, 3D et jeu vidéo. Les développeurs de gestion viennent surtout du bassin métropolitain, notamment de l'Université de Lille et des écoles lilloises.",
+    "industries": [
+      {
+        "industry": "media-edition",
+        "strength": "forte",
+        "hook": "La Plaine Images, Pictanovo et Le Fresnoy font de Tourcoing le centre régional des industries de l'image. Les studios y gèrent pipelines de production, suivi des plans et droits d'exploitation, des besoins que les outils de gestion de projet standards traduisent mal.",
+        "entities": ["Plaine Images", "Pictanovo", "Le Fresnoy"]
+      },
+      {
+        "industry": "retail-commerce",
+        "strength": "moyenne",
+        "hook": "Vertbaudet et Blancheporte, deux enseignes de vente à distance, ont leur siège à Tourcoing. Leur modèle repose sur la relation client multicanale, la gestion des retours et des catalogues saisonniers, ce qui profite aux éditeurs et intégrateurs capables de relier CRM, entrepôt et service client.",
+        "entities": ["Vertbaudet", "Blancheporte"]
+      }
+    ],
+    "costFactor": 0.96,
+    "collaboration": "Pour une entreprise tourquennoise, Trinity Studio fonctionne en équipe distante : points hebdomadaires en visio, recette partagée en ligne, et déplacements depuis Paris pour les ateliers qui demandent de voir les équipes et les postes de travail.",
+    "verified": false
+  },
+  {
+    "slug": "dunkerque",
+    "digitalEcosystem": "À Dunkerque, le numérique se développe au service de l'industrie lourde et du port plutôt que comme filière autonome. L'Université du Littoral Côte d'Opale, dont le siège est dunkerquois, propose des formations en informatique et en génie industriel. Les grands sites industrio-portuaires recrutent des profils en automatisme, supervision et données de production. Les projets d’application web portent souvent sur la maintenance, la sécurité des sites classés et la coordination des flux portuaires.",
+    "employers": [
+      { "name": "ArcelorMittal Dunkerque", "sector": "Sidérurgie" },
+      { "name": "Grand Port Maritime de Dunkerque", "sector": "Port et logistique" },
+      { "name": "Aluminium Dunkerque", "sector": "Métallurgie" },
+      { "name": "Centre hospitalier de Dunkerque", "sector": "Santé" },
+      { "name": "Université du Littoral Côte d'Opale", "sector": "Enseignement supérieur" },
+      { "name": "Communauté urbaine de Dunkerque", "sector": "Collectivité" }
+    ],
+    "fabric": "Dunkerque est l'un des principaux bassins industriels français : sidérurgie, aluminium, énergie et chimie s'organisent autour d'un grand port maritime. Ce tissu génère une chaîne dense de sous-traitants en maintenance, chaudronnerie, levage, nettoyage industriel et transport. Les enjeux de décarbonation de l'industrie lourde amènent de nouveaux investissements et, avec eux, des besoins en outils de suivi des chantiers, des habilitations et des interventions.",
+    "talentPool": "L'ULCO et son IUT forment techniciens et ingénieurs orientés industrie, logistique et environnement. Les développeurs spécialisés en applications web restent rares localement, et les entreprises combinent souvent compétences internes en automatisme et prestataires extérieurs.",
+    "industries": [
+      {
+        "industry": "industrie-manufacturing",
+        "strength": "forte",
+        "hook": "ArcelorMittal et Aluminium Dunkerque exploitent des sites à haute intensité énergétique autour desquels travaillent des dizaines de sous-traitants. Permis de feu, habilitations, plans de prévention et comptes rendus d'intervention y circulent encore beaucoup sur papier ou tableur, un terrain propice aux applications de terrain.",
+        "entities": ["ArcelorMittal Dunkerque", "Aluminium Dunkerque"]
+      },
+      {
+        "industry": "logistique-transport",
+        "strength": "forte",
+        "hook": "Le Grand Port Maritime de Dunkerque traite vracs, conteneurs et trafic transmanche, avec DFDS sur la ligne vers Douvres. Commissionnaires, manutentionnaires et transporteurs doivent échanger avec le système portuaire et les douanes, ce qui impose connecteurs, gestion documentaire et suivi des escales.",
+        "entities": ["Grand Port Maritime de Dunkerque", "DFDS"]
+      },
+      {
+        "industry": "energie-environnement",
+        "strength": "moyenne",
+        "hook": "La centrale nucléaire EDF de Gravelines et le terminal méthanier de Dunkerque LNG font du littoral dunkerquois un nœud énergétique. Les prestataires qui interviennent sur ces installations gèrent qualifications, traçabilité des interventions et exigences de sûreté documentées.",
+        "entities": ["Centrale nucléaire de Gravelines (EDF)", "Dunkerque LNG"]
+      }
+    ],
+    "costFactor": 0.95,
+    "collaboration": "Dunkerque est loin de Paris en temps de trajet ; Trinity Studio regroupe donc les déplacements sur des ateliers d'une journée pleine, souvent sur site industriel, et assure le reste du projet à distance avec démonstrations régulières.",
+    "verified": false
+  },
+  {
+    "slug": "calais",
+    "digitalEcosystem": "Calais ne revendique pas d'écosystème numérique structuré : la demande en outils vient avant tout des métiers du transmanche, du transport et du commerce. L'Université du Littoral Côte d'Opale y dispose d'un campus avec des formations scientifiques et techniques. Les entreprises locales s'appuient fréquemment sur des prestataires lillois ou parisiens pour leurs développements, faute d'agences spécialisées nombreuses sur place, et privilégient les applications opérationnelles simples à déployer.",
+    "employers": [
+      { "name": "Port de Calais (Port Boulogne Calais)", "sector": "Port et transmanche" },
+      { "name": "Getlink – terminal Eurotunnel de Coquelles", "sector": "Transport ferroviaire transmanche" },
+      { "name": "Centre hospitalier de Calais", "sector": "Santé" },
+      { "name": "Ville de Calais", "sector": "Collectivité" }
+    ],
+    "fabric": "L'économie calaisienne est structurée par le détroit : ferries vers Douvres, terminal du tunnel sous la Manche à Coquelles et une noria de poids lourds qui génère transport, entreposage, réparation et services aux conducteurs. La dentelle de Calais, héritage industriel encore présent, conserve une valeur d'image forte. Depuis le Brexit, les formalités douanières ont multiplié les besoins en déclarations, contrôles et échanges de données entre transitaires et transporteurs.",
+    "talentPool": "Le campus calaisien de l'ULCO et son IUT forment à l'informatique, à la logistique et au commerce international. Le vivier de développeurs expérimentés reste restreint, ce qui pousse à externaliser les projets d’application web plus ambitieux.",
+    "industries": [
+      {
+        "industry": "logistique-transport",
+        "strength": "forte",
+        "hook": "Le port de Calais, desservi par P&O Ferries et DFDS, et le terminal Eurotunnel de Coquelles concentrent une part majeure du fret routier transmanche. Transitaires et transporteurs y gèrent déclarations douanières post-Brexit, créneaux de passage et suivi des remorques, avec des interfaces aux systèmes douaniers indispensables.",
+        "entities": ["Port de Calais", "Getlink (Eurotunnel)", "P&O Ferries", "DFDS"]
+      }
+    ],
+    "costFactor": 0.92,
+    "collaboration": "Trinity Studio n'a pas d'antenne sur la Côte d'Opale : le suivi se fait en visio et sur un espace de recette partagé, avec une venue à Calais pour cadrer les flux transmanche et une autre pour accompagner le démarrage.",
+    "verified": false
+  },
+  {
+    "slug": "beauvais",
+    "digitalEcosystem": "Beauvais, préfecture de l'Oise, dispose d'un écosystème numérique modeste mais adossé à l'enseignement supérieur. UniLaSalle, école d'ingénieurs en agriculture, alimentation et environnement, y a son campus historique et travaille sur l'agriculture numérique. L'IUT de l'Oise y propose des formations techniques. La proximité de l'Île-de-France fait que nombre d'entreprises beauvaisiennes s'adressent à des prestataires franciliens pour leurs projets d’application web.",
+    "employers": [
+      { "name": "Préfecture de l'Oise", "sector": "Administration de l'État" },
+      { "name": "Centre hospitalier de Beauvais", "sector": "Santé" },
+      { "name": "AGCO – usine Massey Ferguson", "sector": "Machinisme agricole" },
+      { "name": "Aéroport Paris-Beauvais", "sector": "Transport aérien" },
+      { "name": "UniLaSalle", "sector": "Enseignement supérieur" }
+    ],
+    "fabric": "Beauvais associe fonctions administratives de préfecture, activité hospitalière et un socle industriel où le machinisme agricole tient une place visible avec l'usine Massey Ferguson du groupe AGCO. L'aéroport de Tillé, tourné vers les compagnies à bas coût, soutient des emplois de services et de transport. Autour, un département agricole et résidentiel alimente PME du négoce, de l'agrofourniture et du BTP.",
+    "talentPool": "UniLaSalle forme des ingénieurs en agronomie et environnement sensibilisés aux données, et l'IUT de l'Oise des techniciens. Les développeurs confirmés se recrutent souvent en Île-de-France, à environ une heure de route.",
+    "industries": [
+      {
+        "industry": "logistique-transport",
+        "strength": "moyenne",
+        "hook": "L'aéroport Paris-Beauvais, desservi principalement par Ryanair et Wizz Air, fait vivre navettes, loueurs, parkings et services au sol. Ces activités à forte saisonnalité gèrent réservations, plannings d'équipes et facturation à l'acte, souvent avec des outils disparates qu'il faut réconcilier.",
+        "entities": ["Aéroport Paris-Beauvais", "Ryanair", "Wizz Air"]
+      }
+    ],
+    "costFactor": 0.93,
+    "collaboration": "Beauvais est proche de Paris par la route : Trinity Studio peut s'y rendre facilement pour une demi-journée d'atelier, tout en conduisant le développement, les tests et la maintenance à distance depuis ses équipes parisiennes.",
+    "verified": false
+  },
+  {
+    "slug": "saint-quentin",
+    "digitalEcosystem": "Saint-Quentin, sous-préfecture de l'Aisne, ne dispose pas d'un pôle numérique de grande taille, mais l'INSSET, composante de l'Université de Picardie Jules Verne, y forme aux réseaux, à l'informatique et à la logistique. Les entreprises locales s'équipent surtout via des intégrateurs régionaux et des éditeurs nationaux. Les projets sur-mesure y concernent en priorité des PME industrielles et agricoles qui veulent sortir de leurs tableurs sans adopter un ERP surdimensionné.",
+    "employers": [
+      { "name": "Centre hospitalier de Saint-Quentin", "sector": "Santé" },
+      { "name": "INSSET – Université de Picardie Jules Verne", "sector": "Enseignement supérieur" },
+      { "name": "Sous-préfecture de Saint-Quentin", "sector": "Administration de l'État" },
+      { "name": "Ville de Saint-Quentin", "sector": "Collectivité" }
+    ],
+    "fabric": "Première ville de l'Aisne par la population, Saint-Quentin est le pôle de services d'un territoire rural marqué par la grande culture, notamment la betterave, et par un passé textile et industriel. Le tissu local compte beaucoup de PME et d'artisans, des acteurs du négoce agricole et de la logistique routière, ainsi qu'un secteur public et hospitalier qui pèse lourd dans l'emploi. Les budgets informatiques y restent généralement contenus.",
+    "talentPool": "L'INSSET fournit chaque année techniciens, licences et masters en informatique, réseaux et logistique. Le vivier est restreint, et les compétences de développement pointues se trouvent plutôt à Amiens, Lille ou Paris.",
+    "industries": [],
+    "costFactor": 0.9,
+    "collaboration": "Pour Saint-Quentin, Trinity Studio propose un fonctionnement majoritairement à distance, avec un premier atelier de recueil des besoins sur place puis des démonstrations en ligne toutes les deux semaines, adaptées à des équipes qui ont peu de temps disponible.",
+    "verified": false
+  },
+  {
+    "slug": "valenciennes",
+    "digitalEcosystem": "Valenciennes s'est forgé une spécialité dans l'image et le jeu vidéo : Rubika y forme animateurs, game designers et designers industriels, et la Serre numérique réunit écoles et entreprises créatives. L'Université Polytechnique Hauts-de-France et l'INSA Hauts-de-France apportent recherche et formations d'ingénieurs, notamment en informatique et transports. L'industrie automobile et ferroviaire du Valenciennois nourrit une demande en applications de production et de qualité.",
+    "employers": [
+      { "name": "Toyota Motor Manufacturing France (Onnaing)", "sector": "Automobile" },
+      { "name": "Alstom (site de Petite-Forêt)", "sector": "Ferroviaire" },
+      { "name": "Stellantis – usine de Hordain", "sector": "Automobile" },
+      { "name": "Centre hospitalier de Valenciennes", "sector": "Santé" },
+      { "name": "Université Polytechnique Hauts-de-France", "sector": "Enseignement supérieur et recherche" }
+    ],
+    "fabric": "Ancien bassin minier et sidérurgique, le Valenciennois s'est reconverti autour de la construction automobile et ferroviaire. Toyota à Onnaing, Stellantis à Hordain et Alstom à Petite-Forêt entraînent un réseau d'équipementiers, de sous-traitants mécaniques et de logisticiens. Les exigences qualité des constructeurs se répercutent sur toute la chaîne, jusqu'aux PME de rang deux et trois.",
+    "talentPool": "L'UPHF, l'INSA Hauts-de-France et Rubika forment ingénieurs, informaticiens et créatifs du numérique. Le bassin dispose donc de profils techniques locaux, avec une orientation marquée vers l'industrie, les transports et les métiers créatifs de l'image.",
+    "industries": [
+      {
+        "industry": "automobile-mobilite",
+        "strength": "forte",
+        "hook": "Toyota Onnaing, Stellantis Hordain et Alstom Petite-Forêt font du Valenciennois un pôle de construction automobile et ferroviaire. Les fournisseurs doivent gérer appels de livraison, traçabilité des lots et non-conformités selon les standards des donneurs d'ordre, ce qui appelle des outils connectés à leurs portails.",
+        "entities": ["Toyota Motor Manufacturing France", "Stellantis Hordain", "Alstom Petite-Forêt"]
+      },
+      {
+        "industry": "education-formation",
+        "strength": "moyenne",
+        "hook": "L'UPHF, l'INSA Hauts-de-France et Rubika accueillent plusieurs milliers d'étudiants. Écoles et organismes de formation continue du bassin gèrent alternance, conventions de stage, jurys et certification, des processus administratifs où une application dédiée réduit la double saisie.",
+        "entities": ["Université Polytechnique Hauts-de-France", "INSA Hauts-de-France", "Rubika"]
+      }
+    ],
+    "costFactor": 0.94,
+    "collaboration": "Les sous-traitants valenciennois travaillent au rythme des constructeurs ; Trinity Studio s'y adapte en livrant par incréments depuis Paris et en venant sur site pour observer les postes, valider les flux et former les utilisateurs clés.",
+    "verified": false
+  },
+  {
+    "slug": "boulogne-sur-mer",
+    "digitalEcosystem": "L'écosystème numérique de Boulogne-sur-Mer gravite autour de la mer et des produits de la mer. L'Université du Littoral Côte d'Opale y a un campus, et le centre Ifremer de la ville mène des travaux sur les ressources halieutiques. Le pôle de compétitivité Aquimer accompagne les projets d'innovation de la filière aquatique. Les besoins applicatifs concernent surtout la traçabilité, le contrôle qualité et la gestion commerciale des entreprises de marée.",
+    "employers": [
+      { "name": "Centre hospitalier de Boulogne-sur-Mer", "sector": "Santé" },
+      { "name": "Nausicaá – Centre national de la mer", "sector": "Tourisme et culture scientifique" },
+      { "name": "Ifremer (centre de Boulogne-sur-Mer)", "sector": "Recherche marine" },
+      { "name": "Port de Boulogne-sur-Mer (Port Boulogne Calais)", "sector": "Pêche et port" },
+      { "name": "Ville de Boulogne-sur-Mer", "sector": "Collectivité" }
+    ],
+    "fabric": "Boulogne-sur-Mer est le premier port de pêche français, et sa zone de Capécure concentre mareyeurs, transformateurs et logisticiens du froid. Cette filière, qui traite aussi du poisson venu d'autres ports, cohabite avec un tourisme porté par Nausicaá et la vieille ville fortifiée. Le reste du tissu se compose de commerces, de PME du bâtiment et de services liés à l'activité portuaire.",
+    "talentPool": "Le campus boulonnais de l'ULCO forme notamment aux sciences de la mer, à l'agroalimentaire et à la gestion. Les profils de développement sont rares localement ; les entreprises recrutent sur la Côte d'Opale ou vers Lille.",
+    "industries": [
+      {
+        "industry": "agroalimentaire",
+        "strength": "forte",
+        "hook": "À Capécure, mareyeurs et transformateurs travaillent le poisson frais sous des délais très courts, appuyés par Aquimer et l'Ifremer. Lots, espèces, zones de capture, DLC et températures doivent être tracés de la criée à l'expédition, un besoin que les ERP agroalimentaires généralistes couvrent imparfaitement.",
+        "entities": ["Capécure", "Aquimer", "Ifremer"]
+      }
+    ],
+    "costFactor": 0.9,
+    "collaboration": "À Boulogne-sur-Mer, Trinity Studio intervient sans présence permanente : l'essentiel se fait en ligne, et une visite de terrain tôt le matin, au moment des arrivages, permet de comprendre les contraintes réelles avant de figer le modèle de données.",
+    "verified": false
+  }
+]

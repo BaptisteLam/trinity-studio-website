@@ -1,0 +1,160 @@
+[
+  {
+    "slug": "le-havre",
+    "digitalEcosystem": "Au Havre, le numérique le plus singulier est portuaire : Soget, société havraise, exploite le système communautaire portuaire qui fait circuler les informations sur chaque marchandise entre transitaires, manutentionnaires, compagnies maritimes et services douaniers. Cette spécialité des flux de données logistiques se retrouve dans les équipes informatiques des terminaux et des commissionnaires de transport. L'Université Le Havre Normandie, l'École nationale supérieure maritime, dont le siège est au Havre, ainsi que les campus locaux de Sciences Po et d'EM Normandie complètent ce paysage.",
+    "employers": [
+      { "name": "HAROPA PORT", "sector": "port maritime et logistique" },
+      { "name": "TotalEnergies (Gonfreville-l'Orcher)", "sector": "raffinage et pétrochimie" },
+      { "name": "Renault Sandouville", "sector": "assemblage de véhicules utilitaires" },
+      { "name": "Safran Nacelles", "sector": "équipements aéronautiques" },
+      { "name": "Siemens Gamesa", "sector": "éoliennes en mer" },
+      { "name": "Groupe hospitalier du Havre", "sector": "santé" }
+    ],
+    "fabric": "L'économie havraise tient à l'estuaire de la Seine : premier port français pour les conteneurs, zone industrialo-portuaire où cohabitent raffinage, pétrochimie, aéronautique et, depuis peu, fabrication d'éoliennes en mer. Les grands sites de Gonfreville-l'Orcher, de Sandouville et de Port 2000 font travailler un réseau de sous-traitants en maintenance industrielle, manutention et transit. Beaucoup de PME locales vivent de contrats avec ces donneurs d'ordres, qui exigent traçabilité, sécurité sur site et réactivité.",
+    "talentPool": "Les profils techniques sortent de l'Université Le Havre Normandie, notamment de l'ISEL, école d'ingénieurs spécialisée en logistique, et de l'ENSM pour les officiers et ingénieurs de la marine marchande. Pour des développeurs expérimentés, le marché havrais reste étroit : les entreprises recrutent aussi à Rouen ou s'appuient sur des prestataires parisiens.",
+    "industries": [
+      {
+        "industry": "logistique-transport",
+        "strength": "forte",
+        "hook": "Premier port français pour les conteneurs, Le Havre impose aux outils métier de dialoguer avec le système communautaire portuaire, de suivre chaque boîte par numéro et statut douanier, et d'absorber les pics d'activité liés aux escales, sans ressaisie entre transitaire, terminal et transporteur routier.",
+        "entities": ["HAROPA PORT", "Port 2000", "Soget"]
+      },
+      {
+        "industry": "energie-environnement",
+        "strength": "moyenne",
+        "hook": "Entre la plateforme de raffinage de Gonfreville-l'Orcher et l'usine d'éoliennes en mer installée sur le port, les besoins applicatifs portent sur la maintenance d'installations classées, les permis de travail, l'accueil des entreprises extérieures et le suivi documentaire exigé lors des audits de sécurité.",
+        "entities": ["TotalEnergies (Gonfreville-l'Orcher)", "Siemens Gamesa"]
+      },
+      {
+        "industry": "industrie-manufacturing",
+        "strength": "moyenne",
+        "hook": "Safran Nacelles et l'usine Renault de Sandouville imposent à leurs fournisseurs un niveau d'exigence élevé : pièces qualifiées, ordres de fabrication tracés, non-conformités documentées. Un outil sur-mesure sert souvent à relier l'atelier d'une PME sous-traitante aux portails et formats d'échange du donneur d'ordres.",
+        "entities": ["Safran Nacelles", "Renault Sandouville"]
+      }
+    ],
+    "costFactor": 0.97,
+    "collaboration": "Le train relie Paris-Saint-Lazare au Havre en deux heures environ : ateliers de cadrage et recettes se tiennent sur place, au terminal ou en usine, tandis que les sprints courants se pilotent en visioconférence avec une démonstration à chaque itération.",
+    "verified": false
+  },
+  {
+    "slug": "rouen",
+    "digitalEcosystem": "L'écosystème numérique rouennais s'organise autour de deux adresses : le Technopôle du Madrillet, à Saint-Étienne-du-Rouvray, qui réunit l'INSA Rouen Normandie, l'ESIGELEC et des laboratoires universitaires, et Seine Innopolis, au Petit-Quevilly, bâtiment dédié aux entreprises du numérique. NEOMA Business School, à Mont-Saint-Aignan, forme les profils de gestion et de marketing. La demande locale reflète les grands comptes de l'agglomération : assurance mutualiste, hôpital universitaire, sites industriels et portuaires de la vallée de Seine.",
+    "employers": [
+      { "name": "Matmut", "sector": "assurance mutualiste (siège)" },
+      { "name": "CHU de Rouen", "sector": "santé" },
+      { "name": "Renault Cléon", "sector": "groupes motopropulseurs automobiles" },
+      { "name": "HAROPA PORT", "sector": "port fluvio-maritime (site de Rouen)" },
+      { "name": "Université de Rouen Normandie", "sector": "enseignement supérieur et recherche" },
+      { "name": "Métropole Rouen Normandie", "sector": "collectivité" }
+    ],
+    "fabric": "Préfecture de la région Normandie, Rouen combine fonctions administratives, sièges tertiaires et industrie de la vallée de Seine. L'assurance mutualiste y est représentée par le siège de la Matmut, le port expédie d'importants volumes de céréales, et l'agglomération accueille chimie, logistique et sous-traitance automobile en lien avec l'usine de Cléon. Autour de ces piliers gravitent des PME de maintenance industrielle, de négoce et de services aux entreprises.",
+    "talentPool": "Rouen forme des ingénieurs à l'INSA Rouen Normandie et à l'ESIGELEC, des informaticiens à l'Université de Rouen Normandie et des managers à NEOMA. La proximité de Paris, à un peu plus d'une heure de train, crée toutefois une concurrence salariale sur les profils seniors en développement et en données.",
+    "industries": [
+      {
+        "industry": "sante-cliniques",
+        "strength": "moyenne",
+        "hook": "Le CHU de Rouen et le Centre Henri-Becquerel, centre de lutte contre le cancer, structurent une filière de soins où cabinets, laboratoires et prestataires échangent avec les systèmes hospitaliers : interopérabilité HL7 ou FHIR, hébergement HDS et traçabilité des accès conditionnent tout outil destiné à ces acteurs.",
+        "entities": ["CHU de Rouen", "Centre Henri-Becquerel"]
+      },
+      {
+        "industry": "logistique-transport",
+        "strength": "moyenne",
+        "hook": "Le port de Rouen, intégré à HAROPA PORT, expédie d'importants volumes de céréales et relie la Seine fluviale au trafic maritime. Les outils utiles ici gèrent les stocks en silo, les fenêtres de chargement des navires, les pesées et la coordination entre barges, trains et camions.",
+        "entities": ["HAROPA PORT", "port de Rouen"]
+      },
+      {
+        "industry": "secteur-public",
+        "strength": "moyenne",
+        "hook": "Siège de la préfecture de région, Rouen concentre des services déconcentrés de l'État et une métropole qui dématérialisent leurs démarches : les applications attendues doivent s'interfacer avec FranceConnect, gérer des circuits de validation entre services et rester maintenables par les équipes internes après la livraison.",
+        "entities": ["préfecture de la région Normandie", "Métropole Rouen Normandie"]
+      }
+    ],
+    "costFactor": 0.99,
+    "collaboration": "Rouen est à un peu plus d'une heure de Paris-Saint-Lazare : un consultant de l'équipe parisienne peut animer un atelier le matin chez le client et rentrer le soir même. Ces journées sur site alternent avec un suivi hebdomadaire à distance.",
+    "verified": false
+  },
+  {
+    "slug": "caen",
+    "digitalEcosystem": "À Caen, le numérique repose d'abord sur la recherche publique : l'Université de Caen Normandie, l'ENSICAEN et le laboratoire GREYC couvrent informatique, image et électronique, tandis que le GANIL, grand accélérateur national d'ions lourds, produit des données expérimentales qui exigent des compétences en acquisition et en calcul. La Région Normandie, dont l'assemblée siège à Caen, pilote les aides régionales à l'innovation que mobilisent les PME du Calvados et de tout le territoire normand.",
+    "employers": [
+      { "name": "CHU de Caen Normandie", "sector": "santé" },
+      { "name": "Université de Caen Normandie", "sector": "enseignement supérieur et recherche" },
+      { "name": "Région Normandie", "sector": "collectivité régionale" },
+      { "name": "GANIL", "sector": "recherche en physique nucléaire" },
+      { "name": "Renault Trucks (Blainville-sur-Orne)", "sector": "assemblage de poids lourds" },
+      { "name": "Centre François-Baclesse", "sector": "cancérologie" }
+    ],
+    "fabric": "L'agglomération caennaise est très tertiaire : administrations régionales et départementales, santé, enseignement supérieur et commerce y dominent l'emploi. L'industrie se concentre en périphérie, avec l'assemblage de poids lourds à Blainville-sur-Orne et des sous-traitants mécaniques. Le port de Caen-Ouistreham, relié à Portsmouth par ferry, et les grandes cultures de la plaine de Caen ajoutent négoce agricole, transport et agroalimentaire à un tissu composé surtout de PME.",
+    "talentPool": "L'Université de Caen Normandie et l'ENSICAEN forment ingénieurs et informaticiens, et EM Normandie y dispose d'un campus. Le vivier junior est réel ; pour les profils seniors, la concurrence de Paris, à deux heures de train, pousse souvent les employeurs caennais à proposer du télétravail partiel.",
+    "industries": [
+      {
+        "industry": "sante-cliniques",
+        "strength": "moyenne",
+        "hook": "Avec le CHU de Caen Normandie et le Centre François-Baclesse, la ville assure une activité hospitalière de recours pour l'ouest normand. Les outils conçus pour cet environnement, qu'il s'agisse de coordination de parcours, d'essais cliniques ou de plannings de plateaux techniques, doivent respecter l'hébergement HDS et l'identitovigilance.",
+        "entities": ["CHU de Caen Normandie", "Centre François-Baclesse"]
+      },
+      {
+        "industry": "secteur-public",
+        "strength": "moyenne",
+        "hook": "Depuis Caen, la Région Normandie gère des fonds européens et instruit des dossiers d'aides aux entreprises, tandis que la préfecture du Calvados pilote les services de l'État : les outils d'instruction, de contrôle et de suivi des pièces justificatives y exigent piste d'audit, droits fins et conformité RGAA.",
+        "entities": ["Région Normandie", "préfecture du Calvados"]
+      }
+    ],
+    "costFactor": 0.98,
+    "collaboration": "Caen se rejoint en deux heures environ depuis Saint-Lazare ; les ateliers de lancement et les tests utilisateurs se planifient donc en journées complètes sur site, et le reste du projet avance à distance avec un point de pilotage chaque semaine.",
+    "verified": false
+  },
+  {
+    "slug": "cherbourg-en-cotentin",
+    "digitalEcosystem": "À Cherbourg-en-Cotentin, la demande numérique vient d'abord de l'industrie nucléaire et navale : gestion documentaire sous assurance qualité, gestion de configuration, outils de maintenance et sécurité des systèmes y priment sur le web grand public. L'IUT Cherbourg-Manche, rattaché à l'Université de Caen Normandie, forme des techniciens supérieurs sur place. Le tissu d'éditeurs locaux reste mince, si bien que les entreprises du Cotentin travaillent fréquemment avec des prestataires de Caen, de Rennes ou de Paris, en alternant présence sur site et travail à distance.",
+    "employers": [
+      { "name": "Naval Group", "sector": "construction de sous-marins" },
+      { "name": "Orano La Hague", "sector": "traitement du combustible nucléaire usé" },
+      { "name": "EDF Flamanville", "sector": "production d'électricité nucléaire" },
+      { "name": "Constructions mécaniques de Normandie", "sector": "construction navale" },
+      { "name": "Centre hospitalier public du Cotentin", "sector": "santé" }
+    ],
+    "fabric": "Le Cotentin forme un bassin industriel atypique : la construction des sous-marins de la Marine nationale à Cherbourg, le traitement du combustible usé à La Hague et la centrale de Flamanville, dotée d'un EPR, mobilisent des milliers de salariés et une sous-traitance spécialisée en mécanique, chaudronnerie, contrôle et logistique. Le port, avec ses liaisons vers l'Angleterre et l'Irlande, complète une économie où les PME dépendent fortement de quelques donneurs d'ordres.",
+    "talentPool": "Le vivier local est technique plus qu’applicatif : l'IUT Cherbourg-Manche et les formations aux métiers du nucléaire alimentent maintenance, instrumentation et qualité. Les développeurs confirmés sont rares sur place ; les entreprises combinent souvent recrutements à Caen, télétravail et prestataires capables de respecter les règles d'accès des sites sensibles.",
+    "industries": [
+      {
+        "industry": "industrie-manufacturing",
+        "strength": "forte",
+        "hook": "Naval Group assemble à Cherbourg les sous-marins de la Marine nationale et CMN y construit des navires rapides : leurs fournisseurs travaillent sous contraintes de défense, avec gestion de configuration, traçabilité des pièces et cloisonnement des données. Un outil métier doit intégrer ces règles dès sa conception.",
+        "entities": ["Naval Group", "CMN (Constructions mécaniques de Normandie)"]
+      },
+      {
+        "industry": "energie-environnement",
+        "strength": "forte",
+        "hook": "Orano La Hague et la centrale de Flamanville font du Cotentin un territoire nucléaire majeur : les outils destinés à leurs sous-traitants gèrent habilitations, dosimétrie des intervenants, procédures sous assurance qualité et archivage des preuves, avec un hébergement compatible avec les exigences de confidentialité des exploitants.",
+        "entities": ["Orano La Hague", "EDF Flamanville"]
+      }
+    ],
+    "costFactor": 0.92,
+    "collaboration": "Compter environ trois heures de train depuis Paris-Saint-Lazare : les déplacements à Cherbourg se regroupent en séquences de deux jours pour le cadrage, la recette et la formation, et le suivi courant se fait à distance.",
+    "verified": false
+  },
+  {
+    "slug": "evreux",
+    "digitalEcosystem": "Évreux n'abrite pas de grand écosystème numérique : l'offre locale se compose surtout d'ESN et d'agences de taille modeste, de l'IUT d'Évreux, rattaché à l'Université de Rouen Normandie, et des services informatiques des administrations. La ville profite en revanche de sa position entre Rouen, à moins d'une heure de route, et Paris, à environ une heure de train, ce qui permet aux PME de l'Eure de mobiliser des compétences extérieures sans éloignement excessif.",
+    "employers": [
+      { "name": "Préfecture de l'Eure", "sector": "administration de l'État" },
+      { "name": "Département de l'Eure", "sector": "collectivité départementale" },
+      { "name": "Base aérienne 105 Évreux-Fauville", "sector": "défense" },
+      { "name": "Évreux Portes de Normandie", "sector": "agglomération" }
+    ],
+    "fabric": "Chef-lieu de l'Eure, Évreux concentre administrations, santé, commerce et services, tandis que l'industrie départementale, pharmacie notamment, se répartit surtout le long de la vallée de la Seine. La base aérienne 105 représente une implantation militaire importante. Les PME évroïciennes, majoritairement de services, de commerce et de BTP, ont typiquement besoin de moderniser gestion commerciale, planification des interventions et relation avec les donneurs d'ordres industriels du département.",
+    "talentPool": "Sur place, l'IUT d'Évreux, composante de l'Université de Rouen Normandie, forme des techniciens et des diplômés de BUT ; les ingénieurs et développeurs expérimentés viennent plutôt de Rouen ou d'Île-de-France. Le trajet ferroviaire vers Saint-Lazare rend crédible le recrutement de profils franciliens en mode hybride.",
+    "industries": [
+      {
+        "industry": "secteur-public",
+        "strength": "moyenne",
+        "hook": "Préfecture, conseil départemental et agglomération font d'Évreux un centre de décision administratif : leurs prestataires locaux en action sociale, voirie ou entretien ont besoin d'outils qui produisent des comptes rendus d'exécution conformes aux clauses des marchés publics et exportables vers les systèmes des acheteurs.",
+        "entities": ["préfecture de l'Eure", "Département de l'Eure", "Évreux Portes de Normandie"]
+      }
+    ],
+    "costFactor": 0.94,
+    "collaboration": "Une heure de train sépare Évreux de Paris-Saint-Lazare : les ateliers de recueil des besoins et les formations utilisateurs se font en présentiel sans nuitée, et les itérations de développement se suivent à distance grâce à un environnement de recette ouvert au client.",
+    "verified": false
+  }
+]

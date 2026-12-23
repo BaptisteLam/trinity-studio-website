@@ -1,0 +1,322 @@
+[
+  {
+    "slug": "nestjs",
+    "name": "NestJS",
+    "role": "développeur NestJS TypeScript",
+    "category": "back",
+    "definition": "NestJS est un framework back-end Node.js écrit en TypeScript qui impose une architecture en modules, contrôleurs et services reliés par injection de dépendances. Il s'appuie sur Express ou Fastify, intègre validation, GraphQL, files de messages et microservices, et sert à construire des API métier maintenables par plusieurs développeurs sur plusieurs années.",
+    "bestFor": [
+      "API métier d'un portail client B2B où une équipe TypeScript partage les types entre le front React et le back, ce qui limite les erreurs de contrat.",
+      "Back-end à nombreuses règles de gestion (tarification, droits par rôle, workflows de validation) qui doit rester lisible quand trois ou quatre développeurs y travaillent en parallèle.",
+      "Plateforme SaaS multi-tenant nécessitant guards d'autorisation, jobs planifiés, webhooks entrants et traitements asynchrones avec BullMQ et Redis.",
+      "Couche d'intégration qui orchestre un ERP, un CRM et des API partenaires, grâce aux intercepteurs, au module HTTP et au transport microservices natif."
+    ],
+    "notFor": [
+      "Script d'automatisation ou petite API de trois routes : la structure en modules et décorateurs ajoute plus de fichiers que de valeur.",
+      "Traitement de données lourd ou calcul scientifique : Python, avec pandas ou des bibliothèques de machine learning, est mieux outillé que Node.js.",
+      "Équipe interne exclusivement Java ou .NET qui maintiendra le produit : Spring Boot ou ASP.NET Core évite d'introduire une deuxième pile à recruter."
+    ],
+    "typicalProjects": [
+      "API d'un portail client B2B : authentification SSO, consultation des commandes et factures issues de l'ERP, téléchargement de documents, droits par société et par utilisateur, environ 40 à 60 endpoints documentés en OpenAPI.",
+      "Back-end d'un SaaS de gestion d'interventions : multi-tenant par schéma PostgreSQL, planification des techniciens, génération de PDF, notifications e-mail et SMS, facturation récurrente via Stripe.",
+      "Middleware de synchronisation entre un ERP et une boutique B2B : files BullMQ, reprise sur erreur, journal des échanges consultable, alertes quand un flux de stock ou de prix échoue.",
+      "Moteur de workflow pour achats ou notes de frais : circuits paramétrables par montant et par service, délégations, historique d'audit, API consommée par une application web et une application mobile."
+    ],
+    "pricing": {
+      "tjmFreelance": { "min": 480, "max": 700 },
+      "tjmAgency": { "min": 650, "max": 900 },
+      "mvpFixed": { "min": 25000, "max": 60000 },
+      "note": "Fourchettes observées sur le marché français en 2026 pour un profil confirmé de 4 à 8 ans d'expérience. Le forfait MVP couvre une API avec authentification, 3 à 5 modules métier et tests, hors front-end et hors reprise de données."
+    },
+    "alternatives": [
+      { "name": "Express ou Fastify seuls", "whenBetter": "Pour un micro-service de quelques routes ou une équipe de deux personnes qui préfère une structure légère, choisie au cas par cas." },
+      { "name": "Django (Python)", "whenBetter": "Quand le projet mêle API et traitement de données ou IA, et que l'administration générée automatiquement suffit comme back-office interne." },
+      { "name": "Laravel", "whenBetter": "Quand l'équipe de maintenance est PHP et que le projet reste un back-office classique avec formulaires, files et facturation, sans types partagés avec le front." }
+    ],
+    "hiring": {
+      "freelance": "Un freelance NestJS senior monte l'architecture de modules et la CI en deux à trois semaines ; la limite est la continuité, car un seul développeur connaît alors les conventions et les pièges du code.",
+      "agency": "Une agence fournit un binôme back et front partageant les mêmes types TypeScript, avec revue de code et tests ; le coût journalier est supérieur et les développeurs peuvent tourner entre projets.",
+      "inHouse": "Recruter un développeur NestJS en CDI se justifie si l'API est le cœur du produit ; comptez plusieurs mois de recrutement, et une seule personne reste un point de défaillance."
+    },
+    "pitfalls": [
+      "Multiplier les couches d'abstraction dès le départ : un projet de 20 k€ n'a besoin ni de CQRS, ni d'event sourcing, ni de microservices.",
+      "Laisser s'installer des dépendances circulaires entre modules, ce qui oblige à des forwardRef partout et rend les tests unitaires pénibles à écrire.",
+      "Valider les entrées côté front uniquement : sans ValidationPipe et DTO annotés avec class-validator, l'API accepte des données incohérentes venant d'autres clients.",
+      "Choisir l'ORM à la légère : passer de TypeORM à Prisma en cours de projet coûte plusieurs jours de réécriture des repositories et des migrations."
+    ],
+    "industryFit": [
+      { "industry": "editeurs-logiciel", "why": "Les éditeurs SaaS apprécient la structure imposée par NestJS, qui facilite l'arrivée de nouveaux développeurs et le découpage du code par domaine fonctionnel." },
+      { "industry": "logistique-transport", "why": "Les flux de statuts de livraison, webhooks transporteurs et jobs de rapprochement tournent bien sur les files asynchrones et les tâches planifiées de NestJS." },
+      { "industry": "finance-assurance", "why": "Les règles de souscription ou de calcul de commission gagnent à vivre dans des services testés unitairement, avec des guards qui cloisonnent courtiers et gestionnaires." },
+      { "industry": "distribution-negoce", "why": "Un négociant expose tarifs par client, stocks multi-dépôts et encours via une API qui alimente à la fois la boutique B2B et l'application des commerciaux." },
+      { "industry": "sante-cliniques", "why": "Les API de prise de rendez-vous et d'échange de documents patients exigent journalisation des accès et contrôle fin des rôles, que les intercepteurs centralisent." },
+      { "industry": "energie-environnement", "why": "La collecte de relevés de compteurs ou de capteurs, avec agrégation et alertes de dépassement, s'appuie sur le transport microservices et les files de messages." },
+      { "industry": "rh-recrutement", "why": "Une plateforme RH combine entretiens, signatures, notifications et intégration au SIRH ; les modules NestJS séparent proprement ces domaines pour une petite équipe." },
+      { "industry": "telecom", "why": "Les portails de gestion de lignes et de provisioning appellent des API opérateurs lentes ou instables, d'où l'intérêt des retries, timeouts et files de reprise." }
+    ],
+    "relatedSolutions": ["portail-client-b2b", "plateforme-saas-abonnement", "application-metier", "outil-automatisation-metier"],
+    "questions": [
+      { "q": "Combien coûte un développeur NestJS freelance en France en 2026 ?", "a": "Un développeur NestJS freelance confirmé facture en France entre 480 et 700 € par jour en 2026, selon l'expérience et la région. En agence, le TJM monte à 650 à 900 € car il inclut revue de code, gestion de projet et continuité. Une API métier de type MVP se chiffre généralement entre 25 000 et 60 000 € au forfait." },
+      { "q": "NestJS ou Express : lequel choisir pour une API métier ?", "a": "NestJS convient mieux qu'Express seul dès qu'une API métier dépasse une vingtaine de routes ou implique plusieurs développeurs, car il impose modules, injection de dépendances et validation standardisée. Express reste préférable pour un micro-service simple ou un prototype jetable. NestJS s'exécute d'ailleurs sur Express par défaut : le choix porte sur la structure, pas sur les performances." },
+      { "q": "NestJS est-il adapté à un SaaS multi-tenant ?", "a": "NestJS est adapté à un SaaS multi-tenant : guards et intercepteurs injectent l'identifiant du locataire dans chaque requête et filtrent les données de façon centralisée. Le vrai arbitrage porte sur l'isolation en base, par colonne tenant_id, par schéma PostgreSQL ou par base dédiée, selon le nombre de clients et leurs exigences contractuelles." },
+      { "q": "Quelle base de données utiliser avec NestJS ?", "a": "PostgreSQL est le choix par défaut avec NestJS pour une application métier B2B, via Prisma ou TypeORM, parce que clients, commandes et droits sont des données relationnelles. MongoDB, supporté par un module officiel, convient à des documents de structure variable comme des formulaires dynamiques. Redis complète souvent l'ensemble pour les files BullMQ et le cache." },
+      { "q": "Combien de temps pour livrer une API NestJS en production ?", "a": "Une API NestJS de portée MVP, avec authentification, trois à cinq modules métier, tests et déploiement conteneurisé, demande en général 6 à 10 semaines à un binôme expérimenté. Les délais s'allongent surtout avec les intégrations : chaque connexion à un ERP ou à un outil de paie peut ajouter une à trois semaines selon la qualité de sa documentation." }
+    ]
+  },
+  {
+    "slug": "webflow",
+    "name": "Webflow",
+    "role": "développeur Webflow",
+    "category": "cms-nocode",
+    "definition": "Webflow est un outil SaaS de conception visuelle de sites web qui génère un HTML et un CSS propres, avec un CMS à collections, un hébergement géré et une API de contenu. En B2B, Webflow sert aux sites éditoriaux et portails de contenus publics ; il ne remplace pas une application métier avec comptes, droits et logique transactionnelle.",
+    "bestFor": [
+      "Centre de ressources B2B (fiches techniques, livres blancs, études de cas) que le marketing met à jour sans solliciter un développeur à chaque publication.",
+      "Site de recrutement d'une ETI alimenté par une collection d'offres synchronisée depuis l'ATS via l'API CMS de Webflow, avec pages par métier et par site.",
+      "Documentation publique ou base de connaissances d'un éditeur d’application, filtrée par produit et version, quand aucun contenu n'est réservé à des clients authentifiés.",
+      "Landing pages de lancement produit ou d'événement professionnel à produire en quelques jours, avec formulaires reliés au CRM par Zapier, Make ou webhook."
+    ],
+    "notFor": [
+      "Extranet où chaque client voit ses propres commandes, contrats ou factures : Webflow n'a pas de modèle de droits par compte, il faut une application.",
+      "Catalogue de plusieurs dizaines de milliers de références avec tarifs par client : les limites d'éléments CMS et l'absence de logique serveur bloquent vite.",
+      "Hébergement souverain exigé par un cahier des charges public ou de santé : le CMS Webflow n'est pas auto-hébergeable et tourne sur une infrastructure américaine."
+    ],
+    "typicalProjects": [
+      "Portail de contenus pour un fabricant industriel : collection de fiches techniques téléchargeables, filtres par gamme et application, formulaire de demande de devis transmis au CRM, en version française et anglaise.",
+      "Site carrière d'un groupe multi-sites : collection d'offres alimentée par l'API depuis l’outil de recrutement, pages par établissement, candidature redirigée vers l'ATS, suivi des sources de trafic.",
+      "Base documentaire publique d'un éditeur SaaS : articles d'aide classés par module, recherche intégrée, liens profonds vers l'application, mise à jour par l'équipe support sans intervention technique.",
+      "Refonte du site institutionnel d'une fédération professionnelle avec annuaire des adhérents en collection CMS, agenda d'événements et actualités, alimentés directement par le secrétariat."
+    ],
+    "pricing": {
+      "tjmFreelance": { "min": 350, "max": 550 },
+      "tjmAgency": { "min": 500, "max": 750 },
+      "mvpFixed": { "min": 6000, "max": 20000 },
+      "note": "Estimation marché France 2026 pour un intégrateur Webflow confirmé ; le forfait couvre design system, collections CMS et intégrations par formulaire. L'abonnement Webflow (plan de site et workspace) s'ajoute chaque année et n'est pas compris."
+    },
+    "alternatives": [
+      { "name": "WordPress sur-mesure", "whenBetter": "Quand le volume de contenus est élevé, que l'hébergement doit rester en France ou que des rôles éditoriaux fins sont nécessaires." },
+      { "name": "Framer", "whenBetter": "Pour quelques landing pages marketing très animées, produites par un designer seul, sans collections CMS structurées complexes." },
+      { "name": "Application Next.js sur-mesure", "whenBetter": "Dès que des utilisateurs se connectent pour consulter des données qui leur sont propres : commandes, dossiers, documents contractuels ou tableaux de bord." }
+    ],
+    "hiring": {
+      "freelance": "Un freelance Webflow livre vite un site éditorial propre et forme l'équipe marketing ; la limite apparaît quand il faut une intégration API ou une logique métier qu'il ne maîtrise pas toujours.",
+      "agency": "Une agence applicatives repère le moment où Webflow ne suffit plus et peut coupler le site à une application dédiée ; en revanche elle facture plus cher une intégration visuelle simple.",
+      "inHouse": "Former un chargé marketing ou un intégrateur interne à Webflow est réaliste en quelques semaines ; un profil dédié à temps plein se justifie rarement hors grande équipe de contenu."
+    },
+    "pitfalls": [
+      "Bricoler un espace client avec des outils tiers de membership et des scripts : sécurité et maintenance deviennent fragiles dès le premier client exigeant.",
+      "Concevoir les collections CMS sans modèle de contenu : des références croisées mal pensées obligent ensuite à ressaisir des centaines d'éléments à la main.",
+      "Oublier que la logique du CMS ne s'exporte pas : quitter Webflow implique de reconstruire les gabarits, seul le contenu sort proprement en CSV.",
+      "Ne pas budgéter l'abonnement : plans CMS et sièges d'éditeurs s'additionnent et pèsent sur le coût total à trois ans."
+    ],
+    "industryFit": [
+      { "industry": "industrie-manufacturing", "why": "Un fabricant publie fiches techniques, certificats et notices par gamme dans un portail de contenus que le marketing produit alimente sans développeur." },
+      { "industry": "editeurs-logiciel", "why": "Les éditeurs SaaS l'utilisent pour leur site produit, leur changelog public et leur centre d'aide, avec un rythme de publication hebdomadaire géré par le marketing." },
+      { "industry": "conseil-services", "why": "Un cabinet de conseil met en avant ses expertises, publications et intervenants via des collections filtrables, sans données clients ni espace réservé." },
+      { "industry": "associations-federations", "why": "Une fédération professionnelle gère annuaire public des adhérents, agenda et actualités ; l'adhésion et la cotisation restent en revanche dans un outil dédié." },
+      { "industry": "rh-recrutement", "why": "Un cabinet de recrutement affiche ses offres par collection synchronisée depuis son ATS, avec des pages métier optimisées pour le référencement local." },
+      { "industry": "hotellerie-tourisme", "why": "Un groupe hôtelier ou un réceptif présente établissements, séminaires et offres groupes ; la réservation reste confiée au moteur existant, intégré par lien." },
+      { "industry": "energie-environnement", "why": "Un bureau d'études environnementales publie références de projets, rapports et cartes de chantiers dans des collections que les chargés d'affaires enrichissent eux-mêmes." },
+      { "industry": "media-edition", "why": "Un éditeur de presse professionnelle peut y héberger un magazine en ligne modeste ; au-delà de quelques milliers d'articles ou avec un paywall, WordPress ou un headless s'imposent." }
+    ],
+    "relatedSolutions": ["saas-startup", "plateforme-saas-abonnement"],
+    "questions": [
+      { "q": "Combien coûte un développeur Webflow freelance en 2026 ?", "a": "Un développeur Webflow freelance facture en France entre 350 et 550 € par jour en 2026, les profils capables d'utiliser l'API CMS se situant en haut de fourchette. Un portail de contenus B2B avec collections, filtres et formulaires reliés au CRM coûte en général 6 000 à 20 000 € au forfait, abonnement Webflow en sus." },
+      { "q": "Peut-on faire un extranet client avec Webflow ?", "a": "Webflow n'est pas adapté à un extranet client dès que chaque client doit voir ses propres données : commandes, factures, contrats. Des outils tiers de membership permettent de masquer des pages, mais pas de gérer finement des droits par société ni d'interroger un ERP. Pour un extranet, une application dédiée couplée au site Webflow reste la voie fiable." },
+      { "q": "Webflow ou WordPress pour un site B2B ?", "a": "Webflow convient à un site B2B de quelques centaines de pages géré par une petite équipe marketing qui veut publier sans développeur et sans maintenance de plugins. WordPress devient préférable pour de gros volumes éditoriaux, des rôles de rédaction multiples, un hébergement en France ou des fonctionnalités ajoutées par code PHP." },
+      { "q": "Webflow est-il conforme au RGPD ?", "a": "Webflow peut être utilisé en conformité avec le RGPD, mais l'entreprise reste responsable : bandeau de consentement pour les cookies de mesure, accord de traitement des données avec Webflow, information sur les transferts hors Union européenne. Pour des données sensibles, comme des informations de santé, mieux vaut ne rien collecter via un formulaire Webflow." },
+      { "q": "Quand passer de Webflow à un développement sur-mesure ?", "a": "Le passage de Webflow à un développement sur-mesure se justifie dès trois signaux : des utilisateurs doivent se connecter, les contenus dépendent en temps réel de données de l'ERP ou du CRM, ou un calcul comme un devis ou un configurateur est nécessaire. Le site public peut rester sur Webflow et l'application vivre sur un sous-domaine." }
+    ]
+  },
+  {
+    "slug": "wordpress-sur-mesure",
+    "name": "WordPress sur-mesure",
+    "role": "développeur WordPress PHP",
+    "category": "cms-nocode",
+    "definition": "WordPress sur-mesure désigne un développement WordPress sans thème acheté ni empilement de plugins : thème écrit en PHP, types de contenus personnalisés, champs structurés et extensions codées pour le besoin. En B2B, cette approche convient aux portails éditoriaux et back-offices de contenus, pas aux applications transactionnelles ou fortement relationnelles.",
+    "bestFor": [
+      "Portail éditorial d'une ETI avec plusieurs rédacteurs, circuit de relecture et rôles distincts (contributeur, éditeur, administrateur) déjà prévus par le cœur de WordPress.",
+      "Extranet documentaire simple réservé aux distributeurs, où l'accès se fait par rôle et non par client, avec notices, tarifs publics et supports commerciaux téléchargeables.",
+      "Back-office éditorial alimentant d'autres canaux via l'API REST de WordPress : application mobile, bornes en magasin ou newsletter générée automatiquement.",
+      "Site à fort volume d'articles ou de fiches, hébergé en France chez un prestataire choisi, avec une équipe qui maîtrise déjà l'interface d'administration."
+    ],
+    "notFor": [
+      "Application métier avec entités liées (commandes, lignes, stocks, interventions) : le modèle posts et métadonnées de WordPress devient lent et difficile à requêter.",
+      "Portail client où chaque société consulte ses factures issues de l'ERP : les droits par compte se codent mal dans WordPress et la surface d'attaque augmente.",
+      "Projet dont personne n'assurera les mises à jour mensuelles du cœur et des extensions : un WordPress abandonné devient une cible de piratage courante."
+    ],
+    "typicalProjects": [
+      "Extranet distributeurs d'un fabricant : espace protégé par rôle, bibliothèque de documents classés par gamme et langue, alertes de nouvelles versions, statistiques de téléchargement, thème développé sans constructeur de pages.",
+      "Portail d'actualités interne d'un groupe multi-sites : types de contenus par filiale, validation avant publication, authentification SSO via Microsoft Entra ID, recherche plein texte améliorée.",
+      "Back-office éditorial headless : WordPress gère fiches produits et articles, l'API REST alimente un site Next.js et une application mobile de commerciaux, avec cache et prévisualisation.",
+      "Refonte d'un site de fédération avec annuaire d'adhérents synchronisé chaque nuit depuis l’outil d'adhésion, inscriptions aux événements et newsletter générée depuis les contenus publiés."
+    ],
+    "pricing": {
+      "tjmFreelance": { "min": 350, "max": 550 },
+      "tjmAgency": { "min": 500, "max": 750 },
+      "mvpFixed": { "min": 8000, "max": 25000 },
+      "note": "Fourchette marché France 2026 pour un développeur PHP spécialiste WordPress, capable d'écrire thème et extensions sans constructeur de pages. Le forfait exclut hébergement et contrat de maintenance, à prévoir entre quelques centaines et quelques milliers d'euros par an."
+    },
+    "alternatives": [
+      { "name": "Webflow", "whenBetter": "Quand l'équipe marketing est réduite, les contenus peu nombreux et que personne ne veut gérer mises à jour, sauvegardes et sécurité de l'hébergement." },
+      { "name": "Strapi (headless)", "whenBetter": "Quand le contenu doit servir plusieurs applications via API avec un modèle de données propre, et que le front est déjà en React ou Vue." },
+      { "name": "Laravel", "whenBetter": "Quand le projet devient une application avec entités métier, calculs et droits par client : on garde PHP, mais avec une vraie base relationnelle." }
+    ],
+    "hiring": {
+      "freelance": "Le vivier de freelances WordPress est large et abordable ; la difficulté consiste à distinguer un vrai développeur PHP d'un assembleur de thèmes et de plugins, ce qui impose de lire son code.",
+      "agency": "Une agence applicatives écrit des extensions testées et versionnées et sait dire quand sortir de WordPress ; elle coûte plus cher qu'un freelance pour un simple site de contenus.",
+      "inHouse": "Un développeur WordPress interne se justifie pour un groupe qui gère une dizaine de sites ; pour un seul portail, la charge ne remplit pas un poste à temps plein."
+    },
+    "pitfalls": [
+      "Empiler vingt extensions pour éviter d'écrire du code : chaque mise à jour devient un risque de conflit et l'administration ralentit.",
+      "Stocker des données métier structurées dans les métadonnées de posts : au-delà de quelques dizaines de milliers de lignes, les requêtes filtrées ralentissent fortement.",
+      "Utiliser un constructeur de pages lourd pour un portail durable : le contenu devient prisonnier de ses shortcodes et la migration future coûte cher.",
+      "Négliger le durcissement : comptes administrateurs partagés, XML-RPC ouvert et absence de pare-feu applicatif restent les portes d'entrée les plus fréquentes des attaques."
+    ],
+    "industryFit": [
+      { "industry": "media-edition", "why": "Un éditeur de presse professionnelle gère des milliers d'articles, plusieurs rédacteurs et un circuit de relecture, ce que WordPress fait nativement depuis longtemps." },
+      { "industry": "associations-federations", "why": "Une fédération publie actualités, prises de position et documents réservés aux adhérents par rôle, avec un budget qui exclut souvent une application entièrement développée." },
+      { "industry": "education-formation", "why": "Un organisme de formation présente son catalogue de sessions, programmes et prérequis ; l'inscription et le suivi Qualiopi relèvent plutôt d'un outil dédié." },
+      { "industry": "industrie-manufacturing", "why": "Un fabricant ouvre un extranet documentaire à ses distributeurs pour les notices, déclarations de conformité et visuels, avec accès par rôle et par langue." },
+      { "industry": "secteur-public", "why": "Une collectivité ou un établissement public diffuse actualités et démarches sur un WordPress hébergé en France, avec un effort particulier sur l'accessibilité RGAA." },
+      { "industry": "immobilier", "why": "Un promoteur publie ses programmes neufs, lots disponibles et avancement de chantier ; la réservation et le suivi acquéreur relèvent d'un outil connecté à part." },
+      { "industry": "juridique", "why": "Un cabinet d'avocats publie analyses et notes de jurisprudence classées par matière, avec plusieurs associés rédacteurs et une relecture avant mise en ligne." },
+      { "industry": "agroalimentaire", "why": "Un industriel agroalimentaire gère fiches produits, allergènes et recettes destinées à la grande distribution, avec export des contenus vers ses catalogues commerciaux." }
+    ],
+    "relatedSolutions": ["intranet-entreprise", "extranet-partenaires", "gestion-documentaire-ged"],
+    "questions": [
+      { "q": "Quel est le TJM d'un développeur WordPress en 2026 ?", "a": "Le TJM d'un développeur WordPress freelance se situe en France entre 350 et 550 € en 2026 ; un développeur PHP capable d'écrire des extensions propres se place en haut de fourchette. En agence, comptez 500 à 750 € par jour. Un portail ou extranet documentaire WordPress coûte en général 8 000 à 25 000 € au forfait." },
+      { "q": "WordPress peut-il servir d'extranet B2B ?", "a": "WordPress peut servir d'extranet B2B documentaire simple : accès par rôle, bibliothèque de fichiers, actualités réservées aux distributeurs. Il atteint ses limites dès que chaque client doit consulter ses propres commandes, factures ou tickets issus d'un ERP. Dans ce cas, une application dédiée avec base relationnelle et droits par société est plus sûre et plus rapide." },
+      { "q": "WordPress est-il sécurisé pour une entreprise ?", "a": "WordPress est sécurisé pour une entreprise à trois conditions : mises à jour du cœur et des extensions au moins mensuelles, nombre d'extensions réduit au strict nécessaire, et hébergement avec sauvegardes et pare-feu applicatif. La majorité des failles exploitées viennent d'extensions tierces obsolètes, pas du cœur de WordPress lui-même." },
+      { "q": "Qu'est-ce qu'un WordPress headless ?", "a": "Un WordPress headless utilise WordPress seulement comme back-office de saisie : les contenus sont exposés via l'API REST ou l'extension WPGraphQL, puis affichés par un front séparé en Next.js, une application mobile ou une borne. L'équipe éditoriale garde une interface connue, mais la prévisualisation et l'hébergement de deux applications ajoutent du coût." },
+      { "q": "Faut-il un thème premium ou un thème développé sur-mesure ?", "a": "Un thème développé sur-mesure est préférable pour un portail B2B destiné à durer plus de trois ans : code limité aux besoins, performances maîtrisées, aucune dépendance à un constructeur de pages. Un thème premium convient à un site temporaire ou à petit budget, en acceptant du code superflu et des mises à jour dictées par son éditeur." }
+    ]
+  },
+  {
+    "slug": "strapi-headless-cms",
+    "name": "Strapi / CMS headless",
+    "role": "développeur Strapi Node.js",
+    "category": "cms-nocode",
+    "definition": "Strapi est un CMS headless open source écrit en Node.js : il génère une API REST, et GraphQL par plugin, à partir de types de contenus définis dans une interface d'administration, avec rôles, permissions et gestion multilingue. Un CMS headless sépare la saisie des contenus de leur affichage, confié à un site, une application mobile ou un outil métier.",
+    "bestFor": [
+      "Contenus partagés par plusieurs canaux, par exemple un site Next.js, une application mobile de commerciaux et des écrans en point de vente, tous alimentés par la même API.",
+      "Catalogue de fiches produits enrichies (descriptifs, médias, documents) géré par le marketing, tandis que prix et stocks restent dans l'ERP et sont fusionnés côté front.",
+      "Back-office de paramétrage d'une application métier : libellés, FAQ, modèles d'e-mails ou règles simples modifiables par un administrateur sans nouvelle mise en production.",
+      "Projet exigeant un hébergement maîtrisé en France ou sur l'infrastructure du client, ce que permet Strapi auto-hébergé, contrairement aux CMS headless purement SaaS."
+    ],
+    "notFor": [
+      "Site vitrine de vingt pages géré par une personne : deux applications à héberger et maintenir coûtent plus qu'un Webflow ou un WordPress classique.",
+      "Logique transactionnelle lourde (commandes, stocks, facturation) : Strapi reste un CMS, et détourner ses types de contenus en base métier complique vite les évolutions.",
+      "Équipe sans compétence Node.js ni DevOps pour opérer le serveur, les montées de version majeures et les sauvegardes de la base et des médias."
+    ],
+    "typicalProjects": [
+      "Plateforme e-learning interne : Strapi gère modules, chapitres, quiz et traductions ; un front React affiche les parcours ; les progressions des apprenants sont stockées dans une API métier séparée.",
+      "Hub de contenus produits d'un distributeur : fiches, visuels et documents dans Strapi, fusionnés avec prix et stocks de l'ERP pour le site B2B et l'application mobile des commerciaux.",
+      "Centre d'aide multilingue d'un éditeur SaaS : articles structurés par module, recherche via Meilisearch, contenus affichés à la fois sur le site public et dans l'application.",
+      "Back-office de contenus d'une application mobile de terrain : actualités, consignes de sécurité et procédures poussées aux techniciens, avec publication planifiée et notifications."
+    ],
+    "pricing": {
+      "tjmFreelance": { "min": 450, "max": 650 },
+      "tjmAgency": { "min": 600, "max": 850 },
+      "mvpFixed": { "min": 15000, "max": 40000 },
+      "note": "Estimation France 2026 pour un développeur Node.js ayant livré plusieurs projets Strapi ; le forfait couvre modèle de contenus, API, rôles et un front simple. L'hébergement, ou Strapi Cloud, et les licences éventuelles des fonctions entreprise s'ajoutent."
+    },
+    "alternatives": [
+      { "name": "Directus", "whenBetter": "Quand la base de données existe déjà : Directus se branche sur un schéma SQL existant au lieu d'imposer ses propres tables." },
+      { "name": "Payload CMS", "whenBetter": "Quand le front est en Next.js et que l'équipe veut définir le modèle de contenus en code TypeScript versionné plutôt que dans une interface." },
+      { "name": "Contentful ou Sanity", "whenBetter": "Quand l'entreprise préfère un service entièrement géré, sans serveur à opérer, et accepte une tarification au volume et un hébergement hors de ses murs." }
+    ],
+    "hiring": {
+      "freelance": "Un freelance Strapi configure types de contenus et permissions en quelques jours ; la limite porte sur l'exploitation, car montées de version et sauvegardes restent souvent à la charge du client.",
+      "agency": "Une agence livre ensemble Strapi, le front et l'hébergement avec une procédure de mise à jour documentée ; le devis couvre deux applications, donc un budget supérieur à un CMS classique.",
+      "inHouse": "Une équipe interne Node.js prend Strapi en main rapidement puisqu'il s'étend en JavaScript ; recruter spécifiquement pour Strapi est inutile, c'est une compétence de développeur full-stack."
+    },
+    "pitfalls": [
+      "Sous-estimer les montées de version majeures : le passage de Strapi 4 à Strapi 5 a exigé des migrations de code et de données sur de nombreux projets.",
+      "Régler trop largement les permissions du rôle public et exposer via l'API des brouillons ou des champs internes non destinés à être lus.",
+      "Oublier la prévisualisation : sans elle, les rédacteurs publient à l'aveugle et reviennent vers les développeurs pour chaque erreur de mise en page.",
+      "Stocker les médias sur le disque du serveur : il faut dès le départ un stockage objet de type S3 et un CDN pour éviter pertes et lenteurs."
+    ],
+    "industryFit": [
+      { "industry": "distribution-negoce", "why": "Un négociant enrichit des milliers de fiches produits dans Strapi, puis les fusionne avec tarifs et disponibilités de l'ERP pour son site B2B et ses catalogues." },
+      { "industry": "retail-commerce", "why": "Une enseigne pousse les mêmes contenus promotionnels vers le site, l'application de fidélité et les écrans en magasin, depuis une seule interface de saisie." },
+      { "industry": "education-formation", "why": "Un organisme de formation structure modules, quiz et ressources pédagogiques en types de contenus réutilisables entre plusieurs parcours et plusieurs langues." },
+      { "industry": "editeurs-logiciel", "why": "Un éditeur SaaS alimente centre d'aide, notes de version et messages in-app depuis Strapi, sans redéployer son application pour chaque changement de texte." },
+      { "industry": "hotellerie-tourisme", "why": "Un réceptif ou une chaîne hôtelière gère descriptifs d'établissements et d'activités en plusieurs langues, diffusés sur site, application et chez des partenaires distributeurs." },
+      { "industry": "industrie-manufacturing", "why": "Un industriel centralise procédures, fiches de sécurité et vidéos de maintenance pour une application tablette utilisée par les opérateurs en atelier." },
+      { "industry": "media-edition", "why": "Un éditeur diffuse les mêmes articles sur son site, ses newsletters et des applications partenaires, grâce à des champs structurés plutôt qu'à du texte brut." },
+      { "industry": "automobile-mobilite", "why": "Un réseau de concessions partage fiches véhicules, offres et contenus de marque entre sites locaux, bornes en showroom et application après-vente." }
+    ],
+    "relatedSolutions": ["plateforme-elearning", "application-mobile-metier", "portail-client-b2b"],
+    "questions": [
+      { "q": "Combien coûte un projet Strapi en 2026 ?", "a": "Un projet Strapi de type MVP, avec modèle de contenus, rôles, API et un front simple, coûte généralement 15 000 à 40 000 € en France en 2026. Un développeur Strapi freelance facture 450 à 650 € par jour, une agence 600 à 850 €. Hébergement et maintenance annuelle s'ajoutent, car Strapi auto-hébergé est un serveur à opérer." },
+      { "q": "Strapi ou WordPress headless : lequel choisir ?", "a": "Strapi convient mieux que WordPress headless quand le modèle de contenus est structuré, relationnel et pensé pour plusieurs applications, et que l'équipe travaille en JavaScript. WordPress headless reste pertinent quand les rédacteurs connaissent déjà son interface et que le contenu est surtout éditorial : articles, pages, catégories." },
+      { "q": "Strapi est-il gratuit ?", "a": "Strapi est open source et gratuit en auto-hébergement pour sa version communautaire, qui couvre l'API REST, un plugin GraphQL, les rôles de base et le multilingue. Certaines fonctions avancées sont réservées à des offres payantes, et Strapi Cloud facture l'hébergement géré. Le coût réel d'un projet Strapi vient surtout du développement, de l'hébergement et des montées de version." },
+      { "q": "Qu'est-ce qu'un CMS headless pour une entreprise B2B ?", "a": "Un CMS headless est un outil de gestion de contenus qui n'affiche rien lui-même : il expose textes, médias et documents via une API consommée par un site, une application mobile ou un outil métier. Pour une entreprise B2B, l'intérêt apparaît dès deux canaux à alimenter ; avec un seul site, un CMS classique reste plus simple." },
+      { "q": "Peut-on utiliser Strapi comme back-end d'application métier ?", "a": "Strapi peut servir de back-end à une application métier légère, mais ce n'est pas son rôle : ses types de contenus conviennent mal aux transactions, calculs et règles de gestion complexes. La bonne architecture garde Strapi pour les contenus éditoriaux et confie commandes, stocks ou dossiers à une API dédiée en NestJS, Laravel ou Django." }
+    ]
+  },
+  {
+    "slug": "low-code-retool-bubble",
+    "name": "Low-code (Retool, Bubble)",
+    "role": "développeur low-code Retool Bubble",
+    "category": "cms-nocode",
+    "definition": "Le low-code désigne des plateformes où l'on assemble une application par composants visuels et un peu de code. Retool sert à construire des outils internes branchés sur des bases de données et API existantes ; Bubble permet de créer une application web complète avec sa propre base. Le low-code accélère un premier outil, au prix d'une dépendance forte à l'éditeur.",
+    "bestFor": [
+      "Back-office interne pour une équipe de moins de vingt personnes, construit sur une base PostgreSQL existante : recherche client, corrections de données, remboursements, validations.",
+      "Outil de support ou d'opérations qui agrège trois ou quatre API (CRM, paiement, ERP) dans un seul écran Retool, livrable en une à trois semaines.",
+      "Prototype d'application B2B sous Bubble pour valider un usage auprès de cinq à dix clients pilotes avant d'investir dans un développement complet.",
+      "Tableau de pilotage opérationnel avec actions (relancer, réassigner, clôturer) quand un outil de BI en lecture seule ne suffit plus aux équipes."
+    ],
+    "notFor": [
+      "Application ouverte à des centaines de clients externes : les coûts par utilisateur de Retool ou la consommation de capacité de Bubble deviennent difficiles à prévoir.",
+      "Produit SaaS dont le code source est un actif valorisé lors d'une levée ou d'une cession : Bubble ne permet pas d'exporter le code applicatif.",
+      "Logique métier complexe avec calculs, versions et tests automatisés : les workflows visuels deviennent illisibles et impossibles à couvrir par des tests sérieux."
+    ],
+    "typicalProjects": [
+      "Console d'administration Retool pour une équipe support : recherche d'un client, historique des commandes via l'API, remboursement partiel en un clic, journal d'audit des actions sensibles, accès restreint par groupe.",
+      "Outil de validation des devis sous Retool, branché en lecture sur la base de l'ERP et en écriture sur une API dédiée, avec circuit d'approbation à deux niveaux.",
+      "MVP de place de marché B2B sous Bubble : inscription des fournisseurs, dépôt d'offres, messagerie, paiement Stripe, testé avec une vingtaine d'acheteurs avant de décider d'une réécriture en code.",
+      "Migration d'un outil Bubble devenu critique vers une application React et NestJS : extraction des données, réécriture des workflows par priorité, coexistence des deux versions pendant quelques semaines."
+    ],
+    "pricing": {
+      "tjmFreelance": { "min": 400, "max": 650 },
+      "tjmAgency": { "min": 550, "max": 850 },
+      "mvpFixed": { "min": 6000, "max": 25000 },
+      "note": "Ordre de grandeur France 2026 pour un profil low-code confirmé ; le forfait couvre un outil interne ou un MVP limité. Les abonnements Retool par utilisateur ou Bubble par capacité s'ajoutent chaque mois et doivent être projetés sur trois ans."
+    },
+    "alternatives": [
+      { "name": "Développement sur-mesure", "whenBetter": "Quand l'outil sert des clients externes, porte une logique métier durable ou doit être testé, audité et possédé en code par l'entreprise." },
+      { "name": "Appsmith ou Budibase", "whenBetter": "Quand un outil interne à la Retool est souhaité, mais avec une option open source auto-hébergeable et sans coût par utilisateur." },
+      { "name": "Microsoft Power Apps", "whenBetter": "Quand l'entreprise est déjà sur Microsoft 365 et que les données vivent dans SharePoint, Dataverse ou Excel, avec des utilisateurs déjà licenciés." }
+    ],
+    "hiring": {
+      "freelance": "Un freelance Retool ou Bubble livre un premier outil en quelques jours ; la limite vient de la documentation, souvent absente, qui rend l'outil dépendant de la personne qui l'a construit.",
+      "agency": "Une agence qui code aussi sait fixer dès le départ le seuil de bascule vers un outil développé ; son intérêt est moindre pour un outil jetable de quelques écrans.",
+      "inHouse": "Un profil opérations technique formé à Retool devient autonome sur les outils internes ; il faut toutefois un développeur pour sécuriser les accès aux bases et aux API de production."
+    },
+    "pitfalls": [
+      "Donner à Retool un accès en écriture directe à la base de production sans couche API : une erreur de requête peut corrompre des milliers de lignes.",
+      "Laisser un MVP Bubble devenir le produit principal sans plan de sortie : la réécriture arrive au pire moment, quand les clients sont déjà nombreux.",
+      "Ignorer la facturation à l'usage : ajouter des utilisateurs Retool ou du trafic Bubble peut multiplier la facture mensuelle en quelques mois.",
+      "Dupliquer la logique métier dans plusieurs requêtes et workflows visuels au lieu de la centraliser, ce qui produit des calculs divergents entre écrans."
+    ],
+    "industryFit": [
+      { "industry": "logistique-transport", "why": "Un exploitant construit sous Retool un écran de gestion des litiges et anomalies de livraison, branché sur le TMS, sans attendre le cycle de développement de l'éditeur." },
+      { "industry": "finance-assurance", "why": "Les équipes de gestion contrôlent et corrigent les dossiers en anomalie dans un outil Retool, avec le journal d'audit exigé par la conformité interne." },
+      { "industry": "editeurs-logiciel", "why": "Un éditeur SaaS outille son support et son équipe customer success sous Retool pour agir sur les comptes clients sans alourdir le produit principal." },
+      { "industry": "retail-commerce", "why": "Une enseigne crée une console de gestion des retours et remboursements qui croise commandes e-commerce et données de caisse, utilisée par une petite cellule." },
+      { "industry": "conseil-services", "why": "Un cabinet teste sous Bubble un portail de diagnostic proposé à ses clients avant de décider s'il mérite de devenir un produit développé en code." },
+      { "industry": "immobilier", "why": "Un administrateur de biens monte un outil interne de suivi des sinistres et interventions, relié à son outil de gestion, pour quelques gestionnaires." },
+      { "industry": "rh-recrutement", "why": "Un cabinet de recrutement prototype sous Bubble un espace candidats et clients pour mesurer l'adoption avant d'engager le budget d'une plateforme RH dédiée." },
+      { "industry": "energie-environnement", "why": "Un installateur photovoltaïque suit dossiers de raccordement et visites techniques dans un outil Retool branché sur son CRM et ses plannings d'équipes." }
+    ],
+    "relatedSolutions": ["outil-automatisation-metier", "dashboard-bi", "saas-startup", "application-metier"],
+    "questions": [
+      { "q": "Combien coûte un développeur Retool ou Bubble en 2026 ?", "a": "Un développeur low-code Retool ou Bubble facture en France entre 400 et 650 € par jour en freelance en 2026, et 550 à 850 € en agence. Un outil interne ou un MVP limité coûte en général 6 000 à 25 000 € au forfait. Les abonnements de la plateforme s'ajoutent chaque mois et peuvent dépasser le coût de développement sur trois ans." },
+      { "q": "Quand choisir le low-code plutôt que le développement sur-mesure ?", "a": "Le low-code est le bon choix pour un outil interne utilisé par moins d'une vingtaine de personnes, construit sur des données et API existantes, qu'il faut livrer en quelques semaines. Le développement sur-mesure s'impose dès que l'outil sert des clients externes, porte une logique métier complexe ou doit être possédé en code par l'entreprise." },
+      { "q": "Quelle différence entre Retool et Bubble ?", "a": "Retool sert à construire des outils internes au-dessus de bases de données et d'API existantes : il n'héberge pas de modèle de données propre et vise les équipes techniques ou opérations. Bubble permet de créer une application web complète avec sa propre base, ses workflows et des utilisateurs externes, ce qui le rend adapté aux MVP mais crée une dépendance plus forte." },
+      { "q": "Peut-on récupérer le code d'une application Bubble ?", "a": "Le code applicatif d'une application Bubble ne peut pas être exporté : seules les données sont récupérables, via exports ou API. Quitter Bubble signifie donc réécrire l'application, en général en React avec Node.js ou Laravel, en s'appuyant sur les écrans existants comme spécification. Il faut compter plusieurs semaines selon le nombre de workflows." },
+      { "q": "Comment savoir qu'il faut sortir du low-code ?", "a": "Quatre signaux indiquent qu'il faut sortir du low-code : l'abonnement mensuel dépasse le coût d'un développeur à temps partiel, plus personne ne comprend les workflows visuels, des clients externes utilisent l'outil, ou un audit de sécurité exige tests et traçabilité du code. La migration se prépare en documentant chaque workflow avant de réécrire." }
+    ]
+  }
+]

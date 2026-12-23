@@ -1,0 +1,76 @@
+[
+ {
+  "a": "ecommerce",
+  "b": "logistique",
+  "overview": "Relier la boutique en ligne à l'outil d'expédition supprime la recopie des adresses et l'impression manuelle des étiquettes. La boutique transmet chaque commande payée avec son mode de livraison et son point de retrait ; l'outil d'expédition génère l'étiquette, attribue le numéro de suivi et renvoie les statuts. Le poids, les dimensions et les règles de choix du transporteur décident de la justesse des frais facturés au marchand.",
+  "flows": [
+   {
+    "name": "Commandes à expédier",
+    "direction": "A→B",
+    "frequency": "à chaque paiement",
+    "note": "La commande arrive avec l'adresse, le mode de livraison choisi et le point de retrait éventuel."
+   },
+   {
+    "name": "Étiquettes et numéros de suivi",
+    "direction": "B→A",
+    "frequency": "à la préparation",
+    "note": "Le numéro de suivi est rattaché à la commande et déclenche l'e-mail d'expédition au client."
+   },
+   {
+    "name": "Statuts de livraison",
+    "direction": "B→A",
+    "frequency": "plusieurs fois par jour",
+    "note": "Livré, en point de retrait ou incident : le statut met à jour la commande et prévient le service client."
+   },
+   {
+    "name": "Retours clients",
+    "direction": "bidirectionnel",
+    "frequency": "à chaque demande",
+    "note": "L'étiquette de retour générée est liée à la commande d'origine pour préparer le remboursement."
+   }
+  ],
+  "risks": [
+   "Des poids absents des fiches produits produisent des étiquettes au mauvais tarif et des refacturations en fin de mois.",
+   "Une commande modifiée après la création de l'étiquette part avec une ancienne adresse si aucune vérification n'est faite.",
+   "Sans alerte sur les colis bloqués, les clients découvrent les incidents avant le service client et la satisfaction chute."
+  ],
+  "pattern": "Un connecteur reçoit les webhooks de commande payée, calcule le poids à partir des fiches produits, choisit le service selon des règles écrites et crée l'expédition. Les statuts reviennent par webhook ou par interrogation planifiée, et un tableau signale les colis sans mouvement."
+ },
+ {
+  "a": "crm",
+  "b": "ticketing",
+  "overview": "Relier le CRM à l'outil de support donne aux commerciaux la vision des incidents de leurs comptes, et aux agents le contexte commercial du client qui appelle. Le CRM reste la référence pour les comptes, les contacts et les contrats ; l'outil de support gère les tickets et renvoie leur historique. Les règles de rattachement d'un ticket au bon compte sont le point délicat à cadrer.",
+  "flows": [
+   {
+    "name": "Comptes et contacts",
+    "direction": "A→B",
+    "frequency": "à la modification",
+    "note": "Le contact qui écrit au support est reconnu et rattaché à son entreprise, avec son niveau de contrat."
+   },
+   {
+    "name": "Tickets et statuts",
+    "direction": "B→A",
+    "frequency": "à chaque mise à jour",
+    "note": "Le commercial voit sur la fiche du compte les tickets ouverts, leur priorité et leur ancienneté."
+   },
+   {
+    "name": "Contrats et niveaux de service",
+    "direction": "A→B",
+    "frequency": "quotidien",
+    "note": "Le contrat signé fixe les délais de réponse appliqués automatiquement aux tickets du client."
+   },
+   {
+    "name": "Signaux commerciaux",
+    "direction": "B→A",
+    "frequency": "à la détection",
+    "note": "Une demande d'évolution ou un mécontentement répété crée une tâche pour le commercial du compte."
+   }
+  ],
+  "risks": [
+   "Des contacts créés en double dans les deux outils dispersent l'historique et empêchent de voir l'ensemble des tickets d'un compte.",
+   "Synchroniser chaque commentaire de ticket vers le CRM noie les fiches et fait vite exploser les quotas d'appels d'API.",
+   "Un contrat expiré resté actif dans l'outil de support accorde des délais de réponse que le client ne paie plus."
+  ],
+  "pattern": "Un connecteur synchronise comptes, contacts et contrats du CRM vers l'outil de support avec un identifiant commun, puis renvoie au CRM un résumé des tickets par webhook. Les doublons détectés sont proposés à la fusion dans un tableau de contrôle."
+ }
+]

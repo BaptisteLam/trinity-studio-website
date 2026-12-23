@@ -1,0 +1,585 @@
+[
+  {
+    "slug": "macon",
+    "digitalEcosystem": "Mâcon ne compte pas de technopôle numérique de grande taille : l'offre locale repose surtout sur des ESN et des indépendants au service des collectivités, des caves et des PME industrielles du Mâconnais. La ville profite en revanche de sa position entre Lyon, à environ 70 km, et Dijon, dont les écosystèmes numériques et les écoles fournissent une grande partie des compétences en développement que les entreprises mâconnaises mobilisent.",
+    "employers": [
+      {
+        "name": "Centre hospitalier de Mâcon",
+        "sector": "Santé"
+      },
+      {
+        "name": "Préfecture de Saône-et-Loire",
+        "sector": "Administration de l'État"
+      },
+      {
+        "name": "Conseil départemental de Saône-et-Loire",
+        "sector": "Collectivité territoriale"
+      },
+      {
+        "name": "Ville de Mâcon",
+        "sector": "Collectivité territoriale"
+      }
+    ],
+    "fabric": "Préfecture de Saône-et-Loire, Mâcon associe un emploi public important à un tissu de PME tournées vers la viticulture, le négoce de vins et la logistique. La ville se situe près de la jonction des autoroutes A6 et A40 et dispose de la gare TGV Mâcon-Loché, ce qui attire des activités d'entreposage et de distribution. Les entreprises y sont majoritairement de petite taille, avec des besoins numériques concrets mais des équipes informatiques réduites.",
+    "talentPool": "Le bassin mâconnais forme surtout des profils techniques de niveau bac+2 ; les développeurs et chefs de projet expérimentés viennent souvent de Lyon ou de Dijon, où l'Université de Bourgogne et les écoles lyonnaises alimentent le marché régional.",
+    "industries": [
+      {
+        "industry": "agroalimentaire",
+        "strength": "forte",
+        "hook": "Autour de Mâcon, les appellations Pouilly-Fuissé, Saint-Véran et Mâcon structurent une économie viticole faite de domaines, de caves coopératives et de négociants. Leurs outils doivent suivre parcelles, déclarations de récolte, stocks en chai et expéditions export avec une traçabilité par cuvée.",
+        "entities": [
+          "vignoble du Mâconnais",
+          "AOC Pouilly-Fuissé",
+          "AOC Saint-Véran",
+          "AOC Mâcon"
+        ]
+      },
+      {
+        "industry": "secteur-public",
+        "strength": "moyenne",
+        "hook": "Siège de la préfecture et du conseil départemental de Saône-et-Loire, Mâcon concentre des services instructeurs qui gèrent aides sociales, routes et collèges. Les outils attendus portent sur l'instruction de dossiers, la dématérialisation des demandes et l'interopérabilité avec les systèmes nationaux.",
+        "entities": [
+          "Préfecture de Saône-et-Loire",
+          "Conseil départemental de Saône-et-Loire"
+        ]
+      }
+    ],
+    "costFactor": 0.89,
+    "collaboration": "Pour une entreprise mâconnaise, Trinity Studio mène le projet à distance depuis Paris, avec des points visio hebdomadaires ; la gare Mâcon-Loché permet de venir sur place dans la journée pour le cadrage et la recette.",
+    "verified": false
+  },
+  {
+    "slug": "rennes",
+    "digitalEcosystem": "Rennes porte, avec Saint-Malo, le label French Tech Rennes Saint-Malo. Le technopôle Rennes Atalante fédère les entreprises innovantes du territoire, tandis que le campus de Beaulieu réunit l'IRISA, le centre Inria de l'Université de Rennes et plusieurs écoles d'ingénieurs. La métropole est aussi un pôle reconnu de cybersécurité, adossé à la DGA Maîtrise de l'information implantée à Bruz et au Pôle d'excellence cyber, ce qui nourrit une forte demande en développement sécurisé.",
+    "employers": [
+      {
+        "name": "CHU de Rennes",
+        "sector": "Santé"
+      },
+      {
+        "name": "Stellantis, site de La Janais",
+        "sector": "Automobile"
+      },
+      {
+        "name": "Ouest-France",
+        "sector": "Presse et médias"
+      },
+      {
+        "name": "Orange (Cesson-Sévigné)",
+        "sector": "Télécommunications"
+      },
+      {
+        "name": "Université de Rennes",
+        "sector": "Enseignement supérieur et recherche"
+      },
+      {
+        "name": "DGA Maîtrise de l'information (Bruz)",
+        "sector": "Défense"
+      }
+    ],
+    "fabric": "Capitale régionale, Rennes combine un secteur public et hospitalier très présent, une base industrielle historique autour de l'automobile et un tissu dense d'ESN, d'éditeurs et de sociétés de services numériques. La présence de sièges de presse, de banques mutualistes régionales et d'un grand nombre de PME bretonnes fait de la métropole un marché où les projets d’application web sont fréquents et où la concurrence entre prestataires est réelle.",
+    "talentPool": "L'Université de Rennes, l'Université Rennes 2, l'INSA Rennes, l'ENS Rennes, l'ESIR, ainsi que les campus rennais de CentraleSupélec et d'IMT Atlantique forment chaque année des ingénieurs en informatique, réseaux et cybersécurité très recherchés.",
+    "industries": [
+      {
+        "industry": "telecom",
+        "strength": "forte",
+        "hook": "Rennes et Cesson-Sévigné accueillent de longue date la recherche télécom, avec les laboratoires d'Orange, l'institut b<>com et l'IRISA. Les entreprises de cette filière demandent des outils de supervision, de gestion d'équipements réseau et de traitement de données techniques volumineuses, souvent intégrés à des chaînes de test existantes.",
+        "entities": [
+          "Orange",
+          "b<>com",
+          "IRISA"
+        ]
+      },
+      {
+        "industry": "sante-cliniques",
+        "strength": "moyenne",
+        "hook": "Le CHU de Rennes, le Centre Eugène Marquis de lutte contre le cancer et l'EHESP font de Rennes un lieu de soins et de formation en santé publique. Les outils demandés touchent la coordination de parcours, les données d'essais cliniques et l'hébergement HDS des informations patients.",
+        "entities": [
+          "CHU de Rennes",
+          "Centre Eugène Marquis",
+          "EHESP"
+        ]
+      },
+      {
+        "industry": "media-edition",
+        "strength": "moyenne",
+        "hook": "Rennes abrite le siège d'Ouest-France, premier quotidien français par la diffusion, et de son groupe. Pour la presse régionale, les enjeux applicatifs portent sur la chaîne éditoriale multi-éditions, la gestion des abonnements numériques et l'exploitation des données d'audience.",
+        "entities": [
+          "Ouest-France",
+          "Groupe Sipa Ouest-France"
+        ]
+      },
+      {
+        "industry": "automobile-mobilite",
+        "strength": "moyenne",
+        "hook": "Le site Stellantis de La Janais, à Chartres-de-Bretagne, reste un employeur industriel majeur du bassin, et le réseau STAR exploite deux lignes de métro. Sous-traitants et opérateurs de mobilité ont besoin d'outils de suivi qualité, de planification et de données d'exploitation en temps réel.",
+        "entities": [
+          "Stellantis La Janais",
+          "réseau STAR"
+        ]
+      }
+    ],
+    "costFactor": 1.01,
+    "collaboration": "Les équipes rennaises travaillent avec Trinity Studio en mode distant, sur des sprints courts et une démonstration toutes les deux semaines ; le TGV met Rennes à environ 1 h 30 de Paris, ce qui facilite les ateliers en présentiel aux étapes décisives.",
+    "verified": false
+  },
+  {
+    "slug": "brest",
+    "digitalEcosystem": "Brest porte le label French Tech Brest+ et s'appuie sur le technopôle Brest-Iroise, installé notamment à Plouzané autour du campus mondial de la mer. Le Pôle Mer Bretagne Atlantique, IMT Atlantique et l'Université de Bretagne Occidentale y structurent une activité numérique très liée aux sciences marines, à la défense navale et aux systèmes embarqués, avec une spécialité reconnue en traitement de données océanographiques.",
+    "employers": [
+      {
+        "name": "Marine nationale, base navale de Brest",
+        "sector": "Défense"
+      },
+      {
+        "name": "Naval Group (Brest)",
+        "sector": "Construction et maintenance navales"
+      },
+      {
+        "name": "CHU de Brest",
+        "sector": "Santé"
+      },
+      {
+        "name": "Université de Bretagne Occidentale",
+        "sector": "Enseignement supérieur et recherche"
+      },
+      {
+        "name": "Ifremer (Plouzané)",
+        "sector": "Recherche océanographique"
+      },
+      {
+        "name": "Thales (Brest)",
+        "sector": "Électronique de défense"
+      }
+    ],
+    "fabric": "L'économie brestoise est dominée par la défense et la mer : base navale, maintenance des navires, réparation navale au port de commerce et recherche océanographique. Autour de ces donneurs d'ordre gravite un réseau de PME de mécanique, d'électronique et d'ingénierie qui travaillent sous contraintes de confidentialité et de qualification. Le CHU et l'université complètent un marché de l'emploi très orienté vers les compétences techniques.",
+    "talentPool": "L'Université de Bretagne Occidentale, IMT Atlantique sur son campus de Brest et l'ENSTA Bretagne forment des ingénieurs en informatique, systèmes embarqués, hydrographie et génie maritime, un vivier rare pour les projets industriels.",
+    "industries": [
+      {
+        "industry": "industrie-manufacturing",
+        "strength": "forte",
+        "hook": "Naval Group, Thales et Damen Shiprepair Brest entretiennent une filière navale où chaque intervention sur un bâtiment suit des gammes, des habilitations et une documentation de configuration exigeantes. Les outils doivent gérer arrêts techniques, traçabilité des pièces et restrictions d'accès liées à la défense.",
+        "entities": [
+          "Naval Group",
+          "Thales",
+          "Damen Shiprepair Brest",
+          "port de Brest"
+        ]
+      },
+      {
+        "industry": "energie-environnement",
+        "strength": "moyenne",
+        "hook": "Brest accueille l'Ifremer, France Energies Marines et le Pôle Mer Bretagne Atlantique, qui travaillent sur l'éolien en mer, l'observation océanique et les énergies marines. Ces acteurs produisent des séries de mesures massives qu'il faut stocker, qualifier et visualiser dans des outils adaptés.",
+        "entities": [
+          "Ifremer",
+          "France Energies Marines",
+          "Pôle Mer Bretagne Atlantique"
+        ]
+      },
+      {
+        "industry": "sante-cliniques",
+        "strength": "moyenne",
+        "hook": "Le CHU de Brest, réparti notamment entre les hôpitaux de la Cavale Blanche et Morvan, dessert l'ensemble du nord Finistère. Son étendue géographique rend utiles les outils de coordination ville-hôpital, de télé-expertise et de planification des transports sanitaires.",
+        "entities": [
+          "CHU de Brest",
+          "hôpital de la Cavale Blanche",
+          "hôpital Morvan"
+        ]
+      }
+    ],
+    "costFactor": 0.95,
+    "collaboration": "Brest étant éloignée de Paris, Trinity Studio organise le projet presque entièrement à distance, avec un atelier de lancement groupé sur place et un environnement de recette accessible en continu aux équipes brestoises.",
+    "verified": false
+  },
+  {
+    "slug": "quimper",
+    "digitalEcosystem": "Quimper ne dispose pas d'un technopôle comparable à ceux de Brest ou de Rennes ; son activité numérique repose sur des agences web, des intégrateurs et des services informatiques de collectivités et d'entreprises agroalimentaires de Cornouaille. Le pôle universitaire Pierre-Jakez Hélias et l'IUT de Quimper, rattachés à l'Université de Bretagne Occidentale, forment une partie des techniciens et développeurs employés localement.",
+    "employers": [
+      {
+        "name": "Centre hospitalier intercommunal de Cornouaille",
+        "sector": "Santé"
+      },
+      {
+        "name": "Préfecture du Finistère",
+        "sector": "Administration de l'État"
+      },
+      {
+        "name": "Conseil départemental du Finistère",
+        "sector": "Collectivité territoriale"
+      },
+      {
+        "name": "Armor-Lux",
+        "sector": "Textile"
+      }
+    ],
+    "fabric": "Préfecture du Finistère, Quimper vit d'un emploi administratif et hospitalier important, d'un commerce de centre-ville actif et d'industries de Cornouaille, notamment dans l'agroalimentaire et le textile. Les entreprises sont surtout des PME familiales, attachées à leur ancrage breton, qui modernisent progressivement des outils de gestion souvent anciens et développés en interne.",
+    "talentPool": "L'IUT de Quimper et le pôle universitaire Pierre-Jakez Hélias forment des profils bac+2 et bac+3 en informatique et gestion ; les ingénieurs en développement d’applications web sont plus souvent recrutés depuis Brest ou Rennes.",
+    "industries": [
+      {
+        "industry": "industrie-manufacturing",
+        "strength": "moyenne",
+        "hook": "Armor-Lux, fabricant textile implanté à Quimper, et la faïencerie Henriot-Quimper illustrent une industrie de marque fondée sur un savoir-faire local. Ces ateliers ont besoin de suivre ordres de fabrication, petites séries, personnalisation et ventes multicanal sans perdre la traçabilité de l'origine.",
+        "entities": [
+          "Armor-Lux",
+          "Faïencerie Henriot-Quimper"
+        ]
+      },
+      {
+        "industry": "hotellerie-tourisme",
+        "strength": "moyenne",
+        "hook": "Le Festival de Cornouaille et la cathédrale Saint-Corentin attirent chaque été un public important à Quimper. Hébergeurs, organisateurs et commerces concentrent leur activité sur quelques semaines, ce qui impose des outils de billetterie, de réservation et de gestion de personnel saisonnier.",
+        "entities": [
+          "Festival de Cornouaille",
+          "cathédrale Saint-Corentin"
+        ]
+      }
+    ],
+    "costFactor": 0.88,
+    "collaboration": "Trinity Studio suit les projets quimpérois depuis Paris, par visioconférence et outils partagés, et se rend en Cornouaille pour les ateliers de conception et la mise en production, en les regroupant pour limiter les trajets.",
+    "verified": false
+  },
+  {
+    "slug": "lorient",
+    "digitalEcosystem": "L'écosystème numérique lorientais s'organise autour de l'Université Bretagne Sud et de son école d'ingénieurs ENSIBS, présente à Lorient et à Vannes, ainsi que de la filière course au large de Lorient La Base, où écuries et chantiers utilisent capteurs, simulation et analyse de données de navigation. Les PME industrielles et la filière pêche forment l'essentiel de la demande en outils de gestion.",
+    "employers": [
+      {
+        "name": "Naval Group (Lorient)",
+        "sector": "Construction navale militaire"
+      },
+      {
+        "name": "Marine nationale, base aéronavale de Lann-Bihoué",
+        "sector": "Défense"
+      },
+      {
+        "name": "Groupe hospitalier Bretagne Sud",
+        "sector": "Santé"
+      },
+      {
+        "name": "Port de pêche de Lorient-Keroman",
+        "sector": "Pêche et mareyage"
+      },
+      {
+        "name": "Université Bretagne Sud",
+        "sector": "Enseignement supérieur et recherche"
+      }
+    ],
+    "fabric": "Lorient est une ville maritime à plusieurs facettes : construction de frégates par Naval Group, l'un des principaux ports de pêche français à Keroman, et un pôle nautique et de course au large sur l'ancienne base de sous-marins. Ces activités entraînent de nombreuses PME de mareyage, de mécanique, de composites et de services portuaires, avec des besoins logistiques très liés aux marées et aux débarques.",
+    "talentPool": "L'Université Bretagne Sud et son école ENSIBS forment des ingénieurs en mécatronique, informatique et cybersécurité ; l'IUT de Lorient complète ce vivier avec des profils techniques que recherchent les chantiers navals et leurs sous-traitants.",
+    "industries": [
+      {
+        "industry": "industrie-manufacturing",
+        "strength": "forte",
+        "hook": "Le chantier Naval Group de Lorient assemble des frégates pour la Marine nationale et l'export, entouré de sous-traitants en mécanique et en composites liés à Lorient La Base. Leurs outils doivent suivre des nomenclatures lourdes, des non-conformités et la qualification des soudeurs et monteurs.",
+        "entities": [
+          "Naval Group",
+          "Lorient La Base"
+        ]
+      },
+      {
+        "industry": "agroalimentaire",
+        "strength": "moyenne",
+        "hook": "Au port de Keroman, la criée et les mareyeurs traitent chaque jour les débarques de la flottille lorientaise. Leur outil de gestion doit relier lots de pêche, ventes sous criée, étiquetage réglementaire des produits de la mer et expéditions vers la grande distribution en quelques heures.",
+        "entities": [
+          "port de pêche de Lorient-Keroman",
+          "criée de Lorient"
+        ]
+      },
+      {
+        "industry": "hotellerie-tourisme",
+        "strength": "moyenne",
+        "hook": "Le Festival interceltique de Lorient et la Cité de la voile Éric Tabarly attirent un public nombreux, concentré sur l'été. Organisateurs, hébergeurs et prestataires nautiques cherchent des outils de réservation, d'accréditation et de coordination de bénévoles capables d'absorber ces pics.",
+        "entities": [
+          "Festival interceltique de Lorient",
+          "Cité de la voile Éric Tabarly"
+        ]
+      }
+    ],
+    "costFactor": 0.9,
+    "collaboration": "Avec une PME lorientaise, Trinity Studio travaille surtout à distance, en partageant maquettes et versions de test ; un déplacement est prévu pour observer le terrain, quai de débarque ou atelier, avant de figer les spécifications.",
+    "verified": false
+  },
+  {
+    "slug": "vannes",
+    "digitalEcosystem": "Vannes accueille le campus de Tohannic de l'Université Bretagne Sud, où l'ENSIBS a développé une formation d'ingénieurs en cyberdéfense reconnue au niveau national. Cette spécialité alimente un petit tissu d'entreprises de sécurité informatique et d'ESN, tandis que les agences web et intégrateurs locaux servent surtout le commerce, le tourisme du golfe du Morbihan et les PME industrielles du département.",
+    "employers": [
+      {
+        "name": "Préfecture du Morbihan",
+        "sector": "Administration de l'État"
+      },
+      {
+        "name": "Centre hospitalier Bretagne Atlantique",
+        "sector": "Santé"
+      },
+      {
+        "name": "Michelin (site de Vannes)",
+        "sector": "Industrie du pneumatique"
+      },
+      {
+        "name": "Crédit Agricole du Morbihan",
+        "sector": "Banque mutualiste"
+      },
+      {
+        "name": "3e régiment d'infanterie de marine",
+        "sector": "Défense"
+      }
+    ],
+    "fabric": "Préfecture du Morbihan, Vannes mêle administration, santé, sièges bancaires régionaux et industrie, avec une économie résidentielle soutenue par l'attractivité du golfe du Morbihan. La démographie en hausse et l'afflux saisonnier stimulent la construction, les services à la personne et le commerce, où les PME cherchent à mieux planifier interventions et stocks.",
+    "talentPool": "Le campus vannetais de l'Université Bretagne Sud, avec l'ENSIBS et l'IUT de Vannes, forme des informaticiens et des spécialistes en cybersécurité ; Rennes, à environ une heure, complète le vivier de profils expérimentés.",
+    "industries": [
+      {
+        "industry": "hotellerie-tourisme",
+        "strength": "moyenne",
+        "hook": "Le golfe du Morbihan, avec ses îles et ses liaisons maritimes, fait de Vannes une base touristique très saisonnière. Compagnies de vedettes, hôtels et campings ont besoin d’outils de réservation reliés aux horaires de marée et aux capacités par traversée.",
+        "entities": [
+          "golfe du Morbihan",
+          "île aux Moines",
+          "vieille ville de Vannes"
+        ]
+      }
+    ],
+    "costFactor": 0.9,
+    "collaboration": "Trinity Studio pilote les projets vannetais à distance, avec un référent unique côté client et des revues régulières en ligne ; les ateliers de cadrage se tiennent dans les locaux de l'entreprise, facilement accessibles en TGV via Rennes.",
+    "verified": false
+  },
+  {
+    "slug": "saint-malo",
+    "digitalEcosystem": "Saint-Malo est associée à Rennes dans le label French Tech Rennes Saint-Malo, ce qui relie ses entreprises au réseau de la métropole voisine. L'activité numérique malouine reste modeste en volume : agences web, ESN de proximité et services informatiques d'un grand groupe industriel familial. Le campus de l'École nationale supérieure maritime y forme des officiers de la marine marchande aux systèmes de navigation et de supervision.",
+    "employers": [
+      {
+        "name": "Groupe Roullier",
+        "sector": "Agrofourniture et industrie"
+      },
+      {
+        "name": "Centre hospitalier de Saint-Malo",
+        "sector": "Santé"
+      },
+      {
+        "name": "Port de Saint-Malo",
+        "sector": "Transport maritime"
+      },
+      {
+        "name": "Brittany Ferries (terminal de Saint-Malo)",
+        "sector": "Transport maritime de passagers"
+      },
+      {
+        "name": "École nationale supérieure maritime",
+        "sector": "Enseignement supérieur"
+      }
+    ],
+    "fabric": "L'économie malouine combine un tourisme très fort autour de la ville intra-muros, un port qui relie l'Angleterre et les îles Anglo-Normandes, et un siège industriel important, celui du groupe Roullier. Hôtellerie, restauration, commerce et services nautiques dominent en nombre d'entreprises, avec une forte saisonnalité qui pèse sur l'organisation du travail et la trésorerie.",
+    "talentPool": "Le vivier local reste réduit ; les entreprises malouines recrutent volontiers à Rennes, à environ 70 km, où universités et écoles d'ingénieurs forment l'essentiel des développeurs du nord de la Bretagne.",
+    "industries": [
+      {
+        "industry": "hotellerie-tourisme",
+        "strength": "forte",
+        "hook": "La ville intra-muros, les remparts et le départ de la Route du Rhum placent le tourisme au cœur de l'économie malouine. Hôtels, thalassothérapies et résidences y ont besoin d’outils de réservation, de tarification dynamique et de planification du personnel ajustés aux week-ends prolongés.",
+        "entities": [
+          "Saint-Malo intra-muros",
+          "Route du Rhum",
+          "remparts de Saint-Malo"
+        ]
+      },
+      {
+        "industry": "logistique-transport",
+        "strength": "moyenne",
+        "hook": "Le port de Saint-Malo accueille les ferries de Brittany Ferries vers Portsmouth et les liaisons de Condor Ferries vers Jersey et Guernesey. Depuis le Brexit, transitaires et transporteurs doivent gérer des formalités douanières que leurs outils intègrent rarement correctement.",
+        "entities": [
+          "port de Saint-Malo",
+          "Brittany Ferries",
+          "Condor Ferries"
+        ]
+      },
+      {
+        "industry": "industrie-manufacturing",
+        "strength": "moyenne",
+        "hook": "Le groupe Roullier, dont le siège est à Saint-Malo, produit notamment des engrais et des solutions de nutrition animale via des filiales comme Timac Agro. Son environnement d'usines et de filiales crée une demande en outils de production, de qualité et de reporting multi-sites.",
+        "entities": [
+          "Groupe Roullier",
+          "Timac Agro"
+        ]
+      }
+    ],
+    "costFactor": 0.93,
+    "collaboration": "Depuis Paris, Trinity Studio conduit les projets malouins à distance et vient au moment où l'activité le permet, souvent hors saison touristique, pour les ateliers qui demandent la présence des équipes de terrain.",
+    "verified": false
+  },
+  {
+    "slug": "saint-brieuc",
+    "digitalEcosystem": "Saint-Brieuc n'a pas de technopôle numérique d'envergure ; ses compétences informatiques sont portées par des ESN locales, les services des collectivités et les directions des systèmes d'information des coopératives et banques costarmoricaines. À Ploufragan, le zoopôle concentre des laboratoires de recherche en santé animale qui manipulent d'importants volumes de données analytiques, et l'IUT de Saint-Brieuc forme des techniciens informatiques.",
+    "employers": [
+      {
+        "name": "Centre hospitalier Yves-Le Foll",
+        "sector": "Santé"
+      },
+      {
+        "name": "Préfecture des Côtes-d'Armor",
+        "sector": "Administration de l'État"
+      },
+      {
+        "name": "Conseil départemental des Côtes-d'Armor",
+        "sector": "Collectivité territoriale"
+      },
+      {
+        "name": "Anses, laboratoire de Ploufragan",
+        "sector": "Recherche en santé animale"
+      },
+      {
+        "name": "Crédit Agricole des Côtes d'Armor",
+        "sector": "Banque mutualiste"
+      }
+    ],
+    "fabric": "Chef-lieu des Côtes-d'Armor, Saint-Brieuc cumule services publics, santé et une économie départementale fortement liée à l'élevage et à la transformation agroalimentaire. Autour de la ville, coopératives, laboratoires vétérinaires, entreprises de transport frigorifique et fournisseurs de l'agriculture forment un tissu de PME très dépendant de la traçabilité sanitaire et des contraintes réglementaires.",
+    "talentPool": "L'IUT de Saint-Brieuc et le campus Mazier accueillent des formations universitaires rattachées aux universités rennaises ; les profils d'ingénieurs en développement d’applications expérimentés sont souvent recrutés à Rennes, à environ une heure de route.",
+    "industries": [
+      {
+        "industry": "agroalimentaire",
+        "strength": "forte",
+        "hook": "Le zoopôle de Ploufragan et le laboratoire de l'Anses qui y est implanté font de l'agglomération briochine un centre de référence en santé animale et en sécurité sanitaire des élevages. Les entreprises de la filière ont besoin d’outils traçant lots, analyses et statuts sanitaires.",
+        "entities": [
+          "zoopôle de Ploufragan",
+          "Anses, laboratoire de Ploufragan"
+        ]
+      },
+      {
+        "industry": "secteur-public",
+        "strength": "moyenne",
+        "hook": "Préfecture et conseil départemental des Côtes-d'Armor sont installés à Saint-Brieuc, où se gèrent routes, collèges, aides sociales et relations avec les communes rurales. Leurs outils doivent traiter des volumes modestes mais des procédures longues et très encadrées.",
+        "entities": [
+          "Préfecture des Côtes-d'Armor",
+          "Conseil départemental des Côtes-d'Armor"
+        ]
+      }
+    ],
+    "costFactor": 0.88,
+    "collaboration": "Trinity Studio accompagne les organisations briochines à distance, avec des démonstrations en ligne à chaque livraison ; les ateliers de terrain, par exemple en laboratoire ou en exploitation, sont planifiés en amont et regroupés sur une même journée.",
+    "verified": false
+  },
+  {
+    "slug": "tours",
+    "digitalEcosystem": "L'écosystème numérique tourangeau s'appuie sur l'Université de Tours, son école d'ingénieurs Polytech Tours et un tissu d'ESN et d'éditeurs de taille moyenne. Le site de Mame, ancienne imprimerie reconvertie en lieu dédié aux industries créatives et numériques, accueille startups et formations. La présence de STMicroelectronics apporte aussi des compétences en électronique et en outil embarqué rares pour une ville de cette taille.",
+    "employers": [
+      {
+        "name": "CHU de Tours",
+        "sector": "Santé"
+      },
+      {
+        "name": "Université de Tours",
+        "sector": "Enseignement supérieur et recherche"
+      },
+      {
+        "name": "STMicroelectronics (Tours)",
+        "sector": "Semi-conducteurs"
+      },
+      {
+        "name": "SKF (Saint-Cyr-sur-Loire)",
+        "sector": "Roulements et mécanique"
+      },
+      {
+        "name": "Préfecture d'Indre-et-Loire",
+        "sector": "Administration de l'État"
+      }
+    ],
+    "fabric": "Tours associe un CHU parmi les grands employeurs régionaux, une université pluridisciplinaire et une industrie de précision incarnée par STMicroelectronics et SKF. Le tourisme du Val de Loire, les commerces et les services aux entreprises complètent un tissu où cohabitent sous-traitants industriels, cabinets de conseil et PME de services à la recherche d'outils plus intégrés.",
+    "talentPool": "L'Université de Tours, Polytech Tours et les IUT de l'agglomération forment des ingénieurs et techniciens en informatique, électronique et génie industriel ; Paris, à moins d'une heure en TGV, élargit encore le vivier.",
+    "industries": [
+      {
+        "industry": "industrie-manufacturing",
+        "strength": "moyenne",
+        "hook": "STMicroelectronics à Tours et SKF à Saint-Cyr-sur-Loire représentent une industrie de haute précision, entourée de sous-traitants en usinage et en électronique. Ces sites exigent des outils de suivi de production, de métrologie et de gestion des non-conformités avec une traçabilité par lot.",
+        "entities": [
+          "STMicroelectronics",
+          "SKF"
+        ]
+      },
+      {
+        "industry": "sante-cliniques",
+        "strength": "moyenne",
+        "hook": "Le CHU de Tours, avec notamment les hôpitaux Bretonneau et Trousseau, et la faculté de médecine de l'Université de Tours forment un pôle de soins et de recherche régional. Les besoins portent sur la coordination des parcours, la recherche clinique et l'hébergement HDS.",
+        "entities": [
+          "CHU de Tours",
+          "hôpital Bretonneau",
+          "hôpital Trousseau"
+        ]
+      },
+      {
+        "industry": "hotellerie-tourisme",
+        "strength": "moyenne",
+        "hook": "Porte d'entrée des châteaux de la Loire, Tours se trouve dans le Val de Loire inscrit au patrimoine mondial de l'UNESCO, près de Villandry et d'Amboise. Hébergeurs et prestataires y combinent groupes, vélo et œnotourisme, ce qui complexifie réservation et facturation.",
+        "entities": [
+          "Val de Loire",
+          "château de Villandry",
+          "château d'Amboise"
+        ]
+      }
+    ],
+    "costFactor": 0.95,
+    "collaboration": "À un peu moins d'une heure de Paris en TGV, Tours permet à Trinity Studio d'alterner facilement travail à distance et ateliers sur site ; les sprints se pilotent en ligne et les phases de cadrage se font en présentiel.",
+    "verified": false
+  },
+  {
+    "slug": "orleans",
+    "digitalEcosystem": "Orléans rassemble un campus scientifique à La Source, où se trouvent l'Université d'Orléans, Polytech Orléans, une délégation régionale du CNRS et le siège du BRGM, producteur de données géologiques nationales. Cette concentration d'organismes publics crée des compétences en traitement de données, systèmes d'information géographique et calcul scientifique, tandis que les ESN locales servent l'industrie pharmaceutique, cosmétique et logistique de l'agglomération.",
+    "employers": [
+      {
+        "name": "BRGM (siège)",
+        "sector": "Géosciences"
+      },
+      {
+        "name": "Université d'Orléans",
+        "sector": "Enseignement supérieur et recherche"
+      },
+      {
+        "name": "Préfecture de région Centre-Val de Loire",
+        "sector": "Administration de l'État"
+      },
+      {
+        "name": "Servier (Gidy)",
+        "sector": "Industrie pharmaceutique"
+      },
+      {
+        "name": "John Deere (Saran)",
+        "sector": "Machinisme agricole"
+      },
+      {
+        "name": "Parfums Christian Dior (Saint-Jean-de-Braye)",
+        "sector": "Cosmétique"
+      }
+    ],
+    "fabric": "Capitale régionale, Orléans combine administrations de l'État, recherche publique et une industrie de production pharmaceutique et cosmétique implantée en périphérie. Sa position sur les autoroutes A10 et A71, à environ une heure de Paris, en fait aussi une plateforme logistique importante, avec de nombreux entrepôts de distribution et des PME de services industriels.",
+    "talentPool": "L'Université d'Orléans et Polytech Orléans forment des ingénieurs et scientifiques en informatique, géosciences et chimie ; la proximité de Paris permet aussi d'attirer des profils seniors qui choisissent la région orléanaise.",
+    "industries": [
+      {
+        "industry": "pharma-biotech",
+        "strength": "forte",
+        "hook": "Servier à Gidy, Parfums Christian Dior à Saint-Jean-de-Braye et Shiseido à Ormes installent autour d'Orléans une production pharmaceutique et cosmétique soumise aux bonnes pratiques de fabrication. Les outils doivent y garantir intégrité des données, audit trail et gestion des lots libérés.",
+        "entities": [
+          "Servier",
+          "Parfums Christian Dior",
+          "Shiseido"
+        ]
+      },
+      {
+        "industry": "energie-environnement",
+        "strength": "moyenne",
+        "hook": "Le siège du BRGM et les laboratoires du CNRS à Orléans-La Source travaillent sur le sous-sol, l'eau et les risques naturels. Bureaux d'études et collectivités partenaires ont besoin d'outils cartographiques, de gestion de forages et de diffusion de données environnementales.",
+        "entities": [
+          "BRGM",
+          "CNRS Orléans"
+        ]
+      },
+      {
+        "industry": "logistique-transport",
+        "strength": "moyenne",
+        "hook": "Au croisement de l'A10 et de l'A71, le parc d'activités Pôle 45 à Ormes et Saran accueille de nombreux entrepôts de distribution. Logisticiens et transporteurs y cherchent des WMS, des outils de prise de rendez-vous quai et des tableaux de bord de productivité.",
+        "entities": [
+          "Pôle 45",
+          "Saran",
+          "Ormes"
+        ]
+      }
+    ],
+    "costFactor": 0.96,
+    "collaboration": "Les entreprises orléanaises travaillent avec Trinity Studio surtout à distance ; la liaison ferroviaire rapide avec Paris permet d'organiser sans difficulté des ateliers de conception chez le client à chaque jalon structurant.",
+    "verified": false
+  }
+]

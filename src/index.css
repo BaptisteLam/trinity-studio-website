@@ -1,0 +1,826 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Trinity Studio Design System - Professional & Innovative
+All colors MUST be HSL for design consistency.
+*/
+
+@layer base {
+  :root {
+    /* Trinity Studio – editorial design tokens (RGB/hex) */
+    --ts-bg: #FAFBFC;
+    --ts-bg-2: #F4F7FB;
+    --ts-ink: #0A1020;
+    --ts-ink-2: #2A3447;
+    --ts-muted: #6B7689;
+    --ts-line: rgba(11, 16, 32, 0.08);
+    --ts-blue: #0B5FFF;
+    --ts-blue-deep: #0033B5;
+    --ts-cyan: #22D3EE;
+    --ts-sky: #7CC4FF;
+    --ts-glass-bg: rgba(255, 255, 255, 0.55);
+    --ts-glass-border: rgba(255, 255, 255, 0.7);
+    --ts-shadow-sm: 0 1px 2px rgba(10, 16, 32, 0.04), 0 1px 3px rgba(10, 16, 32, 0.06);
+    --ts-shadow-md: 0 10px 30px -10px rgba(11, 95, 255, 0.18), 0 4px 12px rgba(10, 16, 32, 0.06);
+    --ts-shadow-lg: 0 30px 60px -20px rgba(11, 95, 255, 0.25), 0 12px 24px rgba(10, 16, 32, 0.08);
+
+    /* Trinity Brand Colors */
+    --background: 0 0% 100%;
+    --foreground: 0 0% 0%;
+    
+    /* Trinity Brand Colors - Navy Blue Focus (No Cyan/Azur) */
+    --trinity-blue: 210 88% 25%;        /* #1B4F8C - Navy blue from logo */
+    --trinity-blue-light: 210 75% 45%;  /* Lighter navy blue */
+    --trinity-blue-soft: 210 40% 97%;   /* Very light navy blue */
+    --trinity-blue-muted: 210 20% 85%;  /* Muted navy for borders */
+    --trinity-turquoise: 210 75% 45%;   /* Secondary navy accent */
+    
+    /* Core Design Tokens */
+    --primary: 210 88% 25%;              /* Trinity navy blue */
+    --primary-foreground: 0 0% 100%;     /* White text on blue */
+    --primary-light: 210 75% 45%;        /* Lighter navy for hover */
+    
+    --secondary: 0 0% 97%;               /* Light gray backgrounds */
+    --secondary-foreground: 0 0% 15%;    /* Dark text */
+    
+    --accent: 210 75% 45%;               /* Navy accent */
+    --accent-foreground: 0 0% 100%;      /* White text */
+    
+    --muted: 210 15% 96%;                /* Subtle backgrounds */
+    --muted-foreground: 210 10% 40%;     /* Muted text */
+    
+    --card: 0 0% 100%;                   /* Pure white cards */
+    --card-foreground: 0 0% 0%;          /* Black text */
+    --card-border: 210 25% 90%;          /* Subtle card borders */
+    
+    --border: 210 20% 90%;               /* General borders */
+    --input: 210 20% 95%;                /* Input backgrounds */
+    --ring: 210 75% 15%;                 /* Focus rings - Trinity blue */
+    
+    /* Popover and Dialog */
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 0%;
+    
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Design System Variables */
+    --radius: 1rem;                      /* Rounded corners */
+    --radius-xl: 1.5rem;                 /* Extra rounded for cards */
+    
+    /* Trinity Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(var(--trinity-blue)) 0%, hsl(186 100% 60%) 100%);
+    --gradient-soft: linear-gradient(180deg, hsl(var(--background)) 0%, hsl(var(--trinity-blue-soft)) 100%);
+    
+    /* Trinity Shadows */
+    --shadow-trinity: 0 10px 40px -10px hsl(var(--trinity-blue) / 0.25);
+    --shadow-card: 0 4px 20px -4px hsl(var(--trinity-blue) / 0.15);
+    --shadow-button: 0 4px 12px -2px hsl(var(--trinity-turquoise) / 0.3);
+    
+    /* Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  /* Polices : chargées de façon non bloquante depuis index.html (pas de @import ici). */
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@layer components {
+  /* Trinity Animation Classes */
+  .fade-in {
+    animation: fadeIn 0.6s ease-out forwards;
+  }
+
+  .slide-in-up {
+    animation: slideInUp 0.6s ease-out forwards;
+  }
+
+  .scale-in {
+    animation: scaleIn 0.5s ease-out forwards;
+  }
+
+  .slide-in-left {
+    animation: slideInLeft 0.6s ease-out forwards;
+  }
+
+  .slide-in-right {
+    animation: slideInRight 0.6s ease-out forwards;
+  }
+
+  .slide-in-down {
+    animation: slideInDown 0.5s ease-out forwards;
+  }
+
+  .pulse-subtle {
+    animation: pulse-subtle 3s ease-in-out infinite;
+  }
+
+  .float {
+    animation: float 3s ease-in-out infinite;
+  }
+
+  .glow-pulse {
+    animation: glow-pulse 2s ease-in-out infinite;
+  }
+
+  .hover-lift {
+    transition: var(--transition-smooth);
+  }
+
+  .hover-lift:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-card);
+  }
+  
+  /* Content visibility for below-fold sections */
+  .content-visibility-auto {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 500px;
+  }
+  
+  /* Disable heavy animations on mobile for performance */
+  @media (max-width: 768px) {
+    .fade-in {
+      animation: none;
+      opacity: 1;
+    }
+    .slide-in-up {
+      animation: none;
+      opacity: 1;
+    }
+    .hover-lift:hover {
+      transform: none;
+    }
+    .animate-pulse {
+      animation: none;
+    }
+  }
+  
+  /* Reduce motion for users who prefer it */
+  @media (prefers-reduced-motion: reduce) {
+    .fade-in, .slide-in-up {
+      animation: none;
+      opacity: 1;
+    }
+  }
+  
+  /* Trinity Button Variants */
+  .btn-trinity-hero {
+    @apply bg-primary text-primary-foreground px-8 py-4 rounded-xl font-semibold;
+    background: linear-gradient(135deg, hsl(var(--trinity-blue)) 0%, hsl(186 100% 60%) 100%);
+    @apply transform transition-all duration-300;
+    @apply hover:scale-105 hover:shadow-lg;
+    box-shadow: var(--shadow-button);
+  }
+  
+  .btn-trinity-outline {
+    @apply border-2 border-primary text-primary px-6 py-3 rounded-xl font-semibold;
+    @apply hover:bg-trinity-blue-light hover:border-trinity-blue-light hover:text-white;
+    @apply transition-all duration-300;
+  }
+  
+  /* Trinity Card Component */
+  .trinity-card {
+    @apply bg-card border border-card-border rounded-xl p-6;
+    @apply hover-lift;
+    box-shadow: var(--shadow-card);
+  }
+  
+  .trinity-card-service {
+    @apply trinity-card;
+    @apply hover:border-trinity-blue-light/30 hover:shadow-lg;
+    transition: var(--transition-smooth);
+  }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+@keyframes countUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes stepReveal {
+  from { opacity: 0; transform: translateX(-16px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-30px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(30px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slideInDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse-subtle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.85; }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes glow-pulse {
+  0%, 100% { box-shadow: 0 0 5px rgba(27, 79, 140, 0.3); }
+  50% { box-shadow: 0 0 20px rgba(27, 79, 140, 0.5); }
+}
+
+@layer components {
+  .card-offer-highlight {
+    background: linear-gradient(135deg, hsl(var(--trinity-blue-soft)) 0%, white 100%);
+    border: 2px solid hsl(var(--trinity-blue) / 0.3);
+    box-shadow: 0 8px 30px -8px hsl(var(--trinity-blue) / 0.2);
+  }
+
+  .step-number {
+    @apply flex items-center justify-center w-12 h-12 rounded-full font-bold text-lg;
+    background: linear-gradient(135deg, hsl(var(--trinity-blue)) 0%, hsl(186 100% 60%) 100%);
+    color: white;
+    box-shadow: 0 4px 15px -3px hsl(var(--trinity-blue) / 0.4);
+  }
+
+  .step-connector {
+    @apply hidden lg:block absolute top-6 left-full w-full h-0.5;
+    background: linear-gradient(90deg, hsl(var(--trinity-blue) / 0.3), hsl(var(--trinity-blue) / 0.05));
+    transform: translateX(-50%);
+  }
+
+  .animate-step {
+    animation: stepReveal 0.5s ease-out forwards;
+  }
+
+  .animate-count {
+    animation: countUp 0.6s ease-out forwards;
+  }
+}
+
+@layer utilities {
+  /* Trinity Gradients */
+  .bg-gradient-hero {
+    background: var(--gradient-hero);
+  }
+  
+  .bg-gradient-soft {
+    background: var(--gradient-soft);
+  }
+  
+  /* Trinity Colors */
+  .text-trinity-blue {
+    color: hsl(var(--trinity-blue));
+  }
+  
+  .bg-trinity-blue {
+    background-color: hsl(var(--trinity-blue));
+  }
+  
+  .border-trinity-blue {
+    border-color: hsl(var(--trinity-blue));
+  }
+}
+
+/* Blog article prose styles - outside @layer for higher specificity */
+.article-content h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-top: 3rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid hsl(var(--border));
+  color: hsl(var(--foreground));
+}
+.article-content h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  color: hsl(var(--foreground));
+}
+.article-content h4 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: hsl(var(--foreground));
+}
+.article-content p {
+  margin-bottom: 1rem;
+  line-height: 1.75;
+  color: hsl(var(--muted-foreground));
+}
+.article-content strong {
+  color: hsl(var(--foreground));
+  font-weight: 700;
+}
+.article-content ul, .article-content ol {
+  margin-bottom: 1rem;
+  padding-left: 1.5rem;
+  color: hsl(var(--muted-foreground));
+}
+.article-content ul {
+  list-style-type: disc;
+}
+.article-content ol {
+  list-style-type: decimal;
+}
+.article-content li {
+  margin-bottom: 0.5rem;
+  line-height: 1.75;
+}
+.article-content li ul, .article-content li ol {
+  margin-top: 0.5rem;
+}
+.article-content table {
+  width: 100%;
+  border: 1px solid hsl(var(--border));
+  margin-bottom: 1.5rem;
+  font-size: 0.875rem;
+  border-collapse: collapse;
+}
+.article-content th {
+  padding: 0.75rem;
+  text-align: left;
+  font-weight: 600;
+  background-color: hsl(var(--muted));
+  color: hsl(var(--foreground));
+}
+.article-content td {
+  padding: 0.75rem;
+  border: 1px solid hsl(var(--border));
+  color: hsl(var(--muted-foreground));
+}
+.article-content pre {
+  padding: 1rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+  overflow-x: auto;
+  font-size: 0.875rem;
+  background-color: hsl(var(--muted));
+  border: 1px solid hsl(var(--border));
+}
+.article-content code {
+  padding: 0.125rem 0.375rem;
+  border-radius: 0.25rem;
+  font-size: 0.875rem;
+  background-color: hsl(var(--muted));
+}
+.article-content pre code {
+  padding: 0;
+  background-color: transparent;
+}
+.article-content blockquote {
+  border-radius: 0 0.5rem 0.5rem 0;
+  padding: 0.25rem 1rem;
+  margin-bottom: 1rem;
+  border-left: 4px solid hsl(var(--primary));
+  background-color: hsl(var(--primary) / 0.05);
+}
+.article-content hr {
+  margin: 2rem 0;
+  border-color: hsl(var(--border));
+}
+.article-content a {
+  color: hsl(var(--primary));
+  text-decoration: none;
+}
+.article-content a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Trinity Studio – Editorial design system (D.A. unifiée) ===== */
+.ts-serif {
+  font-family: 'Instrument Serif', 'Times New Roman', serif;
+  font-style: italic;
+  font-weight: 400;
+}
+.ts-mono {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+/* Aurora background + soft grid (site-wide). Sits behind the page content. */
+.ts-aurora {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.ts-aurora::before,
+.ts-aurora::after,
+.ts-aurora .ts-aurora-blob {
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.5;
+  mix-blend-mode: multiply;
+}
+.ts-aurora::before {
+  width: 720px;
+  height: 720px;
+  background: radial-gradient(circle, rgba(124, 196, 255, 0.55), transparent 60%);
+  top: -200px;
+  left: -160px;
+  animation: ts-drift 22s ease-in-out infinite;
+}
+.ts-aurora::after {
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(34, 211, 238, 0.42), transparent 60%);
+  top: 30%;
+  right: -180px;
+  animation: ts-drift2 28s ease-in-out infinite;
+}
+.ts-aurora .ts-aurora-blob {
+  width: 520px;
+  height: 520px;
+  background: radial-gradient(circle, rgba(11, 95, 255, 0.28), transparent 60%);
+  bottom: -120px;
+  left: 30%;
+  animation: ts-drift3 30s ease-in-out infinite;
+}
+/* Pages disposant de leur propre grille de fond (About, Portfolio) : on masque
+   la grille globale .ts-aurora-grid pour éviter la superposition de 2 grilles
+   (effet moiré). Le reste du site conserve la grille globale. */
+#root:has(.ts-page-grid) .ts-aurora-grid {
+  display: none;
+}
+.ts-aurora .ts-aurora-grid {
+  position: absolute;
+  inset: 0;
+  /* Discrete grid – kept faint per design brief */
+  background-image:
+    linear-gradient(to right, rgba(11, 16, 32, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(11, 16, 32, 0.035) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: radial-gradient(circle at 50% 30%, black 45%, transparent 90%);
+  -webkit-mask-image: radial-gradient(circle at 50% 30%, black 45%, transparent 90%);
+}
+@keyframes ts-drift {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(60px, 40px) scale(1.1); }
+}
+@keyframes ts-drift2 {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(-50px, 80px) scale(1.15); }
+}
+@keyframes ts-drift3 {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(40px, -60px) scale(1.05); }
+}
+
+/* Make sure page content sits above the aurora */
+.ts-content { position: relative; z-index: 1; }
+
+/* Glass cards */
+.ts-glass {
+  background: var(--ts-glass-bg);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid var(--ts-glass-border);
+  box-shadow: var(--ts-shadow-md), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+  border-radius: 18px;
+}
+.ts-glass-soft {
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(14px) saturate(160%);
+  -webkit-backdrop-filter: blur(14px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 18px;
+}
+
+/* Eyebrow chip */
+.ts-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ts-blue);
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(11, 95, 255, 0.06);
+  border: 1px solid rgba(11, 95, 255, 0.15);
+  white-space: nowrap;
+}
+@media (max-width: 640px) {
+  .ts-eyebrow {
+    white-space: normal;
+    max-width: 100%;
+    line-height: 1.4;
+  }
+}
+.ts-eyebrow .ts-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--ts-cyan);
+  box-shadow: 0 0 0 4px rgba(34, 211, 238, 0.2);
+  animation: ts-pulse 2.4s ease-in-out infinite;
+}
+@keyframes ts-pulse {
+  0%, 100% { box-shadow: 0 0 0 4px rgba(34, 211, 238, 0.2); }
+  50% { box-shadow: 0 0 0 8px rgba(34, 211, 238, 0); }
+}
+
+/* Gradient editorial text */
+.ts-gradient-text {
+  background: linear-gradient(135deg, var(--ts-blue) 0%, #2EA0FF 50%, var(--ts-cyan) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Accent buttons */
+.ts-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1;
+  padding: 12px 18px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+  white-space: nowrap;
+}
+.ts-btn-primary {
+  background: linear-gradient(135deg, var(--ts-blue) 0%, #1E7BFF 50%, var(--ts-cyan) 120%);
+  color: #fff;
+  box-shadow: 0 8px 24px -8px rgba(11, 95, 255, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+.ts-btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 32px -8px rgba(11, 95, 255, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+.ts-btn-ghost {
+  background: rgba(255, 255, 255, 0.6);
+  color: var(--ts-ink);
+  border: 1px solid var(--ts-line);
+  backdrop-filter: blur(10px);
+}
+.ts-btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.9);
+  transform: translateY(-1px);
+}
+
+/* Reveal animations */
+.ts-reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.8s cubic-bezier(0.2, 0.7, 0.2, 1), transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.ts-reveal.ts-in {
+  opacity: 1;
+  transform: none;
+}
+.ts-reveal-d1 { transition-delay: 80ms; }
+.ts-reveal-d2 { transition-delay: 160ms; }
+.ts-reveal-d3 { transition-delay: 240ms; }
+.ts-reveal-d4 { transition-delay: 320ms; }
+.ts-reveal-d5 { transition-delay: 400ms; }
+
+/* Cursor follower */
+.ts-cursor {
+  position: fixed;
+  pointer-events: none;
+  z-index: 200;
+  width: 24px;
+  height: 24px;
+  border: 1.5px solid rgba(11, 95, 255, 0.5);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  transition: width 0.3s ease, height 0.3s ease, background 0.3s ease, border-color 0.3s ease;
+  mix-blend-mode: multiply;
+  left: -100px;
+  top: -100px;
+}
+.ts-cursor.ts-cursor-hover {
+  width: 60px;
+  height: 60px;
+  background: rgba(124, 196, 255, 0.18);
+  border-color: rgba(11, 95, 255, 0.3);
+}
+@media (hover: none), (max-width: 768px) {
+  .ts-cursor { display: none; }
+}
+
+/* Marquee */
+.ts-marquee {
+  overflow: hidden;
+  mask-image: linear-gradient(90deg, transparent, black 10%, black 90%, transparent);
+  -webkit-mask-image: linear-gradient(90deg, transparent, black 10%, black 90%, transparent);
+}
+.ts-marquee-track {
+  display: flex;
+  gap: 64px;
+  width: max-content;
+  animation: ts-scroll 40s linear infinite;
+}
+@keyframes ts-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+/* Floating chip */
+.ts-float-chip {
+  position: absolute;
+  padding: 10px 14px;
+  border-radius: 14px;
+  font-size: 13px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+.ts-float-chip .ts-chip-icon {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  display: grid;
+  place-items: center;
+  color: white;
+  font-weight: 700;
+  font-size: 11px;
+}
+
+/* Floaty animations used for hero visual */
+@keyframes ts-float-y {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-18px); }
+}
+@keyframes ts-pulse-glow {
+  0%, 100% { opacity: 0.5; transform: scale(1); }
+  50% { opacity: 0.8; transform: scale(1.1); }
+}
+
+/* Editorial divider dot */
+.ts-divider-dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--ts-muted);
+}
+
+/* Nav link underline reveal */
+.ts-nav-link {
+  position: relative;
+  font-size: 14px;
+  color: var(--ts-ink-2);
+  text-decoration: none;
+  font-weight: 450;
+  transition: color 0.3s ease;
+}
+.ts-nav-link:hover { color: var(--ts-ink); }
+.ts-nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -6px;
+  height: 2px;
+  background: linear-gradient(90deg, var(--ts-blue), var(--ts-cyan));
+  border-radius: 2px;
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.3s ease;
+}
+.ts-nav-link:hover::after,
+.ts-nav-link.ts-active::after {
+  transform: scaleX(1);
+}
+
+/* Magnetic button wrapper */
+.ts-magnetic {
+  display: inline-flex;
+  transition: transform 0.3s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ts-aurora::before,
+  .ts-aurora::after,
+  .ts-aurora .ts-aurora-blob,
+  .ts-eyebrow .ts-dot {
+    animation: none;
+  }
+  .ts-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+/* Mobile : la barre CTA collante remplace le bouton flottant « Devis » (évite le chevauchement). */
+@media (max-width: 767px) {
+  body:has(.ts-sticky-cta) .ts-contact-widget { display: none; }
+  body:has(.ts-sticky-cta) { padding-bottom: 68px; }
+}

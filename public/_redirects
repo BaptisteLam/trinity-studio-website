@@ -1,0 +1,185 @@
+# Cloudflare Pages SPA fallback
+# 301 redirects for legacy / aliased URLs (avoid soft-404 + transmit link equity).
+/privacy-policy              /politique-de-confidentialite           301
+/terms-of-service            /cgv                                    301
+/thank-you                   /merci                                  301
+
+# ── Pivot juin 2026 : repositionnement « site web » → dev sur-mesure ─────────
+# On ne se positionne plus sur la demande « site web ». Les pages piliers et
+# landing « site web » sont redirigées (301) vers le tunnel dev sur-mesure
+# high-ticket (PME/ETI), pour transmettre le link equity et éviter les soft-404.
+# Les familles programmatiques (villes, secteurs, niches, PAA, tarifs…) sont,
+# elles, traitées en noindex,follow (cf. composants + public/_headers).
+/agence-web-france                      /developpement-sur-mesure     301
+/refonte-site-web                       /developpement-sur-mesure     301
+/creation-site-ecommerce                /developpement-sur-mesure     301
+/site-web-entreprise                    /developpement-sur-mesure     301
+# Landing villes « site web » nommées (/creation-site-web-paris, -lyon, …)
+/creation-site-web-*                    /developpement-sur-mesure     301
+# Landing secteurs « site web » nommées (/btp/creation-site-web, …)
+/btp/creation-site-web                  /developpement-sur-mesure     301
+/immobilier/creation-site-web           /developpement-sur-mesure     301
+/artisan/creation-site-web              /developpement-sur-mesure     301
+/agence-marketing/creation-site-web     /developpement-sur-mesure     301
+/travaux-renovation/creation-site-web   /developpement-sur-mesure     301
+/restaurant/creation-site-web           /developpement-sur-mesure     301
+/medical/creation-site-web              /developpement-sur-mesure     301
+/avocat/creation-site-web               /developpement-sur-mesure     301
+/coach/creation-site-web                /developpement-sur-mesure     301
+/photographe/creation-site-web          /developpement-sur-mesure     301
+
+# Pages anglaises « web design » retirées (hors positionnement logiciel sur-mesure).
+/en/web-agency-france                   /en/services                  301
+/en/web-design-paris                    /en/services                  301
+/en/web-design-lyon                     /en/services                  301
+
+# Pas de repli SPA global : les chemins sans fichier statique sont traités par la
+# Pages Function (functions/[[path]].js) → page v2 hors budget, 301, 410 ou vraie 404.
+
+# ── Positionnement « application web » (oct. 2026) : plus de « logiciel » dans les URL ──
+/blog/refonte-logiciel-legacy-modernisation-application-metier  /blog/refonte-application-web-legacy-modernisation-application-metier  301
+/blog/developper-son-saas-lancer-logiciel-rentable  /blog/developper-son-saas-lancer-application-web-rentable  301
+/blog/logiciel-sur-mesure-cabinet-comptable-expert-comptable  /blog/application-web-sur-mesure-cabinet-comptable-expert-comptable  301
+/blog/logiciel-logistique-wms-sur-mesure-cout-roi  /blog/application-web-logistique-wms-sur-mesure-cout-roi  301
+/blog/logiciel-gestion-projet-sur-mesure-esn-agences  /blog/application-web-gestion-projet-sur-mesure-esn-agences  301
+/blog/logiciel-sur-mesure-moins-de-10000-euros  /blog/application-web-sur-mesure-moins-de-10000-euros  301
+/blog/logiciel-chantier-btp-sur-mesure-prix-fonctionnalites  /blog/application-web-chantier-btp-sur-mesure-prix-fonctionnalites  301
+/blog/facture-electronique-2026-logiciel-facturation-sur-mesure  /blog/facture-electronique-2026-application-web-facturation-sur-mesure  301
+/blog/logiciel-gestion-commerciale-sur-mesure-devis-commandes-stocks  /blog/application-web-gestion-commerciale-sur-mesure-devis-commandes-stocks  301
+/blog/logiciel-sav-ticketing-sur-mesure-garanties-retours  /blog/application-web-sav-ticketing-sur-mesure-garanties-retours  301
+/blog/devis-developpement-logiciel-lire-comparer  /blog/devis-developpement-application-web-lire-comparer  301
+/blog/propriete-code-source-reversibilite-logiciel-sur-mesure  /blog/propriete-code-source-reversibilite-application-web-sur-mesure  301
+/blog/logiciel-gestion-interventions-techniciens-sur-mesure  /blog/application-web-gestion-interventions-techniciens-sur-mesure  301
+/blog/logiciel-gestion-stock-sur-mesure-pme  /blog/application-web-gestion-stock-sur-mesure-pme  301
+/blog/cahier-des-charges-logiciel-sur-mesure-modele  /blog/cahier-des-charges-application-web-sur-mesure-modele  301
+/blog/logiciel-location-materiel-sur-mesure  /blog/application-web-location-materiel-sur-mesure  301
+/blog/freelance-agence-studio-developpement-logiciel-sur-mesure  /blog/freelance-agence-studio-developpement-application-web-sur-mesure  301
+/blog/gmao-sur-mesure-logiciel-maintenance-pme  /blog/gmao-sur-mesure-application-web-maintenance-pme  301
+/blog/logiciel-organisme-formation-qualiopi-sur-mesure  /blog/application-web-organisme-formation-qualiopi-sur-mesure  301
+/blog/logiciel-planning-equipes-sur-mesure  /blog/application-web-planning-equipes-sur-mesure  301
+/blog/logiciel-gestion-locative-sur-mesure  /blog/application-web-gestion-locative-sur-mesure  301
+/blog/logiciel-gestion-flotte-vehicules-sur-mesure  /blog/application-web-gestion-flotte-vehicules-sur-mesure  301
+/blog/logiciel-suivi-production-atelier-sur-mesure  /blog/application-web-suivi-production-atelier-sur-mesure  301
+/blog/logiciel-qualite-tracabilite-non-conformites-sur-mesure  /blog/application-web-qualite-tracabilite-non-conformites-sur-mesure  301
+/blog/logiciel-gestion-adherents-federation-sur-mesure  /blog/application-web-gestion-adherents-federation-sur-mesure  301
+/blog/logiciel-tms-gestion-transport-tournees-sur-mesure  /blog/application-web-tms-gestion-transport-tournees-sur-mesure  301
+/blog/logiciel-recrutement-ats-sur-mesure  /blog/application-web-recrutement-ats-sur-mesure  301
+/blog/logiciel-gestion-reseau-franchise-sur-mesure  /blog/application-web-gestion-reseau-franchise-sur-mesure  301
+/blog/logiciel-courtage-assurance-sur-mesure  /blog/application-web-courtage-assurance-sur-mesure  301
+/blog/logiciel-cabinet-avocats-sur-mesure  /blog/application-web-cabinet-avocats-sur-mesure  301
+/blog/lims-logiciel-gestion-laboratoire-sur-mesure  /blog/lims-application-web-gestion-laboratoire-sur-mesure  301
+/blog/logiciel-gestion-evenements-billetterie-sur-mesure  /blog/application-web-gestion-evenements-billetterie-sur-mesure  301
+/blog/logiciel-gestion-bureau-etudes-architecte-sur-mesure  /blog/application-web-gestion-bureau-etudes-architecte-sur-mesure  301
+/blog/logiciel-entreprise-proprete-services-multi-sites  /blog/application-web-entreprise-proprete-services-multi-sites  301
+/blog/logiciel-restaurants-multi-sites-cuisine-centrale  /blog/application-web-restaurants-multi-sites-cuisine-centrale  301
+/blog/logiciel-cooperative-agricole-negoce-sur-mesure  /blog/application-web-cooperative-agricole-negoce-sur-mesure  301
+/blog/logiciel-aide-a-domicile-planning-pointage-sur-mesure  /blog/application-web-aide-a-domicile-planning-pointage-sur-mesure  301
+/blog/logiciel-gestion-contrats-echeances-sur-mesure  /blog/application-web-gestion-contrats-echeances-sur-mesure  301
+/blog/logiciel-gestion-ecole-privee-enseignement-superieur  /blog/application-web-gestion-ecole-privee-enseignement-superieur  301
+/blog/logiciel-agence-interim-travail-temporaire-sur-mesure  /blog/application-web-agence-interim-travail-temporaire-sur-mesure  301
+/blog/logiciel-agence-immobiliere-transaction-sur-mesure  /blog/application-web-agence-immobiliere-transaction-sur-mesure  301
+/blog/logiciel-reservation-camping-village-vacances-sur-mesure  /blog/application-web-reservation-camping-village-vacances-sur-mesure  301
+/blog/logiciel-salle-de-sport-club-abonnements-reservations  /blog/application-web-salle-de-sport-club-abonnements-reservations  301
+/blog/logiciel-imprimerie-signaletique-devis-bat-sur-mesure  /blog/application-web-imprimerie-signaletique-devis-bat-sur-mesure  301
+/blog/logiciel-garage-atelier-reparation-sur-mesure  /blog/application-web-garage-atelier-reparation-sur-mesure  301
+/blog/logiciel-grossiste-distributeur-b2b-sur-mesure  /blog/application-web-grossiste-distributeur-b2b-sur-mesure  301
+/blog/logiciel-collecte-gestion-dechets-bennes-sur-mesure  /blog/application-web-collecte-gestion-dechets-bennes-sur-mesure  301
+/blog/logiciel-syndic-copropriete-extranet-sur-mesure  /blog/application-web-syndic-copropriete-extranet-sur-mesure  301
+/blog/logiciel-securite-privee-gardiennage-sur-mesure  /blog/application-web-securite-privee-gardiennage-sur-mesure  301
+/blog/logiciel-installateur-photovoltaique-pompe-a-chaleur  /blog/application-web-installateur-photovoltaique-pompe-a-chaleur  301
+/blog/logiciel-hotel-independant-reservation-directe  /blog/application-web-hotel-independant-reservation-directe  301
+/blog/logiciel-paysagiste-espaces-verts-sur-mesure  /blog/application-web-paysagiste-espaces-verts-sur-mesure  301
+/blog/logiciel-auto-ecole-reservation-lecons-sur-mesure  /blog/application-web-auto-ecole-reservation-lecons-sur-mesure  301
+/blog/logiciel-diagnostiqueur-immobilier-expertise-sur-mesure  /blog/application-web-diagnostiqueur-immobilier-expertise-sur-mesure  301
+/blog/logiciel-traiteur-evenementiel-devis-production  /blog/application-web-traiteur-evenementiel-devis-production  301
+/blog/logiciel-demenagement-devis-volume-planning  /blog/application-web-demenagement-devis-volume-planning  301
+/blog/logiciel-creche-micro-creche-sur-mesure  /blog/application-web-creche-micro-creche-sur-mesure  301
+/blog/logiciel-agence-voyage-receptif-devis-circuits  /blog/application-web-agence-voyage-receptif-devis-circuits  301
+/blog/logiciel-menuiserie-fabricant-sur-mesure-configurateur  /blog/application-web-menuiserie-fabricant-sur-mesure-configurateur  301
+/blog/logiciel-domaine-viticole-negoce-vins-sur-mesure  /blog/application-web-domaine-viticole-negoce-vins-sur-mesure  301
+/blog/logiciel-clinique-veterinaire-rendez-vous-sur-mesure  /blog/application-web-clinique-veterinaire-rendez-vous-sur-mesure  301
+/blog/logiciel-ambulance-transport-sanitaire-regulation  /blog/application-web-ambulance-transport-sanitaire-regulation  301
+/blog/logiciel-conciergerie-location-saisonniere-sur-mesure  /blog/application-web-conciergerie-location-saisonniere-sur-mesure  301
+/blog/logiciel-pompes-funebres-devis-obseques-sur-mesure  /blog/application-web-pompes-funebres-devis-obseques-sur-mesure  301
+/blog/logiciel-port-de-plaisance-marina-sur-mesure  /blog/application-web-port-de-plaisance-marina-sur-mesure  301
+/blog/logiciel-boulangerie-patisserie-multi-boutiques  /blog/application-web-boulangerie-patisserie-multi-boutiques  301
+/blog/logiciel-centre-equestre-poney-club-reservation  /blog/application-web-centre-equestre-poney-club-reservation  301
+/blog/logiciel-geometre-expert-topographie-sur-mesure  /blog/application-web-geometre-expert-topographie-sur-mesure  301
+/blog/logiciel-fleuriste-multi-boutiques-livraison  /blog/application-web-fleuriste-multi-boutiques-livraison  301
+/blog/logiciel-blanchisserie-industrielle-tracabilite-linge  /blog/application-web-blanchisserie-industrielle-tracabilite-linge  301
+/blog/logiciel-centre-de-sante-maison-de-sante-sur-mesure  /blog/application-web-centre-de-sante-maison-de-sante-sur-mesure  301
+/blog/logiciel-autocariste-transport-voyageurs-sur-mesure  /blog/application-web-autocariste-transport-voyageurs-sur-mesure  301
+/blog/logiciel-coworking-centre-affaires-sur-mesure  /blog/application-web-coworking-centre-affaires-sur-mesure  301
+/blog/logiciel-loueur-vehicules-location-sur-mesure  /blog/application-web-loueur-vehicules-location-sur-mesure  301
+/blog/logiciel-ecole-musique-danse-inscriptions-planning  /blog/application-web-ecole-musique-danse-inscriptions-planning  301
+/blog/logiciel-pisciniste-construction-entretien-piscines  /blog/application-web-pisciniste-construction-entretien-piscines  301
+/blog/logiciel-opticien-reseau-magasins-optique  /blog/application-web-opticien-reseau-magasins-optique  301
+/blog/logiciel-cabinet-expertise-sinistres-assurance  /blog/application-web-cabinet-expertise-sinistres-assurance  301
+/blog/logiciel-maintenance-securite-incendie-extincteurs  /blog/application-web-maintenance-securite-incendie-extincteurs  301
+/blog/logiciel-laboratoire-prothese-dentaire-sur-mesure  /blog/application-web-laboratoire-prothese-dentaire-sur-mesure  301
+/blog/logiciel-producteur-maraicher-vente-directe-paniers  /blog/application-web-producteur-maraicher-vente-directe-paniers  301
+/blog/logiciel-brasserie-artisanale-brassins-futs  /blog/application-web-brasserie-artisanale-brassins-futs  301
+/blog/logiciel-plombier-chauffagiste-depannage-entretien  /blog/application-web-plombier-chauffagiste-depannage-entretien  301
+/blog/logiciel-ascensoriste-maintenance-ascenseurs-sur-mesure  /blog/application-web-ascensoriste-maintenance-ascenseurs-sur-mesure  301
+/blog/logiciel-magasin-velo-atelier-cycles-sur-mesure  /blog/application-web-magasin-velo-atelier-cycles-sur-mesure  301
+/blog/logiciel-entreprise-electricite-devis-chantiers-sur-mesure  /blog/application-web-entreprise-electricite-devis-chantiers-sur-mesure  301
+/blog/logiciel-assainissement-vidange-curage-tournees  /blog/application-web-assainissement-vidange-curage-tournees  301
+/blog/logiciel-cuisiniste-agenceur-devis-pose-sur-mesure  /blog/application-web-cuisiniste-agenceur-devis-pose-sur-mesure  301
+/blog/logiciel-institut-beaute-spa-reservation-sur-mesure  /blog/application-web-institut-beaute-spa-reservation-sur-mesure  301
+/blog/logiciel-centre-controle-technique-rendez-vous-flottes  /blog/application-web-centre-controle-technique-rendez-vous-flottes  301
+/blog/logiciel-pressing-laverie-collecte-domicile-sur-mesure  /blog/application-web-pressing-laverie-collecte-domicile-sur-mesure  301
+/blog/logiciel-transitaire-commissionnaire-douane-sur-mesure  /blog/application-web-transitaire-commissionnaire-douane-sur-mesure  301
+/blog/logiciel-bureau-controle-organisme-inspection-rapports  /blog/application-web-bureau-controle-organisme-inspection-rapports  301
+/blog/logiciel-agence-traduction-projets-traducteurs  /blog/application-web-agence-traduction-projets-traducteurs  301
+/blog/logiciel-concessionnaire-materiel-agricole-sur-mesure  /blog/application-web-concessionnaire-materiel-agricole-sur-mesure  301
+/blog/logiciel-installateur-alarme-videosurveillance-sur-mesure  /blog/application-web-installateur-alarme-videosurveillance-sur-mesure  301
+/blog/logiciel-portage-salarial-consultants-sur-mesure  /blog/application-web-portage-salarial-consultants-sur-mesure  301
+/blog/logiciel-prestataire-logistique-e-commerce-sur-mesure  /blog/application-web-prestataire-logistique-e-commerce-sur-mesure  301
+/blog/logiciel-carrosserie-sinistres-atelier-sur-mesure  /blog/application-web-carrosserie-sinistres-atelier-sur-mesure  301
+/blog/logiciel-centre-loisirs-indoor-reservation-anniversaires  /blog/application-web-centre-loisirs-indoor-reservation-anniversaires  301
+/blog/logiciel-pme-agroalimentaire-tracabilite-lots-sur-mesure  /blog/application-web-pme-agroalimentaire-tracabilite-lots-sur-mesure  301
+/blog/logiciel-metier-sur-mesure-par-secteur-guide  /blog/application-web-metier-sur-mesure-par-secteur-guide  301
+/blog/logiciel-cabinet-kinesitherapie-paramedical-rendez-vous  /blog/application-web-cabinet-kinesitherapie-paramedical-rendez-vous  301
+/blog/logiciel-residence-services-seniors-sur-mesure  /blog/application-web-residence-services-seniors-sur-mesure  301
+/blog/logiciel-organisateur-courses-inscriptions-dossards  /blog/application-web-organisateur-courses-inscriptions-dossards  301
+/blog/logiciel-couvreur-charpentier-devis-chantiers-sur-mesure  /blog/application-web-couvreur-charpentier-devis-chantiers-sur-mesure  301
+/blog/logiciel-constructeur-maisons-individuelles-configurateur  /blog/application-web-constructeur-maisons-individuelles-configurateur  301
+/blog/logiciel-negoce-materiaux-scierie-sur-mesure  /blog/application-web-negoce-materiaux-scierie-sur-mesure  301
+/blog/logiciel-installateur-bornes-recharge-irve-sur-mesure  /blog/application-web-installateur-bornes-recharge-irve-sur-mesure  301
+/blog/logiciel-terrassement-travaux-publics-sur-mesure  /blog/application-web-terrassement-travaux-publics-sur-mesure  301
+/blog/logiciel-deratisation-desinsectisation-rapports-sur-mesure  /blog/application-web-deratisation-desinsectisation-rapports-sur-mesure  301
+/blog/logiciel-infogerance-maintenance-informatique-sur-mesure  /blog/application-web-infogerance-maintenance-informatique-sur-mesure  301
+/blog/logiciel-self-stockage-garde-meuble-reservation  /blog/application-web-self-stockage-garde-meuble-reservation  301
+/blog/logiciel-golf-reservation-departs-abonnements  /blog/application-web-golf-reservation-departs-abonnements  301
+/blog/logiciel-taxi-vtc-reservation-dispatch-sur-mesure  /blog/application-web-taxi-vtc-reservation-dispatch-sur-mesure  301
+/blog/logiciel-reparateur-electromenager-sav-multimarque  /blog/application-web-reparateur-electromenager-sav-multimarque  301
+/blog/logiciel-ramoneur-installateur-poeles-sur-mesure  /blog/application-web-ramoneur-installateur-poeles-sur-mesure  301
+/blog/logiciel-esat-entreprise-adaptee-sur-mesure  /blog/application-web-esat-entreprise-adaptee-sur-mesure  301
+/blog/logiciel-maitre-oeuvre-economiste-construction  /blog/application-web-maitre-oeuvre-economiste-construction  301
+/blog/logiciel-cfa-centre-formation-apprentis-sur-mesure  /blog/application-web-cfa-centre-formation-apprentis-sur-mesure  301
+/blog/logiciel-fabricant-cosmetiques-faconnier-sur-mesure  /blog/application-web-fabricant-cosmetiques-faconnier-sur-mesure  301
+/blog/logiciel-echafaudage-location-montage-sur-mesure  /blog/application-web-echafaudage-location-montage-sur-mesure  301
+/blog/logiciel-frigoriste-climaticien-maintenance-fluides  /blog/application-web-frigoriste-climaticien-maintenance-fluides  301
+/blog/logiciel-desamiantage-depollution-chantiers-sur-mesure  /blog/application-web-desamiantage-depollution-chantiers-sur-mesure  301
+/blog/logiciel-lieu-reception-domaine-mariage-reservation  /blog/application-web-lieu-reception-domaine-mariage-reservation  301
+/blog/logiciel-vitrier-miroitier-devis-pose-sur-mesure  /blog/application-web-vitrier-miroitier-devis-pose-sur-mesure  301
+/blog/logiciel-distillerie-spiritueux-chai-sur-mesure  /blog/application-web-distillerie-spiritueux-chai-sur-mesure  301
+/blog/logiciel-pepiniere-horticulteur-stocks-commandes  /blog/application-web-pepiniere-horticulteur-stocks-commandes  301
+/blog/logiciel-agence-evenementielle-seminaires-sur-mesure  /blog/application-web-agence-evenementielle-seminaires-sur-mesure  301
+/blog/logiciel-transport-frigorifique-temperature-dirigee  /blog/application-web-transport-frigorifique-temperature-dirigee  301
+/blog/logiciel-toilettage-pension-animaux-reservation  /blog/application-web-toilettage-pension-animaux-reservation  301
+/blog/logiciel-cordiste-travaux-hauteur-sur-mesure  /blog/application-web-cordiste-travaux-hauteur-sur-mesure  301
+/blog/logiciel-parc-loisirs-indoor-escape-game-reservation  /blog/application-web-parc-loisirs-indoor-escape-game-reservation  301
+/migration/logiciel-windev  /migration/windev  301
+/migration/logiciel-windev/*  /migration/windev/:splat  301
+/migration/logiciel-maison-obsolete  /migration/application-maison-obsolete  301
+/migration/logiciel-maison-obsolete/*  /migration/application-maison-obsolete/:splat  301
+/migration/logiciel-4d  /migration/4d  301
+/migration/logiciel-4d/*  /migration/4d/:splat  301
+
+# ── Anciens outils « site web » → outils de l'offre application web sur-mesure ──
+/outils/estimateur-mvp-saas                  /offres/estimateur           301
+/outils/calculateur-prix-site-web            /offres/estimateur           301
+/outils/calculateur-roi-refonte              /offres/calculateur-roi      301
+/outils/audit-seo-gratuit                    /offres/diagnostic           301
+/outils/quand-refaire-mon-site               /offres/diagnostic           301

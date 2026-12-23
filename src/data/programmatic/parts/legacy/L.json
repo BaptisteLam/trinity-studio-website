@@ -1,0 +1,191 @@
+[
+ {
+  "slug": "ciel-gestion-commerciale",
+  "name": "Ciel Gestion Commerciale",
+  "kind": "application-vieillissante",
+  "signals": "Ciel Gestion Commerciale a équipé des milliers de TPE et PME pour les devis, factures, stocks et règlements. Son éditeur pousse désormais vers d'autres gammes, les versions installées vieillissent sur des postes Windows, le partage entre plusieurs utilisateurs reste fragile et l'outil ne suit plus les besoins actuels comme la vente en ligne, la mobilité ou la facture électronique.",
+  "problems": [
+   "Les versions installées vieillissent et l'avenir de l'application web est incertain, ce qui inquiète pour la continuité de l'activité.",
+   "Le travail à plusieurs ou à distance reste compliqué, avec des fichiers partagés sur le réseau et des blocages fréquents.",
+   "Les commerciaux en déplacement n'ont pas accès aux tarifs, aux stocks ni aux devis depuis leur téléphone ou leur tablette.",
+   "Relier la gestion commerciale à la boutique en ligne, au CRM ou à la facture électronique demande des exports manuels."
+  ],
+  "steps": [
+   {
+    "title": "Recenser usages et documents",
+    "text": "Lister les documents produits, comme les devis, factures, avoirs et bons de livraison, les tarifs, les remises, les stocks et les traitements de fin de mois réellement utilisés par l'équipe."
+   },
+   {
+    "title": "Choisir la cible adaptée",
+    "text": "Comparer une gestion commerciale standard en ligne et une application web sur-mesure selon vos tarifs, vos processus et vos intégrations, pour retenir la solution la plus simple qui couvre vraiment le besoin."
+   },
+   {
+    "title": "Construire ou paramétrer",
+    "text": "Mettre en place la nouvelle gestion commerciale, accessible depuis tout navigateur, avec les mêmes documents, les tarifs par client et les connexions à la boutique, au CRM et à la comptabilité."
+   },
+   {
+    "title": "Reprendre fichiers et historiques",
+    "text": "Exporter clients, articles, tarifs, encours et historiques de documents, nettoyer les doublons et les fiches inactives, puis charger les données en contrôlant les totaux avec l'ancien outil."
+   },
+   {
+    "title": "Basculer en début de période",
+    "text": "Choisir une date de bascule en début de mois ou d'exercice, figer Ciel en consultation, former l'équipe et vérifier les premières factures et les premiers règlements avec attention."
+   }
+  ],
+  "dataExtraction": "Les fichiers de Ciel s'exportent en formats texte ou tableur pour les clients, articles, tarifs et documents. Les historiques détaillés demandent parfois plusieurs exports successifs, à recouper avant de les charger dans le nouvel outil.",
+  "risks": [
+   "Une numérotation de factures mal reprise crée des trous ou des doublons qui posent problème en cas de contrôle.",
+   "Les tarifs et remises particuliers oubliés dans l'export faussent les premiers devis après la bascule.",
+   "Basculer en pleine période de clôture complique le travail de l'expert-comptable et les rapprochements."
+  ],
+  "effortWeeks": {
+   "min": 3,
+   "max": 8
+  },
+  "relatedSolutions": [
+   "application-gestion-commerciale",
+   "application-facturation",
+   "crm-b2b-sur-mesure"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on récupérer tout l'historique de Ciel ?",
+    "a": "Oui pour l'essentiel. Clients, articles, tarifs et documents s'exportent, puis sont nettoyés et chargés. L'historique ancien peut aussi rester consultable dans Ciel en lecture seule pendant la durée légale."
+   },
+   {
+    "q": "Faut-il forcément une application web sur-mesure ?",
+    "a": "Non. Si vos besoins sont standards, une gestion commerciale en ligne suffit. Le sur-mesure devient intéressant quand vos tarifs, vos processus ou vos intégrations sortent du cadre des outils du marché."
+   },
+   {
+    "q": "La nouvelle solution sera-t-elle prête pour la facture électronique ?",
+    "a": "Oui. La nouvelle gestion commerciale est conçue pour émettre et recevoir des factures électroniques via une plateforme agréée, ce qui prépare l'entreprise aux obligations qui arrivent."
+   }
+  ]
+ },
+ {
+  "slug": "formulaires-en-ligne",
+  "name": "des formulaires en ligne",
+  "kind": "no-code-limite",
+  "signals": "Beaucoup d'entreprises gèrent leurs demandes de devis, inscriptions, réclamations ou commandes avec des formulaires en ligne type Typeform ou Jotform, reliés à des tableurs et à des automatisations. Au début, c'est rapide et peu coûteux. Puis les formulaires se multiplient, les réponses s'éparpillent, les relances se font à la main et personne ne sait vraiment où en est chaque demande.",
+  "problems": [
+   "Les réponses arrivent dans plusieurs tableurs et boîtes mail, sans statut ni responsable clairement identifié.",
+   "Les automatisations entre formulaires, tableurs et e-mails cassent sans prévenir quand un champ change de nom.",
+   "Le client ne peut pas suivre sa demande, ni compléter une information sans remplir un nouveau formulaire.",
+   "Les données personnelles collectées sont dispersées entre plusieurs services, ce qui complique la conformité au RGPD."
+  ],
+  "steps": [
+   {
+    "title": "Recenser formulaires et parcours",
+    "text": "Lister tous les formulaires actifs, leurs champs, les tableurs et automatisations reliés, et ce qui se passe réellement après chaque réponse, pour comprendre les parcours de bout en bout."
+   },
+   {
+    "title": "Concevoir un parcours unifié",
+    "text": "Transformer chaque type de demande en dossier avec un statut, un responsable et des échéances, et regrouper les formulaires proches en un parcours unique et plus court pour le client."
+   },
+   {
+    "title": "Construire l'application de suivi",
+    "text": "Développer les formulaires intégrés au site, un espace client pour suivre et compléter sa demande, et un outil interne pour traiter les dossiers avec relances et notifications automatiques."
+   },
+   {
+    "title": "Reprendre les réponses utiles",
+    "text": "Importer les réponses encore ouvertes et l'historique récent depuis les tableurs, en les rattachant aux bons clients et en supprimant les doublons et les données devenues inutiles."
+   },
+   {
+    "title": "Basculer et nettoyer",
+    "text": "Remplacer les liens des anciens formulaires sur le site et dans les e-mails, désactiver les automatisations externes, puis supprimer les données dispersées selon votre politique de conservation."
+   }
+  ],
+  "dataExtraction": "Les réponses des formulaires en ligne s'exportent en tableur ou par API, et les tableurs reliés se lisent directement. Le travail consiste surtout à rattacher chaque réponse au bon client et à dédoublonner.",
+  "risks": [
+   "Un ancien lien de formulaire resté dans un e-mail ou un document continue de collecter des réponses hors du nouvel outil.",
+   "Un parcours trop long fait baisser le taux de réponse par rapport aux formulaires simples d'origine.",
+   "Supprimer les anciennes données sans vérifier les durées de conservation expose à des difficultés en cas de demande."
+  ],
+  "effortWeeks": {
+   "min": 3,
+   "max": 7
+  },
+  "relatedSolutions": [
+   "portail-client-b2b",
+   "outil-automatisation-metier",
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Les formulaires seront-ils aussi simples pour les clients ?",
+    "a": "Oui, et souvent plus courts. Les informations déjà connues sont préremplies, les questions s'adaptent aux réponses, et le client peut enregistrer et reprendre sa demande plus tard."
+   },
+   {
+    "q": "Peut-on récupérer les réponses déjà reçues ?",
+    "a": "Oui. Les réponses s'exportent depuis les outils de formulaires et les tableurs reliés, puis sont rattachées aux bons clients et importées dans l'application avec leur date."
+   },
+   {
+    "q": "Les demandes seront-elles mieux suivies ?",
+    "a": "Oui. Chaque demande devient un dossier avec un statut, un responsable et des échéances, le client est informé à chaque étape et les relances partent automatiquement."
+   }
+  ]
+ },
+ {
+  "slug": "agenda-partage",
+  "name": "un agenda partagé",
+  "kind": "saas-limite",
+  "signals": "Dans de nombreuses entreprises de services, le planning des équipes, des rendez-vous ou des ressources repose sur un agenda partagé Google ou Outlook. C'est gratuit et familier. Mais l'agenda ne connaît ni les compétences, ni les zones, ni les durées réelles, ni la facturation : les doubles réservations se multiplient, les informations utiles sont noyées dans les descriptions et aucun chiffre fiable ne ressort.",
+  "problems": [
+   "Les doubles réservations et les oublis se multiplient car l'agenda ne vérifie ni les compétences ni les disponibilités réelles.",
+   "Les informations utiles sur le client ou la mission sont noyées dans des descriptions d'événements difficiles à retrouver.",
+   "Les clients ne peuvent pas réserver eux-mêmes un créneau adapté, et chaque rendez-vous passe par un échange d'e-mails.",
+   "Aucun indicateur fiable ne ressort sur la charge, le taux d'occupation ou le chiffre réalisé par personne ou par service."
+  ],
+  "steps": [
+   {
+    "title": "Analyser l'usage de l'agenda",
+    "text": "Relever les types d'événements, les codes couleur, les ressources, les règles implicites et les informations notées dans les descriptions, avec les personnes qui organisent le planning au quotidien."
+   },
+   {
+    "title": "Modéliser ressources et prestations",
+    "text": "Décrire les personnes, compétences, zones, salles ou véhicules, ainsi que les prestations avec leurs durées et leurs contraintes, pour construire un planning qui applique ces règles automatiquement."
+   },
+   {
+    "title": "Construire planning et réservation",
+    "text": "Développer un planning visuel pour l'équipe et une réservation en ligne pour les clients, qui ne propose que les créneaux réellement possibles, avec confirmations et rappels automatiques."
+   },
+   {
+    "title": "Synchroniser avec les agendas",
+    "text": "Garder la synchronisation avec Google Agenda ou Outlook pour que chacun voie ses rendez-vous dans son agenda habituel, tout en gérant les règles et les données dans l'application."
+   },
+   {
+    "title": "Basculer et mesurer",
+    "text": "Reprendre les rendez-vous futurs, basculer les réservations sur le nouvel outil, puis suivre la charge, l'occupation et le chiffre réalisé dans des tableaux de bord dès les premières semaines."
+   }
+  ],
+  "dataExtraction": "Les événements d'un agenda Google ou Outlook se lisent par leur API ou s'exportent au format standard des calendriers. Les informations notées dans les descriptions demandent un tri pour être rattachées aux bons clients et prestations.",
+  "risks": [
+   "Une synchronisation mal réglée entre l'application et les agendas personnels crée des doublons ou efface des événements.",
+   "Oublier une règle implicite, comme un temps de trajet entre deux rendez-vous, rend le planning irréaliste dès le départ.",
+   "Les rendez-vous futurs non repris avant la bascule sont oubliés et provoquent des absences chez les clients."
+  ],
+  "effortWeeks": {
+   "min": 3,
+   "max": 7
+  },
+  "relatedSolutions": [
+   "plateforme-reservation",
+   "application-gestion-metier",
+   "application-mobile-metier"
+  ],
+  "questions": [
+   {
+    "q": "Pourra-t-on garder Google Agenda ou Outlook ?",
+    "a": "Oui. Chaque personne continue de voir ses rendez-vous dans son agenda habituel grâce à une synchronisation, tandis que les règles, les clients et les données vivent dans l'application."
+   },
+   {
+    "q": "Les clients pourront-ils réserver eux-mêmes ?",
+    "a": "Oui. Une réservation en ligne propose uniquement les créneaux possibles selon la prestation, les compétences et les disponibilités, avec une confirmation immédiate et un rappel automatique la veille du rendez-vous."
+   },
+   {
+    "q": "Que gagne-t-on par rapport à un agenda partagé ?",
+    "a": "Moins de doubles réservations, des informations client accessibles en un clic, des réservations sans échange d'e-mails et des chiffres fiables sur la charge et l'activité de chaque personne."
+   }
+  ]
+ }
+]

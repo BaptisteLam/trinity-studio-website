@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Preconnect to external domains -->
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin />
+    
+    <link rel="icon" href="/favicon.ico?v=2" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=2">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=2">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta name="theme-color" content="#0057b7">
+    <meta name="msapplication-TileColor" content="#0057b7">
+
+    <!-- Note : pas de preload sur /logo.png — l'élément est rendu par React après
+         hydratation, donc preload ferait peser une requête en avance pour rien
+         (warning navigateur "preloaded but not used"). Le chargement se fait
+         naturellement quand le Header est monté. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Non-blocking font loading: stylesheet is fetched async, applied on load -->
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"></noscript>
+    <title>Trinity Studio | Applications web sur-mesure PME et ETI</title>
+    <meta name="description" content="Studio français de développement d’applications web sur-mesure pour PME et ETI : application métier, CRM, intranet, portail client, SaaS et agents IA. Projets de 5 000 à 20 000 €, code source livré, réponse sous 24 h.">
+    <meta name="keywords" content="application web sur-mesure, développement application métier, CRM sur-mesure, intranet d'entreprise, portail client B2B, SaaS, agent IA, PME, ETI, développement application web Paris">
+    <meta name="author" content="Trinity Studio" />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <link rel="canonical" href="https://trinitystudio.fr/" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Trinity Studio | Applications web sur-mesure PME et ETI" />
+    <meta property="og:description" content="Application métier, CRM, intranet, portail client et agents IA sur-mesure pour PME et ETI. Projets de 5 000 à 20 000 €, code source livré, réponse sous 24 h." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://trinitystudio.fr/" />
+    <meta property="og:site_name" content="Trinity Studio" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:image" content="https://trinitystudio.fr/uploads/e3c54182-b806-4948-8c03-e14452931ed7.webp">
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Trinity Studio | Applications web sur-mesure PME et ETI" />
+    <meta name="twitter:description" content="Application métier, CRM, intranet, portail client et agents IA sur-mesure pour PME et ETI. Code source livré, réponse sous 24 h." />
+    <meta name="twitter:image" content="https://trinitystudio.fr/uploads/e3c54182-b806-4948-8c03-e14452931ed7.webp">
+
+    <!-- Structured Data: Organization + WebSite + LocalBusiness -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": ["Organization", "LocalBusiness"],
+          "@id": "https://trinitystudio.fr/#organization",
+          "name": "Trinity Studio",
+                    "url": "https://trinitystudio.fr",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://trinitystudio.fr/logo.png",
+            "width": 300,
+            "height": 96
+          },
+          "description": "Trinity Studio est un studio français de développement d’applications web sur-mesure pour PME et ETI : applications métier, CRM, intranets, portails clients B2B, plateformes SaaS, agents IA et intégrations ERP. Projets de 5 000 à 20 000 €, code source livré, hébergement en France.",
+          "foundingDate": "2022",
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Paris"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Île-de-France"
+            },
+            {
+              "@type": "Country",
+              "name": "France"
+            }
+          ],
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Paris",
+            "addressRegion": "Île-de-France",
+            "addressCountry": "FR"
+          },
+          "priceRange": "€€€",
+          "telephone": "+33648891550",
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+33648891550",
+            "contactType": "customer service",
+            "availableLanguage": ["French", "English"]
+          },
+          "sameAs": [
+            "https://www.linkedin.com/company/trinity-studio-fr",
+            "https://www.instagram.com/trinitystudio.fr"
+          ],
+          "knowsAbout": [
+            "Développement d’applications web sur-mesure",
+            "Applications métier",
+            "CRM sur-mesure",
+            "Intranet d'entreprise",
+            "Portail client B2B",
+            "Plateformes SaaS",
+            "Agents IA et RAG",
+            "Intégration ERP et API",
+            "Conformité RGPD des applications web"
+          ],
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Applications web sur-mesure Trinity Studio",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Application métier sur-mesure",
+                  "description": "Remplacement d'Excel, de SaaS inadaptés ou d'outils vieillissants par une application taillée pour le processus de l'entreprise, intégrée à l'ERP.",
+                  "provider": {"@id": "https://trinitystudio.fr/#organization"}
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "CRM, portail client et intranet sur-mesure",
+                  "description": "CRM B2B construit autour du cycle de vente réel, portail client en libre-service, intranet et extranet partenaires avec connexion unique.",
+                  "provider": {"@id": "https://trinitystudio.fr/#organization"}
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Plateforme SaaS et agents IA",
+                  "description": "MVP SaaS multi-clients, agents IA d'entreprise fondés sur vos documents (RAG) et automatisations métier.",
+                  "provider": {"@id": "https://trinitystudio.fr/#organization"}
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Intégrations ERP, CRM, paie et comptabilité",
+                  "description": "Connecteurs sur-mesure vers Sage, Cegid, SAP Business One, Odoo, Salesforce, HubSpot et les outils de paie et de comptabilité.",
+                  "provider": {"@id": "https://trinitystudio.fr/#organization"}
+                }
+              }
+            ]
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://trinitystudio.fr/#website",
+          "name": "Trinity Studio",
+          "url": "https://trinitystudio.fr",
+          "publisher": {"@id": "https://trinitystudio.fr/#organization"},
+          "inLanguage": "fr-FR"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://trinitystudio.fr/#webpage",
+          "url": "https://trinitystudio.fr",
+          "name": "Trinity Studio | Applications web sur-mesure PME et ETI",
+          "isPartOf": {"@id": "https://trinitystudio.fr/#website"},
+          "about": {"@id": "https://trinitystudio.fr/#organization"},
+          "description": "Studio français de développement d’applications web sur-mesure pour PME et ETI : applications métier, CRM, intranets, portails clients, SaaS et agents IA."
+        },
+        {
+          "@type": "Person",
+          "@id": "https://trinitystudio.fr/#founder",
+          "name": "Baptiste Lamidey",
+          "givenName": "Baptiste",
+          "familyName": "Lamidey",
+          "jobTitle": "Fondateur",
+          "worksFor": {"@id": "https://trinitystudio.fr/#organization"},
+          "url": "https://trinitystudio.fr/about",
+          "email": "contact@trinitystudio.fr",
+          "knowsAbout": [
+            "Développement d’applications web sur-mesure",
+            "React",
+            "TypeScript",
+            "Architecture d'applications métier",
+            "Intelligence artificielle appliquée aux documents d'entreprise"
+          ],
+          "sameAs": [
+            "https://www.linkedin.com/company/trinity-studio-fr"
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <!-- RSS / Atom / JSON Feed (générés au build via scripts/generate-feeds.mjs) -->
+    <link rel="alternate" type="application/rss+xml" title="Trinity Studio — Blog (RSS)" href="https://trinitystudio.fr/rss.xml" />
+    <link rel="alternate" type="application/atom+xml" title="Trinity Studio — Blog (Atom)" href="https://trinitystudio.fr/atom.xml" />
+    <link rel="alternate" type="application/feed+json" title="Trinity Studio — Blog (JSON Feed)" href="https://trinitystudio.fr/feed.json" />
+    <!-- Note : le FAQPage schema n'est plus injecté ici car index.html est servi
+         sur TOUTES les routes du SPA. Le rendre global générait un doublon avec
+         les FAQPage spécifiques des pages city/sector/services (cause des
+         erreurs « FAQ duplicate » remontées dans Google Search Console sur les
+         2500+ pages programmatiques). Le FAQPage est désormais injecté
+         uniquement sur la home via `HomeFAQ.tsx`. -->
+
+    
+    <!-- Google tag (gtag.js) — chargé en différé après l'event `load` pour
+         libérer le main thread pendant le first paint. La queue dataLayer est
+         dispo immédiatement, donc les conversions déclenchées avant le load
+         sont mises en file et traitées une fois gtag chargé. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'AW-18104456771');
+      // Compte qui porte l'action de conversion « lead » (AW-17622509584/J4W4…) : il doit être
+      // initialisé pour que les conversions envoyées par le site soient enregistrées.
+      gtag('config', 'AW-17622509584');
+      gtag('config', 'G-S614CXG4VB');
+      window.addEventListener('load', function () {
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=AW-18104456771';
+        document.head.appendChild(s);
+      });
+    </script>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <!-- LCP : révèle tout de suite les blocs .ts-reveal de la 1re fenêtre, sans attendre le JS (sinon texte invisible jusqu'à l'hydratation). -->
+    <script>!function(){var h=innerHeight;document.querySelectorAll(".ts-reveal").forEach(function(e){e.getBoundingClientRect().top<h&&e.classList.add("ts-in")})}()</script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,265 @@
+[
+  {
+    "slug": "bourges",
+    "digitalEcosystem": "Le numérique berruyer s'organise surtout autour de la défense et de la formation d'ingénieurs. Le campus de Bourges de l'INSA Centre Val de Loire forme des ingénieurs dont une partie se spécialise en sécurité des systèmes d'information, compétence recherchée par les industriels de l'armement installés autour de la ville. L'IUT de Bourges, composante de l'Université d'Orléans, complète l'offre avec des formations techniques. La ville ne dispose pas d'un grand technopôle numérique : l'essentiel des besoins applicatifs vient des sous-traitants de la défense et des services publics du Cher.",
+    "employers": [
+      { "name": "MBDA (site de Bourges)", "sector": "Défense, systèmes de missiles" },
+      { "name": "KNDS France, ex-Nexter (site de Bourges)", "sector": "Défense, armement terrestre" },
+      { "name": "DGA Techniques terrestres", "sector": "Essais et expertise pour l'armement" },
+      { "name": "Centre hospitalier Jacques-Cœur", "sector": "Santé" },
+      { "name": "Préfecture du Cher", "sector": "Administration de l'État" }
+    ],
+    "fabric": "Bourges concentre un pôle défense rare pour une ville de sa taille : maîtres d'œuvre de l'armement, centre d'essais de la DGA et sous-traitants mécaniques, électroniques ou pyrotechniques qui gravitent autour d'eux. Ce tissu impose des exigences de traçabilité, de qualification et de confidentialité fortes. À côté, la préfecture, l'hôpital et les collectivités du Cher pèsent lourd dans l'emploi, tandis que l'agriculture céréalière du Berry alimente un négoce et des coopératives actifs.",
+    "talentPool": "Le vivier local tient à l'INSA Centre Val de Loire, présent à Bourges et à Blois, et à l'IUT de Bourges rattaché à l'Université d'Orléans. L'École nationale supérieure d'art de Bourges attire aussi des profils créatifs utiles au design d'interface, mais les développeurs expérimentés restent rares sur place.",
+    "industries": [
+      {
+        "industry": "industrie-manufacturing",
+        "strength": "forte",
+        "hook": "Autour des sites MBDA et KNDS France et du centre DGA Techniques terrestres, les sous-traitants berruyers vivent au rythme des dossiers de qualification, des revues de conformité et des exigences de confidentialité ; un outil de suivi de production doit donc tracer chaque lot, chaque non-conformité et rester hébergeable sur une infrastructure maîtrisée.",
+        "entities": ["MBDA", "KNDS France", "DGA Techniques terrestres"]
+      },
+      {
+        "industry": "secteur-public",
+        "strength": "moyenne",
+        "hook": "Préfecture du Cher, Centre hospitalier Jacques-Cœur et collectivités forment un bloc d'employeurs publics dont les projets passent par la commande publique : cahier des clauses techniques, allotissement et réversibilité des données comptent autant que les fonctionnalités dans l'évaluation d'un outil métier.",
+        "entities": ["Préfecture du Cher", "Centre hospitalier Jacques-Cœur"]
+      }
+    ],
+    "costFactor": 0.93,
+    "collaboration": "Depuis Paris, Trinity Studio pilote les projets berruyers à distance et prévoit un déplacement pour les ateliers de cadrage et de recette ; pour les clients soumis à des règles de sécurité défense, les échanges sur site sont planifiés selon leurs procédures d'accès.",
+    "verified": false
+  },
+  {
+    "slug": "blois",
+    "digitalEcosystem": "Blois dispose d'un petit écosystème numérique adossé à l'enseignement supérieur. Le campus blésois de l'INSA Centre Val de Loire, qui intègre l'École de la nature et du paysage, et l'IUT de Blois, rattaché à l'Université de Tours, forment les principaux viviers techniques. La ville accueille chaque automne les Rendez-vous de l'histoire, festival qui fait vivre un tissu d'acteurs culturels et d'édition. Les entreprises cherchant des compétences numériques pointues regardent souvent vers Tours et Orléans, toutes deux à moins d'une heure.",
+    "employers": [
+      { "name": "Centre hospitalier Simone-Veil de Blois", "sector": "Santé" },
+      { "name": "Préfecture de Loir-et-Cher", "sector": "Administration de l'État" },
+      { "name": "Château royal de Blois", "sector": "Patrimoine et tourisme" },
+      { "name": "INSA Centre Val de Loire (campus de Blois)", "sector": "Enseignement supérieur" }
+    ],
+    "fabric": "L'économie blésoise mêle fonctions administratives de chef-lieu, santé, industrie agroalimentaire et tourisme patrimonial. Le château royal ouvre la voie aux visiteurs des châteaux de la Loire, dont Chambord à une quinzaine de kilomètres, ce qui fait vivre hôtels, restaurants et prestataires de loisirs très saisonniers. Le tissu d'entreprises est dominé par des PME et des artisans, avec quelques établissements industriels dans l'agglomération et une tradition chocolatière associée au nom de Poulain.",
+    "talentPool": "L'INSA Centre Val de Loire et l'IUT de Blois de l'Université de Tours alimentent le recrutement technique local. Les profils seniors en développement d’applications web se trouvent plutôt à Tours ou Orléans, ce qui pousse beaucoup d'entreprises blésoises à externaliser ou à recruter à distance.",
+    "industries": [
+      {
+        "industry": "hotellerie-tourisme",
+        "strength": "forte",
+        "hook": "Entre le Château royal de Blois, la Maison de la magie Robert-Houdin et le Domaine national de Chambord tout proche, l'activité touristique est très saisonnière : billetterie, réservation de groupes et gestion du personnel d'été doivent absorber des pics d'affluence sans doubler les équipes administratives.",
+        "entities": ["Château royal de Blois", "Maison de la magie Robert-Houdin", "Domaine national de Chambord"]
+      }
+    ],
+    "costFactor": 0.93,
+    "collaboration": "Blois est à environ une heure et demie de Paris en train : Trinity Studio travaille à distance au quotidien et vient animer sur place les ateliers de découverte, puis la formation des équipes au moment de la mise en production.",
+    "verified": false
+  },
+  {
+    "slug": "chateauroux",
+    "digitalEcosystem": "Châteauroux n'a pas de technopôle numérique identifié ; le numérique local repose sur des entreprises de services informatiques de taille modeste, les directions des systèmes d'information des employeurs publics et l'IUT de l'Indre, composante de l'Université d'Orléans implantée à Châteauroux et Issoudun. Les projets d’application web ambitieux sont souvent confiés à des prestataires de Tours, Orléans, Limoges ou Paris, la ville étant reliée à la capitale par la ligne Paris–Orléans–Limoges–Toulouse et par l'autoroute A20.",
+    "employers": [
+      { "name": "Préfecture de l'Indre", "sector": "Administration de l'État" },
+      { "name": "Centre hospitalier de Châteauroux-Le Blanc", "sector": "Santé" },
+      { "name": "Aéroport de Châteauroux-Centre Marcel-Dassault", "sector": "Transport aérien et fret" },
+      { "name": "Châteauroux Métropole", "sector": "Collectivité territoriale" }
+    ],
+    "fabric": "Chef-lieu de l'Indre, Châteauroux vit largement de l'emploi public, de la santé et du commerce, dans un département rural où l'agriculture et l'élevage structurent l'économie. La position sur l'A20, entre Paris et Limoges, et la présence d'un aéroport à vocation cargo et d'entraînement des équipages soutiennent des activités de logistique. Le tissu privé se compose surtout de PME industrielles et de sous-traitants, rarement dotés d'une équipe informatique interne.",
+    "talentPool": "L'IUT de l'Indre, rattaché à l'Université d'Orléans, forme des techniciens et quelques profils en informatique. Pour des développeurs expérimentés, les employeurs castelroussins recrutent souvent hors du département ou s'appuient sur des prestataires extérieurs.",
+    "industries": [
+      {
+        "industry": "logistique-transport",
+        "strength": "moyenne",
+        "hook": "Avec l'aéroport de Châteauroux-Centre, tourné vers le fret et les vols d'entraînement, et l'autoroute A20 qui traverse l'agglomération, les entreprises de transport et d'entreposage castelroussines ont besoin d'outils de planification capables de coordonner créneaux, quais et tournées sans multiplier les ressaisies.",
+        "entities": ["Aéroport de Châteauroux-Centre Marcel-Dassault", "Autoroute A20"]
+      }
+    ],
+    "costFactor": 0.89,
+    "collaboration": "Trinity Studio suit les projets castelroussins en visioconférence et par démonstrations régulières ; l'équipe se rend dans l'Indre pour les phases où l'observation du terrain compte, comme l'analyse d'un entrepôt ou le démarrage auprès des utilisateurs.",
+    "verified": false
+  },
+  {
+    "slug": "chartres",
+    "digitalEcosystem": "Chartres héberge le siège de la Cosmetic Valley, pôle de compétitivité de la filière parfum-cosmétique, qui anime des programmes d'innovation auxquels participent des acteurs du numérique : traçabilité des ingrédients, réglementation produit, marketing. L'IUT de Chartres, composante de l'Université d'Orléans, forme localement des techniciens. La proximité de l'Île-de-France, à environ une heure de train depuis Paris-Montparnasse, rend la ville attractive pour des prestataires franciliens et pour des salariés qui alternent télétravail et présence sur site.",
+    "employers": [
+      { "name": "Guerlain (site de production de Chartres)", "sector": "Parfums et cosmétiques" },
+      { "name": "Novo Nordisk (site de production de Chartres)", "sector": "Industrie pharmaceutique" },
+      { "name": "Hôpitaux de Chartres", "sector": "Santé" },
+      { "name": "Cosmetic Valley", "sector": "Pôle de compétitivité" },
+      { "name": "Préfecture d'Eure-et-Loir", "sector": "Administration de l'État" }
+    ],
+    "fabric": "L'économie chartraine combine une industrie à forte valeur ajoutée, la cosmétique et la pharmacie, avec l'agriculture céréalière de la Beauce et un tourisme porté par la cathédrale Notre-Dame, inscrite au patrimoine mondial. Les sites industriels travaillent sous contraintes réglementaires fortes, bonnes pratiques de fabrication pour la pharmacie, réglementation cosmétique européenne pour les parfums, ce qui génère une demande en outils de documentation qualité et de traçabilité de lots.",
+    "talentPool": "L'IUT de Chartres de l'Université d'Orléans fournit des techniciens, tandis que les profils d'ingénieurs et de développeurs viennent souvent d'Île-de-France. Le trajet ferroviaire vers Paris facilite le recrutement de profils hybrides, présents quelques jours par semaine.",
+    "industries": [
+      {
+        "industry": "industrie-manufacturing",
+        "strength": "forte",
+        "hook": "Siège de la Cosmetic Valley et site de production de Guerlain, Chartres concentre des ateliers de parfumerie où chaque formule, chaque lot et chaque conditionnement doit être documenté pour le dossier d'information produit ; les outils de production doivent relier nomenclatures, contrôle qualité et exigences réglementaires cosmétiques.",
+        "entities": ["Cosmetic Valley", "Guerlain"]
+      }
+    ],
+    "costFactor": 0.96,
+    "collaboration": "Chartres étant proche de Paris, Trinity Studio combine travail à distance et venues fréquentes : ateliers de conception sur le site du client, puis revues de sprint en visioconférence, avec un passage sur place pour chaque recette majeure.",
+    "verified": false
+  },
+  {
+    "slug": "joue-les-tours",
+    "digitalEcosystem": "Joué-lès-Tours, deuxième commune de la métropole Tours Métropole Val de Loire, n'a pas d'écosystème numérique propre : ses entreprises puisent dans celui de l'agglomération tourangelle. Celui-ci s'appuie sur l'Université de Tours, son école d'ingénieurs Polytech Tours et son IUT, ainsi que sur les centres de recherche liés au CHRU de Tours. Pour une PME jocondienne, parler d'écosystème local revient donc à parler de la métropole, accessible en tramway depuis Joué.",
+    "employers": [
+      { "name": "Ville de Joué-lès-Tours", "sector": "Collectivité territoriale" },
+      { "name": "Tours Métropole Val de Loire", "sector": "Intercommunalité" },
+      { "name": "CHRU de Tours", "sector": "Santé, à l'échelle de la métropole" },
+      { "name": "Université de Tours", "sector": "Enseignement supérieur, à l'échelle de la métropole" }
+    ],
+    "fabric": "Commune résidentielle et commerciale du sud de l'agglomération tourangelle, Joué-lès-Tours accueille des zones d'activités où se côtoient commerces, artisans du bâtiment, PME industrielles et entreprises de services. Son tissu a été marqué par la fermeture de l'usine Michelin au début des années 2010, qui a réduit le poids de la grande industrie. L'économie jocondienne se lit aujourd'hui à l'échelle de la métropole, dont elle partage le bassin d'emploi.",
+    "talentPool": "Les recrutements se font dans le vivier métropolitain : Université de Tours, Polytech Tours pour les ingénieurs, IUT de Tours pour les techniciens. Le tramway relie Joué au centre de Tours, ce qui facilite l'accès des alternants et jeunes diplômés.",
+    "industries": [],
+    "costFactor": 0.94,
+    "collaboration": "Pour une entreprise de Joué-lès-Tours, Trinity Studio fonctionne comme pour le reste de la métropole tourangelle : suivi à distance depuis Paris, à environ une heure de TGV, et ateliers sur place aux moments de cadrage et de déploiement.",
+    "verified": false
+  },
+  {
+    "slug": "dreux",
+    "digitalEcosystem": "Dreux ne possède pas de campus numérique ni de technopôle identifié. Les compétences informatiques locales se trouvent dans les services des collectivités, de l'hôpital et dans quelques entreprises de services de proximité. Les entreprises drouaises se tournent vers Chartres, vers l'ouest francilien, notamment Saint-Quentin-en-Yvelines, ou vers Paris pour leurs projets d’application web. La desserte ferroviaire vers Paris-Montparnasse et la RN12 facilitent ces échanges avec les prestataires franciliens.",
+    "employers": [
+      { "name": "Centre hospitalier Victor-Jousselin de Dreux", "sector": "Santé" },
+      { "name": "Sous-préfecture de Dreux", "sector": "Administration de l'État" },
+      { "name": "Agglo du Pays de Dreux", "sector": "Intercommunalité" },
+      { "name": "Ville de Dreux", "sector": "Collectivité territoriale" }
+    ],
+    "fabric": "Située aux confins de l'Eure-et-Loir, de l'Eure et des Yvelines, Dreux possède une tradition industrielle ancienne, avec des établissements pharmaceutiques, de la mécanique et de la plasturgie dans son bassin, aux côtés de l'emploi public et hospitalier. Le territoire a connu des restructurations industrielles et un taux de chômage supérieur à la moyenne nationale. Les PME locales sont souvent des sous-traitants de donneurs d'ordres franciliens.",
+    "talentPool": "Dreux ne compte pas d'école d'ingénieurs ; les formations supérieures techniques les plus proches se trouvent à Chartres et en Île-de-France. Les entreprises recrutent des techniciens formés localement et complètent par des prestataires extérieurs pour le développement d’applications web.",
+    "industries": [],
+    "costFactor": 0.91,
+    "collaboration": "Dreux étant à portée de train de Paris, Trinity Studio intervient sans difficulté sur place pour les ateliers clés, tandis que la conception et le développement se déroulent à distance avec des démonstrations toutes les deux semaines.",
+    "verified": false
+  },
+  {
+    "slug": "vierzon",
+    "digitalEcosystem": "Vierzon ne dispose pas d'écosystème numérique structuré ; les ressources techniques proches se trouvent à Bourges, à une trentaine de kilomètres, avec l'INSA Centre Val de Loire et l'IUT de Bourges. Pour les PME vierzonnaises, la transformation numérique passe surtout par des prestataires régionaux ou parisiens. L'atout de la ville tient à son accessibilité : nœud autoroutier et ferroviaire au centre de la France, elle permet de réunir facilement des équipes venues de plusieurs régions.",
+    "employers": [
+      { "name": "Centre hospitalier de Vierzon", "sector": "Santé" },
+      { "name": "Sous-préfecture de Vierzon", "sector": "Administration de l'État" },
+      { "name": "Ville de Vierzon", "sector": "Collectivité territoriale" }
+    ],
+    "fabric": "Ancienne ville industrielle, célèbre pour ses tracteurs de la Société française de Vierzon et ses porcelaineries, Vierzon a vu ce passé manufacturier reculer fortement au cours du XXe siècle. Son économie actuelle repose sur les services publics, le commerce, des PME industrielles de sous-traitance et des activités logistiques attirées par la convergence des autoroutes A20, A71 et A85. Le tissu est composé presque uniquement de petites entreprises.",
+    "talentPool": "Sans établissement d'enseignement supérieur majeur sur place, Vierzon s'appuie sur le vivier de Bourges, INSA Centre Val de Loire et IUT, et sur celui d'Orléans ou Tours. Les entreprises recrutent davantage des techniciens que des développeurs.",
+    "industries": [
+      {
+        "industry": "logistique-transport",
+        "strength": "moyenne",
+        "hook": "À la jonction des autoroutes A20, A71 et A85 et au carrefour ferroviaire de la gare de Vierzon, la ville attire entrepôts et transporteurs qui desservent tout le centre de la France ; leurs outils doivent optimiser des tournées multi-régions et partager les disponibilités de quai avec les clients.",
+        "entities": ["Autoroutes A20, A71 et A85", "Gare de Vierzon"]
+      }
+    ],
+    "costFactor": 0.87,
+    "collaboration": "Les projets vierzonnais sont menés à distance par Trinity Studio ; la gare, directement reliée à Paris, permet d'organiser dans la journée un atelier sur place au lancement, puis une session de prise en main au moment de la livraison.",
+    "verified": false
+  },
+  {
+    "slug": "ajaccio",
+    "digitalEcosystem": "Ajaccio concentre une partie des entreprises de services numériques de l'île, portées par la commande des institutions insulaires et par le tourisme. Le principal établissement universitaire corse, l'Università di Corsica Pasquale Paoli, est situé à Corte, au centre de l'île, ce qui limite le vivier technique ajaccien. L'insularité pèse sur les projets : coûts de déplacement, dépendance aux liaisons aériennes et maritimes, et besoin d'outils robustes aux variations saisonnières d'activité.",
+    "employers": [
+      { "name": "Collectivité de Corse", "sector": "Collectivité territoriale" },
+      { "name": "Préfecture de Corse et de la Corse-du-Sud", "sector": "Administration de l'État" },
+      { "name": "Centre hospitalier d'Ajaccio", "sector": "Santé" },
+      { "name": "Air Corsica", "sector": "Transport aérien" },
+      { "name": "Aéroport d'Ajaccio Napoléon-Bonaparte", "sector": "Infrastructure aéroportuaire" }
+    ],
+    "fabric": "Siège de la Collectivité de Corse et préfecture de région, Ajaccio a une économie dominée par l'administration, la santé, le commerce et le tourisme. La saisonnalité est marquée : la population présente et l'activité hôtelière augmentent fortement l'été. Le tissu privé se compose de très petites entreprises et de PME, dans le BTP, la distribution et les services, avec des contraintes logistiques propres à l'insularité, comme l'approvisionnement par bateau.",
+    "talentPool": "L'Università di Corsica, basée à Corte, forme des diplômés en informatique et en gestion, dont une partie s'installe à Ajaccio. Le vivier reste restreint et les profils seniors se recrutent souvent sur le continent ou en travail à distance.",
+    "industries": [
+      {
+        "industry": "hotellerie-tourisme",
+        "strength": "forte",
+        "hook": "Les arrivées par l'aéroport Napoléon-Bonaparte et le port d'Ajaccio font gonfler l'activité chaque été ; hôtels, loueurs et prestataires d'excursions doivent gérer des réservations concentrées sur quelques mois, avec des équipes saisonnières à former vite et des tarifs qui varient selon les rotations aériennes et maritimes.",
+        "entities": ["Aéroport d'Ajaccio Napoléon-Bonaparte", "Port d'Ajaccio", "Air Corsica"]
+      },
+      {
+        "industry": "secteur-public",
+        "strength": "moyenne",
+        "hook": "Collectivité de Corse et préfecture de région font d'Ajaccio un centre de décision administrative ; leurs outils métier doivent gérer des compétences spécifiques au statut de l'île, comme les transports ou la continuité territoriale, et s'intégrer à des marchés publics exigeants.",
+        "entities": ["Collectivité de Corse", "Préfecture de Corse"]
+      }
+    ],
+    "costFactor": 0.95,
+    "collaboration": "Trinity Studio travaille avec Ajaccio essentiellement à distance ; les ateliers décisifs se tiennent sur place grâce à la liaison aérienne directe avec Paris, en regroupant plusieurs sessions sur un même déplacement pour limiter les coûts.",
+    "verified": false
+  },
+  {
+    "slug": "strasbourg",
+    "digitalEcosystem": "Strasbourg associe institutions européennes, université de recherche et pôles de santé. L'Université de Strasbourg, Télécom Physique Strasbourg et l'INSA Strasbourg forment des ingénieurs, tandis que l'IRCAD, installé aux Hôpitaux universitaires, fait de la ville une référence de la chirurgie guidée par l'image. Le Parc d'innovation d'Illkirch accueille laboratoires et entreprises de biotechnologie, et le pôle BioValley France anime la filière santé. Le Crédit Mutuel et sa filiale informatique Euro-Information y emploient d'importantes équipes techniques.",
+    "employers": [
+      { "name": "Parlement européen (siège)", "sector": "Institution européenne" },
+      { "name": "Conseil de l'Europe", "sector": "Organisation internationale" },
+      { "name": "Hôpitaux universitaires de Strasbourg", "sector": "Santé" },
+      { "name": "Université de Strasbourg", "sector": "Enseignement supérieur et recherche" },
+      { "name": "Crédit Mutuel Alliance Fédérale", "sector": "Banque et assurance" },
+      { "name": "Eurométropole de Strasbourg", "sector": "Collectivité territoriale" }
+    ],
+    "fabric": "Capitale européenne et première ville du Grand Est, Strasbourg a une économie tertiaire forte : institutions européennes et internationales, banque mutualiste, santé et recherche. Le port autonome sur le Rhin en fait une plateforme fluviale majeure, et l'agglomération conserve une industrie diversifiée, brasserie à Schiltigheim, pharmacie au sud de l'Eurométropole. La frontière allemande crée un marché transfrontalier où les entreprises doivent gérer deux langues, deux droits et deux fiscalités.",
+    "talentPool": "L'Université de Strasbourg, l'INSA Strasbourg, Télécom Physique Strasbourg, l'ECAM Strasbourg-Europe et l'EM Strasbourg forment un vivier large ; l'Institut national du service public y est aussi installé. La concurrence des employeurs allemands et suisses tend les recrutements de profils bilingues.",
+    "industries": [
+      {
+        "industry": "secteur-public",
+        "strength": "forte",
+        "hook": "Parlement européen, Conseil de l'Europe et Cour européenne des droits de l'homme créent autour d'eux un écosystème de prestataires, de représentations et d'ONG qui travaillent en plusieurs langues ; les outils documentaires et de gestion de dossiers doivent y gérer le multilinguisme et des circuits de validation formalisés.",
+        "entities": ["Parlement européen", "Conseil de l'Europe", "Cour européenne des droits de l'homme"]
+      },
+      {
+        "industry": "finance-assurance",
+        "strength": "forte",
+        "hook": "Le siège de Crédit Mutuel Alliance Fédérale et sa filiale informatique Euro-Information font de Strasbourg un centre bancaire et technologique ; les courtiers, mutuelles et sociétés de services qui gravitent autour attendent des outils robustes en conformité, en piste d'audit et en interfaçage avec les systèmes bancaires.",
+        "entities": ["Crédit Mutuel Alliance Fédérale", "Euro-Information"]
+      },
+      {
+        "industry": "sante-cliniques",
+        "strength": "forte",
+        "hook": "Les Hôpitaux universitaires de Strasbourg et l'IRCAD, spécialisé dans la chirurgie mini-invasive et guidée par l'image, entraînent start-up medtech et prestataires de santé ; leurs outils doivent traiter données de santé, hébergement certifié HDS et interopérabilité avec les systèmes hospitaliers.",
+        "entities": ["Hôpitaux universitaires de Strasbourg", "IRCAD"]
+      },
+      {
+        "industry": "pharma-biotech",
+        "strength": "moyenne",
+        "hook": "Le Parc d'innovation d'Illkirch, le pôle BioValley France et le site de production de Lilly à Fegersheim structurent une filière où laboratoires et sous-traitants ont besoin de cahiers de laboratoire électroniques, de suivi d'essais et de systèmes validés selon les bonnes pratiques.",
+        "entities": ["Parc d'innovation d'Illkirch", "BioValley France", "Lilly (Fegersheim)"]
+      }
+    ],
+    "costFactor": 1.03,
+    "collaboration": "Strasbourg est à moins de deux heures de Paris en TGV : Trinity Studio y mène les ateliers de conception en présentiel, puis poursuit le développement à distance ; pour les clients transfrontaliers, la documentation peut être préparée en français et en anglais.",
+    "verified": false
+  },
+  {
+    "slug": "reims",
+    "digitalEcosystem": "L'écosystème numérique rémois s'appuie sur l'Université de Reims Champagne-Ardenne et son école d'ingénieurs ESIReims, sur NEOMA Business School et sur le campus de Sciences Po consacré aux relations euro-américaines et africaines. La proximité de Paris, à environ quarante-cinq minutes en TGV, favorise les allers-retours de prestataires et de salariés. Les maisons de champagne et les acteurs de la bioéconomie génèrent une demande en outils de traçabilité, de gestion des stocks en cave et de commerce export.",
+    "employers": [
+      { "name": "CHU de Reims", "sector": "Santé" },
+      { "name": "Université de Reims Champagne-Ardenne", "sector": "Enseignement supérieur et recherche" },
+      { "name": "Veuve Clicquot", "sector": "Vins de Champagne" },
+      { "name": "Taittinger", "sector": "Vins de Champagne" },
+      { "name": "Grand Reims", "sector": "Intercommunalité" }
+    ],
+    "fabric": "Reims est la capitale économique du champagne : de grandes maisons y ont leur siège et leurs crayères, entourées de fournisseurs de bouteilles, bouchons, étiquettes et logistique export. L'agriculture de la Marne nourrit aussi une industrie agroalimentaire et une bioéconomie actives. Le tourisme patrimonial, la santé et l'enseignement supérieur complètent un tissu de PME et d'ETI tourné à la fois vers Paris et vers l'international.",
+    "talentPool": "L'Université de Reims Champagne-Ardenne, l'ESIReims, NEOMA Business School et Sciences Po Reims alimentent un vivier varié. La proximité de Paris attire des profils qui s'installent à Reims tout en conservant des liens avec la capitale.",
+    "industries": [
+      {
+        "industry": "agroalimentaire",
+        "strength": "forte",
+        "hook": "Veuve Clicquot, Taittinger, Ruinart, Pommery ou Louis Roederer gèrent à Reims des stocks vieillissant plusieurs années en crayères ; les outils de la filière doivent suivre les assemblages, les millésimes, les droits d'accises et les expéditions vers des dizaines de pays.",
+        "entities": ["Veuve Clicquot", "Taittinger", "Ruinart", "Pommery", "Louis Roederer"]
+      },
+      {
+        "industry": "hotellerie-tourisme",
+        "strength": "moyenne",
+        "hook": "La cathédrale Notre-Dame, le palais du Tau et la basilique Saint-Remi, inscrits au patrimoine mondial, ainsi que les visites de caves attirent un tourisme de courte durée depuis Paris ; hôtels et maisons de champagne doivent coordonner réservations de visites, dégustations et ventes à la boutique.",
+        "entities": ["Cathédrale Notre-Dame de Reims", "Palais du Tau", "Basilique Saint-Remi"]
+      },
+      {
+        "industry": "sante-cliniques",
+        "strength": "moyenne",
+        "hook": "Le CHU de Reims et l'Institut Godinot, centre de lutte contre le cancer, structurent l'offre de soins de la Marne ; cabinets, laboratoires et structures de soins voisins ont besoin d'outils interopérables avec les systèmes hospitaliers et hébergés selon la certification HDS.",
+        "entities": ["CHU de Reims", "Institut Godinot"]
+      }
+    ],
+    "costFactor": 0.97,
+    "collaboration": "Reims étant à trois quarts d'heure de Paris en TGV, Trinity Studio peut organiser des ateliers en présentiel dans la journée à chaque étape importante, tout en conduisant le développement et les points hebdomadaires à distance.",
+    "verified": false
+  }
+]

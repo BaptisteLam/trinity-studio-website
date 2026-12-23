@@ -1,0 +1,632 @@
+[
+ {
+  "slug": "excel",
+  "name": "Excel",
+  "kind": "tableur",
+  "signals": "Le classeur central compte plusieurs dizaines d'onglets, une seule personne comprend les formules, et deux collègues ne peuvent pas le modifier en même temps sans créer de versions concurrentes. Les chiffres du lundi ne correspondent plus à ceux du vendredi, les relances se perdent dans les cellules colorées, et chaque nouvelle recrue met des semaines à oser y toucher. Quand le fichier pilote la facturation, le planning ou les stocks, il est temps de passer à un outil.",
+  "problems": [
+   "Les copies du fichier circulent par e-mail et personne ne sait laquelle fait foi pour la facturation du mois.",
+   "Une formule écrasée par erreur fausse les totaux pendant des semaines avant que quelqu'un ne s'en aperçoive.",
+   "Aucun historique fiable : impossible de savoir qui a modifié un prix, une quantité ou une date de livraison.",
+   "Le fichier ralentit au-delà de quelques dizaines de milliers de lignes et plante pendant les clôtures."
+  ],
+  "steps": [
+   {
+    "title": "Cartographier les onglets et formules",
+    "text": "Recenser chaque onglet, ce qu'il calcule, qui le remplit et qui le lit. Les règles cachées dans les formules deviennent la liste des règles métier du futur outil."
+   },
+   {
+    "title": "Nettoyer les données de référence",
+    "text": "Dédoublonner clients, articles et fournisseurs, harmoniser les libellés et les formats de date. C'est l'étape la plus longue, et celle qui conditionne la qualité de la reprise."
+   },
+   {
+    "title": "Construire le premier module",
+    "text": "Développer d'abord le flux qui fait le plus souffrir, souvent la saisie partagée ou le suivi des commandes, avec des droits par profil et un historique des modifications."
+   },
+   {
+    "title": "Reprendre les données et vérifier les totaux",
+    "text": "Importer les lignes nettoyées, puis comparer les totaux du nouvel outil avec ceux du classeur sur plusieurs mois. Chaque écart est expliqué avant d'aller plus loin."
+   },
+   {
+    "title": "Basculer et garder les exports",
+    "text": "Fixer une date de bascule, passer le classeur en lecture seule, et conserver un export Excel des tableaux dont la direction a l'habitude pour ses analyses."
+   }
+  ],
+  "dataExtraction": "Les classeurs s'exportent sans difficulté en CSV, onglet par onglet. Le vrai travail porte sur les cellules fusionnées, les sous-totaux insérés au milieu des données, les commentaires et les couleurs qui portent une information, à transformer en champs explicites.",
+  "risks": [
+   "Des règles de calcul connues d'une seule personne disparaissent si elles ne sont pas documentées avant la bascule.",
+   "Une période de double saisie trop longue décourage les équipes et ressuscite le fichier.",
+   "Reprendre l'historique complet sans le nettoyer transporte les erreurs dans le nouvel outil."
+  ],
+  "effortWeeks": {
+   "min": 3,
+   "max": 6
+  },
+  "relatedSolutions": [
+   "application-metier",
+   "application-gestion-commerciale",
+   "dashboard-bi"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on garder Excel pour les analyses après la migration ?",
+    "a": "Oui. Le nouvel outil devient la source de vérité pour la saisie, mais il peut produire des exports Excel ou alimenter un classeur connecté. La direction garde ses tableaux habituels, avec des chiffres enfin à jour et identiques pour tout le monde."
+   },
+   {
+    "q": "Combien de temps dure la migration d'un fichier Excel ?",
+    "a": "Comptez trois à six semaines pour la reprise des données, menée en parallèle du développement. Le nettoyage des listes de clients et d'articles représente souvent la moitié de ce temps."
+   },
+   {
+    "q": "Faut-il tout migrer d'un coup ?",
+    "a": "Non. On commence par le flux le plus critique, on vérifie les totaux, puis on ajoute les autres onglets lot par lot. Le classeur reste consultable en lecture seule pendant la transition."
+   }
+  ]
+ },
+ {
+  "slug": "google-sheets",
+  "name": "Google Sheets",
+  "kind": "tableur",
+  "signals": "La feuille partagée est devenue l'outil de travail de toute l'équipe : commandes, planning, suivi des dossiers. Les modifications simultanées fonctionnent, mais les lignes supprimées par erreur, les filtres qui masquent des données à tout le monde et les scripts ajoutés au fil de l'eau rendent l'ensemble fragile. Quand des clients ou des partenaires y accèdent, la gestion des droits devient un risque réel pour vos données.",
+  "problems": [
+   "Un filtre ou un tri appliqué par un collègue change la vue de tout le monde au milieu d'une saisie.",
+   "Les droits se gèrent par fichier entier : impossible de montrer une ligne à un client sans lui ouvrir le reste.",
+   "Les scripts d'automatisation écrits par un ancien collaborateur cassent sans prévenir et personne ne sait les réparer.",
+   "Les formules d'import entre feuilles atteignent les limites de l'outil et rendent les calculs très lents."
+  ],
+  "steps": [
+   {
+    "title": "Inventorier feuilles, scripts et partages",
+    "text": "Lister les feuilles, les scripts associés, les formulaires qui les alimentent et les personnes qui y ont accès. Ce recensement révèle souvent des usages oubliés."
+   },
+   {
+    "title": "Définir le modèle de données",
+    "text": "Transformer les colonnes en objets métier reliés entre eux, par exemple clients, dossiers et interventions, avec des statuts clairs et des champs obligatoires."
+   },
+   {
+    "title": "Développer les écrans par profil",
+    "text": "Chaque profil voit uniquement ce qui le concerne : l'équipe interne, les managers, et le cas échéant les clients ou partenaires via un accès dédié."
+   },
+   {
+    "title": "Reprendre les données par l'API",
+    "text": "Lire les feuilles par l'API de Google, transformer les lignes, et importer dans la base du nouvel outil. Un rapport liste chaque ligne rejetée et sa raison."
+   },
+   {
+    "title": "Remplacer les scripts et basculer",
+    "text": "Réécrire les automatisations utiles dans l'outil, désactiver les anciens scripts, puis passer les feuilles en lecture seule à la date de bascule convenue."
+   }
+  ],
+  "dataExtraction": "Les feuilles se lisent par l'API Google Sheets ou s'exportent en CSV. Il faut aussi récupérer les scripts Apps Script et les formulaires reliés, qui contiennent des règles métier, ainsi que l'historique des versions si une piste d'audit est nécessaire.",
+  "risks": [
+   "Des formulaires externes continuent d'écrire dans l'ancienne feuille après la bascule si on oublie de les rediriger.",
+   "Les règles cachées dans les scripts sont perdues si on se contente de migrer les données.",
+   "Des partages anciens laissent des personnes extérieures avec un accès à des données sensibles."
+  ],
+  "effortWeeks": {
+   "min": 3,
+   "max": 5
+  },
+  "relatedSolutions": [
+   "application-metier",
+   "outil-automatisation-metier",
+   "portail-client-b2b"
+  ],
+  "questions": [
+   {
+    "q": "Le nouvel outil peut-il rester connecté à Google Workspace ?",
+    "a": "Oui. La connexion avec les comptes Google de l'entreprise, l'agenda ou le stockage de fichiers se met en place par les API de Google. Les utilisateurs gardent leurs identifiants et retrouvent leurs documents."
+   },
+   {
+    "q": "Que deviennent nos scripts Apps Script ?",
+    "a": "Ceux qui portent une règle utile sont réécrits dans le nouvel outil, testés et documentés. Les autres sont supprimés. L'inventaire initial évite de découvrir un script oublié après la bascule."
+   },
+   {
+    "q": "Vos clients pourront-ils suivre leurs propres dossiers ?",
+    "a": "Oui, avec un accès personnel qui ne montre que leurs propres dossiers. C'est l'une des raisons les plus fréquentes de quitter une feuille partagée."
+   }
+  ]
+ },
+ {
+  "slug": "microsoft-access",
+  "name": "Access",
+  "kind": "application-vieillissante",
+  "signals": "La base Access a été conçue il y a quinze ans par un collaborateur passionné. Elle fonctionne encore, mais uniquement sur certains postes Windows, avec un fichier sur un partage réseau qui se corrompt de temps en temps. Le télétravail est impossible sans bureau à distance, les macros VBA font peur à tout le monde, et l'auteur est parti. Chaque mise à jour d'Office devient une source d'inquiétude pour l'équipe.",
+  "problems": [
+   "Le fichier de base partagé sur le réseau se corrompt et oblige à restaurer une sauvegarde de la veille.",
+   "Impossible d'utiliser l'application depuis un téléphone, une tablette ou un poste hors du réseau de l'entreprise.",
+   "Le code VBA n'est ni documenté ni versionné, et plus personne ne sait le modifier sans risque.",
+   "Plusieurs utilisateurs simultanés provoquent des verrous et des lenteurs pendant les périodes chargées."
+  ],
+  "steps": [
+   {
+    "title": "Auditer tables, requêtes et macros",
+    "text": "Extraire le schéma des tables, la liste des requêtes, formulaires, états et modules VBA. Chaque élément est classé : à reprendre, à simplifier ou à abandonner."
+   },
+   {
+    "title": "Reconstruire le modèle de données",
+    "text": "Reprendre les tables dans une base relationnelle serveur, en corrigeant les clés manquantes et les champs mal typés hérités de l'ancienne conception."
+   },
+   {
+    "title": "Redévelopper les écrans prioritaires",
+    "text": "Transformer les formulaires les plus utilisés en écrans web accessibles partout, avec des droits par utilisateur à la place du mot de passe unique."
+   },
+   {
+    "title": "Migrer les données et comparer",
+    "text": "Transférer les tables par ODBC, puis comparer les états imprimés de l'ancien outil avec ceux du nouveau sur des cas réels choisis avec les utilisateurs."
+   },
+   {
+    "title": "Basculer et archiver le fichier",
+    "text": "Après validation, archiver la base Access en lecture seule et garder une copie complète, pour consulter un ancien dossier si besoin."
+   }
+  ],
+  "dataExtraction": "Les tables Access se lisent par ODBC ou s'exportent table par table. Les données migrent facilement ; ce sont les requêtes, les états et le code VBA qui contiennent la logique métier et demandent une analyse attentive avant de les réécrire.",
+  "risks": [
+   "Des calculs réalisés dans les états imprimés passent inaperçus et manquent dans le nouvel outil.",
+   "Des tables liées à d'autres fichiers Access ou Excel sont découvertes tardivement pendant la reprise.",
+   "Les utilisateurs habitués aux raccourcis de l'ancien formulaire perdent du temps les premières semaines."
+  ],
+  "effortWeeks": {
+   "min": 4,
+   "max": 8
+  },
+  "relatedSolutions": [
+   "application-metier",
+   "application-gestion-metier",
+   "erp-sur-mesure"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on récupérer toutes les données d'une base Access ?",
+    "a": "Oui, les tables se lisent intégralement par ODBC. La reprise sert aussi à corriger les doublons et les champs mal remplis accumulés au fil des années."
+   },
+   {
+    "q": "Faut-il garder Access pendant la transition ?",
+    "a": "Pendant quelques semaines, en lecture seule ou en parallèle sur un périmètre réduit. Une double saisie longue est à éviter : elle épuise les équipes et crée des écarts."
+   },
+   {
+    "q": "Le nouvel outil fonctionnera-t-il en télétravail ?",
+    "a": "Oui. Une application web hébergée en France fonctionne depuis n'importe quel navigateur, sur ordinateur, tablette ou téléphone, avec une connexion sécurisée par utilisateur."
+   }
+  ]
+ },
+ {
+  "slug": "papier-email",
+  "name": "la gestion papier et e-mail",
+  "kind": "papier-email",
+  "signals": "Les demandes arrivent par e-mail, sont imprimées, annotées à la main puis rangées dans des pochettes. Pour savoir où en est un dossier, il faut appeler la personne qui l'a sur son bureau. Les clients relancent parce qu'ils n'ont pas de réponse, les pièces se perdent entre deux services, et le moindre contrôle demande des heures de recherche. Ce mode de travail ne tient plus quand l'activité grandit ou quand une personne clé s'absente.",
+  "problems": [
+   "Un dossier en cours est introuvable dès que la personne qui le suit est absente ou en congé.",
+   "Les pièces jointes importantes restent enfouies dans des boîtes de réception individuelles impossibles à partager.",
+   "Aucun délai de traitement n'est mesuré, donc les retards ne sont visibles qu'à la réclamation du client.",
+   "La ressaisie des mêmes informations sur plusieurs documents multiplie les erreurs et le temps perdu."
+  ],
+  "steps": [
+   {
+    "title": "Suivre le parcours d'un dossier",
+    "text": "Observer le trajet réel d'une demande, de l'e-mail d'arrivée au classement final, et noter chaque étape, chaque validation et chaque document produit."
+   },
+   {
+    "title": "Définir statuts et responsabilités",
+    "text": "Traduire ce parcours en statuts clairs, avec un responsable et un délai cible par étape, pour que chacun sache ce qu'il doit traiter aujourd'hui."
+   },
+   {
+    "title": "Créer le circuit numérique",
+    "text": "Développer la réception des demandes par formulaire ou adresse dédiée, la pièce jointe rattachée au dossier, les validations et les notifications automatiques."
+   },
+   {
+    "title": "Numériser les dossiers en cours",
+    "text": "Scanner et rattacher les dossiers actifs, sans chercher à reprendre toutes les archives : les dossiers clos restent consultables là où ils sont rangés."
+   },
+   {
+    "title": "Former et mesurer les délais",
+    "text": "Former chaque service sur son écran, puis suivre les délais de traitement dès la première semaine pour corriger les étapes qui bloquent encore."
+   }
+  ],
+  "dataExtraction": "Il y a peu de données structurées à extraire : on reprend les dossiers en cours par numérisation et saisie des informations clés, et l'on importe éventuellement les contacts depuis la messagerie ou un carnet d'adresses existant.",
+  "risks": [
+   "Vouloir numériser toutes les archives historiques retarde le projet sans apporter de gain au quotidien.",
+   "Un circuit numérique qui copie exactement le papier conserve des validations devenues inutiles.",
+   "Un service qui continue en parallèle par e-mail crée des dossiers invisibles dans le nouvel outil."
+  ],
+  "effortWeeks": {
+   "min": 3,
+   "max": 5
+  },
+  "relatedSolutions": [
+   "outil-automatisation-metier",
+   "gestion-documentaire-ged",
+   "portail-client-b2b"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il numériser toutes nos archives papier ?",
+    "a": "Rarement. On numérise les dossiers en cours et ceux consultés souvent. Les archives anciennes restent rangées, éventuellement indexées, ce qui évite des semaines de scan sans valeur ajoutée."
+   },
+   {
+    "q": "Les clients peuvent-ils déposer leurs documents en ligne ?",
+    "a": "Oui, par un formulaire ou un espace client. Les pièces arrivent rattachées au bon dossier, avec un accusé de réception automatique, au lieu de se perdre dans une boîte e-mail."
+   },
+   {
+    "q": "Combien coûte la sortie du papier pour une PME ?",
+    "a": "L'outil de suivi des dossiers coûte en général 5 000 à 12 000 € selon le nombre d'étapes et de services, et la reprise des dossiers en cours quelques milliers d'euros de plus."
+   }
+  ]
+ },
+ {
+  "slug": "windev",
+  "name": "une application WinDev",
+  "kind": "application-vieillissante",
+  "signals": "L'outil de gestion a été développé en WinDev par un prestataire local, il y a de nombreuses années. Il fait le travail, mais il ne s'installe que sur des postes Windows, la base HFSQL vit sur un serveur dans un placard, et le développeur d'origine répond de moins en moins. Chaque demande d'évolution coûte cher et prend des mois. Ouvrir l'outil aux commerciaux en déplacement ou aux clients semble impossible.",
+  "problems": [
+   "L'application web dépend d'un seul développeur, dont la disponibilité et les tarifs dictent toute évolution.",
+   "L'installation sur chaque poste Windows complique l'arrivée d'un nouveau collaborateur ou le changement de matériel.",
+   "Le serveur local n'a ni supervision ni sauvegarde testée, et une panne arrête toute l'entreprise.",
+   "Aucun accès mobile ou web pour les commerciaux, techniciens ou clients qui en auraient besoin."
+  ],
+  "steps": [
+   {
+    "title": "Récupérer sources et accès",
+    "text": "Demander au prestataire les sources du projet, l'analyse et les accès à la base HFSQL, puis vérifier ce qui est effectivement livré et exploitable."
+   },
+   {
+    "title": "Cartographier les fonctions utilisées",
+    "text": "Avec les utilisateurs, lister les fenêtres et traitements vraiment utilisés. Une part importante des menus d'un vieux outil ne sert plus du tout."
+   },
+   {
+    "title": "Reconstruire le cœur en web",
+    "text": "Redévelopper le cœur métier en application web, avec une base relationnelle hébergée en France, des droits par profil et des sauvegardes testées."
+   },
+   {
+    "title": "Transférer la base HFSQL",
+    "text": "Lire les fichiers HFSQL avec le pilote fourni par l'éditeur, transformer les données vers le nouveau modèle, puis comparer les états clés sur des cas réels."
+   },
+   {
+    "title": "Basculer par service",
+    "text": "Basculer service par service ou site par site, en gardant l'ancien outil consultable quelques mois pour retrouver un historique ancien."
+   }
+  ],
+  "dataExtraction": "La base HFSQL se lit avec les pilotes ODBC ou OLE DB fournis par l'éditeur, ou par un export depuis l'application web lui-même. Sans les sources, la logique métier se reconstitue à partir des écrans, des états et des entretiens avec les utilisateurs.",
+  "risks": [
+   "Le prestataire d'origine ne livre pas les sources, ce qui oblige à reconstituer la logique depuis les écrans.",
+   "Des traitements de nuit ou des exports automatiques tournant sur le serveur local sont oubliés.",
+   "Les formats propres à HFSQL, notamment les dates et mémos, demandent une conversion vérifiée champ par champ."
+  ],
+  "effortWeeks": {
+   "min": 4,
+   "max": 8
+  },
+  "relatedSolutions": [
+   "application-gestion-metier",
+   "erp-sur-mesure",
+   "application-gestion-commerciale"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on migrer une application WinDev sans les sources ?",
+    "a": "Oui. Les données restent lisibles par les pilotes de la base HFSQL, et la logique se reconstitue à partir des écrans, des états imprimés et des entretiens avec les utilisateurs. Cela prend un peu plus de temps d'analyse."
+   },
+   {
+    "q": "Pourquoi ne pas simplement faire évoluer l'application WinDev ?",
+    "a": "C'est possible à court terme, mais la dépendance à un seul développeur et l'installation sur postes Windows restent. Une application web standard se reprend facilement par n'importe quelle équipe."
+   },
+   {
+    "q": "Combien de temps dure la migration ?",
+    "a": "Quatre à huit semaines pour la reprise des données, en parallèle du développement du nouvel outil. La bascule se fait ensuite service par service."
+   }
+  ]
+ },
+ {
+  "slug": "airtable",
+  "name": "Airtable",
+  "kind": "no-code-limite",
+  "signals": "La base Airtable a permis de démarrer vite et de structurer l'activité sans développeur. Puis les tables se sont multipliées, les automatisations se déclenchent dans tous les sens, et la facture augmente avec chaque nouvel utilisateur. Les limites d'enregistrements par base approchent, les interfaces ne permettent pas le parcours dont vos clients ont besoin, et les données sensibles sont stockées hors de l'Union européenne sans que personne l'ait vraiment décidé.",
+  "problems": [
+   "Le coût par utilisateur grimpe à chaque recrutement, alors que la plupart ne font que consulter.",
+   "Les limites d'enregistrements et d'automatisations du forfait obligent à archiver ou à scinder les bases.",
+   "Les interfaces ne permettent pas de proposer un vrai parcours client, avec une identité visuelle propre.",
+   "Des automatisations enchaînées sans documentation produisent des effets de bord difficiles à diagnostiquer."
+  ],
+  "steps": [
+   {
+    "title": "Exporter le schéma des bases",
+    "text": "Lister tables, champs, liens, vues et automatisations par l'API d'Airtable, pour disposer d'une carte complète de ce qui existe réellement aujourd'hui."
+   },
+   {
+    "title": "Simplifier le modèle de données",
+    "text": "Supprimer les champs morts, fusionner les tables redondantes et transformer les champs de calcul en règles explicites dans le nouvel outil."
+   },
+   {
+    "title": "Réécrire les automatisations utiles",
+    "text": "Chaque automatisation conservée devient un traitement documenté et testé, avec une gestion des erreurs et une alerte en cas d'échec."
+   },
+   {
+    "title": "Migrer les enregistrements par lots",
+    "text": "Lire les enregistrements par l'API, en respectant ses limites de débit, transformer les liens entre tables et importer les pièces jointes dans le stockage du nouvel outil."
+   },
+   {
+    "title": "Basculer et fermer les accès",
+    "text": "Après vérification des volumes et des liens, passer les bases en lecture seule, puis réduire le forfait et fermer les accès inutiles."
+   }
+  ],
+  "dataExtraction": "L'API d'Airtable donne accès aux enregistrements, aux champs et aux pièces jointes, avec une limite de débit par base. Les exports CSV par vue sont possibles, mais ils aplatissent les liens entre tables, qu'il faut alors reconstituer.",
+  "risks": [
+   "Les URL des pièces jointes Airtable expirent : il faut les télécharger pendant la reprise, pas après.",
+   "Des automatisations externes branchées sur Airtable continuent de tourner si on oublie de les couper.",
+   "Un modèle reproduit à l'identique garde la complexité accumulée pendant les années de bricolage."
+  ],
+  "effortWeeks": {
+   "min": 3,
+   "max": 6
+  },
+  "relatedSolutions": [
+   "application-metier",
+   "crm-b2b-sur-mesure",
+   "portail-client-b2b"
+  ],
+  "questions": [
+   {
+    "q": "Pourquoi quitter Airtable si l'outil fonctionne ?",
+    "a": "Quand le coût par utilisateur, les limites d'enregistrements ou le besoin d'un vrai parcours client deviennent bloquants. Tant qu'Airtable suffit et reste abordable, il n'y a pas d'urgence à migrer."
+   },
+   {
+    "q": "Peut-on récupérer les pièces jointes ?",
+    "a": "Oui, par l'API, en les téléchargeant pendant la reprise. Les liens fournis par Airtable expirent après quelques heures, il ne faut donc pas se contenter de copier les adresses."
+   },
+   {
+    "q": "Le sur-mesure est-il plus cher qu'Airtable ?",
+    "a": "Le développement représente un investissement de départ, sans coût par utilisateur ensuite. Au-delà de quelques dizaines d'utilisateurs, le coût cumulé sur trois ans est souvent plus faible."
+   }
+  ]
+ },
+ {
+  "slug": "bubble",
+  "name": "Bubble",
+  "kind": "no-code-limite",
+  "signals": "L'application Bubble a servi à lancer le produit et à trouver les premiers clients. Aujourd'hui, les pages se chargent lentement, chaque nouvelle fonction demande des contournements, et le coût de la plateforme suit la consommation. Les investisseurs ou les clients grands comptes posent des questions sur l'hébergement, la sécurité et la propriété du code auxquelles il est difficile de répondre. La croissance du produit dépend désormais des limites d'un outil que vous ne maîtrisez pas.",
+  "problems": [
+   "Les temps de chargement augmentent avec le volume de données et dégradent l'expérience des utilisateurs.",
+   "La logique de l'application ne s'exporte pas : elle reste prisonnière de l'éditeur visuel de la plateforme.",
+   "Le coût de la plateforme varie avec la consommation et devient difficile à prévoir quand l'usage grandit.",
+   "Les questionnaires de sécurité des grands comptes demandent des garanties que la plateforme ne permet pas de fournir."
+  ],
+  "steps": [
+   {
+    "title": "Documenter les parcours et workflows",
+    "text": "Recenser les pages, les types de données, les workflows et les plugins, puis décrire chaque parcours utilisateur qui génère de la valeur aujourd'hui."
+   },
+   {
+    "title": "Choisir l'architecture cible",
+    "text": "Définir une stack standard et une base relationnelle, avec un modèle de données propre et l'isolation des clients prévue dès le départ."
+   },
+   {
+    "title": "Reconstruire les fonctions clés",
+    "text": "Redévelopper en priorité l'inscription, le parcours principal et la facturation, en gardant une interface proche pour ne pas perturber les clients existants."
+   },
+   {
+    "title": "Migrer utilisateurs et données",
+    "text": "Exporter les types de données par l'API de données ou en CSV, importer les comptes et organiser la réinitialisation des mots de passe au premier accès."
+   },
+   {
+    "title": "Basculer le domaine sans coupure",
+    "text": "Préparer la bascule du nom de domaine, prévenir les clients, puis surveiller les erreurs et les retours pendant les premiers jours."
+   }
+  ],
+  "dataExtraction": "Les données se récupèrent par l'API de données de Bubble ou par export CSV de chaque type. Les mots de passe ne sont pas exportables : les utilisateurs les redéfinissent au premier accès. Les workflows doivent être redécrits puis réécrits.",
+  "risks": [
+   "L'oubli d'un workflow secondaire, comme un e-mail automatique, est découvert par les clients après la bascule.",
+   "La réinitialisation des mots de passe, si elle est mal annoncée, fait chuter les connexions les premiers jours.",
+   "Vouloir ajouter de nombreuses fonctions pendant la migration retarde la sortie et multiplie les risques."
+  ],
+  "effortWeeks": {
+   "min": 4,
+   "max": 8
+  },
+  "relatedSolutions": [
+   "saas-startup",
+   "plateforme-saas-abonnement",
+   "marketplace-sur-mesure"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on exporter le code d'une application Bubble ?",
+    "a": "Non. Les données s'exportent, mais la logique reste dans l'éditeur de la plateforme. La migration consiste à réécrire l'application dans une technologie standard dont vous possédez le code source."
+   },
+   {
+    "q": "Les utilisateurs devront-ils recréer leur compte ?",
+    "a": "Non, les comptes sont importés. En revanche, les mots de passe ne sont pas exportables : chaque utilisateur définit un nouveau mot de passe à sa première connexion, par un lien envoyé par e-mail."
+   },
+   {
+    "q": "Quand faut-il quitter Bubble ?",
+    "a": "Quand les performances, le coût ou les exigences des clients freinent la croissance. Pour un produit encore à la recherche de ses premiers clients, rester sur Bubble est souvent le bon choix."
+   }
+  ]
+ },
+ {
+  "slug": "application-maison-obsolete",
+  "name": "un outil maison obsolète",
+  "kind": "application-vieillissante",
+  "signals": "Un outil développé en interne il y a dix ou quinze ans fait tourner une partie essentielle de l'activité. Il repose sur un langage ou un framework qui n'est plus maintenu, sur un serveur qu'on n'ose pas mettre à jour, et sur la mémoire d'un ou deux collaborateurs. Les failles de sécurité ne sont plus corrigées, les navigateurs récents affichent mal certains écrans, et chaque modification fait craindre une panne.",
+  "problems": [
+   "Les composants techniques ne reçoivent plus de correctifs de sécurité et exposent les données de l'entreprise.",
+   "Le serveur ne peut pas être mis à jour sans risquer de casser l'application qui tourne dessus.",
+   "Le savoir est concentré sur une ou deux personnes, sans documentation exploitable par un nouvel arrivant.",
+   "Chaque évolution demandée par le métier prend des mois, faute de tests et de compréhension du code."
+  ],
+  "steps": [
+   {
+    "title": "Faire un audit technique",
+    "text": "Évaluer le code, la base, les dépendances et l'infrastructure, mesurer les risques de sécurité, et décider entre remise à niveau et reconstruction."
+   },
+   {
+    "title": "Prioriser les fonctions à reprendre",
+    "text": "Classer les fonctions par usage réel et par valeur métier. Les fonctions inutilisées ne sont pas reprises, ce qui réduit fortement le périmètre."
+   },
+   {
+    "title": "Reconstruire par modules",
+    "text": "Remplacer l'ancien outil module par module, en faisant cohabiter les deux systèmes le temps nécessaire, avec une base de données commune ou synchronisée."
+   },
+   {
+    "title": "Migrer et rapprocher les données",
+    "text": "Transférer les tables vers la nouvelle base, corriger les incohérences historiques et rapprocher les chiffres clés avec les utilisateurs métier."
+   },
+   {
+    "title": "Décommissionner l'ancien serveur",
+    "text": "Une fois tous les modules basculés, archiver la base, éteindre l'ancien serveur et documenter ce qui a été conservé pour les obligations légales."
+   }
+  ],
+  "dataExtraction": "Une base relationnelle classique se transfère par des scripts de reprise, table par table, avec contrôle des volumes. Les données stockées dans des formats maison ou des fichiers plats demandent une analyse spécifique avant de pouvoir être converties.",
+  "risks": [
+   "Une reconstruction en un seul bloc multiplie le risque ; la bascule par modules le divise.",
+   "Le départ du dernier connaisseur pendant le projet fait perdre des règles métier non documentées.",
+   "Des interfaces avec d'autres outils, oubliées dans l'inventaire, cessent de fonctionner à la bascule."
+  ],
+  "effortWeeks": {
+   "min": 4,
+   "max": 10
+  },
+  "relatedSolutions": [
+   "application-metier",
+   "application-gestion-metier",
+   "intranet-entreprise"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il réécrire ou moderniser l'existant ?",
+    "a": "L'audit tranche : si le code est sain et les composants encore mis à jour, une remise à niveau suffit. Si le socle est obsolète ou non sécurisable, une reconstruction progressive coûte moins cher sur trois ans."
+   },
+   {
+    "q": "Peut-on remplacer l'outil sans interrompre l'activité ?",
+    "a": "Oui, en procédant module par module. Les deux systèmes cohabitent le temps de la transition, et chaque bascule est précédée d'une vérification des données avec les utilisateurs."
+   },
+   {
+    "q": "Combien coûte la reconstruction d'un outil maison ?",
+    "a": "Un premier lot couvrant le cœur métier coûte généralement entre 8 000 et 20 000 €, reprise des données comprise. Les modules secondaires suivent en lots plus courts."
+   }
+  ]
+ },
+ {
+  "slug": "erp-trop-rigide",
+  "name": "un ERP trop rigide",
+  "kind": "erp-rigide",
+  "signals": "L'ERP gère correctement la comptabilité et les achats, mais une partie du métier vit à côté : tableurs de planification, fiches papier en atelier, outils parallèles pour le commercial ou le service après-vente. Chaque demande d'adaptation auprès de l'intégrateur coûte cher, et les mises à jour de version cassent les développements spécifiques. Les équipes contournent l'ERP au lieu de l'utiliser, et les données ne sont plus fiables.",
+  "problems": [
+   "Les adaptations demandées à l'intégrateur coûtent cher et cassent à chaque montée de version de l'ERP.",
+   "Les équipes terrain ressaisissent dans l'ERP des informations déjà notées sur papier ou dans un tableur.",
+   "Les écrans standards sont trop lourds pour des opérations simples réalisées des dizaines de fois par jour.",
+   "Les indicateurs de pilotage mélangent les données de l'ERP et des fichiers annexes, avec des écarts permanents."
+  ],
+  "steps": [
+   {
+    "title": "Délimiter ce que garde l'ERP",
+    "text": "Conserver dans l'ERP ce qu'il fait bien, en général la comptabilité, les achats et les stocks valorisés, et isoler les processus qui le contournent."
+   },
+   {
+    "title": "Concevoir l'outil complémentaire",
+    "text": "Développer une application métier ciblée, pour l'atelier, le terrain ou le commercial, avec des écrans simples pensés pour chaque poste de travail."
+   },
+   {
+    "title": "Connecter par l'API de l'ERP",
+    "text": "Synchroniser articles, clients, commandes et mouvements par les interfaces de l'ERP, avec une seule source de vérité définie pour chaque donnée."
+   },
+   {
+    "title": "Supprimer les fichiers annexes",
+    "text": "Reprendre les tableurs et les saisies parallèles dans le nouvel outil, puis les retirer une fois les chiffres rapprochés avec l'ERP."
+   },
+   {
+    "title": "Mesurer les gains et étendre",
+    "text": "Suivre la ressaisie évitée et les erreurs corrigées, puis décider des processus suivants à sortir de l'ERP ou à mieux connecter."
+   }
+  ],
+  "dataExtraction": "Pas de migration complète : l'ERP reste en place. Les données de référence sont synchronisées par son API ou par des échanges de fichiers planifiés, et les fichiers annexes sont repris une seule fois dans le nouvel outil.",
+  "risks": [
+   "Deux systèmes qui modifient la même donnée sans règle de priorité créent des incohérences difficiles à corriger.",
+   "Une API de l'ERP limitée ou payante découverte tard oblige à revoir la manière de synchroniser.",
+   "L'intégrateur de l'ERP peut freiner un projet qui réduit son périmètre ; mieux vaut l'associer tôt."
+  ],
+  "effortWeeks": {
+   "min": 3,
+   "max": 6
+  },
+  "relatedSolutions": [
+   "application-gestion-metier",
+   "application-metier",
+   "application-logistique"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il remplacer complètement notre ERP ?",
+    "a": "Rarement. Il est souvent plus économique de garder l'ERP pour la comptabilité et les achats, et de construire autour un outil métier ciblé, connecté par son API, pour les processus qu'il gère mal."
+   },
+   {
+    "q": "Notre ERP a-t-il une API exploitable ?",
+    "a": "La plupart des ERP récents proposent une API ou des échanges de fichiers. L'audit vérifie ce qui est disponible, avec quelles limites et quel éventuel coût de licence, avant de chiffrer."
+   },
+   {
+    "q": "Combien coûte un outil complémentaire à l'ERP ?",
+    "a": "Entre 8 000 et 20 000 € pour un premier module métier connecté, selon le nombre d'écrans et de flux synchronisés. Un premier lot est souvent livré en six à dix semaines."
+   }
+  ]
+ },
+ {
+  "slug": "saas-limite",
+  "name": "un SaaS trop limité",
+  "kind": "saas-limite",
+  "signals": "L'application web en ligne choisi il y a quelques années couvrait l'essentiel. Depuis, l'entreprise a grandi, ses processus se sont précisés, et l'outil impose sa façon de travailler. Les fonctions manquantes sont compensées par des tableurs et des exports manuels, le prix augmente avec chaque utilisateur et chaque module, et les demandes d'évolution restent sans réponse de l'éditeur. L'outil censé simplifier le travail est devenu une contrainte quotidienne.",
+  "problems": [
+   "Les fonctions spécifiques à votre métier ne figurent pas sur la feuille de route de l'éditeur.",
+   "Le prix par utilisateur et par module augmente plus vite que la valeur apportée à l'équipe.",
+   "Les exports manuels vers des tableurs comblent les manques et créent une seconde source de données.",
+   "Les intégrations avec vos autres outils se limitent à ce que l'éditeur a prévu dans son catalogue."
+  ],
+  "steps": [
+   {
+    "title": "Lister les contournements actuels",
+    "text": "Recenser les tableurs, exports et ressaisies qui compensent les manques de l'outil : ils décrivent précisément ce que le sur-mesure doit apporter."
+   },
+   {
+    "title": "Chiffrer le coût total actuel",
+    "text": "Additionner licences, modules, temps de contournement et intégrations payantes, pour comparer sur trois à cinq ans avec un outil sur-mesure."
+   },
+   {
+    "title": "Construire le cœur différenciant",
+    "text": "Développer d'abord ce que l'outil standard ne sait pas faire, puis les fonctions courantes indispensables, en gardant les habitudes utiles des équipes."
+   },
+   {
+    "title": "Exporter et transformer les données",
+    "text": "Récupérer les données par l'API ou les exports de l'éditeur, les transformer vers le nouveau modèle et vérifier les volumes et les historiques."
+   },
+   {
+    "title": "Résilier au bon moment",
+    "text": "Planifier la bascule avant l'échéance du contrat, garder un export complet archivé, puis résilier l'abonnement une fois la reprise validée."
+   }
+  ],
+  "dataExtraction": "La plupart des éditeurs proposent des exports CSV et une API, parfois réservée aux forfaits supérieurs. Il faut vérifier tôt ce qui est exportable, notamment les pièces jointes et l'historique des actions, et dans quels délais.",
+  "risks": [
+   "Une reconduction tacite du contrat engage une année de licences supplémentaire si l'échéance est oubliée.",
+   "Certaines données, comme les historiques ou les pièces jointes, ne sont exportables qu'avec un forfait supérieur.",
+   "Reproduire toutes les fonctions de l'application web au lieu des seules utilisées alourdit inutilement le projet."
+  ],
+  "effortWeeks": {
+   "min": 3,
+   "max": 5
+  },
+  "relatedSolutions": [
+   "crm-b2b-sur-mesure",
+   "application-gestion-projet",
+   "application-sav-ticketing"
+  ],
+  "questions": [
+   {
+    "q": "Comment savoir si le sur-mesure est rentable face à notre SaaS ?",
+    "a": "En comparant le coût total sur trois à cinq ans : licences, modules, temps perdu en contournements et intégrations, face au développement et à la maintenance du sur-mesure. Au-delà de quelques dizaines d'utilisateurs, l'écart est souvent net."
+   },
+   {
+    "q": "Peut-on récupérer toutes nos données ?",
+    "a": "En général oui, par export ou API. Il faut vérifier tôt les limites de l'éditeur, notamment pour les pièces jointes et l'historique, et prévoir la reprise avant la fin du contrat."
+   },
+   {
+    "q": "Quand résilier l'abonnement actuel ?",
+    "a": "Après la bascule et la vérification de la reprise, en anticipant le préavis du contrat. Garder un mois de recouvrement évite toute perte de données."
+   }
+  ]
+ }
+]

@@ -1,0 +1,317 @@
+[
+ {
+  "slug": "notion",
+  "name": "Notion",
+  "kind": "no-code-limite",
+  "signals": "Notion a commencé comme wiki d'équipe, puis les bases de données se sont multipliées : clients, projets, demandes, stocks. Les relations entre bases deviennent difficiles à maintenir, les vues ralentissent, et chaque utilisateur peut tout modifier. Les clients ou partenaires n'ont pas d'accès propre, et les automatisations reposent sur des outils tiers branchés au fil de l'eau. L'outil de documentation est devenu un outil de gestion qu'il n'a jamais été conçu pour être.",
+  "problems": [
+   "Des bases reliées entre elles se désynchronisent quand une propriété est renommée ou supprimée par erreur.",
+   "Les droits restent grossiers : difficile de limiter une personne à certaines lignes d'une même base.",
+   "Les vues filtrées sur des milliers d'entrées deviennent lentes et découragent la saisie au quotidien.",
+   "Les calculs, statuts et relances reposent sur des formules et des outils tiers fragiles et non documentés."
+  ],
+  "steps": [
+   {
+    "title": "Séparer documentation et données",
+    "text": "Garder Notion pour la documentation et les notes, et identifier les bases qui portent en réalité un processus métier avec des statuts et des responsables."
+   },
+   {
+    "title": "Modéliser les objets métier",
+    "text": "Transformer chaque base de gestion en objet relié aux autres, avec des champs obligatoires, des statuts contrôlés et des droits par profil adaptés aux équipes."
+   },
+   {
+    "title": "Développer le parcours principal",
+    "text": "Construire d'abord le flux le plus utilisé, par exemple le suivi des demandes ou des projets, avec des écrans pensés pour la saisie rapide."
+   },
+   {
+    "title": "Reprendre les bases par l'API",
+    "text": "Lire les bases et leurs relations par l'API de Notion, transformer les propriétés vers le nouveau modèle et importer les pièces jointes encore utiles."
+   },
+   {
+    "title": "Basculer et relier la documentation",
+    "text": "Passer les bases migrées en lecture seule, puis ajouter dans l'outil des liens vers les pages Notion de documentation qui restent la référence."
+   }
+  ],
+  "dataExtraction": "L'API de Notion donne accès aux bases, à leurs propriétés et au contenu des pages. Les exports en CSV ou en Markdown sont possibles, mais aplatissent les relations entre bases, qu'il faut alors reconstruire à partir des identifiants de pages.",
+  "risks": [
+   "Les relations entre bases mal reconstruites font perdre le lien entre un client et ses projets ou ses demandes.",
+   "Des automatisations tierces branchées sur Notion continuent d'écrire dans les anciennes bases après la bascule.",
+   "Vouloir tout sortir de Notion, documentation comprise, alourdit le projet sans gain réel pour les équipes."
+  ],
+  "effortWeeks": {
+   "min": 3,
+   "max": 5
+  },
+  "relatedSolutions": [
+   "application-metier",
+   "application-gestion-projet",
+   "crm-b2b-sur-mesure"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il abandonner Notion complètement ?",
+    "a": "Rarement. Notion reste excellent pour la documentation et les notes. On en sort seulement les bases qui portent un processus de gestion, avec des droits, des statuts et des volumes qu'il gère mal."
+   },
+   {
+    "q": "Peut-on récupérer les relations entre bases ?",
+    "a": "Oui, par l'API, qui expose les identifiants des pages liées. La reprise reconstruit ces liens dans la nouvelle base, ce qu'un simple export CSV ne permet pas."
+   },
+   {
+    "q": "Combien coûte la sortie de Notion ?",
+    "a": "L'outil de gestion qui remplace les bases coûte en général 5 000 à 12 000 € selon le nombre d'objets et d'écrans, reprise des données comprise."
+   }
+  ]
+ },
+ {
+  "slug": "trello",
+  "name": "Trello",
+  "kind": "saas-limite",
+  "signals": "Les tableaux Trello organisent les commandes, les dossiers clients ou la production, avec une carte par affaire et des colonnes pour les étapes. Au début, c'est simple et visuel. Puis les cartes se comptent par centaines, les informations utiles sont cachées dans les descriptions et les commentaires, et il devient impossible de produire un chiffre fiable. Personne ne sait combien de dossiers sont en retard, ni pourquoi.",
+  "problems": [
+   "Les informations clés sont écrites librement dans les descriptions et ne peuvent pas être filtrées ni additionnées.",
+   "Aucun indicateur fiable sur les délais, les volumes ou la charge, sans export et retraitement manuel.",
+   "Les règles métier, comme les validations obligatoires, dépendent de la bonne volonté de chacun.",
+   "Les clients n'ont aucune visibilité sur l'avancement de leur dossier sans appeler l'équipe."
+  ],
+  "steps": [
+   {
+    "title": "Décoder colonnes et étiquettes",
+    "text": "Traduire colonnes, étiquettes et listes de contrôle en statuts, catégories et étapes obligatoires, avec les personnes responsables de chaque passage d'une étape à l'autre."
+   },
+   {
+    "title": "Structurer les informations libres",
+    "text": "Repérer ce qui est toujours écrit dans les descriptions, comme les montants, dates ou références, et en faire des champs typés qui pourront être filtrés et calculés."
+   },
+   {
+    "title": "Garder la vue en colonnes",
+    "text": "Reproduire une vue tableau familière aux équipes, mais adossée à des données structurées, avec des règles de passage entre étapes et des alertes de retard."
+   },
+   {
+    "title": "Importer les cartes par l'API",
+    "text": "Lire les cartes, commentaires et pièces jointes par l'API de Trello, extraire les champs structurés des descriptions et rattacher l'historique aux dossiers."
+   },
+   {
+    "title": "Ajouter indicateurs et accès client",
+    "text": "Une fois les données propres, afficher délais, volumes et charge par équipe, et ouvrir si besoin un suivi de dossier pour les clients."
+   }
+  ],
+  "dataExtraction": "L'API de Trello et l'export JSON donnent accès aux tableaux, listes, cartes, commentaires et pièces jointes. La difficulté tient aux informations saisies en texte libre, qu'il faut extraire avec des règles et vérifier sur un échantillon.",
+  "risks": [
+   "Des informations écrites de façon différente par chaque personne rendent l'extraction automatique incomplète.",
+   "Une vue trop éloignée des colonnes habituelles freine l'adoption par les équipes pendant les premières semaines.",
+   "Les automatisations Trello existantes doivent être recensées pour ne pas perdre de règles implicites."
+  ],
+  "effortWeeks": {
+   "min": 3,
+   "max": 4
+  },
+  "relatedSolutions": [
+   "application-gestion-projet",
+   "application-metier",
+   "portail-client-b2b"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on garder une vue en colonnes comme dans Trello ?",
+    "a": "Oui. Les équipes retrouvent une vue tableau familière, mais chaque carte devient un dossier structuré, avec des champs, des règles de passage et des indicateurs calculés automatiquement."
+   },
+   {
+    "q": "Que deviennent les commentaires et pièces jointes ?",
+    "a": "Ils sont importés et rattachés au dossier correspondant, ce qui conserve l'historique des échanges et des documents pour chaque affaire."
+   },
+   {
+    "q": "Combien de temps dure la migration depuis Trello ?",
+    "a": "Trois à quatre semaines pour la reprise, en parallèle du développement. L'essentiel du temps sert à structurer les informations écrites en texte libre."
+   }
+  ]
+ },
+ {
+  "slug": "monday",
+  "name": "monday.com",
+  "kind": "saas-limite",
+  "signals": "monday.com a permis de structurer rapidement les projets et les demandes, avec des tableaux, des automatisations et des tableaux de bord. Avec la croissance, le coût par utilisateur et par palier augmente, les limites d'automatisations du forfait obligent à des contournements, et certains processus propres à votre métier restent impossibles à modéliser proprement. Les données clés de l'activité vivent dans un outil dont vous ne maîtrisez ni le prix ni l'évolution.",
+  "problems": [
+   "La facturation par sièges et par palier oblige à payer des licences pour des personnes qui consultent seulement.",
+   "Les quotas d'automatisations et d'intégrations du forfait bloquent les processus aux périodes les plus chargées.",
+   "Les calculs propres au métier, comme la marge ou la charge, se font par colonnes de formules difficiles à maintenir.",
+   "Ouvrir un accès limité à un client ou un sous-traitant reste coûteux et peu adapté."
+  ],
+  "steps": [
+   {
+    "title": "Recenser tableaux et automatisations",
+    "text": "Lister les tableaux, colonnes, automatisations et intégrations actives, et identifier les processus qui génèrent le plus de contournements au quotidien."
+   },
+   {
+    "title": "Comparer le coût sur trois ans",
+    "text": "Additionner licences, paliers et outils tiers, puis comparer avec un développement sur-mesure et sa maintenance, sur une base de trois à cinq ans."
+   },
+   {
+    "title": "Construire le cœur métier",
+    "text": "Développer en priorité les calculs et règles que monday.com gère mal, avec des droits fins pour les clients ou sous-traitants qui en ont besoin."
+   },
+   {
+    "title": "Reprendre les données par l'API",
+    "text": "Lire les éléments, sous-éléments, colonnes et mises à jour par l'API GraphQL de monday.com, puis importer et vérifier les volumes par tableau."
+   },
+   {
+    "title": "Basculer avant le renouvellement",
+    "text": "Planifier la bascule avant l'échéance de l'abonnement, conserver un export complet, puis réduire ou résilier les licences devenues inutiles."
+   }
+  ],
+  "dataExtraction": "monday.com expose ses données par une API GraphQL : tableaux, éléments, sous-éléments, valeurs de colonnes et mises à jour. Les exports en tableur sont possibles tableau par tableau. Les fichiers joints se récupèrent séparément pendant la reprise.",
+  "risks": [
+   "Un renouvellement annuel oublié engage une année de licences supplémentaire pendant le projet.",
+   "Les valeurs de colonnes complexes, comme les liens entre tableaux, demandent une conversion vérifiée une par une.",
+   "Recréer toutes les fonctions de la plateforme au lieu des seules utilisées alourdit inutilement le projet."
+  ],
+  "effortWeeks": {
+   "min": 3,
+   "max": 5
+  },
+  "relatedSolutions": [
+   "application-gestion-projet",
+   "outil-automatisation-metier",
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Le sur-mesure revient-il moins cher que monday.com ?",
+    "a": "Cela dépend du nombre d'utilisateurs et des paliers. Au-delà de quelques dizaines de sièges et avec des automatisations nombreuses, le coût cumulé sur trois ans est souvent plus faible avec un outil à vous."
+   },
+   {
+    "q": "Peut-on récupérer tout l'historique ?",
+    "a": "Oui, par l'API GraphQL, y compris les mises à jour et les sous-éléments. Les fichiers joints sont téléchargés pendant la reprise et rattachés aux bons dossiers."
+   },
+   {
+    "q": "Quand faut-il lancer la migration ?",
+    "a": "Trois à quatre mois avant l'échéance de l'abonnement, pour développer, reprendre les données et basculer sans payer une année de plus."
+   }
+  ]
+ },
+ {
+  "slug": "filemaker",
+  "name": "FileMaker",
+  "kind": "application-vieillissante",
+  "signals": "L'application FileMaker a été construite en interne il y a des années et gère une partie essentielle de l'activité. Elle tourne sur un serveur ou des postes précis, ses scripts sont compris par une seule personne, et chaque montée de version inquiète. L'accès depuis le terrain ou par des clients est limité ou coûteux, et les licences pèsent. Il devient difficile de recruter quelqu'un capable de la faire évoluer.",
+  "problems": [
+   "Les scripts et calculs ont été écrits par une seule personne, sans documentation exploitable par un remplaçant.",
+   "Les licences par utilisateur limitent l'ouverture de l'application à de nouveaux collaborateurs ou partenaires.",
+   "L'accès web ou mobile reste limité, alors que les équipes terrain en ont besoin chaque jour.",
+   "Les montées de version du serveur et des postes cassent régulièrement des mises en page ou des scripts."
+  ],
+  "steps": [
+   {
+    "title": "Documenter tables, scripts et modèles",
+    "text": "Extraire la structure des tables, les relations, les scripts et les modèles d'impression, et classer chaque élément selon son usage réel et sa valeur métier."
+   },
+   {
+    "title": "Concevoir la base relationnelle cible",
+    "text": "Reprendre le modèle dans une base relationnelle standard, en corrigeant les champs calculés redondants et les relations ajoutées au fil des années."
+   },
+   {
+    "title": "Redévelopper en application web",
+    "text": "Construire les écrans prioritaires en web et mobile, avec des droits par profil et sans licence par utilisateur, hébergés en France."
+   },
+   {
+    "title": "Transférer par ODBC ou Data API",
+    "text": "Lire les données avec le pilote ODBC ou la Data API de FileMaker Server, transformer, importer, puis comparer les impressions clés avec les utilisateurs."
+   },
+   {
+    "title": "Basculer et archiver",
+    "text": "Après validation, passer le fichier FileMaker en lecture seule et conserver une copie pour consulter l'historique ancien si nécessaire."
+   }
+  ],
+  "dataExtraction": "FileMaker Server permet de lire les données par ODBC, JDBC ou par sa Data API, et les tables s'exportent aussi en CSV. Les données migrent bien ; ce sont les scripts, calculs et modèles d'impression qui demandent l'analyse la plus attentive.",
+  "risks": [
+   "Des calculs non stockés, recalculés à l'affichage, doivent être réécrits pour ne pas perdre de règle métier.",
+   "Les conteneurs de fichiers intégrés à la base demandent une extraction spécifique avant la reprise.",
+   "Le départ du concepteur historique pendant le projet fait perdre la compréhension de certains scripts."
+  ],
+  "effortWeeks": {
+   "min": 4,
+   "max": 8
+  },
+  "relatedSolutions": [
+   "application-metier",
+   "application-gestion-metier",
+   "application-mobile-metier"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on migrer une application FileMaker sans perdre de fonctions ?",
+    "a": "Oui, à condition de documenter d'abord scripts, calculs et impressions. Chaque fonction est reprise, simplifiée ou abandonnée en accord avec les utilisateurs."
+   },
+   {
+    "q": "Le nouvel outil fonctionnera-t-il sur mobile ?",
+    "a": "Oui. Une application web responsive ou une application mobile dédiée remplace l'accès limité, avec un fonctionnement hors ligne si les équipes terrain en ont besoin."
+   },
+   {
+    "q": "Que devient le coût des licences ?",
+    "a": "Il disparaît. L'application web sur-mesure n'a pas de licence par utilisateur ; seuls l'hébergement et la maintenance restent, souvent bien moins chers au-delà de quelques utilisateurs."
+   }
+  ]
+ },
+ {
+  "slug": "lotus-notes",
+  "name": "Lotus Notes",
+  "kind": "application-vieillissante",
+  "signals": "Des applications Lotus Notes, aujourd'hui HCL Notes et Domino, font encore tourner des circuits de validation, des bases documentaires ou des demandes internes. Elles fonctionnent, mais le client lourd déroute les nouveaux arrivants, les compétences se raréfient, et l'intégration avec les outils actuels est laborieuse. Chaque départ à la retraite d'un administrateur rend l'avenir de ces applications plus incertain pour l'entreprise.",
+  "problems": [
+   "Les compétences Notes et Domino se raréfient, et la maintenance repose sur une ou deux personnes proches de la retraite.",
+   "Le client lourd et l'ergonomie datée découragent les nouveaux collaborateurs et ralentissent les validations.",
+   "Les applications communiquent mal avec la messagerie, l'annuaire et les outils collaboratifs actuels.",
+   "Plusieurs dizaines de petites bases coexistent, sans vision claire de celles qui sont encore utilisées."
+  ],
+  "steps": [
+   {
+    "title": "Inventorier les bases et l'usage",
+    "text": "Lister les bases Notes, leur fréquence d'utilisation et leurs propriétaires, et décider pour chacune : migrer, archiver ou supprimer."
+   },
+   {
+    "title": "Regrouper les applications utiles",
+    "text": "Rassembler les circuits de validation et formulaires similaires dans une seule application web, plutôt que reproduire chaque base à l'identique."
+   },
+   {
+    "title": "Redévelopper les workflows",
+    "text": "Recréer les circuits de demande et de validation avec notifications, délégations et historique, connectés à l'annuaire et à la messagerie actuels."
+   },
+   {
+    "title": "Extraire documents et pièces jointes",
+    "text": "Exporter les documents, champs et pièces jointes des bases retenues, puis les importer et vérifier les volumes et les liens avec les utilisateurs."
+   },
+   {
+    "title": "Archiver et éteindre",
+    "text": "Archiver en lecture seule les bases conservées pour mémoire, puis décommissionner les serveurs une fois toutes les applications utiles basculées."
+   }
+  ],
+  "dataExtraction": "Les documents des bases Notes s'exportent par les vues, par un format XML propre à Domino ou par les interfaces d'accès de Domino selon la version installée. Les pièces jointes et les champs riches demandent une extraction et une vérification spécifiques.",
+  "risks": [
+   "Des bases jugées inutiles se révèlent indispensables à un service qui n'avait pas été consulté.",
+   "Les droits d'accès très fins de certaines bases doivent être reproduits pour ne pas exposer de documents sensibles.",
+   "Une migration base par base à l'identique multiplie les petites applications au lieu de simplifier."
+  ],
+  "effortWeeks": {
+   "min": 5,
+   "max": 10
+  },
+  "relatedSolutions": [
+   "intranet-entreprise",
+   "outil-automatisation-metier",
+   "gestion-documentaire-ged"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il migrer toutes nos bases Notes ?",
+    "a": "Non. L'inventaire montre en général qu'une partie des bases n'est plus utilisée. On migre les applications actives, on archive celles utiles pour mémoire et on supprime le reste."
+   },
+   {
+    "q": "Que remplace les circuits de validation Notes ?",
+    "a": "Une application web de workflow avec formulaires, notifications, délégations et historique, connectée à votre annuaire et à votre messagerie actuels."
+   },
+   {
+    "q": "Combien coûte la sortie de Lotus Notes ?",
+    "a": "Un premier lot regroupant les applications les plus utilisées coûte généralement 8 000 à 20 000 €, extraction des documents comprise. Les bases secondaires suivent en lots courts."
+   }
+  ]
+ }
+]

@@ -1,0 +1,225 @@
+[
+  {
+    "slug": "saint-priest",
+    "digitalEcosystem": "Saint-Priest ne possède pas d'écosystème numérique autonome : la commune appartient à la Métropole de Lyon et profite directement de ses universités, de ses incubateurs et de ses communautés tech. Sur son propre territoire, le Parc Technologique de Lyon accueille des bureaux d'entreprises de services et d'ingénierie, à quelques stations de tramway T2 du centre lyonnais. Les besoins numériques locaux tiennent surtout aux sièges, aux centres de R&D industriels et aux plateformes d'activités de l'Est lyonnais, plus qu'à des startups grand public.",
+    "employers": [
+      { "name": "Renault Trucks (siège et site industriel)", "sector": "Poids lourds" },
+      { "name": "Hôpital privé de l'Est lyonnais", "sector": "Santé" },
+      { "name": "Ville de Saint-Priest", "sector": "Administration communale" }
+    ],
+    "fabric": "L'économie de Saint-Priest est dominée par la filière du véhicule industriel, avec le siège de Renault Trucks, entreprise du groupe Volvo, et par de vastes zones d'activités tournées vers l'Est lyonnais, la rocade et les autoroutes. On y trouve des sous-traitants mécaniques, des entrepôts, des sociétés de maintenance et des bureaux d'études. Cette configuration produit des PME de services industriels et de logistique qui travaillent pour de grands donneurs d'ordre et doivent suivre leurs exigences documentaires.",
+    "talentPool": "Les recrutements techniques se font dans le vivier lyonnais : INSA Lyon et université Claude-Bernard Lyon 1 à Villeurbanne, École centrale de Lyon à Écully, université Lumière Lyon 2 sur son campus voisin de Bron. La proximité du tramway et du périphérique facilite l'accès pour les développeurs et ingénieurs résidant dans la métropole.",
+    "industries": [
+      {
+        "industry": "automobile-mobilite",
+        "strength": "forte",
+        "hook": "Renault Trucks, rattaché au groupe Volvo, a fait de Saint-Priest un centre de décision du camion. Les fournisseurs locaux doivent gérer des références techniques nombreuses, des campagnes qualité et des échanges EDI avec le constructeur, ce qui appelle des outils de suivi de production et de non-conformités.",
+        "entities": ["Renault Trucks", "Groupe Volvo"]
+      }
+    ],
+    "costFactor": 1.02,
+    "collaboration": "Pour une entreprise de Saint-Priest, Trinity Studio conduit le projet à distance depuis Paris et vient sur site pour le cadrage et les tests utilisateurs ; le TGV jusqu'à Lyon Part-Dieu puis le tramway rendent ces déplacements simples.",
+    "verified": false
+  },
+  {
+    "slug": "caluire-et-cuire",
+    "digitalEcosystem": "Caluire-et-Cuire, commune résidentielle posée sur le plateau entre Rhône et Saône au nord de la Croix-Rousse, n'a ni technopôle ni label numérique propre. Son rattachement à la Métropole de Lyon lui donne pourtant accès, en moins de vingt minutes, aux incubateurs, aux événements et aux entreprises tech de la Part-Dieu, de Confluence et de Villeurbanne. Pour un dirigeant caluirard, l'écosystème pertinent est donc celui de Lyon, pas celui de la commune.",
+    "employers": [
+      { "name": "Infirmerie Protestante de Lyon", "sector": "Santé" },
+      { "name": "Ville de Caluire-et-Cuire", "sector": "Administration communale" },
+      { "name": "CCAS de Caluire-et-Cuire", "sector": "Action sociale" }
+    ],
+    "fabric": "Caluire-et-Cuire, troisième commune de la métropole par la population, compte surtout des professions libérales, des cabinets de santé, des commerces de proximité et de petites sociétés de services installées près de la Croix-Rousse. L'industrie y est marginale. Les employeurs structurants sont publics ou médico-sociaux, et une part importante des actifs travaille dans Lyon même. Les projets d’application web locaux concernent donc des cabinets, des structures de soins et de petites entreprises tertiaires.",
+    "talentPool": "Aucune grande école n'est implantée sur la commune, mais les campus lyonnais sont proches : université Claude-Bernard Lyon 1 et INSA Lyon à la Doua, de l'autre côté du Rhône, et les écoles de commerce et d'ingénieurs de l'Ouest lyonnais accessibles par la rocade nord.",
+    "industries": [],
+    "costFactor": 1.01,
+    "collaboration": "Aucun bureau à Caluire : l'équipe Trinity Studio travaille depuis Paris, organise des points hebdomadaires en visio et se rend chez le client pour les ateliers décisifs, comme la validation du parcours utilisateur ou la recette finale.",
+    "verified": false
+  },
+  {
+    "slug": "bourg-en-bresse",
+    "digitalEcosystem": "Préfecture de l'Ain, Bourg-en-Bresse dispose d'un écosystème numérique modeste, composé d'antennes universitaires rattachées à des établissements lyonnais, de sociétés de services informatiques régionales et des directions des systèmes d'information des grandes administrations départementales. La ville n'a pas de technopôle numérique de premier plan ; les entreprises qui cherchent des communautés tech plus denses se tournent vers Lyon, à environ une heure de route. Le parc des expositions Ainterexpo accueille régulièrement des salons professionnels.",
+    "employers": [
+      { "name": "Renault Trucks (usine de Bourg-en-Bresse)", "sector": "Poids lourds" },
+      { "name": "Centre hospitalier de Bourg-en-Bresse (Fleyriat)", "sector": "Santé" },
+      { "name": "Conseil départemental de l'Ain", "sector": "Collectivité" },
+      { "name": "Préfecture de l'Ain", "sector": "Administration de l'État" }
+    ],
+    "fabric": "Le tissu burgien associe une usine d'assemblage de poids lourds, un pôle administratif et hospitalier de chef-lieu, et une économie agricole marquée par la volaille de Bresse, seule volaille française sous AOP. Autour de la ville, l'Ain reste un département très industriel, avec notamment la plasturgie du Haut-Bugey vers Oyonnax. Les PME locales sont souvent des sous-traitants, des négociants agricoles ou des entreprises du bâtiment qui travaillent à l'échelle du département.",
+    "talentPool": "Bourg-en-Bresse forme des techniciens et des bacheliers professionnels, et accueille des antennes universitaires de Lyon. Les profils de développeurs confirmés restent rares sur place : beaucoup sont recrutés à Lyon ou travaillent en télétravail partiel depuis la Bresse et le Revermont.",
+    "industries": [
+      {
+        "industry": "automobile-mobilite",
+        "strength": "forte",
+        "hook": "L'usine burgienne de Renault Trucks, dans le giron du groupe Volvo, assemble des camions et fait vivre une chaîne de fournisseurs dans l'Ain. Ces sous-traitants ont besoin de traçabilité par numéro de série, de gestion des rappels qualité et de portails fournisseurs conformes aux exigences du constructeur.",
+        "entities": ["Renault Trucks", "Groupe Volvo"]
+      },
+      {
+        "industry": "secteur-public",
+        "strength": "moyenne",
+        "hook": "Comme chef-lieu, Bourg concentre préfecture, conseil départemental et hôpital de Fleyriat. Ces institutions achètent via marchés publics et imposent accessibilité RGAA, hébergement conforme et interopérabilité avec leurs progiciels ; un prestataire doit savoir répondre à un dossier de consultation.",
+        "entities": ["Préfecture de l'Ain", "Conseil départemental de l'Ain", "Centre hospitalier de Bourg-en-Bresse"]
+      }
+    ],
+    "costFactor": 0.92,
+    "collaboration": "Trinity Studio suit ses clients burgiens à distance, avec démonstrations toutes les deux semaines, et se déplace par le train via Lyon ou Mâcon pour l'atelier de cadrage et la mise en service.",
+    "verified": false
+  },
+  {
+    "slug": "bron",
+    "digitalEcosystem": "Bron n'a pas de label numérique distinct : la commune fait partie de la Métropole de Lyon et s'appuie sur l'écosystème lyonnais. Elle apporte cependant deux atouts propres, le campus Porte des Alpes de l'université Lumière Lyon 2, qui accueille notamment un IUT, et un grand pôle hospitalo-universitaire où l'informatique de santé, l'imagerie et la recherche clinique génèrent des besoins applicatifs spécifiques. L'aéroport de Lyon-Bron, dédié à l'aviation d'affaires, complète ce profil tourné vers les services.",
+    "employers": [
+      { "name": "Hospices Civils de Lyon – Groupement hospitalier Est", "sector": "Santé" },
+      { "name": "Centre hospitalier Le Vinatier", "sector": "Santé mentale" },
+      { "name": "Université Lumière Lyon 2 (campus Porte des Alpes)", "sector": "Enseignement supérieur" },
+      { "name": "Aéroport de Lyon-Bron", "sector": "Aviation d'affaires" }
+    ],
+    "fabric": "L'emploi brondillant est largement porté par le secteur public : hôpitaux Louis-Pradel, Pierre-Wertheimer et Femme Mère Enfant des HCL, centre hospitalier psychiatrique du Vinatier et campus universitaire. Autour gravitent des sociétés de services, des laboratoires, des entreprises de maintenance biomédicale et des zones commerciales proches de la rocade Est. Le tissu de PME est donc très lié à la santé et à l'enseignement, et moins à l'industrie qu'à Saint-Priest ou Vénissieux.",
+    "talentPool": "Le campus Porte des Alpes forme chaque année des étudiants en informatique, gestion et sciences humaines. Le vivier lyonnais complète l'offre : INSA Lyon, université Claude-Bernard Lyon 1 et écoles d'ingénieurs accessibles en tramway, avec un bon nombre de profils formés à la donnée de santé.",
+    "industries": [
+      {
+        "industry": "sante-cliniques",
+        "strength": "forte",
+        "hook": "Le Groupement hospitalier Est des HCL et le Vinatier font de Bron l'un des grands sites hospitaliers de la région. Les éditeurs et prestataires qui travaillent avec eux doivent maîtriser l'hébergement HDS, les flux HL7 ou FHIR et la séparation stricte des données patient.",
+        "entities": ["Hôpital Louis-Pradel", "Hôpital Pierre-Wertheimer", "Hôpital Femme Mère Enfant", "Centre hospitalier Le Vinatier"]
+      }
+    ],
+    "costFactor": 1.02,
+    "collaboration": "Les projets brondillants sont pilotés à distance par Trinity Studio ; l'équipe vient à Bron pour observer les postes de travail réels, en particulier dans les services de soins où les contraintes d'usage ne se comprennent qu'au contact des équipes.",
+    "verified": false
+  },
+  {
+    "slug": "annemasse",
+    "digitalEcosystem": "Annemasse vit au rythme de Genève, dont elle est la principale ville française limitrophe. Depuis la mise en service du Léman Express fin 2019, la gare d'Annemasse est reliée directement au centre genevois, ce qui place les entreprises locales dans l'orbite d'un marché suisse riche en sièges internationaux, banques privées et organisations internationales. Côté français, l'écosystème numérique reste limité à des PME de services et à Annemasse Agglo ; les compétences tech pointues se trouvent surtout de l'autre côté de la frontière.",
+    "employers": [
+      { "name": "Annemasse Agglo", "sector": "Intercommunalité" },
+      { "name": "Ville d'Annemasse", "sector": "Administration communale" },
+      { "name": "Centre hospitalier Alpes-Léman (Contamine-sur-Arve)", "sector": "Santé" }
+    ],
+    "fabric": "Le Genevois français se caractérise par une forte proportion de travailleurs frontaliers employés en Suisse, ce qui soutient la consommation, l'immobilier et les services à la personne à Annemasse. Les PME locales sont surtout commerciales, immobilières et artisanales ; elles subissent une concurrence salariale directe des employeurs genevois. Le centre hospitalier Alpes-Léman, installé à Contamine-sur-Arve, dessert l'ensemble du bassin. L'industrie du décolletage de la vallée de l'Arve se situe plus à l'est, autour de Cluses.",
+    "talentPool": "Le vivier se partage avec Genève : université de Genève et hautes écoles suisses d'un côté, université Savoie Mont Blanc à Annecy de l'autre. Retenir un développeur côté français est difficile, car les salaires suisses attirent une partie des diplômés du bassin.",
+    "industries": [],
+    "costFactor": 1.0,
+    "collaboration": "Travailler à distance avec Annemasse permet d'éviter la tension salariale frontalière : Trinity Studio développe depuis Paris, rejoint le client en TGV via Genève ou Annecy pour les ateliers et reste sur une facturation en euros, sans intermédiaire suisse.",
+    "verified": false
+  },
+  {
+    "slug": "echirolles",
+    "digitalEcosystem": "Échirolles, première commune de banlieue au sud de Grenoble, s'inscrit dans l'un des écosystèmes technologiques les plus denses de France : CEA Grenoble et le pôle Minatec pour la micro-électronique, le parc Inovallée à Meylan pour l’outil, l'université Grenoble Alpes et Grenoble INP pour la recherche. La ligne A du tramway relie la commune au centre de Grenoble. Échirolles elle-même accueille surtout des zones commerciales et d'activités plutôt que des laboratoires.",
+    "employers": [
+      { "name": "CHU Grenoble Alpes (Hôpital Sud)", "sector": "Santé" },
+      { "name": "Ville d'Échirolles", "sector": "Administration communale" },
+      { "name": "CCAS d'Échirolles", "sector": "Action sociale" }
+    ],
+    "fabric": "Commune populaire de l'agglomération grenobloise, Échirolles associe grands équipements commerciaux, habitat social, services publics et zones d'activités où se côtoient artisans, entreprises de maintenance et sous-traitants de l'industrie grenobloise. Le site Sud du CHU Grenoble Alpes y représente un employeur important. Les PME échirolloises travaillent souvent pour les grands établissements de l'agglomération et doivent s'aligner sur leurs pratiques de qualité et de sécurité.",
+    "talentPool": "Le bassin grenoblois forme des ingénieurs en développement d’applications et électroniques reconnus : Grenoble INP-Ensimag pour l'informatique et les mathématiques appliquées, université Grenoble Alpes, IUT de l'agglomération. Beaucoup de ces diplômés résident dans les communes du sud, dont Échirolles.",
+    "industries": [],
+    "costFactor": 0.98,
+    "collaboration": "Trinity Studio ne dispose d'aucune antenne iséroise : le développement est mené depuis Paris et l'équipe descend à Grenoble en TGV pour le lancement et la recette, en organisant les ateliers directement dans les locaux échirollois du client.",
+    "verified": false
+  },
+  {
+    "slug": "vienne",
+    "digitalEcosystem": "Vienne, sous-préfecture de l'Isère sur la rive gauche du Rhône, se trouve à une trentaine de kilomètres au sud de Lyon et dépend largement de l'écosystème numérique lyonnais pour les compétences rares. Sur place, l'offre se compose de sociétés de services informatiques de proximité, des équipes numériques de Vienne Condrieu Agglomération et de prestataires web liés au tourisme et à l'événementiel. La ville n'est pas un pôle tech, mais ses entreprises bénéficient d'un accès rapide à Lyon par le train régional et l'autoroute A7.",
+    "employers": [
+      { "name": "Centre hospitalier Lucien-Hussel", "sector": "Santé" },
+      { "name": "Vienne Condrieu Agglomération", "sector": "Intercommunalité" },
+      { "name": "Ville de Vienne", "sector": "Administration communale" }
+    ],
+    "fabric": "L'économie viennoise combine un patrimoine gallo-romain majeur, un tourisme culturel porté par le festival Jazz à Vienne au théâtre antique et des services administratifs de sous-préfecture. Dans le couloir rhodanien alentour se trouvent des sites chimiques, des plateformes logistiques et les vignobles des Côtes du Rhône septentrionales, dont la Côte-Rôtie. Le tissu local est donc fait de PME de commerce, d'hôtellerie-restauration, de négoce viticole et de sous-traitance industrielle.",
+    "talentPool": "Vienne n'accueille pas d'école d'ingénieurs informatique ; les profils techniques viennent de Lyon, joignable en une trentaine de minutes de TER. Les lycées et formations techniques locales alimentent surtout les métiers de la maintenance, du commerce et de l'hôtellerie.",
+    "industries": [
+      {
+        "industry": "hotellerie-tourisme",
+        "strength": "moyenne",
+        "hook": "Le temple d'Auguste et de Livie, le théâtre antique et Jazz à Vienne attirent un public saisonnier concentré sur quelques semaines d'été. Hôtels, restaurants et organisateurs d'événements ont besoin de billetterie, de gestion de capacité et d'outils capables d'absorber des pics de réservation.",
+        "entities": ["Jazz à Vienne", "Théâtre antique de Vienne", "Temple d'Auguste et de Livie"]
+      }
+    ],
+    "costFactor": 0.94,
+    "collaboration": "Avec une entreprise viennoise, Trinity Studio combine travail à distance et courtes visites : un atelier de cadrage sur site en arrivant par Lyon, puis des revues en visio, avec un retour physique avant la mise en production.",
+    "verified": false
+  },
+  {
+    "slug": "dijon",
+    "digitalEcosystem": "Capitale de la région Bourgogne-Franche-Comté, Dijon a lancé avec OnDijon un projet de métropole connectée qui pilote depuis un poste de commandement unique l'éclairage, la vidéoprotection et plusieurs services urbains. La ville accueille des écoles orientées numérique et ingénierie, dont l'ESIREM, l'ESEO et l'ESTP, ainsi que la Burgundy School of Business. Le pôle de compétitivité Vitagora, consacré à l'agroalimentaire, relie start-up, industriels et laboratoires. Ces acteurs créent un marché régional pour la donnée et les outils métier.",
+    "employers": [
+      { "name": "CHU Dijon Bourgogne", "sector": "Santé" },
+      { "name": "Centre Georges-François Leclerc", "sector": "Cancérologie" },
+      { "name": "Conseil régional de Bourgogne-Franche-Comté", "sector": "Collectivité" },
+      { "name": "Dijon Métropole", "sector": "Intercommunalité" },
+      { "name": "Urgo (Chenôve)", "sector": "Santé et pharmacie" }
+    ],
+    "fabric": "Dijon concentre les fonctions de capitale régionale : administrations, hôpitaux universitaires, enseignement supérieur et sièges d'organismes régionaux. L'agroalimentaire y garde une identité forte, de la moutarde au pain d'épices et au cassis, portée par des maisons comme Mulot et Petitjean pour le pain d'épices. La Cité internationale de la gastronomie et du vin et les Climats du vignoble de Bourgogne, inscrits à l'UNESCO, soutiennent un tourisme d'affaires et d'agrément. Les PME relèvent surtout des services, du négoce et de l'agroalimentaire.",
+    "talentPool": "L'université de Dijon, installée sur le campus de Montmuzard, forme en informatique et en électronique, notamment via l'ESIREM. L'Institut Agro Dijon apporte des ingénieurs agronomes et agroalimentaires ; l'ESEO et l'ESTP complètent l'offre d'ingénieurs, et la BSB celle des managers.",
+    "industries": [
+      {
+        "industry": "agroalimentaire",
+        "strength": "forte",
+        "hook": "Entre Vitagora, l'Institut Agro Dijon, le centre INRAE et des fabricants historiques, Dijon mêle recherche et production alimentaire. Les industriels doivent tracer lots, allergènes et DLC, gérer des recettes versionnées et répondre aux audits IFS ou BRC exigés par la grande distribution.",
+        "entities": ["Vitagora", "Institut Agro Dijon", "INRAE", "Mulot et Petitjean"]
+      },
+      {
+        "industry": "sante-cliniques",
+        "strength": "moyenne",
+        "hook": "Le CHU Dijon Bourgogne et le Centre Georges-François Leclerc forment un pôle de soins et de recherche clinique régional. Les structures qui gravitent autour, laboratoires et associations de patients, ont besoin d'outils sécurisés conformes à l'hébergement HDS et au RGPD santé.",
+        "entities": ["CHU Dijon Bourgogne", "Centre Georges-François Leclerc"]
+      },
+      {
+        "industry": "secteur-public",
+        "strength": "moyenne",
+        "hook": "Siège du conseil régional et de nombreuses administrations, Dijon est aussi le terrain d'OnDijon. Ces acheteurs publics attendent des outils ouverts par API, accessibles selon le RGAA et conformes aux règles de la commande publique.",
+        "entities": ["Conseil régional de Bourgogne-Franche-Comté", "Dijon Métropole", "Préfecture de la Côte-d'Or"]
+      }
+    ],
+    "costFactor": 0.96,
+    "collaboration": "Dijon est à environ 1 h 40 de Paris en TGV : Trinity Studio travaille à distance au quotidien et programme facilement des ateliers d'une journée sur site pour le cadrage, les arbitrages fonctionnels et la formation des utilisateurs.",
+    "verified": false
+  },
+  {
+    "slug": "besancon",
+    "digitalEcosystem": "Besançon a construit sa spécialisation autour des microtechniques, héritage de l'horlogerie. Le technopôle TEMIS regroupe entreprises, laboratoires et écoles, dont l'institut de recherche FEMTO-ST et l'ENSMM. Le Pôle des microtechniques anime la filière à l'échelle régionale. Cet environnement favorise les outils embarqués, le contrôle qualité de précision et l'instrumentation plutôt que le web grand public. La proximité de l'Arc jurassien suisse, à environ une heure de route, entretient des liens industriels transfrontaliers.",
+    "employers": [
+      { "name": "CHU de Besançon (hôpital Jean-Minjoz)", "sector": "Santé" },
+      { "name": "Université de Franche-Comté", "sector": "Enseignement supérieur" },
+      { "name": "Grand Besançon Métropole", "sector": "Intercommunalité" },
+      { "name": "Préfecture du Doubs", "sector": "Administration de l'État" }
+    ],
+    "fabric": "Ancienne capitale de l'horlogerie française, Besançon abrite un tissu de PME de précision : microtechnique, usinage, composants médicaux, capteurs et instrumentation. Autour de ces entreprises s'ajoutent les fonctions de préfecture, un CHU et une université importante. La citadelle de Vauban, inscrite au patrimoine mondial, et le musée du Temps rappellent cette histoire. Beaucoup de PME exportent ou travaillent pour des donneurs d'ordre suisses et exigent une traçabilité fine de chaque pièce.",
+    "talentPool": "L'ENSMM forme des ingénieurs en mécanique et microtechniques, l'université de Franche-Comté propose des cursus en informatique et en sciences, et FEMTO-ST accueille doctorants et chercheurs. Le vivier est pointu en systèmes embarqués et en métrologie, plus restreint en développement web.",
+    "industries": [
+      {
+        "industry": "industrie-manufacturing",
+        "strength": "forte",
+        "hook": "Les microtechniques bisontines, soutenues par FEMTO-ST, l'ENSMM et le Pôle des microtechniques, produisent des pièces aux tolérances micrométriques. Les ateliers doivent relier ordres de fabrication, relevés de métrologie et certificats de conformité, souvent exigés par des clients médicaux, horlogers ou aéronautiques.",
+        "entities": ["FEMTO-ST", "ENSMM", "Pôle des microtechniques", "TEMIS"]
+      }
+    ],
+    "costFactor": 0.93,
+    "collaboration": "Trinity Studio accompagne les industriels bisontins sans implantation locale : développement depuis Paris, visites d'atelier en TGV pour comprendre les postes de contrôle, puis démonstrations régulières en visio jusqu'au déploiement.",
+    "verified": false
+  },
+  {
+    "slug": "chalon-sur-saone",
+    "digitalEcosystem": "Chalon-sur-Saône, ville natale de Nicéphore Niépce, inventeur de la photographie, entretient un lien historique avec l'image, visible au musée qui porte son nom. Son écosystème numérique reste néanmoins de taille modeste : sociétés de services informatiques locales, services du Grand Chalon et directions techniques des industriels du bassin. Les compétences rares se trouvent plutôt à Dijon ou à Lyon, toutes deux accessibles par l'autoroute A6 et la ligne ferroviaire de la vallée de la Saône.",
+    "employers": [
+      { "name": "Framatome (site de Saint-Marcel)", "sector": "Équipements nucléaires" },
+      { "name": "Centre hospitalier William-Morey", "sector": "Santé" },
+      { "name": "Le Grand Chalon", "sector": "Intercommunalité" },
+      { "name": "Ville de Chalon-sur-Saône", "sector": "Administration communale" }
+    ],
+    "fabric": "Le bassin chalonnais conserve une tradition de métallurgie lourde, incarnée par l'usine Framatome de Saint-Marcel qui fabrique de gros composants pour les centrales nucléaires. Cette activité entraîne des sous-traitants en chaudronnerie, soudage et contrôle non destructif soumis à des exigences documentaires strictes. S'y ajoutent la logistique, favorisée par la Saône et l'A6, et une viticulture de Côte chalonnaise. Les PME locales sont surtout industrielles, logistiques et commerciales.",
+    "talentPool": "Chalon forme des techniciens industriels et accueille des formations supérieures courtes ; les ingénieurs en développement d’applications sont surtout recrutés à Dijon, à Lyon ou en télétravail. Les compétences en soudage et contrôle qualité nucléaire sont en revanche bien représentées localement.",
+    "industries": [
+      {
+        "industry": "hotellerie-tourisme",
+        "strength": "moyenne",
+        "hook": "Le festival Chalon dans la rue, le musée Nicéphore-Niépce et les vins de Côte chalonnaise font venir visiteurs et professionnels. Hébergeurs, caves et organisateurs ont besoin de réservations centralisées, de gestion de stocks par millésime et d'outils adaptés à une fréquentation très saisonnière.",
+        "entities": ["Chalon dans la rue", "Musée Nicéphore-Niépce", "Côte chalonnaise"]
+      }
+    ],
+    "costFactor": 0.9,
+    "collaboration": "Pour les entreprises chalonnaises, Trinity Studio privilégie un suivi à distance rythmé et se déplace en train, via Dijon ou directement, pour les ateliers de conception et la formation des équipes au lancement.",
+    "verified": false
+  }
+]

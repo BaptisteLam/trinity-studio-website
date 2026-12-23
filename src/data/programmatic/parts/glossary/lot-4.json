@@ -1,0 +1,578 @@
+[
+ {
+  "slug": "taux-de-marge",
+  "term": "Taux de marge",
+  "category": "Finance",
+  "definition": "Le taux de marge exprime la marge commerciale en pourcentage du coût d’achat ou de revient : (prix de vente HT − coût) ÷ coût. Il se distingue du taux de marque, calculé sur le prix de vente.",
+  "whyItMatters": "Confondre les deux conduit à des prix trop bas. Un taux de marge de 100 % correspond à un taux de marque de 50 %.",
+  "example": "Un produit acheté 100 € HT et vendu 150 € HT a un taux de marge de 50 % et un taux de marque d’environ 33 %.",
+  "commonMistake": "Comparer des taux calculés sur des bases différentes. Chaque service doit utiliser la même définition.",
+  "related": [
+   "coefficient-multiplicateur",
+   "cout-horaire-charge",
+   "tableau-de-bord"
+  ],
+  "relatedSolutions": [
+   "application-gestion-commerciale",
+   "configurateur-cpq"
+  ],
+  "questions": [
+   {
+    "q": "Quelle différence entre marge et marque ?",
+    "a": "La marge se calcule sur le coût, la marque sur le prix de vente ; pour un même prix, la marque est toujours plus faible."
+   },
+   {
+    "q": "Peut-on calculer la marge automatiquement dans un devis ?",
+    "a": "Oui : une application applique les règles de marge et alerte sous un seuil."
+   }
+  ]
+ },
+ {
+  "slug": "coefficient-multiplicateur",
+  "term": "Coefficient multiplicateur",
+  "category": "Finance",
+  "definition": "Le coefficient multiplicateur est le rapport entre le prix de vente et le coût d’achat. Hors taxes, il vaut 1 + taux de marge ; toutes taxes comprises, il intègre aussi la TVA.",
+  "whyItMatters": "Il permet de fixer un prix d’un seul calcul à partir du coût, et de comparer rapidement les marges de plusieurs produits.",
+  "example": "Un coefficient de 1,5 appliqué à un coût de 100 € donne un prix de vente de 150 € HT.",
+  "commonMistake": "Appliquer le même coefficient à tous les produits sans tenir compte du marché ni des frais propres à chacun.",
+  "related": [
+   "taux-de-marge",
+   "cout-horaire-charge",
+   "tableau-de-bord"
+  ],
+  "relatedSolutions": [
+   "configurateur-cpq",
+   "application-gestion-commerciale"
+  ],
+  "questions": [
+   {
+    "q": "Le coefficient est-il identique HT et TTC ?",
+    "a": "Non : le coefficient TTC inclut la TVA, il est donc plus élevé que le coefficient HT."
+   },
+   {
+    "q": "Qui fixe les coefficients ?",
+    "a": "La direction commerciale, selon la politique de prix et les coûts de revient."
+   }
+  ]
+ },
+ {
+  "slug": "cout-horaire-charge",
+  "term": "Coût horaire chargé",
+  "category": "Finance",
+  "definition": "Le coût horaire chargé est le coût réel d’une heure de travail pour l’entreprise : salaire, charges patronales et autres coûts, divisés par les heures effectivement productives.",
+  "whyItMatters": "Il sert à chiffrer le coût d’une tâche répétitive, la rentabilité d’un projet ou le retour sur investissement d’une automatisation.",
+  "example": "Un salarié dont le coût annuel chargé est de 60 000 € pour 1 500 heures productives coûte 40 € de l’heure.",
+  "commonMistake": "Diviser par toutes les heures payées : le coût horaire est alors sous-évalué.",
+  "related": [
+   "taux-de-marge",
+   "retour-sur-investissement",
+   "ressaisie"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Comment calculer le coût horaire chargé ?",
+    "a": "Coût annuel chargé ÷ heures productives ; le calculateur gratuit du site automatise ce calcul."
+   },
+   {
+    "q": "Le même coût s’applique-t-il à tous ?",
+    "a": "Non : il varie selon les rémunérations et les fonctions."
+   }
+  ]
+ },
+ {
+  "slug": "retour-sur-investissement",
+  "term": "Retour sur investissement",
+  "expansion": "ROI (Return On Investment)",
+  "category": "Finance",
+  "definition": "Le retour sur investissement compare les gains attendus d’un projet à son coût. Pour une application, les gains viennent du temps gagné, des erreurs évitées, des retards de paiement réduits et des abonnements supprimés.",
+  "whyItMatters": "Il aide à décider, à prioriser et à convaincre la direction. Un calcul prudent, fondé sur des mesures avant projet, est plus crédible qu’un chiffre ambitieux.",
+  "example": "Une entreprise estime économiser mille heures par an grâce à une automatisation et les compare au budget de l’application.",
+  "commonMistake": "Compter des gains que personne ne mesurera. Il faut fixer à l’avance les indicateurs de suivi.",
+  "related": [
+   "cout-horaire-charge",
+   "cout-total-de-possession",
+   "delai-de-recuperation"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Comment mesurer le ROI d’une application ?",
+    "a": "En mesurant avant le projet le temps et les coûts concernés, puis en suivant les mêmes indicateurs après."
+   },
+   {
+    "q": "Quel horizon retenir ?",
+    "a": "Souvent deux à trois ans pour un outil interne."
+   }
+  ]
+ },
+ {
+  "slug": "delai-de-recuperation",
+  "term": "Délai de récupération",
+  "category": "Finance",
+  "definition": "Le délai de récupération est le temps nécessaire pour que les gains cumulés d’un projet égalent son coût. Il s’exprime en mois et se calcule simplement : investissement ÷ gain mensuel.",
+  "whyItMatters": "C’est l’indicateur le plus parlant pour une direction : en combien de mois le projet se rembourse-t-il ?",
+  "example": "Un projet de 10 000 € qui économise 1 000 € par mois se rembourse en dix mois.",
+  "commonMistake": "Ignorer la maintenance annuelle dans le calcul des gains nets.",
+  "related": [
+   "retour-sur-investissement",
+   "cout-total-de-possession",
+   "cout-horaire-charge"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Quel délai est raisonnable ?",
+    "a": "Cela dépend de l’entreprise ; au-delà de deux ans, le projet mérite d’être revu ou découpé."
+   },
+   {
+    "q": "Faut-il inclure la maintenance ?",
+    "a": "Oui : le gain net est le gain moins les coûts récurrents."
+   }
+  ]
+ },
+ {
+  "slug": "dso",
+  "term": "Délai moyen de paiement des clients",
+  "expansion": "DSO (Days Sales Outstanding)",
+  "category": "Finance",
+  "definition": "Le délai moyen de paiement des clients mesure le nombre de jours qui s’écoulent en moyenne entre la facture et l’encaissement : créances clients ÷ chiffre d’affaires × nombre de jours.",
+  "whyItMatters": "Un délai qui s’allonge immobilise de la trésorerie. Le suivre par client permet de repérer les comptes à relancer avant qu’ils ne dérivent.",
+  "example": "Une entreprise accorde 30 jours mais encaisse en moyenne à 55 jours : l’écart immobilise une partie de son chiffre d’affaires.",
+  "commonMistake": "Regarder la moyenne seule : quelques gros retards la masquent. Suivez aussi la répartition.",
+  "related": [
+   "relance-automatique",
+   "tableau-de-bord",
+   "kpi"
+  ],
+  "relatedSolutions": [
+   "application-facturation",
+   "dashboard-bi"
+  ],
+  "questions": [
+   {
+    "q": "Comment réduire son délai de paiement ?",
+    "a": "Facturer vite, relancer tôt, simplifier le paiement et suivre les retards client par client."
+   },
+   {
+    "q": "Quel délai maximal légal entre professionnels ?",
+    "a": "En principe 30 jours, jusqu’à 60 jours par accord : à vérifier avec votre conseil."
+   }
+  ]
+ },
+ {
+  "slug": "rotation-du-stock",
+  "term": "Rotation du stock",
+  "category": "Processus",
+  "definition": "La rotation du stock indique combien de fois le stock se renouvelle sur une période : coût des ventes ÷ stock moyen. Son inverse en jours est la couverture de stock.",
+  "whyItMatters": "Une rotation trop faible immobilise de la trésorerie, trop forte elle expose aux ruptures. Elle se suit par référence.",
+  "example": "Un stock qui tourne six fois par an représente environ soixante jours de couverture.",
+  "commonMistake": "Mesurer une moyenne globale qui cache des références dormantes.",
+  "related": [
+   "stock-de-securite",
+   "point-de-commande",
+   "gestion-de-stock"
+  ],
+  "relatedSolutions": [
+   "application-logistique"
+  ],
+  "questions": [
+   {
+    "q": "Comment améliorer la rotation ?",
+    "a": "En identifiant les références dormantes, en ajustant les quantités commandées et en commandant plus souvent."
+   },
+   {
+    "q": "Quelle rotation viser ?",
+    "a": "Elle dépend du secteur et des produits ; comparez-la à votre historique."
+   }
+  ]
+ },
+ {
+  "slug": "stock-de-securite",
+  "term": "Stock de sécurité",
+  "category": "Processus",
+  "definition": "Le stock de sécurité est la quantité gardée en réserve pour absorber les variations de la demande et des délais de livraison, afin d’éviter les ruptures.",
+  "whyItMatters": "Trop faible, il laisse place aux ruptures ; trop élevé, il immobilise de l’argent. Il se calcule à partir de données observées.",
+  "example": "Pour une référence vendue en moyenne vingt unités par jour avec des pics de trente-cinq, on garde une réserve couvrant l’écart de demande pendant le délai de livraison.",
+  "commonMistake": "Fixer un niveau unique pour toutes les références, sans tenir compte de leur consommation.",
+  "related": [
+   "point-de-commande",
+   "rotation-du-stock",
+   "gestion-de-stock"
+  ],
+  "relatedSolutions": [
+   "application-logistique"
+  ],
+  "questions": [
+   {
+    "q": "Comment calculer le stock de sécurité ?",
+    "a": "Consommation maximale × délai maximal − consommation moyenne × délai moyen, une méthode simple."
+   },
+   {
+    "q": "À quelle fréquence le réviser ?",
+    "a": "Régulièrement, car la demande et les délais changent."
+   }
+  ]
+ },
+ {
+  "slug": "point-de-commande",
+  "term": "Point de commande",
+  "category": "Processus",
+  "definition": "Le point de commande est le niveau de stock qui déclenche une commande : consommation moyenne pendant le délai de livraison, plus le stock de sécurité.",
+  "whyItMatters": "Il transforme le réapprovisionnement en règle simple et évite les commandes décidées au jugé.",
+  "example": "Quand une référence descend à deux cents unités, l’application prépare la commande au fournisseur.",
+  "commonMistake": "Oublier de mettre à jour le point de commande après un changement de fournisseur.",
+  "related": [
+   "stock-de-securite",
+   "rotation-du-stock",
+   "gestion-de-stock"
+  ],
+  "relatedSolutions": [
+   "application-logistique"
+  ],
+  "questions": [
+   {
+    "q": "Qui déclenche la commande ?",
+    "a": "L’application la prépare, l’acheteur la valide."
+   },
+   {
+    "q": "Le point de commande est-il le même toute l’année ?",
+    "a": "Pas forcément : la saisonnalité peut le faire varier."
+   }
+  ]
+ },
+ {
+  "slug": "bon-de-commande",
+  "term": "Bon de commande",
+  "category": "Processus",
+  "definition": "Le bon de commande est le document par lequel un acheteur engage une commande auprès d’un fournisseur : références, quantités, prix, délais et conditions.",
+  "whyItMatters": "Il sert de référence au rapprochement avec la livraison et la facture. Sans lui, les litiges sont difficiles à trancher.",
+  "example": "Une commande validée génère un bon de commande envoyé automatiquement au fournisseur.",
+  "commonMistake": "Passer des commandes par téléphone sans trace écrite.",
+  "related": [
+   "rapprochement-trois-points",
+   "workflow",
+   "validation-multi-niveaux"
+  ],
+  "relatedSolutions": [
+   "application-gestion-commerciale"
+  ],
+  "questions": [
+   {
+    "q": "Un bon de commande est-il obligatoire ?",
+    "a": "Pas toujours, mais il protège l’entreprise et facilite le contrôle des factures."
+   },
+   {
+    "q": "Peut-on le générer automatiquement ?",
+    "a": "Oui, à partir d’une demande d’achat validée."
+   }
+  ]
+ },
+ {
+  "slug": "rapprochement-trois-points",
+  "term": "Rapprochement à trois points",
+  "category": "Processus",
+  "definition": "Le rapprochement à trois points compare le bon de commande, la réception et la facture avant de payer. Il vérifie que ce qui est facturé a bien été commandé et livré.",
+  "whyItMatters": "C’est un contrôle de base contre les erreurs et les doubles paiements. Automatisé, il ne laisse aux personnes que les écarts.",
+  "example": "Une facture dont la quantité dépasse la réception est bloquée et envoyée à l’acheteur.",
+  "commonMistake": "Contrôler seulement à la fin du mois, quand les écarts sont difficiles à reconstituer.",
+  "related": [
+   "bon-de-commande",
+   "validation-multi-niveaux",
+   "tracabilite"
+  ],
+  "relatedSolutions": [
+   "application-facturation"
+  ],
+  "questions": [
+   {
+    "q": "Quels écarts tolérer ?",
+    "a": "Une tolérance en pourcentage ou en montant, choisie par l’entreprise."
+   },
+   {
+    "q": "Que faire d’une facture en écart ?",
+    "a": "La bloquer, la renvoyer à l’acheteur et attendre la correction ou un avoir."
+   }
+  ]
+ },
+ {
+  "slug": "signature-electronique",
+  "term": "Signature électronique",
+  "category": "Conformité",
+  "definition": "La signature électronique permet de signer un document en ligne en identifiant le signataire et en protégeant l’intégrité du document. Il existe plusieurs niveaux, de la simple à la qualifiée, avec des valeurs probantes différentes.",
+  "whyItMatters": "Elle accélère les contrats et les devis et laisse une preuve conservée. Le niveau à retenir dépend de l’enjeu juridique.",
+  "example": "Un devis envoyé par lien est signé par le client en quelques minutes, puis archivé automatiquement.",
+  "commonMistake": "Choisir un niveau sans vérifier qu’il convient au type de document.",
+  "related": [
+   "gestion-electronique-de-documents",
+   "journal-d-audit",
+   "tracabilite"
+  ],
+  "relatedSolutions": [
+   "gestion-documentaire-ged",
+   "application-gestion-commerciale"
+  ],
+  "questions": [
+   {
+    "q": "Une signature électronique a-t-elle valeur légale ?",
+    "a": "Oui, sous conditions et selon son niveau : à valider avec votre conseil."
+   },
+   {
+    "q": "Peut-on l’intégrer dans l’application ?",
+    "a": "Oui, par un service de signature relié à l’application."
+   }
+  ]
+ },
+ {
+  "slug": "archivage-electronique",
+  "term": "Archivage électronique",
+  "category": "Conformité",
+  "definition": "L’archivage électronique conserve des documents dans des conditions garantissant leur intégrité et leur lisibilité pendant la durée requise, avec la possibilité de les retrouver et de les prouver.",
+  "whyItMatters": "Il répond à des obligations de conservation et sécurise les preuves en cas de litige ou de contrôle.",
+  "example": "Les factures sont archivées avec leur date de réception et une empreinte qui détecte toute modification.",
+  "commonMistake": "Confondre sauvegarde et archivage : la première protège contre la perte, le second garantit la valeur probante.",
+  "related": [
+   "gestion-electronique-de-documents",
+   "politique-de-conservation",
+   "sauvegarde-et-reprise"
+  ],
+  "relatedSolutions": [
+   "gestion-documentaire-ged"
+  ],
+  "questions": [
+   {
+    "q": "Quelle durée de conservation ?",
+    "a": "Elle dépend du type de document et des obligations applicables."
+   },
+   {
+    "q": "Sauvegarde ou archivage ?",
+    "a": "Ce sont deux besoins distincts qui se complètent."
+   }
+  ]
+ },
+ {
+  "slug": "ocr",
+  "term": "Reconnaissance de texte",
+  "expansion": "OCR (Optical Character Recognition)",
+  "category": "Données",
+  "definition": "La reconnaissance de texte transforme une image ou un PDF scanné en texte exploitable. Elle permet d’extraire automatiquement des informations de factures, de bons de livraison ou de courriers.",
+  "whyItMatters": "Elle évite de retaper des documents, à condition de prévoir une vérification humaine des montants et des identifiants.",
+  "example": "Une facture fournisseur reçue en PDF est lue : fournisseur, montant et date sont pré-remplis.",
+  "commonMistake": "Faire confiance à la lecture sans contrôle. Les erreurs sont rares mais coûteuses.",
+  "related": [
+   "ressaisie",
+   "automatisation-des-taches",
+   "gestion-electronique-de-documents"
+  ],
+  "relatedSolutions": [
+   "gestion-documentaire-ged",
+   "application-facturation"
+  ],
+  "questions": [
+   {
+    "q": "La reconnaissance de texte est-elle fiable ?",
+    "a": "Elle l’est sur des documents propres, moins sur des scans de mauvaise qualité ; une vérification reste nécessaire."
+   },
+   {
+    "q": "Quels documents s’y prêtent ?",
+    "a": "Factures, bons de livraison, formulaires et courriers au format régulier."
+   }
+  ]
+ },
+ {
+  "slug": "separation-des-taches",
+  "term": "Séparation des tâches",
+  "category": "Sécurité",
+  "definition": "La séparation des tâches répartit les étapes d’une opération sensible entre plusieurs personnes, de sorte qu’une seule ne puisse pas la réaliser de bout en bout, comme créer un fournisseur et payer ses factures.",
+  "whyItMatters": "Elle réduit les risques d’erreur et de fraude. Dans une application, elle se traduit par des droits distincts et des validations obligatoires.",
+  "example": "La personne qui saisit une demande d’achat ne peut pas la valider.",
+  "commonMistake": "Donner tous les droits à une seule personne par commodité.",
+  "related": [
+   "gestion-des-droits",
+   "validation-multi-niveaux",
+   "journal-d-audit"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Comment l’appliquer dans une petite entreprise ?",
+    "a": "En séparant au moins la saisie et la validation pour les opérations d’argent."
+   },
+   {
+    "q": "Cela ralentit-il le travail ?",
+    "a": "Peu, si le circuit est simple et les validations rapides."
+   }
+  ]
+ },
+ {
+  "slug": "moindre-privilege",
+  "term": "Principe du moindre privilège",
+  "category": "Sécurité",
+  "definition": "Le principe du moindre privilège consiste à n’accorder à chaque utilisateur que les droits strictement nécessaires à ses tâches, et pour la durée nécessaire.",
+  "whyItMatters": "Il limite les conséquences d’une erreur ou d’un compte compromis. Il suppose des rôles clairs et des revues périodiques.",
+  "example": "Un commercial voit ses clients mais pas les salaires ; un prestataire n’a accès qu’à son périmètre pendant sa mission.",
+  "commonMistake": "Accorder des droits larges « au cas où » puis ne jamais les retirer.",
+  "related": [
+   "gestion-des-droits",
+   "separation-des-taches",
+   "double-authentification"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Comment le mettre en place ?",
+    "a": "En définissant des rôles, en attribuant les droits par rôle et en les revoyant au moins chaque année."
+   },
+   {
+    "q": "Que faire pour les prestataires ?",
+    "a": "Leur donner des accès limités dans le temps et à un périmètre précis."
+   }
+  ]
+ },
+ {
+  "slug": "haute-disponibilite",
+  "term": "Haute disponibilité",
+  "category": "Résilience",
+  "definition": "La haute disponibilité désigne les dispositions qui permettent à une application de continuer à fonctionner malgré la panne d’un composant : redondance des serveurs, basculement automatique, surveillance.",
+  "whyItMatters": "Elle réduit les interruptions mais coûte plus cher. Son niveau doit être proportionné aux conséquences d’un arrêt pour l’activité.",
+  "example": "Deux serveurs partagent la charge, et l’un reprend seul si l’autre tombe.",
+  "commonMistake": "Viser la disponibilité maximale pour un outil dont un arrêt d’une demi-journée est acceptable.",
+  "related": [
+   "sla",
+   "rpo-rto",
+   "pra-pca"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Mon application en a-t-elle besoin ?",
+    "a": "Seulement si un arrêt a un coût élevé ; sinon des sauvegardes fiables et un plan de reprise suffisent."
+   },
+   {
+    "q": "Quel est son coût ?",
+    "a": "Il dépend du niveau de redondance, à chiffrer au cadrage."
+   }
+  ]
+ },
+ {
+  "slug": "temps-de-reponse",
+  "term": "Temps de réponse",
+  "category": "Infrastructure",
+  "definition": "Le temps de réponse est le délai entre une action de l’utilisateur et l’affichage du résultat. Il dépend du code, de la base de données, du réseau et de l’hébergement.",
+  "whyItMatters": "Une application lente est contournée. Mesurer le temps de réponse des écrans les plus utilisés permet d’agir avant que les utilisateurs ne se plaignent.",
+  "example": "La liste des commandes s’affiche en une seconde au lieu de dix après optimisation des requêtes.",
+  "commonMistake": "Ne le mesurer qu’avec peu de données : les lenteurs apparaissent avec le volume.",
+  "related": [
+   "base-de-donnees",
+   "sla",
+   "dette-technique"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Comment mesurer le temps de réponse ?",
+    "a": "Par des outils de supervision et des tests avec un volume de données proche du réel."
+   },
+   {
+    "q": "Que faire si l’application ralentit ?",
+    "a": "Mesurer, identifier le goulot (requêtes, réseau, serveur) puis corriger."
+   }
+  ]
+ },
+ {
+  "slug": "application-web-progressive",
+  "term": "Application web installable",
+  "expansion": "PWA (Progressive Web App)",
+  "category": "Développement",
+  "definition": "Une application web installable (PWA) est un site qui se comporte comme une application : icône sur le téléphone, notifications, fonctionnement partiel hors connexion, sans passer par un magasin d’applications.",
+  "whyItMatters": "Elle couvre une grande partie des usages de terrain à moindre coût, avec une mise à jour immédiate pour tous les utilisateurs.",
+  "example": "Des techniciens ouvrent depuis leur téléphone une application installée en un geste, qui garde leurs saisies sans réseau.",
+  "commonMistake": "Choisir une application native sans besoin de capteurs ou de fonctions spécifiques.",
+  "related": [
+   "application-mobile-metier",
+   "api",
+   "no-code"
+  ],
+  "relatedSolutions": [
+   "application-mobile-metier"
+  ],
+  "questions": [
+   {
+    "q": "Une PWA peut-elle fonctionner hors connexion ?",
+    "a": "Oui, en partie : les données saisies sont conservées puis synchronisées au retour du réseau."
+   },
+   {
+    "q": "PWA ou application native ?",
+    "a": "La PWA suffit dans la plupart des cas ; le natif se justifie pour des besoins matériels particuliers."
+   }
+  ]
+ },
+ {
+  "slug": "kanban",
+  "term": "Tableau kanban",
+  "category": "Gestion de projet",
+  "definition": "Un tableau kanban représente les tâches sous forme de cartes réparties en colonnes qui correspondent à leur état : à faire, en cours, terminé. Il rend le flux de travail visible.",
+  "whyItMatters": "Il aide à repérer les blocages et à limiter le travail en cours. Dans une application, il peut visualiser des dossiers, des demandes ou des commandes.",
+  "example": "Chaque demande client est une carte qui passe de « reçue » à « traitée » avec son responsable.",
+  "commonMistake": "Multiplier les colonnes jusqu’à perdre la lisibilité.",
+  "related": [
+   "workflow",
+   "goulot-d-etranglement",
+   "tableau-de-bord"
+  ],
+  "relatedSolutions": [
+   "application-gestion-projet"
+  ],
+  "questions": [
+   {
+    "q": "Un kanban remplace-t-il un workflow ?",
+    "a": "Non : il visualise le flux, alors que le workflow applique les règles de passage d’une étape à l’autre."
+   },
+   {
+    "q": "Combien de colonnes ?",
+    "a": "Quatre à six suffisent."
+   }
+  ]
+ },
+ {
+  "slug": "rapprochement-bancaire",
+  "term": "Rapprochement bancaire",
+  "category": "Finance",
+  "definition": "Le rapprochement bancaire consiste à comparer les écritures de la comptabilité et les mouvements du relevé bancaire pour identifier les écarts et pointer les opérations.",
+  "whyItMatters": "Automatisé, il fait gagner du temps chaque mois et fiabilise la trésorerie. Les écarts restants sont traités par une personne.",
+  "example": "Un encaissement est rapproché automatiquement de la facture correspondante grâce à sa référence.",
+  "commonMistake": "Rapprocher seulement en fin d’année, quand les écarts sont nombreux.",
+  "related": [
+   "relance-automatique",
+   "dso",
+   "tracabilite"
+  ],
+  "relatedSolutions": [
+   "application-facturation"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on tout automatiser ?",
+    "a": "La plupart des opérations oui ; les cas ambigus restent à une personne."
+   },
+   {
+    "q": "Quelles données faut-il ?",
+    "a": "Les relevés bancaires et les factures avec des références exploitables."
+   }
+  ]
+ }
+]

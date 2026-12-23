@@ -1,0 +1,191 @@
+[
+ {
+  "slug": "ms-project",
+  "name": "des plannings Microsoft Project",
+  "kind": "saas-limite",
+  "signals": "Microsoft Project reste la référence pour construire un planning détaillé, mais beaucoup d'entreprises l'utilisent pour piloter l'ensemble de leurs projets, de leurs ressources et de leurs heures. Les fichiers circulent par e-mail, une seule personne sait les mettre à jour, les équipes terrain n'y ont pas accès et la vision de la charge sur plusieurs projets se reconstruit à la main.",
+  "problems": [
+   "Les fichiers de planning circulent en plusieurs versions et personne ne sait laquelle est la bonne à un instant donné.",
+   "La charge des ressources sur plusieurs projets se consolide à la main dans des tableurs, avec des erreurs fréquentes.",
+   "Les équipes et les clients ne voient pas l'avancement, ce qui multiplie les réunions et les points d'étape par e-mail.",
+   "Les heures passées et les coûts réels ne remontent pas dans le planning, et la marge des projets reste approximative."
+  ],
+  "steps": [
+   {
+    "title": "Recenser projets et usages",
+    "text": "Lister les projets suivis, les modèles de planning, les ressources, les indicateurs attendus par la direction et les personnes qui mettent à jour les fichiers, pour savoir ce que l'outil doit réellement couvrir."
+   },
+   {
+    "title": "Modéliser projets et ressources",
+    "text": "Concevoir les projets, phases, tâches, dépendances, ressources et compétences dans une base commune, avec les règles de calcul de charge et de marge propres à l'entreprise."
+   },
+   {
+    "title": "Construire l'outil partagé",
+    "text": "Développer une application web avec planning visuel, charge multi-projets, saisie des temps et vues dédiées pour les équipes, la direction et, si vous le souhaitez, pour les clients."
+   },
+   {
+    "title": "Importer les plannings existants",
+    "text": "Reprendre les fichiers Project en cours, avec leurs tâches, dates, dépendances et affectations, puis vérifier les jalons, les dates clés et les affectations importantes avec chaque chef de projet concerné."
+   },
+   {
+    "title": "Former et basculer",
+    "text": "Former les chefs de projet et les équipes, utiliser le nouvel outil sur les nouveaux projets d'abord, puis migrer les projets en cours à une date choisie avec chacun."
+   }
+  ],
+  "dataExtraction": "Les fichiers Microsoft Project s'exportent en XML ou en tableur, avec les tâches, dates, durées, dépendances et affectations. Ces exports se reprennent fidèlement, à condition de vérifier les calendriers et les contraintes de dates.",
+  "risks": [
+   "Reproduire toute la complexité de Project décourage les équipes qui n'ont besoin que d'une vue simple de leurs tâches.",
+   "Les calendriers et jours fériés mal repris décalent les dates calculées et faussent les plannings importés.",
+   "Garder les deux outils en parallèle trop longtemps recrée le problème des versions multiples."
+  ],
+  "effortWeeks": {
+   "min": 4,
+   "max": 9
+  },
+  "relatedSolutions": [
+   "application-gestion-projet",
+   "dashboard-bi",
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on garder Microsoft Project pour les plannings complexes ?",
+    "a": "Oui. Un chef de projet peut continuer à construire un planning détaillé dans Project et l'importer, tandis que l'outil partagé sert au suivi quotidien, à la charge et aux temps."
+   },
+   {
+    "q": "Les plannings en cours seront-ils repris ?",
+    "a": "Oui. Les fichiers Project s'exportent avec leurs tâches, dépendances et affectations, puis sont importés et vérifiés un par un avec chaque chef de projet avant la bascule définitive."
+   },
+   {
+    "q": "Les clients peuvent-ils suivre l'avancement ?",
+    "a": "Oui. Une vue dédiée peut leur montrer les jalons, les livrables et l'avancement de leur projet, sans leur donner accès aux informations internes comme les coûts."
+   }
+  ]
+ },
+ {
+  "slug": "salesforce-surdimensionne",
+  "name": "un Salesforce surdimensionné",
+  "kind": "saas-limite",
+  "signals": "Salesforce est un excellent CRM pour les grandes organisations, mais beaucoup de PME et d'ETI l'ont adopté pour une équipe commerciale de quelques personnes. Les licences coûtent cher chaque année, chaque adaptation passe par un intégrateur, les utilisateurs n'exploitent qu'une petite partie des fonctions et contournent l'outil avec des tableurs pour tout ce qui sort du standard.",
+  "problems": [
+   "Le coût des licences et des options augmente chaque année alors que seule une petite partie des fonctions sert vraiment.",
+   "Chaque adaptation du processus commercial passe par un intégrateur spécialisé, avec des délais et des coûts importants.",
+   "Les commerciaux trouvent l'outil lourd, saisissent le minimum et tiennent leurs vraies informations dans des tableurs.",
+   "Les liens avec l'ERP, la facturation ou le support demandent des connecteurs payants et fragiles à maintenir."
+  ],
+  "steps": [
+   {
+    "title": "Mesurer l'usage réel",
+    "text": "Analyser les objets, champs, rapports et automatisations réellement utilisés, ainsi que les tableurs et contournements utilisés par les commerciaux au quotidien, pour définir précisément le périmètre utile du futur CRM."
+   },
+   {
+    "title": "Concevoir le processus commercial",
+    "text": "Décrire les étapes de vente, les informations vraiment utiles, les relances et les indicateurs attendus, en partant du travail quotidien des commerciaux plutôt que du modèle standard."
+   },
+   {
+    "title": "Construire le CRM sur-mesure",
+    "text": "Développer un CRM simple et rapide, relié à l'ERP, à la facturation et à la messagerie, avec des écrans pensés pour chaque rôle et des tableaux de bord clairs pour la direction."
+   },
+   {
+    "title": "Reprendre comptes et historiques",
+    "text": "Exporter les comptes, contacts, opportunités, activités et pièces jointes, les nettoyer et les dédoublonner, puis les charger dans le nouveau CRM en contrôlant les volumes."
+   },
+   {
+    "title": "Basculer avant le renouvellement",
+    "text": "Planifier la bascule avant l'échéance du contrat Salesforce, former les équipes, puis garder un export complet archivé et consultable pour retrouver l'historique en cas de besoin ou de litige."
+   }
+  ],
+  "dataExtraction": "Les données Salesforce s'exportent par l'outil d'export intégré ou par son API, objet par objet, avec les relations et les pièces jointes. Les champs personnalisés et les historiques demandent une correspondance précise avec le nouveau modèle.",
+  "risks": [
+   "Basculer après la date de renouvellement du contrat engage une année de licences supplémentaire inutile.",
+   "Les automatisations et règles de validation oubliées dans l'analyse disparaissent sans que personne ne le remarque.",
+   "Reprendre toutes les données sans nettoyage transporte les doublons et les fiches obsolètes dans le nouvel outil."
+  ],
+  "effortWeeks": {
+   "min": 5,
+   "max": 10
+  },
+  "relatedSolutions": [
+   "crm-b2b-sur-mesure",
+   "outil-automatisation-metier",
+   "dashboard-bi"
+  ],
+  "questions": [
+   {
+    "q": "Un CRM sur-mesure coûte-t-il moins cher que Salesforce ?",
+    "a": "Souvent oui sur quelques années, car il n'y a plus de licence par utilisateur. Le simulateur de prix et une comparaison avec vos licences actuelles permettent de vérifier le point d'équilibre dans votre cas précis."
+   },
+   {
+    "q": "Peut-on récupérer tout l'historique de Salesforce ?",
+    "a": "Oui. Les comptes, contacts, opportunités, activités et pièces jointes s'exportent par l'outil intégré ou par l'API, puis sont nettoyés et chargés dans le nouveau CRM."
+   },
+   {
+    "q": "Quand faut-il lancer le projet ?",
+    "a": "Idéalement quelques mois avant la date de renouvellement du contrat, pour construire, reprendre les données et former les équipes sans payer une année de licences supplémentaire."
+   }
+  ]
+ },
+ {
+  "slug": "kizeo-forms",
+  "name": "des formulaires mobiles Kizeo Forms",
+  "kind": "no-code-limite",
+  "signals": "Les applications de formulaires mobiles comme Kizeo Forms permettent de remplacer rapidement les rapports papier des techniciens, inspecteurs ou commerciaux. Avec le temps, les formulaires se multiplient, les données restent cloisonnées dans des exports, les traitements après saisie se font à la main et l'outil ne gère ni le planning, ni la facturation, ni l'historique complet des clients et des équipements.",
+  "problems": [
+   "Les données saisies restent dans des exports et des rapports PDF, sans lien avec les clients, les équipements ou les contrats.",
+   "Le planning des interventions, la facturation et le suivi des actions se gèrent ailleurs, avec des ressaisies.",
+   "Les formulaires se multiplient en versions proches que plus personne ne maintient de façon cohérente.",
+   "Le coût par utilisateur augmente avec la taille des équipes alors que l'outil ne couvre qu'une partie du processus."
+  ],
+  "steps": [
+   {
+    "title": "Inventorier formulaires et traitements",
+    "text": "Lister les formulaires utilisés, les données saisies, les rapports produits et tout ce qui est fait à la main après chaque saisie, pour mesurer ce que l'application doit automatiser."
+   },
+   {
+    "title": "Relier saisies et objets métier",
+    "text": "Concevoir un modèle où chaque saisie est rattachée à un client, un site, un équipement ou un contrat, pour construire un historique exploitable au lieu de fichiers isolés."
+   },
+   {
+    "title": "Construire l'application terrain",
+    "text": "Développer une application mobile qui fonctionne sans réseau, avec les formulaires utiles, la planification des interventions, les photos, les signatures et la génération des rapports."
+   },
+   {
+    "title": "Reprendre l'historique des saisies",
+    "text": "Exporter les données et rapports existants, les rattacher aux bons clients et équipements, puis les importer pour que les techniciens retrouvent l'historique sur le terrain."
+   },
+   {
+    "title": "Automatiser le travail après saisie",
+    "text": "Brancher la facturation, les alertes, les relances et les tableaux de bord sur les saisies, puis arrêter les abonnements aux formulaires une fois toutes les équipes basculées."
+   }
+  ],
+  "dataExtraction": "Les données des formulaires s'exportent en tableur ou par API, avec les photos et les rapports PDF générés. Le travail principal consiste à rattacher chaque saisie au bon client, site ou équipement avant de l'importer.",
+  "risks": [
+   "Une saisie hors ligne mal synchronisée fait perdre un rapport si l'application n'est pas testée en conditions réelles.",
+   "Reproduire tous les formulaires existants sans tri recrée la même dispersion dans le nouvel outil.",
+   "Changer d'outil en pleine saison d'activité perturbe les équipes terrain et retarde les rapports."
+  ],
+  "effortWeeks": {
+   "min": 4,
+   "max": 9
+  },
+  "relatedSolutions": [
+   "application-mobile-metier",
+   "outil-automatisation-metier",
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "L'application fonctionnera-t-elle sans réseau ?",
+    "a": "Oui. Les techniciens saisissent leurs rapports hors connexion, avec photos et signatures, même dans les sous-sols ou les zones blanches, et les données se synchronisent automatiquement dès que le réseau revient."
+   },
+   {
+    "q": "Peut-on reprendre les saisies déjà faites ?",
+    "a": "Oui. Les données et rapports s'exportent en tableur ou par API, puis sont rattachés aux bons clients et équipements pour constituer un historique consultable sur le terrain."
+   },
+   {
+    "q": "Que gagne-t-on par rapport aux formulaires mobiles ?",
+    "a": "Les saisies alimentent directement le planning, la facturation, les alertes et l'historique des clients, ce qui supprime les ressaisies et les traitements manuels après chaque intervention."
+   }
+  ]
+ }
+]

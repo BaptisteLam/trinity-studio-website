@@ -1,0 +1,194 @@
+[
+  {
+    "slug": "laravel",
+    "name": "Laravel (PHP)",
+    "role": "développeur Laravel",
+    "category": "back",
+    "definition": "Laravel est un framework PHP open source qui fournit d'office l'ORM Eloquent, un système de files d'attente, l'authentification, l'envoi d'e-mails et la planification de tâches. En B2B, Laravel sert surtout à livrer vite des back-offices, portails clients et API de gestion pour des PME, avec un écosystème de paquets (Filament, Livewire, Horizon) qui réduit le code d'écran à écrire.",
+    "bestFor": [
+      "Back-office de gestion avec beaucoup d'écrans CRUD, où Filament génère listes, formulaires et filtres en quelques jours au lieu de plusieurs semaines de front écrit à la main.",
+      "MVP de SaaS B2B facturé par abonnement, grâce à Laravel Cashier qui gère les abonnements Stripe, les périodes d'essai et les factures sans réécrire la logique de paiement.",
+      "Portail client de PME hébergé sur un simple VPS, là où une pile Java ou un cluster Kubernetes serait disproportionné pour quelques centaines d'utilisateurs actifs.",
+      "Traitements asynchrones modérés (génération de PDF, import de fichiers Excel, envoi de relances) orchestrés par les queues Laravel et supervisés dans Horizon avec Redis."
+    ],
+    "notFor": [
+      "Ingestion temps réel à très forte concurrence, comme des milliers de messages capteurs par seconde, où Go ou la JVM tiennent mieux la charge avec moins de serveurs.",
+      "SI d'une grande banque ou d'un ministère où la DSI impose Java ou .NET, avec des outils d'audit maison et des équipes d'exploitation formées à une autre pile.",
+      "Domaine métier très complexe à fort couplage transactionnel, où la magie d'Eloquent (active record, relations chargées implicitement) finit par masquer des requêtes coûteuses et des règles dispersées."
+    ],
+    "typicalProjects": [
+      "Portail de commande B2B pour un grossiste : catalogue avec prix par client, panier, validation par un acheteur, export des commandes vers l'ERP en CSV ou API, environ 8 à 12 semaines de développement.",
+      "Back-office Filament pour une société de services : fiches clients, contrats, interventions planifiées, génération de devis PDF et tableau de bord des encours, livré en 6 à 10 semaines.",
+      "SaaS de niche facturé au mois : inscription, multi-tenant par base ou par colonne, abonnements Stripe via Cashier, rôles, journal d'activité et API REST sécurisée par Sanctum.",
+      "Refonte d'une application PHP « maison » vieille de dix ans vers Laravel, module par module, en conservant la base MySQL existante et en ajoutant des tests automatisés au fil de l'eau."
+    ],
+    "pricing": {
+      "tjmFreelance": { "min": 400, "max": 600 },
+      "tjmAgency": { "min": 550, "max": 800 },
+      "mvpFixed": { "min": 15000, "max": 45000 },
+      "note": "Fourchettes estimées pour un développeur Laravel de 5 à 8 ans d'expérience. Le MVP couvre un back-office, un espace client et une API, sans application mobile. Au-delà de 40 écrans ou d'intégrations ERP multiples, le budget sort de cette fourchette."
+    },
+    "alternatives": [
+      { "name": "Symfony", "whenBetter": "Préférable quand le projet doit vivre plus de dix ans, avec un domaine riche, des versions LTS et une DSI qui exige une architecture découplée et explicite." },
+      { "name": "Node.js / NestJS", "whenBetter": "Plus pertinent si l'équipe travaille déjà en TypeScript côté front et veut partager types et validations entre l'interface React et l'API." },
+      { "name": "Django (Python)", "whenBetter": "Meilleur choix lorsque le produit repose sur de la data science ou du machine learning, car les modèles Python s'intègrent sans service intermédiaire." }
+    ],
+    "hiring": {
+      "freelance": "Un freelance Laravel démarre vite et le vivier français est large, ce qui limite les délais de recrutement. La limite : un développeur seul livre souvent un code riche en raccourcis Eloquent, difficile à reprendre sans tests.",
+      "agency": "Une agence apporte revue de code, tests et un chef de projet qui cadre les écrans avant développement. En contrepartie, le TJM est plus élevé et le développeur affecté peut changer entre deux phases du projet.",
+      "inHouse": "Recruter un développeur Laravel en CDI reste abordable face aux profils Java ou Go, autour de 45 à 60 k€ brut annuels pour un confirmé. Le risque : un profil isolé sans pair pour relire ses choix d'architecture."
+    },
+    "pitfalls": [
+      "Requêtes N+1 cachées par les relations Eloquent chargées paresseusement, invisibles en recette avec 50 lignes et bloquantes en production avec 50 000 commandes.",
+      "Empiler des paquets communautaires pour chaque besoin, puis rester bloqué à la montée de version majeure annuelle parce qu'un paquet n'est plus maintenu.",
+      "Mettre toute la logique métier dans les contrôleurs ou les modèles, faute de couche service, ce qui rend les règles de tarification impossibles à tester isolément.",
+      "Oublier de superviser les workers de queue : un job d'export bloqué ne génère aucune erreur visible et les clients ne reçoivent plus leurs factures."
+    ],
+    "industryFit": [
+      { "industry": "distribution-negoce", "why": "Les négociants ont besoin de portails de commande avec tarifs par client et remises par famille de produits, un cas où les back-offices Laravel se montent rapidement." },
+      { "industry": "conseil-services", "why": "Les cabinets de conseil gèrent missions, temps passés et facturation au forfait ou en régie, des flux simples qu'un back-office Filament couvre sans surcoût." },
+      { "industry": "retail-commerce", "why": "Les enseignes indépendantes relient boutique en ligne, stock magasin et fidélité ; l'écosystème PHP et ses connecteurs e-commerce limitent le coût d'intégration." },
+      { "industry": "immobilier", "why": "Agences et administrateurs de biens veulent un extranet propriétaires avec mandats, quittances et documents, un volume d'utilisateurs modéré bien adapté à Laravel." },
+      { "industry": "education-formation", "why": "Les organismes de formation gèrent inscriptions, sessions, feuilles d'émargement et preuves Qualiopi dans des outils de gestion que Laravel produit à coût contenu." },
+      { "industry": "associations-federations", "why": "Les associations gèrent adhésions et cotisations annuelles avec des budgets serrés ; un hébergement PHP classique réduit durablement la facture d'exploitation." },
+      { "industry": "hotellerie-tourisme", "why": "Hébergeurs et agences réceptives ont besoin de moteurs de réservation, d'allotements et d'acomptes en ligne, que Laravel et une passerelle de paiement gèrent à coût maîtrisé." },
+      { "industry": "rh-recrutement", "why": "Les cabinets de recrutement suivent candidats, missions et placements dans un ATS léger ; Laravel Scout et une recherche plein texte suffisent pour filtrer les CV." }
+    ],
+    "relatedSolutions": ["portail-client-b2b", "application-gestion-metier", "plateforme-saas-abonnement", "plateforme-reservation"],
+    "questions": [
+      { "q": "Combien coûte un développeur Laravel freelance en France en 2026 ?", "a": "Un développeur Laravel freelance confirmé facture en France entre 400 et 600 € par jour en 2026, selon l'expérience et la région. En agence, le TJM se situe plutôt entre 550 et 800 €, car il inclut revue de code, tests et gestion de projet. Un MVP B2B complet se chiffre généralement entre 15 000 et 45 000 €." },
+      { "q": "Laravel est-il adapté à une application métier d'entreprise ?", "a": "Laravel convient aux applications métier de PME et d'ETI comptant jusqu'à quelques milliers d'utilisateurs : portails, back-offices, outils de gestion. Le framework devient moins pertinent quand la DSI impose Java ou .NET, ou quand le domaine exige une modélisation très stricte, où Symfony et son architecture découplée sont plus confortables sur dix ans." },
+      { "q": "Laravel ou Symfony pour un projet B2B ?", "a": "Laravel est plus rapide à démarrer grâce à ses conventions et à Filament pour les back-offices. Symfony est plus explicite et publie des versions LTS maintenues plusieurs années, ce qui rassure les DSI. Pour un MVP de trois mois, Laravel peut faire gagner quelques semaines ; pour un SI appelé à durer dix ans, Symfony reste le choix prudent." },
+      { "q": "Quel hébergement prévoir pour une application Laravel ?", "a": "Une application Laravel B2B tourne sur un VPS à 20–60 € par mois pour quelques centaines d'utilisateurs, avec PHP-FPM, MySQL ou PostgreSQL et Redis pour les queues. Des services comme Laravel Forge automatisent le déploiement. Au-delà, un hébergement managé sur un cloud européen avec base de données séparée et sauvegardes quotidiennes est recommandé." },
+      { "q": "Comment reprendre une application Laravel développée par un freelance parti ?", "a": "La reprise d'une application Laravel commence par un audit de 3 à 5 jours : version du framework, paquets abandonnés, couverture de tests, requêtes lentes. Si l'application a deux versions majeures de retard, prévoir une montée de version progressive avant toute évolution fonctionnelle, sinon chaque nouvelle fonctionnalité s'ajoute sur une base fragile." }
+    ]
+  },
+  {
+    "slug": "symfony",
+    "name": "Symfony (PHP)",
+    "role": "développeur Symfony",
+    "category": "back",
+    "definition": "Symfony est un framework PHP d'origine française, soutenu par SensioLabs, composé de briques réutilisables (HttpKernel, Messenger, Workflow, Security) sur lesquelles reposent aussi Drupal et API Platform. En B2B, Symfony est choisi pour des applications à longue durée de vie, grâce à ses versions LTS, une architecture découplée et l'ORM Doctrine adapté aux domaines métier riches.",
+    "bestFor": [
+      "Application métier appelée à vivre dix ans ou plus, où le cycle de versions LTS permet de planifier les montées de version dans le budget de maintenance.",
+      "API exposée à des partenaires avec documentation OpenAPI générée, pagination et filtres standardisés, produite rapidement grâce à API Platform au-dessus de Doctrine.",
+      "Processus à états multiples (demande, instruction, validation, archivage) modélisés avec le composant Workflow, qui trace chaque transition et la personne qui l'a déclenchée.",
+      "Projets pour des acheteurs publics ou grands comptes français, où les compétences Symfony sont répandues chez les prestataires et facilitent la réversibilité en fin de marché."
+    ],
+    "notFor": [
+      "Prototype jetable à livrer en quatre semaines par un développeur seul, où la configuration explicite de Symfony coûte plus de temps qu'elle n'en fait gagner.",
+      "Équipe sans aucune compétence PHP et déjà outillée en Java ou .NET : recruter et former pour Symfony ajouterait une pile de plus à maintenir.",
+      "Services de streaming, websockets massifs ou calcul parallèle, pour lesquels le modèle requête-réponse de PHP impose des contournements coûteux en exploitation."
+    ],
+    "typicalProjects": [
+      "Plateforme d'instruction de dossiers pour une collectivité : dépôt en ligne, pièces justificatives, circuit de validation avec le composant Workflow, signatures et exports statistiques, sur 3 à 5 mois.",
+      "API partenaires avec API Platform pour un éditeur : ressources exposées en REST et GraphQL, authentification OAuth2, quotas par client et documentation générée automatiquement pour les intégrateurs.",
+      "Refonte d'un extranet de courtage : gestion des contrats, avenants et commissions, calculs isolés dans des services testés unitairement, historique complet via Doctrine et événements métier.",
+      "Migration d'une application Symfony 3 ou 4 vers la dernière LTS, avec mise à jour de Doctrine, remplacement des bundles abandonnés et ajout d'une intégration continue avec PHPStan."
+    ],
+    "pricing": {
+      "tjmFreelance": { "min": 450, "max": 650 },
+      "tjmAgency": { "min": 600, "max": 850 },
+      "mvpFixed": { "min": 18000, "max": 50000 },
+      "note": "Estimation pour un profil Symfony de 5 ans et plus, capable de concevoir l'architecture. Le MVP inclut API, back-office et authentification SSO simple. Les projets soumis à marché public ajoutent souvent 10 à 20 % pour la documentation et l'accessibilité RGAA."
+    },
+    "alternatives": [
+      { "name": "Laravel", "whenBetter": "Meilleur rapport délai-coût pour un MVP de PME ou un back-office standard, quand la longévité à dix ans et le découplage fin ne sont pas prioritaires." },
+      { "name": "Java / Spring Boot", "whenBetter": "Plus adapté lorsque la DSI d'un grand groupe impose la JVM, ou quand le volume transactionnel et les traitements batch dépassent ce que PHP gère confortablement." },
+      { "name": "Solution SaaS métier", "whenBetter": "Moins chère si le processus est standard (notes de frais, prise de rendez-vous) et qu'aucune règle propre à l'entreprise ne justifie un développement." }
+    ],
+    "hiring": {
+      "freelance": "Le marché freelance Symfony français est profond, avec beaucoup de profils passés par des projets publics ou des éditeurs. Limite : les meilleurs architectes sont réservés des mois à l'avance et rarement disponibles sous deux semaines.",
+      "agency": "Une agence Symfony fournit une équipe complète capable de tenir un cahier des charges public, avec tests et documentation d'architecture. La limite : un surcoût de gestion de projet peu justifié pour un outil interne de dix écrans.",
+      "inHouse": "Internaliser un développeur Symfony sécurise la connaissance du domaine sur la durée d'une application décennale. En revanche, un seul salarié ne couvre ni les congés ni la montée de version LTS sans renfort extérieur."
+    },
+    "pitfalls": [
+      "Surarchitecturer dès le départ avec CQRS, event sourcing et bundles maison, alors que l'application compte vingt écrans et deux développeurs.",
+      "Laisser filer les versions : sauter deux LTS oblige ensuite une migration de plusieurs semaines, avec des dépréciations Doctrine et des bundles tiers à remplacer.",
+      "Confier les formulaires complexes au composant Form sans maîtriser ses événements, ce qui produit des validations imprévisibles sur les collections imbriquées.",
+      "Négliger la configuration de Messenger en production : sans stratégie de retry ni file d'échec, les messages en erreur disparaissent silencieusement."
+    ],
+    "industryFit": [
+      { "industry": "secteur-public", "why": "Collectivités et opérateurs de l'État recourent souvent à PHP et à Drupal, bâti sur des composants Symfony, ce qui facilite la reprise par un autre titulaire du marché." },
+      { "industry": "finance-assurance", "why": "Courtiers et mutuelles gèrent contrats, avenants et commissions avec des règles de calcul évolutives, bien isolées dans les services et événements de Symfony." },
+      { "industry": "editeurs-logiciel", "why": "Les éditeurs SaaS exposent des API publiques documentées ; API Platform génère OpenAPI, filtres et pagination sans écrire chaque endpoint à la main." },
+      { "industry": "media-edition", "why": "Groupes de presse et maisons d'édition gèrent flux éditoriaux, droits et abonnements numériques, souvent sur Drupal ou des back-offices Symfony déjà en place." },
+      { "industry": "juridique", "why": "Études et cabinets suivent des dossiers à étapes réglementées ; le composant Workflow trace chaque changement d'état et son auteur pour l'audit." },
+      { "industry": "sante-cliniques", "why": "Les établissements ont besoin de portails patients et de circuits de validation traçables, déployés chez un hébergeur HDS sur une pile PHP standard." },
+      { "industry": "associations-federations", "why": "Les fédérations sportives gèrent licences, clubs affiliés et compétitions dans des SI PHP anciens, que Symfony permet de moderniser par étapes." },
+      { "industry": "energie-environnement", "why": "Syndicats d'énergie et opérateurs de collecte des déchets instruisent des demandes de raccordement ou d'enlèvement, des processus à états que Symfony modélise proprement." }
+    ],
+    "relatedSolutions": ["extranet-partenaires", "gestion-documentaire-ged", "application-metier", "plateforme-saas-abonnement"],
+    "questions": [
+      { "q": "Quel est le TJM d'un développeur Symfony en 2026 ?", "a": "Un développeur Symfony freelance confirmé facture en France entre 450 et 650 € par jour en 2026 ; un architecte Symfony expérimenté peut dépasser cette fourchette. En agence, compter 600 à 850 € par jour. Un MVP B2B avec API, back-office et authentification coûte en général 18 000 à 50 000 €." },
+      { "q": "Pourquoi Symfony est-il si présent dans le secteur public français ?", "a": "Symfony est un framework open source d'origine française, soutenu par SensioLabs, ce qui rassure les acheteurs publics attachés à la réversibilité. Drupal, utilisé par de nombreux sites publics, repose sur ses composants. Résultat : la plupart des prestataires du secteur public savent reprendre une application Symfony, ce qui limite la dépendance à un titulaire unique." },
+      { "q": "Combien de temps dure une migration Symfony vers la dernière LTS ?", "a": "La migration d'une application Symfony vers la dernière LTS prend de 5 jours pour une application récente et testée à 6 semaines pour une base restée sur Symfony 3 ou 4 sans tests. Le coût dépend surtout des bundles tiers abandonnés, des dépréciations Doctrine et de la couverture de tests existante." },
+      { "q": "API Platform est-il adapté à une API B2B ?", "a": "API Platform est adapté à une API B2B centrée sur des ressources (commandes, produits, contrats) : il génère la documentation OpenAPI, la pagination et les filtres à partir des entités Doctrine. Pour des opérations métier complexes qui ne ressemblent pas à du CRUD, il faut écrire des processeurs dédiés, ce qui réduit l'avantage initial." },
+      { "q": "Symfony est-il trop lourd pour une PME ?", "a": "Symfony n'est pas trop lourd pour une PME si l'application doit durer : son coût d'entrée représente quelques jours de configuration supplémentaires par rapport à Laravel. Il devient disproportionné pour un outil interne de moins de quinze écrans, où un framework plus conventionnel ou un outil low-code livrera plus vite." }
+    ]
+  },
+  {
+    "slug": "java-spring",
+    "name": "Java / Spring",
+    "role": "développeur Java Spring",
+    "category": "back",
+    "definition": "Java / Spring désigne le langage Java exécuté sur la JVM et l'écosystème Spring, principalement Spring Boot, Spring Security, Spring Data et Spring Batch. Cette pile domine les systèmes d'information des banques, assureurs et grands groupes, où comptent la robustesse transactionnelle, les traitements de masse nocturnes et la disponibilité d'un large vivier de développeurs.",
+    "bestFor": [
+      "Traitements batch de gros volumes, comme le rapprochement nocturne de millions d'écritures, découpés en étapes reprenables avec Spring Batch en cas d'incident.",
+      "Application qui doit s'intégrer au SI d'un grand compte déjà sur la JVM, avec annuaire LDAP, bus Kafka ou MQ et outillage d'exploitation existant.",
+      "Domaine transactionnel exigeant où chaque opération doit être atomique, auditée et rejouable, avec gestion fine des transactions JPA et des verrous.",
+      "Plateforme maintenue par plusieurs équipes pendant quinze ans, grâce à un typage statique fort, un outillage de refactoring mature et des versions Java LTS."
+    ],
+    "notFor": [
+      "MVP de start-up ou outil interne de PME à petit budget, où le temps de mise en place d'un projet Spring et le coût des profils Java pèsent trop.",
+      "Fonctions serverless à démarrages à froid fréquents, sauf à investir dans la compilation native GraalVM, qui ajoute contraintes de réflexion et temps de build.",
+      "Petite équipe sans compétence JVM pour exploiter en production : réglage mémoire du ramasse-miettes, supervision des threads et dépendances Maven demandent un savoir-faire spécifique."
+    ],
+    "typicalProjects": [
+      "Moteur de tarification pour un assureur : règles de calcul de prime versionnées, API REST consommée par l'extranet courtiers, historique des tarifs appliqués et tests de non-régression sur des milliers de cas.",
+      "Chaîne batch de facturation pour un fournisseur d'énergie ou de télécoms : lecture des consommations, calcul, génération des factures et envoi vers l'éditique, avec reprise sur incident.",
+      "Découpage progressif d'un monolithe Java EE vers des services Spring Boot, avec passerelle d'API, Kafka pour les événements et migration table par table sur 6 à 12 mois.",
+      "Portail de suivi de flux logistiques pour un chargeur : réception de messages EDI, statuts d'expédition, alertes de retard et API pour les transporteurs, sur une base PostgreSQL."
+    ],
+    "pricing": {
+      "tjmFreelance": { "min": 500, "max": 700 },
+      "tjmAgency": { "min": 650, "max": 900 },
+      "mvpFixed": { "min": 25000, "max": 70000 },
+      "note": "Fourchettes pour un profil Java Spring de 6 à 10 ans, à l'aise avec JPA, sécurité et CI/CD. Le MVP suppose un périmètre resserré ; les projets en grand compte dépassent souvent 70 000 € à cause des exigences d'intégration et de recette."
+    },
+    "alternatives": [
+      { "name": ".NET / C#", "whenBetter": "Préférable quand l'entreprise vit dans l'écosystème Microsoft (Active Directory, Azure, SQL Server) et que ses équipes d'exploitation connaissent Windows Server mieux que Linux." },
+      { "name": "Kotlin sur Spring", "whenBetter": "Même écosystème Spring avec un code plus concis et la nullité gérée par le typage, pertinent pour une équipe qui démarre un projet neuf." },
+      { "name": "Go", "whenBetter": "Plus efficace pour des microservices réseau légers, où l'empreinte mémoire et le démarrage instantané comptent plus que la richesse fonctionnelle de Spring." }
+    ],
+    "hiring": {
+      "freelance": "Les freelances Java Spring sont nombreux, souvent issus de sociétés de conseil et habitués aux contextes bancaires. Limite : beaucoup sont placés en régie longue chez les grands comptes et peu acceptent un forfait de trois mois.",
+      "agency": "Une agence sécurise un projet Java complet avec architecte, développeurs et intégration continue, utile pour des chantiers batch ou de migration. Revers : les agences spécialisées Java visent surtout les grands comptes et leurs devis démarrent haut.",
+      "inHouse": "Un développeur Java en CDI s'intègre facilement dans un SI existant et peut évoluer vers l'architecture. Il faut cependant prévoir un salaire plus élevé que pour un profil PHP, surtout en Île-de-France."
+    },
+    "pitfalls": [
+      "Charger des graphes d'entités JPA entiers pour afficher une simple liste, ce qui multiplie les requêtes et fait exploser la mémoire sur les gros volumes.",
+      "Découper en vingt microservices dès la première version, puis passer plus de temps à gérer la configuration distribuée et le traçage qu'à livrer des fonctionnalités.",
+      "Rester sur une version de Spring Boot ou de Java hors support, ce qui bloque les correctifs de sécurité et complique chaque mise à jour de dépendance.",
+      "Sous-estimer la configuration de Spring Security : une règle d'autorisation mal ordonnée peut ouvrir une API d'administration sans qu'aucun test ne le détecte."
+    ],
+    "industryFit": [
+      { "industry": "finance-assurance", "why": "Banques et assureurs exploitent des cœurs de SI sur la JVM ; tout nouveau service doit parler leurs bus, leurs annuaires et respecter leurs normes d'audit." },
+      { "industry": "telecom", "why": "Les opérateurs traitent la médiation des tickets d'appel, la facturation et le provisioning, des chaînes batch et temps réel historiquement écrites en Java." },
+      { "industry": "logistique-transport", "why": "Chargeurs et transporteurs échangent des messages EDI en volume et suivent chaque statut d'expédition, un terrain classique pour Spring Integration et Kafka." },
+      { "industry": "energie-environnement", "why": "Les fournisseurs d'énergie calculent des factures à partir de relevés de compteurs par millions, un traitement que Spring Batch découpe en lots reprenables." },
+      { "industry": "secteur-public", "why": "Les grandes administrations et organismes sociaux ont bâti leurs applications de gestion nationales sur Java, et leurs marchés exigent souvent cette pile." },
+      { "industry": "automobile-mobilite", "why": "Constructeurs et loueurs de flottes gèrent contrats, véhicules connectés et garanties dans des SI Java, avec des API consommées par les réseaux de concessionnaires." },
+      { "industry": "sante-cliniques", "why": "Éditeurs et groupements hospitaliers échangent des messages HL7 et FHIR, pour lesquels la bibliothèque Java HAPI FHIR est une référence open source." },
+      { "industry": "retail-commerce", "why": "Les grandes enseignes gèrent référentiels produits, prix et stocks multicanaux à forte volumétrie, souvent sur des plateformes e-commerce et middlewares Java." }
+    ],
+    "relatedSolutions": ["application-logistique", "application-metier", "portail-client-b2b", "dashboard-bi"],
+    "questions": [
+      { "q": "Combien coûte un développeur Java Spring freelance en 2026 ?", "a": "Un développeur Java Spring freelance confirmé coûte en France entre 500 et 700 € par jour en 2026, davantage pour un architecte ou en Île-de-France. En agence, le TJM se situe entre 650 et 900 €. Un MVP B2B en Java Spring démarre autour de 25 000 € et peut atteindre 70 000 € avec des intégrations SI." },
+      { "q": "Java est-il encore un bon choix pour une nouvelle application en 2026 ?", "a": "Java reste un bon choix en 2026 pour une application transactionnelle destinée à durer et à s'intégrer au SI d'un grand compte : les versions LTS, Spring Boot et le vivier de développeurs réduisent le risque. Pour un MVP de PME à moins de 30 000 €, Laravel, Symfony ou Node.js livrent plus vite pour un résultat équivalent." },
+      { "q": "Spring Boot : faut-il commencer par des microservices ?", "a": "Un projet Spring Boot doit commencer par un monolithe modulaire, découpé en modules métier aux frontières claires. Le passage en microservices ne se justifie qu'avec plusieurs équipes autonomes ou des besoins de montée en charge très différents entre modules ; avant cela, il ajoute supervision, déploiements et traçage distribué sans bénéfice pour l'utilisateur." },
+      { "q": "Faut-il passer de Java à Kotlin pour un projet Spring ?", "a": "Kotlin est pleinement supporté par Spring et réduit le code répétitif, mais le passage n'est pas obligatoire. Pour une équipe Java expérimentée et une base existante, rester sur une version Java LTS récente suffit. Kotlin se justifie surtout pour un nouveau projet où l'équipe pratique déjà Kotlin côté Android." },
+      { "q": "Comment moderniser une vieille application Java EE ?", "a": "La modernisation d'une application Java EE passe par une cartographie des modules, puis une migration progressive vers Spring Boot, module par module, derrière une passerelle qui route les appels. Compter 6 à 12 mois pour une application de taille moyenne ; une réécriture complète en une seule fois est la stratégie la plus risquée." }
+    ]
+  }
+]

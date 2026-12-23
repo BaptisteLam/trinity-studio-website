@@ -1,0 +1,317 @@
+[
+ {
+  "slug": "appsheet",
+  "name": "AppSheet",
+  "kind": "no-code-limite",
+  "signals": "AppSheet a transformé des feuilles Google Sheets en applications mobiles en quelques jours, souvent pour des équipes terrain : inspections, inventaires, bons d'intervention. Avec le temps, la feuille source grossit, les synchronisations ralentissent, les expressions se multiplient et les règles métier deviennent impossibles à tester. Chaque nouvel utilisateur ajoute une licence, les partenaires externes sont compliqués à intégrer, et l'application repose sur un tableur que n'importe qui peut modifier par erreur.",
+  "problems": [
+   "La synchronisation devient lente quand la feuille Google Sheets dépasse quelques dizaines de milliers de lignes ou multiplie les colonnes calculées.",
+   "Les expressions et les actions empilées au fil des années ne sont documentées nulle part et cassent au moindre renommage de colonne.",
+   "Les données restent dans un tableur modifiable à la main, sans contrôle d'intégrité ni historique fiable des changements.",
+   "Les besoins d'impression, de calcul complexe ou de portail client dépassent ce que l'outil permet sans contournements fragiles."
+  ],
+  "steps": [
+   {
+    "title": "Cartographier tables et expressions",
+    "text": "Recenser les tables, les colonnes virtuelles, les actions, les automatisations et les vues de l'application, puis traduire chaque expression en règle métier écrite et validée par les utilisateurs clés."
+   },
+   {
+    "title": "Mesurer l'usage réel sur le terrain",
+    "text": "Observer les équipes pendant quelques tournées pour repérer les écrans vraiment utilisés, les saisies répétitives et les moments où l'absence de réseau bloque le travail."
+   },
+   {
+    "title": "Construire l'application mobile",
+    "text": "Développer une application installable qui fonctionne hors connexion, avec une vraie base de données, des contrôles de saisie et des photos compressées envoyées en arrière-plan."
+   },
+   {
+    "title": "Transférer feuilles et fichiers",
+    "text": "Importer les onglets Google Sheets dans les tables de la nouvelle base, rattacher les photos et signatures stockées dans Google Drive, puis comparer les totaux onglet par onglet."
+   },
+   {
+    "title": "Basculer équipe par équipe",
+    "text": "Faire passer une équipe pilote sur la nouvelle application, corriger pendant deux semaines, puis étendre aux autres équipes et figer l'ancienne application en lecture seule."
+   }
+  ],
+  "dataExtraction": "Les données vivent dans Google Sheets ou dans la base connectée, et se lisent directement par l'API Google Sheets. Les photos, signatures et fichiers sont stockés dans un dossier Google Drive. La définition de l'application se documente depuis l'éditeur, table par table.",
+  "risks": [
+   "Des colonnes virtuelles calculées à l'affichage n'existent pas dans la feuille et doivent être recalculées pendant la reprise.",
+   "Les liens vers les photos dans Google Drive cassent si le dossier est déplacé avant la fin de la migration.",
+   "Des utilisateurs continuent à saisir dans l'ancienne application si son accès n'est pas coupé à une date annoncée."
+  ],
+  "effortWeeks": {
+   "min": 3,
+   "max": 6
+  },
+  "relatedSolutions": [
+   "application-mobile-metier",
+   "application-metier",
+   "outil-automatisation-metier"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il quitter Google Workspace pour remplacer AppSheet ?",
+    "a": "Non. La nouvelle application peut garder la connexion Google des utilisateurs et continuer à déposer des documents dans Google Drive. Seule l'application devenue trop limitée est remplacée."
+   },
+   {
+    "q": "L'application fonctionnera-t-elle sans réseau ?",
+    "a": "Oui, c'est souvent la raison du changement. Les saisies, photos et signatures sont enregistrées sur le téléphone puis envoyées dès que la connexion revient, sans perte ni doublon."
+   },
+   {
+    "q": "Peut-on reprendre les photos et les signatures ?",
+    "a": "Oui. Les fichiers stockés dans Google Drive sont rattachés à leurs enregistrements pendant la reprise, avec un contrôle du nombre de fichiers par table et un échantillon vérifié par les équipes."
+   }
+  ]
+ },
+ {
+  "slug": "zoho-creator",
+  "name": "Zoho Creator",
+  "kind": "no-code-limite",
+  "signals": "Zoho Creator a souvent servi à bâtir une application de gestion maison, reliée au reste de la suite Zoho, avec des formulaires, des rapports et des scripts Deluge. Le jour où l'application devient centrale, les limites apparaissent : scripts écrits par un prestataire parti, performances irrégulières sur les gros rapports, quotas d'appels d'API, tarifs révisés par utilisateur et difficulté à offrir une interface agréable aux clients ou aux partenaires.",
+  "problems": [
+   "Les scripts Deluge écrits au fil de l'eau concentrent la logique métier dans un langage propriétaire que peu de développeurs maîtrisent.",
+   "Les quotas d'appels d'API et de tâches planifiées bloquent les synchronisations quand le volume d'activité augmente.",
+   "Les rapports sur de gros volumes deviennent lents et les exports complets doivent être découpés pour aboutir.",
+   "Le portail proposé aux clients reste limité en ergonomie et chaque accès externe se négocie dans la grille tarifaire."
+  ],
+  "steps": [
+   {
+    "title": "Lire les scripts Deluge",
+    "text": "Extraire et relire tous les scripts liés aux formulaires, aux flux et aux tâches planifiées, puis réécrire chaque règle en langage clair pour la faire valider par le métier."
+   },
+   {
+    "title": "Lister les liens avec la suite",
+    "text": "Identifier ce qui échange avec Zoho CRM, Zoho Books ou d'autres services, et décider pour chacun s'il reste en place et se connecte à la nouvelle application."
+   },
+   {
+    "title": "Développer le socle métier",
+    "text": "Construire la base de données, les écrans principaux et les règles réécrites, avec des tests automatisés pour chaque calcul qui était porté par un script Deluge."
+   },
+   {
+    "title": "Exporter et contrôler",
+    "text": "Exporter chaque formulaire avec ses sous-formulaires et ses pièces jointes par l'API, importer dans la nouvelle base et comparer les comptages et les sommes formulaire par formulaire."
+   },
+   {
+    "title": "Mettre en service progressivement",
+    "text": "Ouvrir la nouvelle application à un service pilote, maintenir une synchronisation temporaire avec les outils Zoho conservés, puis basculer le reste des utilisateurs et résilier les licences Creator."
+   }
+  ],
+  "dataExtraction": "Chaque formulaire et ses rapports s'exportent en CSV ou en Excel, et l'API REST de Zoho Creator permet une extraction complète par lots, sous-formulaires et fichiers compris. Les scripts Deluge se copient depuis l'éditeur pour être documentés.",
+  "risks": [
+   "Des tâches planifiées Deluge oubliées continuent de modifier des données dans Zoho CRM après la bascule.",
+   "Les quotas d'API ralentissent l'extraction si elle n'est pas étalée sur plusieurs jours avant la date de bascule.",
+   "Les champs de recherche entre formulaires perdent leurs liens si les identifiants ne sont pas conservés pendant l'import."
+  ],
+  "effortWeeks": {
+   "min": 4,
+   "max": 7
+  },
+  "relatedSolutions": [
+   "application-metier",
+   "application-gestion-metier",
+   "portail-client-b2b"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on garder Zoho CRM en remplaçant Zoho Creator ?",
+    "a": "Oui. La nouvelle application se connecte à Zoho CRM par son API pour lire les comptes et pousser les informations utiles, sans double saisie pour les commerciaux."
+   },
+   {
+    "q": "Que deviennent nos scripts Deluge ?",
+    "a": "Ils sont relus, traduits en règles écrites puis réécrits dans un langage standard, avec des tests. La logique est conservée, et devient lisible par n'importe quel développeur."
+   },
+   {
+    "q": "Combien de temps dure la migration ?",
+    "a": "Quatre à sept semaines en général, selon le nombre de formulaires, de scripts et d'intégrations. La reprise des données se répète à blanc avant la bascule réelle."
+   }
+  ]
+ },
+ {
+  "slug": "4d",
+  "name": "une application 4D",
+  "kind": "application-vieillissante",
+  "signals": "Beaucoup de PME françaises tournent encore sur une application développée avec 4D il y a quinze ou vingt ans : gestion commerciale, suivi de production, gestion d'adhérents. Elle fonctionne, mais le développeur d'origine part à la retraite, les montées de version sont repoussées, l'accès à distance passe par un bureau virtuel et chaque connexion avec un site web ou une application web moderne demande des contorsions. Le risque grandit année après année.",
+  "problems": [
+   "Le savoir-faire repose sur un développeur ou un prestataire unique, et les profils 4D se font rares sur le marché.",
+   "Les versions anciennes ne reçoivent plus de correctifs et compliquent le passage aux postes et serveurs récents.",
+   "L'accès depuis l'extérieur ou depuis un téléphone passe par un bureau à distance lent et peu sécurisé.",
+   "Relier l'application à un site e-commerce, un CRM ou un outil comptable moderne demande des exports manuels fragiles."
+  ],
+  "steps": [
+   {
+    "title": "Auditer structure et méthodes",
+    "text": "Analyser la structure de la base, les méthodes projet et les formulaires pour reconstituer les règles de gestion, en s'appuyant sur les utilisateurs qui connaissent les cas particuliers."
+   },
+   {
+    "title": "Prioriser les modules",
+    "text": "Classer les modules selon leur usage et leur risque, pour remplacer d'abord ceux qui bloquent l'activité ou dépendent le plus du développeur historique, et fixer un ordre de remplacement réaliste."
+   },
+   {
+    "title": "Reconstruire en application web",
+    "text": "Développer les modules prioritaires en application web accessible partout, avec des droits par profil, une API ouverte et des écrans pensés pour les usages actuels."
+   },
+   {
+    "title": "Reprendre la base 4D",
+    "text": "Extraire les tables par le serveur SQL intégré ou par export, convertir les dates, les textes et les images stockées, puis vérifier les volumes et les cumuls table par table."
+   },
+   {
+    "title": "Faire cohabiter puis arrêter",
+    "text": "Faire tourner les deux systèmes en parallèle sur un périmètre pilote, synchroniser les données nécessaires, puis arrêter le serveur 4D une fois tous les modules repris."
+   }
+  ],
+  "dataExtraction": "Les versions récentes de 4D intègrent un serveur SQL accessible par ODBC et peuvent exposer les données en REST. Sur les versions anciennes, l'export des tables en texte délimité reste possible. Les images et documents stockés dans la base demandent une extraction dédiée.",
+  "risks": [
+   "Des traitements nocturnes programmés dans 4D sont découverts tard parce que personne ne les voit fonctionner.",
+   "Les champs texte mélangent parfois plusieurs informations séparées par convention, qu'il faut éclater proprement pendant la reprise.",
+   "Le développeur historique doit être associé au projet, sinon des règles implicites se perdent pendant la reconstruction."
+  ],
+  "effortWeeks": {
+   "min": 5,
+   "max": 10
+  },
+  "relatedSolutions": [
+   "application-gestion-metier",
+   "application-metier",
+   "erp-sur-mesure"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on reprendre toutes les données d'une base 4D ?",
+    "a": "Oui, par le serveur SQL intégré, par l'API REST ou par export selon la version. Les images et documents stockés dans la base font l'objet d'une extraction dédiée et d'un contrôle de comptage."
+   },
+   {
+    "q": "Faut-il tout remplacer d'un coup ?",
+    "a": "Non. Les modules sont remplacés un par un, en commençant par les plus risqués, pendant que l'application 4D continue de tourner pour le reste, avec des échanges de données temporaires entre les deux."
+   },
+   {
+    "q": "Notre développeur 4D peut-il participer ?",
+    "a": "C'est même recommandé. Il connaît les règles implicites et les traitements cachés, et sa participation à l'audit réduit fortement le risque d'oubli pendant la reconstruction."
+   }
+  ]
+ },
+ {
+  "slug": "visual-basic-6",
+  "name": "une application Visual Basic 6",
+  "kind": "application-vieillissante",
+  "signals": "Des applications écrites en Visual Basic 6 tournent encore au cœur de nombreuses entreprises, souvent installées poste par poste et reliées à une base Access ou SQL Server. L'environnement de développement n'est plus supporté depuis longtemps, les composants tiers ne s'installent plus sur les postes récents, et chaque mise à jour de Windows fait craindre une panne. Le code est rarement documenté et la personne qui le comprenait n'est souvent plus là.",
+  "problems": [
+   "L'environnement de développement n'est plus supporté et devient difficile à installer pour corriger la moindre anomalie.",
+   "Des composants ActiveX ou OCX achetés à des éditeurs disparus empêchent l'installation sur les nouveaux postes.",
+   "L'installation poste par poste complique les mises à jour, le télétravail et l'arrivée de nouveaux collaborateurs.",
+   "La logique métier est mêlée au code des écrans, ce qui rend chaque modification risquée et longue à tester."
+  ],
+  "steps": [
+   {
+    "title": "Récupérer et lire les sources",
+    "text": "Rassembler le code source, les composants et les scripts d'installation, puis lister les formulaires, les modules et les requêtes pour comprendre ce que l'application fait réellement."
+   },
+   {
+    "title": "Extraire les règles métier",
+    "text": "Isoler les calculs, contrôles et traitements cachés dans les événements des écrans, et les décrire en langage clair avec les utilisateurs pour obtenir une spécification validée."
+   },
+   {
+    "title": "Développer la version web",
+    "text": "Reconstruire l'application en web, accessible depuis un navigateur sans installation, avec une base centralisée, des droits par rôle et des tests automatisés sur les calculs repris."
+   },
+   {
+    "title": "Migrer la base de données",
+    "text": "Reprendre la base Access ou SQL Server existante, corriger les incohérences accumulées, conserver les identifiants utiles et vérifier les totaux avec les utilisateurs clés avant la bascule."
+   },
+   {
+    "title": "Déployer et désinstaller",
+    "text": "Ouvrir la version web à un premier service, garder l'ancienne application en consultation pendant la transition, puis la désinstaller des postes et archiver ses sources et sa base."
+   }
+  ],
+  "dataExtraction": "Les applications Visual Basic 6 stockent le plus souvent leurs données dans une base Access ou SQL Server, lisible directement par ODBC. Les fichiers plats, les registres Windows et les fichiers de configuration locaux doivent aussi être inspectés poste par poste.",
+  "risks": [
+   "Des paramètres stockés dans le registre ou des fichiers locaux diffèrent d'un poste à l'autre et sont oubliés pendant la reprise.",
+   "Des états imprimés construits avec un générateur ancien doivent être refaits à l'identique pour des raisons réglementaires.",
+   "Sans le code source complet, certaines règles ne se retrouvent qu'en observant l'application en fonctionnement."
+  ],
+  "effortWeeks": {
+   "min": 4,
+   "max": 9
+  },
+  "relatedSolutions": [
+   "application-metier",
+   "application-gestion-metier",
+   "application-gestion-commerciale"
+  ],
+  "questions": [
+   {
+    "q": "Notre application Visual Basic 6 va-t-elle cesser de fonctionner ?",
+    "a": "Pas du jour au lendemain, mais chaque nouveau poste, chaque mise à jour de Windows et chaque composant tiers devenu introuvable augmente le risque de panne sans solution rapide."
+   },
+   {
+    "q": "Faut-il avoir le code source pour migrer ?",
+    "a": "C'est préférable, car il contient les règles métier. Sans lui, l'application est observée en fonctionnement et la base de données analysée pour reconstituer la logique."
+   },
+   {
+    "q": "Pourquoi passer au web plutôt que réécrire en client lourd ?",
+    "a": "Une application web ne s'installe plus sur chaque poste, fonctionne en télétravail et se met à jour en une fois pour tout le monde, ce qui supprime la cause principale des pannes."
+   }
+  ]
+ },
+ {
+  "slug": "dolibarr",
+  "name": "Dolibarr",
+  "kind": "erp-rigide",
+  "signals": "Dolibarr séduit par sa gratuité et sa couverture large : tiers, devis, commandes, factures, stocks. Beaucoup de PME l'ont adopté puis enrichi de modules tiers et de modifications directes du code. Quelques années plus tard, chaque montée de version casse un module, les écrans ne collent pas aux métiers réels, les équipes compensent dans des tableurs et personne n'ose plus toucher à l'installation de peur de tout casser.",
+  "problems": [
+   "Les modifications faites directement dans le cœur empêchent les montées de version et figent l'installation sur une version ancienne.",
+   "Les modules tiers de qualité inégale entrent en conflit entre eux et avec les nouvelles versions de l'application web.",
+   "Les écrans génériques obligent les équipes à de nombreux clics et à des contournements pour suivre leur vrai processus.",
+   "Les besoins spécifiques comme la planification, le portail client ou la tarification complexe finissent dans des tableurs annexes."
+  ],
+  "steps": [
+   {
+    "title": "Faire l'inventaire des écarts",
+    "text": "Lister les modules activés, les modules tiers, les modifications du code et les tableurs annexes, pour mesurer précisément l'écart entre Dolibarr et la façon dont l'entreprise travaille réellement."
+   },
+   {
+    "title": "Choisir garder ou remplacer",
+    "text": "Décider module par module : conserver Dolibarr pour la facturation et la comptabilité standard, ou le remplacer entièrement si les contournements touchent le cœur de l'activité."
+   },
+   {
+    "title": "Construire les modules métier",
+    "text": "Développer les écrans et les règles propres à l'entreprise, connectés à Dolibarr par son API REST tant qu'il reste en place, sans plus jamais modifier son code."
+   },
+   {
+    "title": "Reprendre la base MySQL",
+    "text": "Extraire tiers, produits, documents et historiques de la base MySQL ou MariaDB, en tenant compte des champs complémentaires et des tables ajoutées par les modules tiers."
+   },
+   {
+    "title": "Basculer par processus",
+    "text": "Faire passer un processus à la fois sur le nouvel outil, garder Dolibarr en lecture pour l'historique, puis décider de son arrêt complet quand plus aucun service ne l'utilise."
+   }
+  ],
+  "dataExtraction": "Dolibarr repose sur une base MySQL ou MariaDB documentée, accessible directement en SQL. Son API REST permet aussi de lire tiers, produits, commandes et factures. Les documents générés et les pièces jointes sont stockés dans le répertoire de données du serveur.",
+  "risks": [
+   "Les champs complémentaires créés au fil des années portent des informations critiques mais aucune documentation sur leur usage.",
+   "Des modules tiers stockent leurs données dans des tables propres que l'export standard ignore complètement.",
+   "Arrêter Dolibarr trop tôt prive la comptabilité de l'historique des factures nécessaire en cas de contrôle."
+  ],
+  "effortWeeks": {
+   "min": 4,
+   "max": 8
+  },
+  "relatedSolutions": [
+   "erp-sur-mesure",
+   "application-gestion-commerciale",
+   "application-gestion-metier"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il abandonner complètement Dolibarr ?",
+    "a": "Pas forcément. Il peut rester en place pour la facturation standard, avec des modules sur-mesure connectés par son API pour tout ce qu'il gère mal."
+   },
+   {
+    "q": "Peut-on reprendre les modules tiers et les champs complémentaires ?",
+    "a": "Oui. La base MySQL est analysée en entier, tables des modules tiers comprises, et chaque champ complémentaire est documenté avec les utilisateurs avant la reprise."
+   },
+   {
+    "q": "Combien coûte de sortir de Dolibarr ?",
+    "a": "Le prix dépend des modules repris. Un premier module métier connecté démarre autour de 5 000 €, et un remplacement complet se découpe en lots successifs à prix ferme."
+   }
+  ]
+ }
+]

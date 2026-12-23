@@ -1,0 +1,407 @@
+[
+ {
+  "slug": "divalto",
+  "name": "Divalto",
+  "vendor": "Divalto",
+  "category": "erp",
+  "whatItIs": "Divalto est un éditeur français d'ERP pour PME et ETI, présent notamment dans l'industrie, le négoce, la distribution et les services. Son ERP couvre la gestion commerciale, les achats, les stocks, la production, la comptabilité et la relation client, avec de nombreux paramétrages sectoriels.",
+  "integration": "Divalto expose ses données par des services web et des API selon la version et les modules installés, et propose aussi des échanges de fichiers structurés pour les volumes importants. Les objets les plus échangés sont les tiers, articles, tarifs, stocks, commandes et factures. Comme pour tout ERP paramétré par un intégrateur, les champs et règles spécifiques sont relevés avec lui avant d'écrire le moindre flux.",
+  "interfaces": [
+   "REST",
+   "SOAP",
+   "SFTP/fichiers"
+  ],
+  "commonFlows": [
+   "Remontée des commandes d'un portail B2B ou d'une application commerciale vers la gestion commerciale Divalto.",
+   "Publication des tarifs clients, disponibilités et délais vers le portail ou les tablettes des commerciaux.",
+   "Envoi des déclarations de production saisies en atelier vers les ordres de fabrication.",
+   "Extraction des ventes, marges et encours vers un tableau de bord consolidé."
+  ],
+  "pitfalls": [
+   "Les modules installés et la version déterminent les services disponibles : un inventaire précis évite de concevoir un flux impossible.",
+   "Les règles de tarification paramétrées dans l'ERP doivent être lues, pas recalculées à côté, sous peine d'écarts de prix.",
+   "Les traitements de nuit de l'ERP peuvent bloquer certaines écritures et imposent des créneaux d'échange."
+  ],
+  "effortDays": {
+   "min": 5,
+   "max": 12
+  },
+  "relatedSolutions": [
+   "portail-client-b2b",
+   "application-mobile-metier",
+   "dashboard-bi",
+   "configurateur-cpq"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on construire un portail client connecté à Divalto ?",
+    "a": "Oui. Le portail lit les clients, tarifs et disponibilités dans Divalto et y crée les commandes, en respectant les règles de prix et de stock paramétrées dans l'ERP."
+   },
+   {
+    "q": "Faut-il impliquer l'intégrateur Divalto ?",
+    "a": "Oui pour relever les paramétrages spécifiques et ouvrir les accès. Le connecteur peut ensuite être développé de façon indépendante, avec une recette commune."
+   },
+   {
+    "q": "Divalto ou ERP sur-mesure ?",
+    "a": "Garder Divalto est souvent le meilleur choix pour la gestion et la comptabilité. Le sur-mesure se place autour, sur les écrans métier, le terrain et les portails qui manquent."
+   },
+   {
+    "q": "Combien coûte une intégration Divalto ?",
+    "a": "Cinq à douze jours de développement, soit environ 2 500 à 9 000 €, hors licences Divalto. Le nombre de flux et le paramétrage spécifique de l'ERP expliquent l'écart. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "sap-business-one",
+  "name": "SAP Business One",
+  "vendor": "SAP",
+  "category": "erp",
+  "whatItIs": "SAP Business One est l'ERP de SAP destiné aux petites et moyennes entreprises. Il couvre la finance, les ventes, les achats, les stocks, la production légère et la relation client, et il est souvent déployé dans les filiales de groupes ou chez des PME en croissance.",
+  "integration": "SAP Business One expose son Service Layer, une API REST au format OData, qui permet de lire et créer partenaires, articles, commandes, livraisons, factures et objets définis par l'utilisateur. L'ancienne interface DI API reste présente sur certaines installations. Les champs et tables définis par l'utilisateur, très fréquents, doivent être documentés avec le partenaire SAP avant de concevoir les échanges.",
+  "interfaces": [
+   "REST",
+   "SDK"
+  ],
+  "commonFlows": [
+   "Création des commandes clients depuis une boutique, un portail B2B ou une application commerciale.",
+   "Synchronisation des articles, stocks par entrepôt et listes de prix vers les canaux de vente.",
+   "Remontée des livraisons et numéros de suivi vers le portail client.",
+   "Extraction des données financières et commerciales vers un tableau de bord de groupe."
+  ],
+  "pitfalls": [
+   "Les champs et tables définis par l'utilisateur changent d'une installation à l'autre et doivent être relevés au départ.",
+   "Les sessions du Service Layer expirent et doivent être renouvelées proprement pour éviter des erreurs intermittentes.",
+   "Les licences utilisateur nécessaires aux accès techniques se vérifient avec le partenaire avant de concevoir les flux."
+  ],
+  "effortDays": {
+   "min": 5,
+   "max": 12
+  },
+  "relatedSolutions": [
+   "portail-client-b2b",
+   "application-logistique",
+   "dashboard-bi",
+   "application-mobile-metier"
+  ],
+  "questions": [
+   {
+    "q": "SAP Business One a-t-il une API moderne ?",
+    "a": "Oui, le Service Layer, une API REST au format OData. Elle permet de lire et créer la plupart des objets de gestion, y compris les champs définis par l'utilisateur."
+   },
+   {
+    "q": "Peut-on connecter SAP Business One à notre boutique en ligne ?",
+    "a": "Oui. Les articles, stocks et prix partent vers la boutique, et les commandes reviennent dans SAP Business One avec leurs livraisons et numéros de suivi."
+   },
+   {
+    "q": "Faut-il passer par notre partenaire SAP ?",
+    "a": "Il est utile pour les accès, les licences techniques et les champs spécifiques. Le développement du connecteur peut être confié à une autre équipe, avec une recette commune."
+   },
+   {
+    "q": "Combien coûte une intégration SAP Business One ?",
+    "a": "Cinq à douze jours de développement, soit environ 2 500 à 9 000 €, hors licences SAP Business One. Le nombre d'objets échangés et les champs définis par l'utilisateur expliquent l'écart. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "magento",
+  "noPairs": true,
+  "name": "Adobe Commerce (Magento)",
+  "vendor": "Adobe",
+  "category": "ecommerce",
+  "whatItIs": "Adobe Commerce, issu de Magento, est une plateforme de commerce en ligne puissante, utilisée par des marchands de taille moyenne et grande, en B2C comme en B2B. La version open source reste très répandue et s'enrichit de nombreux modules.",
+  "integration": "La plateforme expose des API REST et GraphQL couvrant catalogue, prix, stocks, clients, commandes, factures et expéditions, avec des jetons d'intégration et des files de messages pour les traitements asynchrones. Les échanges de gros volumes, comme la mise à jour de tout le catalogue, passent mieux par les imports en masse que par des appels unitaires. Les modules installés modifient souvent les données et doivent être inventoriés.",
+  "interfaces": [
+   "REST",
+   "GraphQL"
+  ],
+  "commonFlows": [
+   "Transmission des commandes vers l'ERP ou l'outil logistique, avec le détail des remises et taxes.",
+   "Mise à jour des stocks et des prix par source et par site depuis l'outil de gestion.",
+   "Création des comptes professionnels et de leurs catalogues ou tarifs négociés.",
+   "Retour des expéditions et factures vers la commande et l'espace client."
+  ],
+  "pitfalls": [
+   "Les modules tiers modifient les commandes ou les prix et doivent être inventoriés avant les flux.",
+   "Les appels unitaires pour mettre à jour tout le catalogue saturent la plateforme : les imports en masse sont préférables.",
+   "Les montées de version de la plateforme peuvent casser des développements spécifiques mal isolés."
+  ],
+  "effortDays": {
+   "min": 4,
+   "max": 10
+  },
+  "relatedSolutions": [
+   "erp-sur-mesure",
+   "application-logistique",
+   "application-gestion-commerciale"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on connecter Magento à notre ERP ?",
+    "a": "Oui, par les API REST ou GraphQL. Les commandes partent vers l'ERP, les stocks et prix reviennent, avec des imports en masse pour les mises à jour volumineuses du catalogue."
+   },
+   {
+    "q": "Faut-il garder Magento ou passer au sur-mesure ?",
+    "a": "Pour un catalogue riche en B2C, Magento reste pertinent. Pour un B2B aux règles très spécifiques, un portail sur-mesure connecté à l'ERP est souvent plus simple à maintenir."
+   },
+   {
+    "q": "Les montées de version posent-elles problème ?",
+    "a": "Elles demandent de la vigilance. Un connecteur qui passe par les API standard, plutôt que par des modifications du cœur, résiste beaucoup mieux aux mises à jour."
+   },
+   {
+    "q": "Combien coûte une intégration Magento ?",
+    "a": "Quatre à dix jours de développement, soit environ 2 000 à 7 500 €, hors licences Magento. Les modules installés et les volumes de catalogue expliquent l'écart. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "adyen",
+  "name": "Adyen",
+  "vendor": "Adyen",
+  "category": "paiement",
+  "whatItIs": "Adyen est une plateforme de paiement utilisée par des marchands de taille moyenne et grande pour accepter les paiements en ligne, en magasin et sur mobile, avec de nombreux moyens de paiement locaux et une gestion unifiée des transactions.",
+  "integration": "Adyen fournit des API REST pour créer des sessions de paiement, autoriser, capturer, rembourser et gérer les paiements récurrents, ainsi que des composants prêts à l'emploi pour le web et le mobile. Les notifications par webhook confirment chaque événement de paiement et doivent être vérifiées par signature. Les rapports de règlement permettent le rapprochement comptable automatique des encaissements.",
+  "interfaces": [
+   "REST",
+   "Webhooks",
+   "SDK"
+  ],
+  "commonFlows": [
+   "Paiement en ligne des commandes d'un portail ou d'une plateforme avec les moyens de paiement locaux.",
+   "Capture différée au moment de l'expédition et remboursement automatique des retours.",
+   "Paiements récurrents pour les abonnements et contrats de service.",
+   "Rapprochement des règlements avec les factures dans l'outil de gestion."
+  ],
+  "pitfalls": [
+   "Une notification de paiement non vérifiée par signature expose à des confirmations frauduleuses.",
+   "La capture différée mal gérée laisse expirer des autorisations et fait perdre des ventes.",
+   "Les frais et règlements groupés compliquent le rapprochement s'ils ne sont pas traités automatiquement."
+  ],
+  "effortDays": {
+   "min": 4,
+   "max": 9
+  },
+  "relatedSolutions": [
+   "marketplace-sur-mesure",
+   "plateforme-saas-abonnement",
+   "portail-client-b2b"
+  ],
+  "questions": [
+   {
+    "q": "Adyen ou Stripe pour notre plateforme ?",
+    "a": "Les deux couvrent l'essentiel. Adyen est souvent choisi par les marchands à fort volume et multicanal ; Stripe est plus rapide à démarrer. Le choix dépend des volumes, des pays et des moyens de paiement visés."
+   },
+   {
+    "q": "Peut-on capturer le paiement à l'expédition ?",
+    "a": "Oui. L'autorisation est prise à la commande et capturée au moment de l'expédition, avec un remboursement automatique en cas de retour."
+   },
+   {
+    "q": "Le rapprochement comptable peut-il être automatique ?",
+    "a": "Oui, à partir des rapports de règlement d'Adyen : chaque encaissement et chaque frais sont rapprochés des factures dans l'outil de gestion."
+   },
+   {
+    "q": "Combien coûte une intégration Adyen ?",
+    "a": "Quatre à neuf jours de développement, soit environ 2 000 à 7 000 €, hors licences Adyen. Le nombre de moyens de paiement et la capture différée expliquent l'écart. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "metabase",
+  "name": "Metabase",
+  "vendor": "Metabase",
+  "category": "bi",
+  "whatItIs": "Metabase est un outil de tableaux de bord et d'exploration de données, disponible en version open source auto-hébergée ou en offre en ligne. Il permet aux équipes de poser des questions sur leurs données sans écrire de requêtes complexes.",
+  "integration": "Metabase se connecte directement aux bases de données courantes, comme PostgreSQL ou MySQL, et propose une API pour gérer questions, tableaux de bord et utilisateurs. Les tableaux de bord peuvent être intégrés dans une application avec des jetons signés qui filtrent les données selon l'utilisateur. Pour une application sur-mesure, une base ou des vues de reporting dédiées évitent de charger la base de production.",
+  "interfaces": [
+   "ODBC/SQL",
+   "REST"
+  ],
+  "commonFlows": [
+   "Exposition des données de l'application dans des vues de reporting lues par Metabase.",
+   "Intégration de tableaux de bord filtrés par client dans un portail ou un espace client.",
+   "Diffusion automatique de rapports par e-mail aux responsables chaque semaine.",
+   "Consolidation de plusieurs bases métier dans un même entrepôt de données."
+  ],
+  "pitfalls": [
+   "Un tableau de bord intégré sans filtre signé peut exposer les données d'un client à un autre.",
+   "Interroger la base de production directement ralentit l'application aux heures de pointe.",
+   "Des indicateurs définis différemment d'une question à l'autre sèment la confusion entre services."
+  ],
+  "effortDays": {
+   "min": 3,
+   "max": 7
+  },
+  "relatedSolutions": [
+   "dashboard-bi",
+   "portail-client-b2b",
+   "plateforme-saas-abonnement"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on afficher des tableaux Metabase dans notre portail client ?",
+    "a": "Oui, par l'intégration signée : chaque client ne voit que ses propres données, filtrées côté serveur, sans compte Metabase à créer."
+   },
+   {
+    "q": "Metabase ou Power BI ?",
+    "a": "Metabase est léger, open source et facile à intégrer dans une application ; Power BI est plus riche pour les analystes équipés Microsoft. Le choix dépend des utilisateurs et du budget de licences."
+   },
+   {
+    "q": "Faut-il une base de reporting séparée ?",
+    "a": "C'est recommandé dès que les volumes ou les utilisateurs augmentent : l'application reste rapide et les indicateurs sont calculés sur des données préparées."
+   },
+   {
+    "q": "Combien coûte une intégration Metabase ?",
+    "a": "Trois à sept jours de développement, soit environ 1 500 à 5 000 €, hors licences Metabase. L'intégration dans un portail et la préparation des données expliquent l'écart. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "looker-studio",
+  "name": "Looker Studio",
+  "vendor": "Google",
+  "category": "bi",
+  "whatItIs": "Looker Studio, anciennement Google Data Studio, est l'outil gratuit de rapports et tableaux de bord de Google. Il est très utilisé pour le marketing et les ventes, en se connectant à Google Analytics, Google Ads, aux tableurs et aux bases de données.",
+  "integration": "Looker Studio lit les données par des connecteurs : Google Sheets, BigQuery, bases de données SQL et connecteurs partenaires. Pour une application sur-mesure, on expose une base ou des vues de reporting accessibles en lecture, ou on alimente BigQuery à intervalles réguliers. Les rapports se partagent avec des comptes Google ou s'intègrent dans une page par une balise d'intégration, avec des droits d'accès à surveiller.",
+  "interfaces": [
+   "ODBC/SQL",
+   "REST"
+  ],
+  "commonFlows": [
+   "Alimentation d'un entrepôt de données à partir de l'application métier pour les rapports de direction.",
+   "Croisement des données commerciales de l'application avec les données de Google Ads et d'Analytics.",
+   "Rapport mensuel partagé avec un client, avec ses propres indicateurs.",
+   "Suivi du coût d'acquisition des prospects jusqu'au chiffre d'affaires signé."
+  ],
+  "pitfalls": [
+   "Un rapport partagé par lien sans restriction expose les données à toute personne qui obtient le lien.",
+   "Les connecteurs directs aux bases ralentissent les rapports quand les volumes augmentent.",
+   "Les quotas et la fraîcheur des données des connecteurs partenaires varient selon les sources."
+  ],
+  "effortDays": {
+   "min": 3,
+   "max": 7
+  },
+  "relatedSolutions": [
+   "dashboard-bi",
+   "crm-b2b-sur-mesure",
+   "outil-automatisation-metier"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on relier nos données métier à nos données marketing dans Looker Studio ?",
+    "a": "Oui. Les données de l'application sont exposées en lecture ou envoyées dans BigQuery, puis croisées avec Google Ads et Analytics pour suivre le coût par prospect et par vente."
+   },
+   {
+    "q": "Looker Studio est-il vraiment gratuit ?",
+    "a": "L'outil de rapports est gratuit. Les coûts viennent des sources payantes, comme BigQuery ou des connecteurs partenaires, et du temps de préparation des données."
+   },
+   {
+    "q": "Peut-on partager un rapport avec un client en toute sécurité ?",
+    "a": "Oui, en le partageant avec ses comptes Google ou en filtrant les données par client, jamais par un lien public sans restriction."
+   },
+   {
+    "q": "Combien coûte une intégration Looker Studio ?",
+    "a": "Trois à sept jours de développement, soit environ 1 500 à 5 000 €, hors licences Looker Studio. Le nombre de sources et la préparation des données expliquent l'écart. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "okta",
+  "name": "Okta",
+  "vendor": "Okta",
+  "category": "identite",
+  "whatItIs": "Okta est une plateforme de gestion des identités et des accès utilisée par les entreprises pour la connexion unique, l'authentification forte et la gestion du cycle de vie des comptes dans leurs applications, internes comme externes.",
+  "integration": "Une application sur-mesure s'intègre à Okta par les protocoles standards OpenID Connect ou SAML pour la connexion unique, et par le protocole SCIM pour la création, la mise à jour et la désactivation automatiques des comptes. Les groupes Okta peuvent porter les rôles de l'application. L'API d'Okta complète ces standards pour lire les utilisateurs et groupes quand c'est nécessaire.",
+  "interfaces": [
+   "REST",
+   "SDK"
+  ],
+  "commonFlows": [
+   "Connexion unique des collaborateurs avec l'authentification forte déjà en place.",
+   "Création et désactivation automatiques des comptes de l'application par SCIM.",
+   "Attribution des rôles selon les groupes Okta gérés par le service informatique.",
+   "Connexion des clients ou partenaires à un portail avec une identité gérée par Okta."
+  ],
+  "pitfalls": [
+   "Sans désactivation automatique des comptes, un collaborateur qui a quitté l'entreprise garde l'accès à l'application et à ses données.",
+   "Des rôles gérés à la fois dans Okta et dans l'application finissent par diverger.",
+   "Une configuration SAML mal testée bloque toute connexion lors d'un renouvellement de certificat."
+  ],
+  "effortDays": {
+   "min": 3,
+   "max": 6
+  },
+  "relatedSolutions": [
+   "intranet-entreprise",
+   "portail-client-b2b",
+   "extranet-partenaires"
+  ],
+  "questions": [
+   {
+    "q": "Notre application peut-elle utiliser la connexion unique Okta ?",
+    "a": "Oui, par OpenID Connect ou SAML. Les utilisateurs se connectent avec leur compte habituel et l'authentification forte de l'entreprise s'applique."
+   },
+   {
+    "q": "Les comptes peuvent-ils être créés automatiquement ?",
+    "a": "Oui, par SCIM : Okta crée, met à jour et désactive les comptes de l'application selon les arrivées, changements de poste et départs."
+   },
+   {
+    "q": "Peut-on utiliser Okta pour un portail client ?",
+    "a": "Oui, avec les offres d'Okta pour les identités clients. Le choix entre ces offres et une authentification intégrée dépend du nombre d'utilisateurs externes."
+   },
+   {
+    "q": "Combien coûte une intégration Okta ?",
+    "a": "Trois à six jours de développement, soit environ 1 500 à 4 500 €, hors licences Okta. L'ajout du provisionnement SCIM et des rôles par groupes explique l'écart. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "google-drive",
+  "name": "Google Drive",
+  "vendor": "Google",
+  "category": "stockage",
+  "whatItIs": "Google Drive est le stockage de fichiers de Google Workspace, avec des dossiers partagés, des documents collaboratifs et une recherche puissante. Beaucoup de PME y conservent devis, contrats, plans et dossiers clients.",
+  "integration": "L'API Google Drive permet de déposer et lire des fichiers, créer des dossiers, gérer les droits de partage et rechercher dans les métadonnées. L'accès se fait par un compte de service ou par OAuth au nom de l'utilisateur, avec des droits limités aux dossiers concernés. Une application métier peut ainsi classer automatiquement ses documents dans les dossiers partagés existants.",
+  "interfaces": [
+   "REST",
+   "SDK"
+  ],
+  "commonFlows": [
+   "Dépôt automatique des devis, contrats et rapports générés dans le dossier du client.",
+   "Création de l'arborescence d'un dossier ou d'un chantier dès son ouverture dans l'application.",
+   "Affichage des documents d'un dossier dans l'application, sans quitter l'écran.",
+   "Partage d'un dossier en lecture avec un client ou un sous-traitant, retiré à la clôture."
+  ],
+  "pitfalls": [
+   "Un compte de service avec des droits trop larges peut lire tous les fichiers de l'entreprise.",
+   "Des dossiers renommés à la main cassent les liens enregistrés si l'application ne garde que les noms.",
+   "Les partages externes oubliés exposent des documents après la fin d'un projet."
+  ],
+  "effortDays": {
+   "min": 3,
+   "max": 6
+  },
+  "relatedSolutions": [
+   "gestion-documentaire-ged",
+   "application-metier",
+   "application-chantier-btp"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on ranger automatiquement nos documents dans Google Drive ?",
+    "a": "Oui. L'application crée l'arborescence de chaque dossier et y dépose les documents générés, que l'équipe retrouve dans Drive comme d'habitude."
+   },
+   {
+    "q": "Google Drive peut-il remplacer une GED ?",
+    "a": "Pour le stockage et le partage, souvent oui. Une GED sur-mesure ajoute les circuits de validation, les versions contrôlées et le classement par métadonnées métier."
+   },
+   {
+    "q": "Comment éviter les partages oubliés ?",
+    "a": "L'application gère elle-même les partages externes, garde la liste des personnes invitées sur chaque dossier, et retire automatiquement les accès à la clôture du dossier ou du projet."
+   },
+   {
+    "q": "Combien coûte une intégration Google Drive ?",
+    "a": "Trois à six jours de développement, soit environ 1 500 à 4 500 €, hors licences Google Drive. Le nombre de règles de classement et de partage explique l'écart. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ }
+]

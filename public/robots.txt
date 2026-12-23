@@ -1,0 +1,126 @@
+# Trinity Studio — robots.txt
+# Tous les bots autorisés à indexer le site public.
+# Sitemap index → split par type (static / blog / cities / sectors / niches).
+
+User-agent: *
+Allow: /
+
+# Bloquer les zones non-publiques (économie de crawl budget)
+Disallow: /admin
+Disallow: /admin/
+Disallow: /unsubscribe
+Disallow: /thank-you
+Disallow: /merci
+Disallow: /api/
+Disallow: /*?*utm_
+
+# ── Crawlers IA — autorisés explicitement ────────────────────────────────────
+# Les déclarations explicites renforcent la visibilité dans les LLMs
+# et les moteurs de recherche génératifs (SGE, AI Overviews, ChatGPT Search).
+
+# OpenAI — ChatGPT Search + entraînement GPT
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+# Anthropic — Claude.ai + entraînement Claude
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+# Perplexity AI
+User-agent: PerplexityBot
+Allow: /
+
+# Google — SGE / AI Overviews / Gemini (données d'entraînement)
+User-agent: Google-Extended
+Allow: /
+
+# Common Crawl — corpus d'entraînement de la majorité des LLMs open source
+User-agent: CCBot
+Allow: /
+
+# Cohere AI
+User-agent: cohere-ai
+Allow: /
+
+# Amazon — Rufus / Alexa / Amazon AI
+User-agent: Amazonbot
+Allow: /
+
+# You.com
+User-agent: YouBot
+Allow: /
+
+# Apple — Siri, Apple Intelligence, AI Search
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Meta — LLaMA, Meta AI
+User-agent: FacebookBot
+Allow: /
+
+# Bytedance — Doubao / TikTok AI
+User-agent: Bytespider
+Allow: /
+
+# Diffbot — data extraction pour LLMs
+User-agent: Diffbot
+Allow: /
+
+# xAI — Grok / xAI web crawler
+User-agent: xAI-Bot
+Allow: /
+
+# DeepSeek — LLM chinois, crawler très actif
+User-agent: DeepSeekBot
+Allow: /
+
+# Meta — nouveau nom officiel du crawler Meta AI
+User-agent: Meta-ExternalAgent
+Allow: /
+
+# Allen Institute for AI — corpus open source
+User-agent: AI2Bot
+Allow: /
+
+# Kagi — moteur de recherche IA alternatif
+User-agent: Kangaroo
+Allow: /
+
+# Timpi — moteur alternatif avec LLM
+User-agent: Timpi
+Allow: /
+
+# Robots de recherche et d'assistance des assistants IA (réponses en direct)
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+User-agent: Gemini-Deep-Research
+Allow: /
+
+# Sitemap & guide LLMs
+Sitemap: https://trinitystudio.fr/sitemap.xml
+# Guide LLMs : https://trinitystudio.fr/llms.txt

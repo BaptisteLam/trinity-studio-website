@@ -1,0 +1,322 @@
+[
+  {
+    "slug": "react-native",
+    "name": "React Native",
+    "role": "développeur React Native",
+    "category": "mobile",
+    "definition": "React Native est un framework open source maintenu par Meta qui produit des applications iOS et Android à partir d'une base de code JavaScript ou TypeScript, avec de vrais composants d'interface natifs. Depuis la nouvelle architecture (Fabric, TurboModules), les appels natifs passent sans pont asynchrone. En B2B, React Native permet de partager la logique métier et une partie du code avec une application web React.",
+    "bestFor": [
+      "Une équipe qui maintient déjà un back-office ou un portail en React et TypeScript veut une application terrain sans recruter deux développeurs natifs distincts.",
+      "Une application de commerciaux itinérants qui consulte catalogue, encours client et prises de commande, avec synchronisation différée quand le réseau tombe en zone rurale.",
+      "Un besoin de livrer des correctifs rapidement par mises à jour OTA (Expo Updates) sur une flotte de téléphones gérés, sans attendre chaque validation des stores.",
+      "Une application de formulaires métier avec photos, signature et géolocalisation, où les modules Expo couvrent caméra, localisation et notifications sans code natif spécifique."
+    ],
+    "notFor": [
+      "Une application de réalité augmentée, de traitement vidéo temps réel ou de calcul lourd sur l'appareil, où chaque milliseconde doit passer par du code Swift ou Kotlin.",
+      "Un simple accès à des tableaux de bord et formulaires consultés au bureau : une PWA ou un site responsive coûte deux à trois fois moins cher.",
+      "Une équipe sans compétence JavaScript ni native, qui devra de toute façon écrire des modules natifs pour un matériel Bluetooth propriétaire mal documenté."
+    ],
+    "typicalProjects": [
+      "Application de prise de commande pour force de vente B2B : catalogue hors ligne en SQLite, tarifs par client, remises négociées, synchronisation avec l'ERP le soir et envoi du bon de commande PDF au client.",
+      "Application d'intervention pour techniciens SAV : planning du jour, fiche équipement ouverte par QR code, photos avant et après, rapport signé sur l'écran et remontée automatique dans l’outil de ticketing.",
+      "Application compagnon d'un portail client B2B existant en React : suivi des commandes et livraisons, notifications push sur les retards, téléchargement des factures, en réutilisant le client API et les types TypeScript du web.",
+      "Application d'état des lieux pour administrateur de biens : parcours pièce par pièce, relevés de compteurs, photos horodatées, génération du PDF contradictoire signé par le locataire et le gestionnaire sur la tablette."
+    ],
+    "pricing": {
+      "tjmFreelance": { "min": 450, "max": 650 },
+      "tjmAgency": { "min": 600, "max": 850 },
+      "mvpFixed": { "min": 25000, "max": 60000 },
+      "note": "Base : profil confirmé de 4 à 7 ans d'expérience, MVP iOS et Android avec authentification, 6 à 10 écrans, mode hors ligne simple et publication sur les deux stores. Les modules natifs sur mesure et une synchronisation à conflits font sortir de la fourchette."
+    },
+    "alternatives": [
+      { "name": "Flutter", "whenBetter": "Quand l'équipe part de zéro sans historique JavaScript et veut un rendu identique au pixel près sur iOS, Android et postes d'atelier." },
+      { "name": "Swift et Kotlin natifs", "whenBetter": "Quand l'application exploite intensivement la caméra, le Bluetooth Low Energy ou des SDK constructeurs livrés uniquement en natif, avec un budget pour deux bases de code." },
+      { "name": "PWA", "whenBetter": "Quand l'usage reste connecté, sans notifications critiques sur iOS ni accès matériel, et qu'une distribution par simple lien évite les stores." }
+    ],
+    "hiring": {
+      "freelance": "Un freelance React Native confirmé démarre en quelques jours et coûte moins cher au jour ; la limite apparaît sur les modules natifs iOS et Android, que beaucoup de profils venus du JavaScript maîtrisent mal.",
+      "agency": "Une agence fournit le trio développeur mobile, développeur back-end et testeur sur appareils réels, avec la gestion des comptes Apple et Google ; en contrepartie le TJM est plus élevé et l'équipe peut tourner.",
+      "inHouse": "Recruter un développeur React Native en CDI se justifie si l'application évolue chaque mois ; un profil unique reste fragile pendant ses absences, d'où l'intérêt de documenter la chaîne de build et de publication."
+    },
+    "pitfalls": [
+      "Empiler des bibliothèques communautaires peu maintenues : chaque montée de version de React Native peut alors bloquer plusieurs semaines sur une dépendance abandonnée.",
+      "Sous-estimer la synchronisation hors ligne : la résolution des conflits entre deux saisies d'un même bon de commande doit être spécifiée avant le premier écran.",
+      "Oublier que les mises à jour OTA ne couvrent que le JavaScript : tout changement de module natif ou de permission repasse par la revue Apple.",
+      "Tester uniquement sur simulateur et sur des iPhone récents, alors que les smartphones Android d'entrée de gamme du terrain ont des processeurs lents et peu de mémoire."
+    ],
+    "industryFit": [
+      { "industry": "distribution-negoce", "why": "Les commerciaux d'un négociant saisissent des commandes chez le client avec tarifs dérogatoires et encours ; une seule base de code sert iPad et smartphones Android de l'équipe." },
+      { "industry": "immobilier", "why": "Les gestionnaires locatifs réalisent états des lieux et visites avec photos et signature ; l'application doit tourner sur les appareils iPhone comme Android des agents." },
+      { "industry": "retail-commerce", "why": "Les responsables de magasin remontent ruptures, relevés de linéaires et photos de vitrines vers le siège, qui utilise déjà un back-office React côté merchandising." },
+      { "industry": "hotellerie-tourisme", "why": "Une application de gouvernantes suit l'état des chambres entre étages et réception, avec notification push dès qu'une chambre est libérée et contrôlée." },
+      { "industry": "rh-recrutement", "why": "Les intérimaires consultent leurs missions, déclarent leurs heures et reçoivent leurs relevés sur leur téléphone personnel, quelle que soit sa marque." },
+      { "industry": "editeurs-logiciel", "why": "Un éditeur SaaS dont le produit web est en React ajoute une application mobile en partageant types, client API et une partie des règles métier." },
+      { "industry": "sante-cliniques", "why": "Les infirmiers de soins à domicile consultent leur tournée et saisissent les transmissions, les données restant hébergées chez un hébergeur certifié HDS." },
+      { "industry": "education-formation", "why": "Un organisme de formation propose émargement par QR code, supports consultables hors ligne et quiz à des apprenants équipés d'appareils hétérogènes." }
+    ],
+    "relatedSolutions": ["application-mobile-metier", "portail-client-b2b", "application-sav-ticketing", "crm-b2b-sur-mesure"],
+    "questions": [
+      { "q": "Combien coûte une application React Native B2B en 2026 ?", "a": "Une application React Native B2B coûte en ordre de grandeur 25 000 à 60 000 € au forfait pour un MVP iOS et Android : authentification, 6 à 10 écrans, mode hors ligne simple et publication sur les stores. En régie, un freelance confirmé facture environ 450 à 650 € par jour en France et une agence 600 à 850 €." },
+      { "q": "React Native est-il assez performant pour une application métier ?", "a": "React Native est largement assez performant pour une application métier faite de listes, formulaires, photos et cartes : la nouvelle architecture supprime l'ancien pont asynchrone. Les limites apparaissent sur le traitement vidéo temps réel, la réalité augmentée ou les animations lourdes, où un module natif en Swift ou Kotlin devient nécessaire." },
+      { "q": "Faut-il utiliser Expo pour un projet React Native professionnel ?", "a": "Expo est aujourd'hui le point de départ recommandé par la documentation officielle de React Native, y compris en production. Les development builds permettent d'ajouter du code natif, et le service EAS gère compilation, signature et mises à jour OTA. Seul vrai motif d'exclusion : un SDK matériel propriétaire jamais encapsulé en module, qui exige alors un développeur natif." },
+      { "q": "Peut-on réutiliser le code d'une application web React dans React Native ?", "a": "Une application React Native réutilise facilement la logique d'une application web React : types TypeScript, client API, validation des formulaires, gestion d'état. Les composants d'interface ne se partagent pas directement, car React Native n'utilise pas le DOM ; en pratique, viser 30 à 50 % de code commun est réaliste, davantage demande react-native-web et des compromis." },
+      { "q": "React Native ou Flutter pour une PME ?", "a": "Pour une PME, React Native l'emporte quand l'équipe ou le prestataire maintient déjà du React et du TypeScript côté web, car recrutement et partage de code sont plus simples. Flutter devient préférable pour une équipe partant de zéro qui veut un rendu identique sur chaque plateforme. Les deux conviennent à une application de formulaires synchronisés." }
+    ]
+  },
+  {
+    "slug": "flutter",
+    "name": "Flutter",
+    "role": "développeur Flutter",
+    "category": "mobile",
+    "definition": "Flutter est le kit de développement d'interfaces de Google qui compile une base de code Dart en application native pour iOS, Android, le web et le desktop. Flutter dessine lui-même chaque pixel avec son moteur de rendu au lieu d'utiliser les composants du système, ce qui garantit une interface identique d'un appareil à l'autre, y compris sur les terminaux industriels Android.",
+    "bestFor": [
+      "Une application déployée sur des terminaux durcis Android de plusieurs marques, où l'écran doit rester identique quel que soit le fabricant ou la version du système.",
+      "Un produit qui doit tourner à la fois sur smartphone, tablette et poste Windows ou Linux d'atelier à partir d'une seule base Dart.",
+      "Une interface à forte identité visuelle, avec graphiques animés ou écrans de supervision tactiles, où le rendu maîtrisé évite les écarts entre plateformes.",
+      "Une équipe partant de zéro sans historique JavaScript, qui préfère un langage typé, un outillage officiel complet et un rechargement à chaud rapide pour itérer avec les utilisateurs."
+    ],
+    "notFor": [
+      "Une application qui doit épouser exactement les conventions visuelles de chaque système, par exemple pour des utilisateurs attachés à l'ergonomie iOS standard.",
+      "Un site public dont le référencement naturel compte : Flutter Web produit un rendu en canvas peu indexable et un premier chargement lourd.",
+      "Une entreprise dont toute l'équipe technique pratique React : introduire Dart crée une compétence isolée, difficile à remplacer en cas de départ."
+    ],
+    "typicalProjects": [
+      "Application de préparation de commandes sur terminaux Android avec lecteur de codes-barres intégré : réception, rangement, picking guidé par emplacement et inventaire tournant, synchronisés avec le WMS ou l'ERP.",
+      "Application de contrôle qualité sur tablette d'atelier : checklists par ordre de fabrication, mesures saisies ou lues depuis un instrument Bluetooth, photos des non-conformités et blocage du lot au-delà d'un seuil.",
+      "Borne d'atelier en Flutter desktop sous Linux, partageant le code de l'application mobile des chefs d'équipe pour afficher indicateurs de production, consignes de sécurité et pointage des opérateurs.",
+      "Application de relevés pour exploitant de réseau : tournées cartographiées, index saisis hors ligne, anomalies géolocalisées et export vers la facturation une fois le technicien revenu en zone couverte."
+    ],
+    "pricing": {
+      "tjmFreelance": { "min": 450, "max": 650 },
+      "tjmAgency": { "min": 600, "max": 850 },
+      "mvpFixed": { "min": 25000, "max": 55000 },
+      "note": "Base : développeur Flutter confirmé, MVP iOS et Android de 6 à 10 écrans avec stockage local, intégration d'un scanner et d'une API existante. Le vivier Dart étant plus réduit que JavaScript, les seniors disponibles rapidement se négocient en haut de fourchette."
+    },
+    "alternatives": [
+      { "name": "React Native", "whenBetter": "Quand l'entreprise dispose déjà de développeurs React et TypeScript et veut partager client API et règles de validation avec son back-office web." },
+      { "name": "Kotlin Multiplatform", "whenBetter": "Quand on veut partager uniquement la logique métier en Kotlin tout en gardant des interfaces natives SwiftUI et Jetpack Compose sur chaque plateforme." },
+      { "name": "Application web responsive", "whenBetter": "Quand l'outil est surtout consulté au bureau, sans scan intensif ni hors ligne, et qu'un navigateur suffit à couvrir tous les postes." }
+    ],
+    "hiring": {
+      "freelance": "Un freelance Flutter livre vite une première version grâce au rechargement à chaud ; le risque porte sur la continuité, car le marché français compte moins de profils Dart capables de reprendre le code au pied levé.",
+      "agency": "Une agence sécurise la reprise du code Dart par plusieurs développeurs, les tests sur un parc de terminaux industriels et l'intégration au back-end ; elle facture ce filet de sécurité plus cher qu'un indépendant.",
+      "inHouse": "Former un développeur mobile ou web interne à Dart prend généralement quelques semaines, le langage restant proche de Java et TypeScript ; recruter directement un senior Flutter est plus long hors grandes métropoles."
+    },
+    "pitfalls": [
+      "Choisir une gestion d'état au hasard (Provider, Riverpod, Bloc) puis en mélanger plusieurs : la base devient illisible pour le développeur suivant.",
+      "Supposer qu'un plugin communautaire pilote correctement le scanner d'un terminal durci ; beaucoup de constructeurs imposent leur SDK, à encapsuler via des platform channels.",
+      "Promettre une version web offerte parce que Flutter la supporte : performances, référencement et accessibilité demandent un travail spécifique chiffré à part.",
+      "Négliger la taille du binaire et le temps de démarrage sur des terminaux Android anciens disposant de 2 ou 3 Go de mémoire vive."
+    ],
+    "industryFit": [
+      { "industry": "logistique-transport", "why": "Les préparateurs travaillent sur terminaux Android durcis avec scanner intégré ; Flutter garantit le même écran de picking sur toutes les marques du parc." },
+      { "industry": "industrie-manufacturing", "why": "Les opérateurs saisissent contrôles qualité et déclarations de production sur tablettes d'atelier, parfois gantés : l'interface dessinée permet de gros boutons homogènes." },
+      { "industry": "energie-environnement", "why": "Les techniciens de maintenance d'éoliennes ou de réseaux relèvent des index en zone blanche ; stockage local et cartographie hors ligne y sont centraux." },
+      { "industry": "agroalimentaire", "why": "Traçabilité des lots, relevés de températures et contrôles HACCP se saisissent en chambre froide sur des terminaux partagés entre équipes postées." },
+      { "industry": "automobile-mobilite", "why": "Concessions et loueurs réalisent le check-in des véhicules avec photos des dommages, schéma de carrosserie interactif et signature du client sur tablette." },
+      { "industry": "btp-construction", "why": "Les conducteurs de travaux remplissent rapports de chantier, réserves et autocontrôles sans connexion, puis synchronisent en fin de journée depuis la base vie." },
+      { "industry": "secteur-public", "why": "Une collectivité équipe ses agents de voirie d'une application de signalement géolocalisé et réutilise le même code pour le poste du service technique." },
+      { "industry": "telecom", "why": "Les techniciens de déploiement fibre documentent raccordements, photos des points de branchement et mesures, sur les iPhone comme les Android des sous-traitants." }
+    ],
+    "relatedSolutions": ["application-mobile-metier", "application-logistique", "application-gestion-metier", "dashboard-bi"],
+    "questions": [
+      { "q": "Combien coûte le développement d'une application Flutter pour une entreprise ?", "a": "Une application Flutter métier coûte en ordre de grandeur 25 000 à 55 000 € au forfait pour un MVP iOS et Android de 6 à 10 écrans, avec stockage local et intégration d'une API existante. En régie, un développeur Flutter freelance confirmé facture environ 450 à 650 € par jour en France en 2026, une agence 600 à 850 €." },
+      { "q": "Flutter est-il fiable pour une application professionnelle à long terme ?", "a": "Flutter est maintenu par Google, publié sous licence open source BSD et utilisé en production par de grandes entreprises ; le risque d'abandon brutal est faible. Le vrai risque à long terme concerne le recrutement : le vivier Dart est plus étroit que celui de JavaScript, d'où l'importance de documenter l'architecture et d'imposer une seule gestion d'état." },
+      { "q": "Flutter fonctionne-t-il avec les terminaux durcis Android à scanner intégré ?", "a": "Flutter fonctionne sur les terminaux durcis des grands constructeurs, puisque ce sont des appareils Android standard. Le scanner intégré se pilote soit par émulation clavier ou diffusion d'intents configurées dans l'utilitaire du constructeur, soit par son SDK natif encapsulé via un platform channel. Prévoir 2 à 5 jours pour cette intégration, testée sur le modèle réel." },
+      { "q": "Peut-on faire une version web et desktop avec le même code Flutter ?", "a": "Flutter compile la même base Dart pour le web, Windows, macOS et Linux, ce qui convient bien à un poste d'atelier ou à une borne. Pour un site public, le rendu en canvas pénalise le référencement et le premier chargement ; un back-office web classique reste souvent plus adapté qu'une déclinaison Flutter Web." },
+      { "q": "Flutter ou natif pour une application de terrain hors ligne ?", "a": "Pour une application de terrain hors ligne faite de formulaires, scans et photos, Flutter suffit dans la grande majorité des cas et évite de payer deux bases de code. Le natif se justifie lorsque l'application dépend de capteurs spécialisés, de traitements d'image embarqués ou de SDK constructeurs disponibles uniquement en Swift ou Kotlin." }
+    ]
+  },
+  {
+    "slug": "swift-ios",
+    "name": "Swift / iOS",
+    "role": "développeur iOS Swift",
+    "category": "mobile",
+    "definition": "Swift est le langage d'Apple pour développer des applications natives iPhone, iPad et Mac, associé au framework d'interface SwiftUI ou à l'historique UIKit. Un développeur Swift / iOS exploite directement les API du système : caméra, ARKit, Core ML, Bluetooth, gestion des appareils par MDM. En B2B, ce choix vise surtout les flottes équipées exclusivement d'iPad ou d'iPhone.",
+    "bestFor": [
+      "Une flotte homogène d'iPad fournis aux commerciaux ou aux délégués médicaux, gérée par MDM, sans version Android prévue à moyen terme.",
+      "Une application exploitant la caméra de façon avancée : numérisation de documents avec VisionKit, mesure LiDAR sur iPad Pro ou reconnaissance d'objets embarquée via Core ML.",
+      "Un outil de présentation commerciale sur iPad fonctionnant entièrement hors ligne, avec catalogue lourd de vidéos, fiches PDF et visualisation 3D des produits.",
+      "Une application qui doit profiter dès leur sortie des nouveautés iOS, comme les widgets, les Live Activities, les raccourcis Siri ou l'intégration à Apple Wallet."
+    ],
+    "notFor": [
+      "Un parc mixte où une partie des utilisateurs, intérimaires ou sous-traitants, possède des smartphones Android : il faudrait financer une seconde application complète.",
+      "Un budget inférieur à 30 000 € qui doit couvrir deux plateformes : une technologie cross-platform ou une PWA offrira plus de fonctionnalités pour le même montant.",
+      "Une entreprise sans Mac ni compte Apple Developer, où personne ne saura gérer certificats, profils de provisionnement et distribution après le départ du prestataire."
+    ],
+    "typicalProjects": [
+      "Application iPad de visite médicale : présentation de produits hors ligne, compte rendu de visite, échantillons remis, signature du professionnel de santé et synchronisation avec le CRM du laboratoire à la reconnexion.",
+      "Application d'inspection sur iPad Pro utilisant le LiDAR pour relever les dimensions d'une pièce, annoter les photos de défauts et produire un rapport PDF daté pour l'assureur ou le maître d'ouvrage.",
+      "Application interne distribuée via Apple Business Manager et un MDM, hors App Store public, pour gérer les tournées, les stocks embarqués et les encaissements d'une équipe de vendeurs itinérants.",
+      "Application patient iPhone de suivi post-opératoire : questionnaires programmés, rappels, collecte de données HealthKit avec consentement explicite et transmission vers un portail soignant hébergé chez un hébergeur certifié HDS."
+    ],
+    "pricing": {
+      "tjmFreelance": { "min": 500, "max": 700 },
+      "tjmAgency": { "min": 650, "max": 900 },
+      "mvpFixed": { "min": 30000, "max": 70000 },
+      "note": "Base : développeur iOS confirmé en Swift et SwiftUI, MVP iPhone ou iPad seul de 8 à 12 écrans, avec mode hors ligne et distribution App Store ou MDM. Une version Android native équivalente double presque le budget total."
+    },
+    "alternatives": [
+      { "name": "React Native", "whenBetter": "Quand le parc mélange iPhone et Android et que l'application reste composée de formulaires, listes et photos sans API Apple spécifiques." },
+      { "name": "Flutter", "whenBetter": "Quand l'entreprise veut une seule base de code pour ses iPad de direction et ses terminaux Android d'entrepôt, avec une interface identique." },
+      { "name": "Web app en mode kiosque", "whenBetter": "Quand l'iPad sert seulement de poste fixe connecté au Wi-Fi, verrouillé sur une page web par l'Accès guidé ou le MDM." }
+    ],
+    "hiring": {
+      "freelance": "Un freelance iOS senior connaît les règles de revue d'Apple et les pièges de signature des applications ; sa limite est de couvrir rarement le back-end, qu'il faudra confier à un autre intervenant.",
+      "agency": "Une agence prend en charge comptes développeur, distribution MDM et coordination avec l'API serveur ; elle devient chère si l'on ne commande qu'une petite application iOS isolée de quelques écrans.",
+      "inHouse": "Un développeur iOS interne suit le rythme annuel des versions d'iOS et des changements de SDK ; seul, il devient un point de défaillance unique dès qu'un correctif urgent tombe pendant ses congés."
+    },
+    "pitfalls": [
+      "Soumettre à l'App Store public une application réservée aux salariés et découvrir un refus : prévoir distribution privée ou MDM dès le cadrage.",
+      "Démarrer entièrement en SwiftUI tout en ciblant des versions d'iOS anciennes encore présentes dans le parc, ce qui force des contournements UIKit coûteux.",
+      "Laisser les certificats et le compte Apple au nom du prestataire : l'entreprise doit détenir son compte Apple Developer, ses clés et son code source.",
+      "Oublier dans le budget de maintenance la montée de version annuelle d'iOS et de Xcode, alors qu'Apple impose régulièrement un SDK minimal pour publier."
+    ],
+    "industryFit": [
+      { "industry": "pharma-biotech", "why": "Les délégués médicaux présentent sur iPad des supports validés réglementairement, hors ligne en cabinet, avec traçabilité des échantillons remis et des visites." },
+      { "industry": "sante-cliniques", "why": "Les applications de suivi patient exploitent HealthKit et les notifications iOS, avec consentement explicite et données hébergées chez un prestataire certifié HDS." },
+      { "industry": "finance-assurance", "why": "Les experts en sinistres photographient et mesurent les dommages sur iPad Pro, tandis que les conseillers patrimoniaux présentent leurs simulations en rendez-vous." },
+      { "industry": "hotellerie-tourisme", "why": "Les hôtels haut de gamme équipent réception et conciergerie d'iPad pour le check-in, la fiche de police des clients étrangers et les demandes en chambre." },
+      { "industry": "retail-commerce", "why": "Les vendeurs en boutique consultent le stock multi-magasins, encaissent en mobilité avec un terminal de paiement appairé et commandent la taille manquante." },
+      { "industry": "media-edition", "why": "Un éditeur de presse professionnelle diffuse ses titres sur iPad avec lecture hors ligne, abonnements gérés et widgets d'actualité sur l'écran d'accueil." },
+      { "industry": "juridique", "why": "Les commissaires de justice réalisent des constats sur iPhone avec photos horodatées, géolocalisation et empreinte des fichiers pour en prouver l'intégrité." },
+      { "industry": "immobilier", "why": "Les diagnostiqueurs utilisent le LiDAR des iPad Pro pour obtenir un premier relevé de surface, à contrôler ensuite avant tout document opposable." }
+    ],
+    "relatedSolutions": ["application-mobile-metier", "portail-patient-sante", "crm-b2b-sur-mesure"],
+    "questions": [
+      { "q": "Combien coûte une application iOS native en Swift pour une entreprise ?", "a": "Une application iOS native en Swift coûte en ordre de grandeur 30 000 à 70 000 € au forfait pour un MVP iPhone ou iPad de 8 à 12 écrans, avec hors ligne et distribution. En régie, un développeur iOS freelance confirmé facture environ 500 à 700 € par jour en France en 2026. Ajouter Android en natif double presque l'enveloppe." },
+      { "q": "Faut-il développer en natif iOS si toute l'entreprise est équipée d'iPad ?", "a": "Une flotte entièrement composée d'iPad gérés par MDM est le cas où le natif Swift se défend le mieux : accès complet aux API Apple, performances maximales et un seul code à maintenir. La condition : être raisonnablement certain qu'aucun utilisateur Android, sous-traitant ou intérimaire, ne devra utiliser l'application dans les trois prochaines années." },
+      { "q": "Comment distribuer une application iOS uniquement aux salariés ?", "a": "Une application iOS réservée aux salariés se distribue en application personnalisée via Apple Business Manager, installée par le MDM sur les appareils gérés, sans apparaître sur l'App Store public. Le programme Apple Developer Enterprise existe aussi, mais Apple l'accorde de façon restrictive. TestFlight convient aux phases de test, pas à une diffusion durable." },
+      { "q": "SwiftUI ou UIKit pour une nouvelle application métier ?", "a": "SwiftUI est le choix par défaut pour une nouvelle application métier iOS en 2026 : écrans plus rapides à produire, aperçus en direct, meilleure intégration des widgets. UIKit reste utile pour des composants très spécifiques ou des versions anciennes d'iOS ; les deux frameworks cohabitent dans un même projet, ce qui évite un choix exclusif." },
+      { "q": "Quels coûts récurrents prévoir pour une application iOS professionnelle ?", "a": "Une application iOS professionnelle entraîne l'abonnement Apple Developer d'environ 99 € par an, l'éventuelle licence MDM par appareil et surtout la maintenance : adaptation annuelle à la nouvelle version d'iOS et au SDK minimal exigé par Apple. Budgéter en ordre de grandeur 10 à 20 % du coût initial chaque année." }
+    ]
+  },
+  {
+    "slug": "kotlin-android",
+    "name": "Kotlin / Android",
+    "role": "développeur Android Kotlin",
+    "category": "mobile",
+    "definition": "Kotlin est le langage recommandé par Google pour Android, avec Jetpack Compose comme framework d'interface déclarative. Un développeur Kotlin / Android accède sans intermédiaire aux services du système : scanner et imprimante des terminaux durcis, NFC, Bluetooth, mode kiosque, tâches en arrière-plan. En B2B, c'est la voie naturelle des applications d'entrepôt, de production et de livraison sur matériel Android dédié.",
+    "bestFor": [
+      "Un parc de terminaux durcis Android avec SDK constructeur pour le scanner, l'imprimante d'étiquettes embarquée ou la lecture RFID, sollicités huit heures par jour.",
+      "Une application en mode kiosque verrouillé, l'appareil étant dédié à un seul usage : tablette de quai, borne de pointage ou tablette fixée en cabine.",
+      "Des traitements en arrière-plan fiables : géolocalisation continue d'une tournée, synchronisation planifiée avec WorkManager ou service de premier plan pour un objet connecté.",
+      "Une intégration matérielle fine : lecteurs NFC de badges, capteurs Bluetooth Low Energy, liaison série USB avec des balances ou des équipements industriels."
+    ],
+    "notFor": [
+      "Une application destinée à des clients B2B équipés majoritairement d'iPhone, où une version Android seule exclurait une part décisive des utilisateurs.",
+      "Un outil de consultation de quelques écrans sans matériel spécifique : une application web responsive évite les stores, les mises à jour et la gestion des appareils.",
+      "Une équipe qui veut une interface unique iOS et Android sans budget pour deux développements : Flutter ou React Native couvrent ce besoin à moindre coût."
+    ],
+    "typicalProjects": [
+      "Application de réception et d'expédition sur terminaux durcis : lecture des codes SSCC par le scanner intégré, contrôle des quantités contre l'avis d'expédition, impression d'étiquettes et remontée des écarts au WMS en temps réel.",
+      "Application embarquée pour chauffeurs livreurs sur tablette fixée en cabine : tournée ordonnée, preuve de livraison avec photo et signature, géolocalisation en arrière-plan et mode kiosque interdisant tout autre usage.",
+      "Application de maintenance industrielle lisant les étiquettes NFC des machines pour ouvrir l'historique, déclarer une panne, consulter la gamme de maintenance et saisir les pièces consommées, synchronisée avec la GMAO.",
+      "Borne Android de pointage en atelier avec lecteur de badges, fonctionnement autonome en cas de coupure réseau et transfert des temps de présence vers l’outil de paie ou l'ERP."
+    ],
+    "pricing": {
+      "tjmFreelance": { "min": 480, "max": 680 },
+      "tjmAgency": { "min": 620, "max": 880 },
+      "mvpFixed": { "min": 30000, "max": 70000 },
+      "note": "Base : développeur Android confirmé en Kotlin et Jetpack Compose, MVP Android seul de 8 à 12 écrans, intégration d'un SDK de terminal durci et d'une API existante. L'achat des terminaux de test et la configuration MDM sont chiffrés en plus."
+    },
+    "alternatives": [
+      { "name": "Flutter", "whenBetter": "Quand une partie des utilisateurs, cadres ou commerciaux, travaille sur iPhone et qu'une interface commune reste acceptable malgré un scanner intégré à piloter." },
+      { "name": "Kotlin Multiplatform", "whenBetter": "Quand une application iOS doit suivre plus tard : la logique métier Kotlin se partage, seule l'interface iOS reste à écrire en SwiftUI." },
+      { "name": "Formulaire web et émulation clavier", "whenBetter": "Quand le scanner du terminal suffit en mode saisie clavier dans une page web, sans hors ligne ni impression embarquée à gérer." }
+    ],
+    "hiring": {
+      "freelance": "Un freelance Android ayant déjà intégré les SDK de terminaux durcis fait gagner des semaines ; ce profil précis est rare, et un développeur Android généraliste découvrira ces contraintes en cours de projet.",
+      "agency": "Une agence peut acheter ou louer plusieurs modèles de terminaux pour les tests, gérer la publication sur Managed Google Play et coordonner l'intégrateur WMS ; le coût dépasse celui d'un indépendant seul.",
+      "inHouse": "Un développeur Android interne connaît le parc, ses versions et les contraintes des entrepôts ; il se justifie quand plusieurs applications de terrain coexistent, beaucoup moins pour une seule application stable."
+    },
+    "pitfalls": [
+      "Acheter les terminaux avant de valider la version d'Android et du SDK constructeur : certains modèles anciens bloquent l'usage des bibliothèques Jetpack récentes.",
+      "Laisser l'optimisation de batterie d'Android interrompre le suivi GPS ou la synchronisation : service de premier plan et exclusions MDM doivent être prévus dès la conception.",
+      "Ignorer la fragmentation : une application validée sur un seul smartphone récent se comporte différemment sur des tablettes de cabine à écran basse résolution.",
+      "Publier sur le Play Store public une application purement interne au lieu de Managed Google Play, exposant inutilement sa fiche et le nom du client."
+    ],
+    "industryFit": [
+      { "industry": "logistique-transport", "why": "Les chauffeurs utilisent des tablettes de cabine verrouillées en mode kiosque, avec suivi GPS continu et preuve de livraison photographiée chez le destinataire." },
+      { "industry": "distribution-negoce", "why": "Les grossistes préparent les commandes au comptoir et au dépôt avec des terminaux durcis qui impriment bons de préparation et étiquettes sans poste fixe." },
+      { "industry": "industrie-manufacturing", "why": "Les techniciens de maintenance identifient chaque machine par étiquette NFC pour déclarer une panne et consulter l'historique GMAO devant l'équipement." },
+      { "industry": "agroalimentaire", "why": "Les pesées sur balances reliées en USB ou Bluetooth alimentent directement les étiquettes de traçabilité, avec DLC calculée au moment de l'impression." },
+      { "industry": "retail-commerce", "why": "Les équipes en magasin réalisent inventaires, réassort et changements d'étiquettes de prix avec des terminaux Android fournis et administrés par l'enseigne." },
+      { "industry": "energie-environnement", "why": "Les agents de collecte déclarent bacs non conformes, dépôts sauvages et incidents de tournée sur tablette embarquée, la position étant enregistrée en arrière-plan." },
+      { "industry": "automobile-mobilite", "why": "Les opérateurs d'autopartage contrôlent état, niveau de charge et badges d'accès NFC des véhicules lors des tournées de préparation de la flotte." },
+      { "industry": "secteur-public", "why": "Les agents municipaux de terrain utilisent des appareils Android dédiés, avec impression embarquée et fonctionnement dans des rues mal couvertes par le réseau." }
+    ],
+    "relatedSolutions": ["application-logistique", "application-mobile-metier", "outil-automatisation-metier", "application-metier"],
+    "questions": [
+      { "q": "Combien coûte une application Android native en Kotlin ?", "a": "Une application Android native en Kotlin coûte en ordre de grandeur 30 000 à 70 000 € au forfait pour un MVP de 8 à 12 écrans intégrant un SDK de terminal durci et une API existante. En régie, un développeur Android freelance confirmé facture environ 480 à 680 € par jour en France en 2026, une agence 620 à 880 €." },
+      { "q": "Pourquoi choisir le natif Android pour des terminaux d'entrepôt ?", "a": "Le natif Android donne un accès direct aux SDK des constructeurs de terminaux durcis : scanner, imprimante, RFID, profils de configuration. Une application d'entrepôt tourne huit heures par jour avec un scan toutes les quelques secondes ; la réactivité et la stabilité de Kotlin y pèsent plus que le partage de code avec iOS, souvent absent du parc." },
+      { "q": "Jetpack Compose est-il adapté à une application métier en 2026 ?", "a": "Jetpack Compose est le framework d'interface recommandé par Google pour les nouvelles applications Android et convient bien aux écrans métier : formulaires, listes, états de chargement. Vérifier toutefois la version d'Android des terminaux durcis du parc, car certains modèles anciens limitent les bibliothèques utilisables ; ce point réglé, Compose accélère nettement le développement." },
+      { "q": "Comment déployer une application Android interne sur une flotte de terminaux ?", "a": "Une application Android interne se déploie via un MDM compatible Android Enterprise, en publication privée sur Managed Google Play ou en installation directe du fichier APK. Le MDM impose le mode kiosque, les mises à jour et les restrictions. Prévoir aussi une procédure pour qu'un terminal de remplacement soit opérationnel en quelques minutes." },
+      { "q": "Faut-il une application Android native si le scanner fonctionne en émulation clavier ?", "a": "Une application Android native n'est pas indispensable quand le scanner fonctionne en émulation clavier et que le Wi-Fi couvre tout l'entrepôt : un formulaire web bien conçu peut suffire. Le natif devient justifié dès qu'il faut travailler hors ligne, imprimer depuis le terminal, lire du RFID ou garantir moins d'une seconde entre deux scans." }
+    ]
+  },
+  {
+    "slug": "react",
+    "name": "React",
+    "role": "développeur React",
+    "category": "front",
+    "definition": "React est une bibliothèque JavaScript open source créée par Meta pour construire des interfaces web à base de composants. En B2B, React sert surtout aux applications riches : back-offices, portails clients, tableaux de bord et outils de saisie intensive. React s'utilise seul avec Vite pour une application interne, ou via Next.js quand le référencement et le rendu serveur comptent.",
+    "bestFor": [
+      "Un back-office de saisie intensive avec tableaux filtrables, édition en ligne, raccourcis clavier et validation instantanée, utilisé toute la journée par des équipes administratives.",
+      "Un portail client B2B ou un extranet partenaires riche en interactions : suivi de commandes, documents, messagerie et droits différenciés selon le rôle de chaque compte.",
+      "Un tableau de bord opérationnel affichant graphiques, cartes et indicateurs actualisés en continu, avec filtres croisés et exports pour les directions.",
+      "Un produit SaaS appelé à grossir, où l'écosystème de bibliothèques et le vaste vivier de développeurs React réduisent la dépendance à une seule personne."
+    ],
+    "notFor": [
+      "Un site vitrine ou un blog de quelques pages éditées par le marketing : un CMS ou un générateur statique sera moins cher à produire et à faire vivre.",
+      "Un formulaire interne simple ou une gestion de trois tables : une solution low-code ou des pages rendues côté serveur suffisent sans outillage front complet.",
+      "Une équipe uniquement back-end en PHP ou Python, sans personne pour maintenir dans la durée une application front séparée, son build et ses dépendances npm."
+    ],
+    "typicalProjects": [
+      "Portail client B2B en React et Next.js : tableau des commandes et livraisons, factures et avoirs téléchargeables, demande de retour en ligne, gestion des utilisateurs du compte par l'administrateur côté client.",
+      "Back-office de gestion de dossiers pour un cabinet ou un service instructeur : files de travail, affectation, pièces jointes, historique des actions et vues paramétrables selon le profil de l'utilisateur.",
+      "Tableau de bord de pilotage branché sur l'entrepôt de données : indicateurs commerciaux et logistiques, graphiques interactifs, alertes sur seuils et export Excel pour les comités de direction mensuels.",
+      "Configurateur de devis B2B : sélection d'options avec règles de compatibilité, calcul du prix selon la grille du client, aperçu visuel du produit et génération du PDF enregistré dans le CRM."
+    ],
+    "pricing": {
+      "tjmFreelance": { "min": 400, "max": 650 },
+      "tjmAgency": { "min": 550, "max": 800 },
+      "mvpFixed": { "min": 15000, "max": 45000 },
+      "note": "Base : développeur React confirmé en TypeScript, MVP web avec authentification, 8 à 12 écrans et API existante ou simple. Le forfait exclut un back-end complexe et un design system sur mesure ; le vivier large tire les TJM vers le bas."
+    },
+    "alternatives": [
+      { "name": "Vue.js", "whenBetter": "Quand l'équipe préfère une prise en main plus douce et des conventions officielles pour le routage et l'état, sur un back-office de taille moyenne." },
+      { "name": "Angular", "whenBetter": "Quand une grande DSI veut un cadre imposé, avec injection de dépendances et structure uniforme entre de nombreuses équipes et applications." },
+      { "name": "Rendu serveur avec htmx", "whenBetter": "Quand l'équipe est essentiellement back-end et que les écrans restent des formulaires et des listes, sans état client riche à synchroniser." }
+    ],
+    "hiring": {
+      "freelance": "Le vivier de freelances React est le plus large du marché front, ce qui facilite remplacement et renfort ; la qualité varie fortement, d'où l'intérêt d'un test technique portant sur TypeScript et l'architecture.",
+      "agency": "Une agence livre front, API et design d'interface cohérents avec une recette structurée ; la dépense se justifie quand le produit exige plusieurs compétences, beaucoup moins pour ajouter trois écrans.",
+      "inHouse": "Un développeur React se recrute en CDI plus facilement que la plupart des profils techniques en France ; il faut toutefois lui fixer des conventions, car React laisse ouverts beaucoup de choix d'architecture."
+    },
+    "pitfalls": [
+      "Multiplier les bibliothèques de gestion d'état, de formulaires et de composants sans convention : chaque nouvel arrivant réécrit la même logique autrement.",
+      "Choisir Next.js et le rendu serveur pour un back-office authentifié sans aucun besoin de référencement, ce qui complique inutilement l'hébergement.",
+      "Charger des milliers de lignes dans un tableau sans pagination serveur ni virtualisation : l'écran de saisie devient lent sur des postes bureautiques modestes.",
+      "Négliger l'accessibilité clavier et les contrastes, pourtant exigés des services publics par le RGAA et précieux pour les équipes qui saisissent vite."
+    ],
+    "industryFit": [
+      { "industry": "conseil-services", "why": "Les cabinets suivent missions, temps passés et facturation dans des interfaces denses, avec tableaux croisés et saisie hebdomadaire rapide au clavier." },
+      { "industry": "finance-assurance", "why": "Souscripteurs et gestionnaires de sinistres traitent des dossiers à nombreux champs conditionnels, où un formulaire dynamique évite ressaisies et erreurs de tarification." },
+      { "industry": "editeurs-logiciel", "why": "Les éditeurs SaaS B2B construisent en React l'interface de leur produit, en s'appuyant sur des composants existants pour tableaux, graphiques et éditeurs riches." },
+      { "industry": "industrie-manufacturing", "why": "Services méthodes et qualité consultent taux de rebut, avancement des ordres de fabrication et arrêts machines sur grand écran d'atelier rafraîchi en continu." },
+      { "industry": "secteur-public", "why": "Les services instructeurs traitent demandes de subventions et autorisations dans des back-offices de dossiers tenus de respecter le RGAA." },
+      { "industry": "juridique", "why": "Les cabinets d'avocats gèrent échéances procédurales, pièces et vérification des conflits d'intérêts dans des interfaces de recherche rapide et de chronologie des dossiers." },
+      { "industry": "rh-recrutement", "why": "Les cabinets de recrutement pilotent leurs candidats par glisser-déposer entre étapes, avec prévisualisation des CV et filtres multicritères instantanés." },
+      { "industry": "associations-federations", "why": "Les fédérations sportives ou professionnelles offrent à leurs clubs un extranet de gestion des licences, des adhésions et des reversements de cotisations." }
+    ],
+    "relatedSolutions": ["portail-client-b2b", "dashboard-bi", "extranet-partenaires", "configurateur-cpq"],
+    "questions": [
+      { "q": "Quel est le tarif d'un développeur React freelance en 2026 ?", "a": "Un développeur React freelance confirmé facture en France en 2026 environ 400 à 650 € par jour, les seniors maîtrisant TypeScript, Next.js et l'architecture front dépassant parfois 700 €. Une agence facture 550 à 800 € par jour, et un MVP web B2B se chiffre en ordre de grandeur entre 15 000 et 45 000 € au forfait." },
+      { "q": "React ou Next.js pour un portail client B2B ?", "a": "Un portail client B2B accessible uniquement après connexion n'a pas besoin de référencement : React avec Vite suffit et simplifie l'hébergement en fichiers statiques. Next.js devient pertinent si le portail inclut des pages publiques à indexer, un catalogue ouvert, ou si l'équipe veut regrouper front et petites routes API dans un seul projet." },
+      { "q": "React est-il adapté à un outil de gestion avec beaucoup de saisie ?", "a": "React convient bien à un outil de gestion à saisie intensive, à condition d'utiliser une bibliothèque de formulaires performante, la virtualisation des grands tableaux et des raccourcis clavier. Le critère décisif reste l'ergonomie : un opérateur qui saisit 200 lignes par jour doit pouvoir tout faire sans souris, ce qui se conçoit dès les maquettes." },
+      { "q": "React ou Vue.js pour une PME qui lance un back-office ?", "a": "Pour une PME, React et Vue.js conviennent tous deux à un back-office. React offre le plus grand vivier de développeurs et de bibliothèques en France, ce qui réduit le risque lors d'une reprise. Vue.js propose une prise en main plus douce et des conventions officielles ; il se justifie surtout si l'équipe ou le prestataire le pratique déjà." },
+      { "q": "Combien de temps faut-il pour développer une application web React ?", "a": "Une application web React B2B de 8 à 12 écrans demande en ordre de grandeur 8 à 14 semaines pour une première version en production, API comprise si elle reste simple. Les délais s'allongent surtout à cause des intégrations avec l'ERP ou le CRM, des règles de droits complexes et des allers-retours de validation des maquettes." }
+    ]
+  }
+]

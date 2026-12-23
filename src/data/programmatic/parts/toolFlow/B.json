@@ -1,0 +1,113 @@
+[
+ {
+  "a": "erp",
+  "b": "compta",
+  "overview": "Relier l'ERP à l'outil comptable évite de ressaisir les factures de vente et d'achat, et donne au cabinet des écritures exploitables sans retraitement. L'ERP produit les pièces de gestion ; l'outil comptable reçoit les écritures, rapproche les paiements bancaires et renvoie le statut de règlement. Le plan de comptes, les taux de TVA et les codes analytiques doivent correspondre exactement des deux côtés, sinon chaque clôture devient une séance de corrections.",
+  "flows": [
+   {
+    "name": "Factures de vente",
+    "direction": "A→B",
+    "frequency": "quotidien",
+    "note": "Chaque facture porte son compte de produit, son taux de TVA et sa référence client."
+   },
+   {
+    "name": "Factures fournisseurs",
+    "direction": "A→B",
+    "frequency": "à la validation",
+    "note": "La facture validée dans l'ERP arrive avec sa pièce jointe et son compte de charge."
+   },
+   {
+    "name": "Règlements et lettrage",
+    "direction": "B→A",
+    "frequency": "quotidien",
+    "note": "Le statut payé remonte dans l'ERP pour bloquer les relances inutiles auprès des clients."
+   },
+   {
+    "name": "Référentiel clients et fournisseurs",
+    "direction": "A→B",
+    "frequency": "à la création",
+    "note": "Le compte auxiliaire est créé une fois, avec un identifiant commun aux deux outils."
+   }
+  ],
+  "risks": [
+   "Un compte ou un taux de TVA mal correspondant oblige l'expert-comptable à corriger chaque écriture lors de la clôture.",
+   "Des avoirs non transmis laissent des créances ouvertes à tort et faussent le suivi de trésorerie.",
+   "Une facture modifiée dans l'ERP après son export crée un écart silencieux entre gestion et comptabilité."
+  ],
+  "pattern": "Un connecteur exporte chaque jour les pièces validées vers l'API de l'outil comptable, avec une table de correspondance des comptes validée par le cabinet. Les règlements reviennent chaque nuit. Toute pièce rejetée apparaît dans un tableau de suivi avec la raison du rejet."
+ },
+ {
+  "a": "ecommerce",
+  "b": "paiement",
+  "overview": "Relier la boutique au prestataire de paiement va au-delà du bouton payer : il faut traiter les paiements différés, les remboursements partiels, les abonnements et les litiges, et rapprocher chaque encaissement de sa commande. La boutique gère le panier et la commande ; le prestataire de paiement gère l'encaissement et notifie chaque événement. Le connecteur garantit qu'aucune commande ne part sans paiement confirmé et qu'aucun paiement ne reste sans commande.",
+  "flows": [
+   {
+    "name": "Création du paiement",
+    "direction": "A→B",
+    "frequency": "à chaque commande",
+    "note": "Le montant est calculé côté serveur à partir de la commande, jamais transmis par le navigateur."
+   },
+   {
+    "name": "Confirmation et échec",
+    "direction": "B→A",
+    "frequency": "à chaque événement",
+    "note": "Seul l'événement confirmé par le prestataire fait passer la commande en payée."
+   },
+   {
+    "name": "Remboursements",
+    "direction": "bidirectionnel",
+    "frequency": "à chaque retour",
+    "note": "Un remboursement partiel doit rester lié aux lignes de commande retournées."
+   },
+   {
+    "name": "Rapprochement des versements",
+    "direction": "B→A",
+    "frequency": "à chaque versement",
+    "note": "Chaque versement bancaire est ventilé entre commandes, frais et remboursements."
+   }
+  ],
+  "risks": [
+   "Se fier à la redirection du navigateur au lieu de l'événement serveur laisse des commandes payées marquées en attente.",
+   "Des litiges non suivis entraînent des débits automatiques découverts seulement au rapprochement bancaire.",
+   "Des frais de transaction non ventilés faussent la marge réelle par commande et par canal de vente."
+  ],
+  "pattern": "La boutique crée l'intention de paiement côté serveur, le prestataire notifie chaque événement par webhook signé, et un service vérifie la signature avant de mettre à jour la commande. Un rapprochement quotidien compare versements, commandes et frais, et signale chaque écart."
+ },
+ {
+  "a": "crm",
+  "b": "marketing",
+  "overview": "Relier le CRM à l'outil d'e-mailing permet d'envoyer les bons messages aux bons contacts au bon moment : relance d'un devis, nurturing d'un prospect, information d'un client. Le CRM reste la référence pour les contacts, les étapes commerciales et le consentement ; l'outil marketing envoie et renvoie les ouvertures, clics et désinscriptions. Sans synchronisation propre, un client désinscrit reçoit encore des campagnes, ce qui pose un problème de conformité.",
+  "flows": [
+   {
+    "name": "Contacts et segments",
+    "direction": "A→B",
+    "frequency": "quotidien",
+    "note": "Seuls les contacts avec un consentement marketing valide rejoignent les listes de campagne."
+   },
+   {
+    "name": "Désinscriptions et rebonds",
+    "direction": "B→A",
+    "frequency": "à chaque événement",
+    "note": "Une désinscription met à jour le consentement dans le CRM immédiatement."
+   },
+   {
+    "name": "Engagement des contacts",
+    "direction": "B→A",
+    "frequency": "quotidien",
+    "note": "Ouvertures et clics enrichissent le score du prospect suivi par les commerciaux."
+   },
+   {
+    "name": "Déclencheurs de scénarios",
+    "direction": "A→B",
+    "frequency": "à l'étape commerciale",
+    "note": "Un devis envoyé ou une affaire perdue déclenche le scénario de relance adapté."
+   }
+  ],
+  "risks": [
+   "Un consentement géré séparément dans deux outils conduit à écrire à des personnes qui ont refusé les e-mails.",
+   "Des segments recalculés trop rarement envoient une relance commerciale à un client qui vient de signer.",
+   "Des attributs dupliqués sans règle rendent la segmentation incohérente au bout de quelques mois."
+  ],
+  "pattern": "Le CRM pousse chaque nuit les contacts éligibles et leurs attributs, et envoie en temps réel les événements qui déclenchent un scénario. L'outil marketing renvoie désinscriptions et rebonds par webhook, appliqués immédiatement au consentement stocké dans le CRM."
+ }
+]

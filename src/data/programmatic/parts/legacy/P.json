@@ -1,0 +1,191 @@
+[
+ {
+  "slug": "cegid",
+  "name": "Cegid",
+  "kind": "erp-rigide",
+  "signals": "Les solutions de gestion Cegid équipent de nombreuses PME et ETI pour la comptabilité, la gestion commerciale, la paie ou le commerce. Elles sont solides sur leur cœur de métier, mais les processus propres à l'entreprise passent par du paramétrage complexe ou des développements spécifiques, les équipes terrain et les clients n'ont pas d'accès simple, et les tableurs reviennent autour de l'outil.",
+  "problems": [
+   "Les processus particuliers de l'entreprise demandent des paramétrages ou spécifiques coûteux, longs à obtenir et à maintenir.",
+   "Les équipes terrain, les commerciaux et les clients n'ont pas d'accès simple et mobile aux informations dont ils ont besoin.",
+   "Des tableurs se multiplient autour de l'outil pour suivre ce qu'il ne couvre pas, avec des ressaisies et des écarts fréquents.",
+   "Les montées de version et les évolutions de licence pèsent sur le budget sans apporter les fonctions métier attendues."
+  ],
+  "steps": [
+   {
+    "title": "Lister ce qui manque vraiment",
+    "text": "Recenser les processus suivis hors de Cegid, les spécifiques existants, les ressaisies et les besoins des équipes terrain et des clients, pour cibler précisément ce que le projet doit apporter."
+   },
+   {
+    "title": "Garder le socle comptable",
+    "text": "La comptabilité et souvent la gestion restent dans Cegid. Les besoins métier mal couverts sont traités par des applications reliées, sans toucher au cœur que les équipes financières maîtrisent déjà."
+   },
+   {
+    "title": "Construire les applications métier",
+    "text": "Développer les outils attendus, comme un portail client, une application terrain, un outil de devis ou de suivi d'affaires, accessibles sur navigateur et mobile, avec des écrans simples pour chaque métier."
+   },
+   {
+    "title": "Relier les données à Cegid",
+    "text": "Mettre en place les échanges avec Cegid pour les clients, articles, tarifs, commandes et écritures, afin que chaque donnée soit saisie une seule fois et reste cohérente dans tous les outils."
+   },
+   {
+    "title": "Supprimer les tableurs parallèles",
+    "text": "À chaque application déployée, abandonner les tableurs et ressaisies qu'elle remplace, puis mesurer le temps gagné et les erreurs évitées avant de passer au processus suivant."
+   }
+  ],
+  "dataExtraction": "Les données de Cegid se lisent par les interfaces d'échange et les exports prévus par l'éditeur. Clients, articles, tarifs, commandes et écritures s'échangent ensuite en continu avec les applications métier reliées.",
+  "risks": [
+   "Vouloir remplacer tout le système d'information transforme un besoin ciblé en projet long et risqué.",
+   "Des échanges mal définis avec Cegid créent des écarts entre la comptabilité et les applications métier.",
+   "Garder les tableurs parallèles après le déploiement recrée les ressaisies que le projet devait supprimer."
+  ],
+  "effortWeeks": {
+   "min": 5,
+   "max": 12
+  },
+  "relatedSolutions": [
+   "erp-sur-mesure",
+   "application-metier",
+   "portail-client-b2b"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il quitter Cegid ?",
+    "a": "Rarement. La comptabilité et la gestion restent souvent dans Cegid. Les applications sur-mesure couvrent les besoins métier mal servis et échangent automatiquement leurs données avec lui."
+   },
+   {
+    "q": "Les données resteront-elles cohérentes ?",
+    "a": "Oui. Les échanges automatiques garantissent qu'un client, un article ou une commande n'est saisi qu'une fois, puis partagé entre Cegid et les applications sans ressaisie ni écart."
+   },
+   {
+    "q": "Par où commencer ?",
+    "a": "Par le processus qui coûte le plus en ressaisies ou en erreurs, souvent le terrain ou la relation client. Un premier lot se livre en cinq à douze semaines, à prix ferme."
+   }
+  ]
+ },
+ {
+  "slug": "axonaut-limite",
+  "name": "un Axonaut limité",
+  "kind": "saas-limite",
+  "signals": "Axonaut regroupe CRM, devis, facturation, trésorerie et gestion de projet dans un service en ligne pensé pour les TPE. C'est un très bon point de départ. Avec la croissance, les besoins se précisent : devis complexes, processus métier propres, lien avec la production ou les interventions, portail client, et l'outil généraliste montre ses limites face à une activité qui se spécialise.",
+  "problems": [
+   "Les devis à options, à variantes ou à nomenclatures se construisent à côté puis sont recopiés dans l'outil à la main.",
+   "Les processus propres au métier, comme les interventions ou la production, restent suivis dans des tableurs séparés.",
+   "Les clients n'ont pas d'espace pour suivre leurs dossiers, déposer des documents ou valider des étapes en ligne.",
+   "Les automatisations avec les autres outils de l'entreprise restent limitées et demandent des connecteurs fragiles."
+  ],
+  "steps": [
+   {
+    "title": "Mesurer ce qui se fait à côté",
+    "text": "Recenser les tableurs, documents et ressaisies qui entourent Axonaut, ainsi que les étapes métier qui n'y trouvent pas leur place, pour évaluer ce que coûtent réellement ces contournements chaque mois."
+   },
+   {
+    "title": "Choisir compléter ou remplacer",
+    "text": "Garder Axonaut pour la facturation et la trésorerie en ajoutant une application métier reliée, ou le remplacer par un outil sur-mesure si les limites touchent l'ensemble du cycle de vente."
+   },
+   {
+    "title": "Construire l'outil adapté",
+    "text": "Développer les écrans de devis, de suivi des affaires, d'interventions ou de production dont l'équipe a besoin, avec un portail client si nécessaire et des tableaux de bord utiles au quotidien."
+   },
+   {
+    "title": "Reprendre les données utiles",
+    "text": "Exporter contacts, sociétés, opportunités, devis et factures depuis Axonaut, les nettoyer, puis les charger en conservant les numérotations et les liens entre documents, clients et projets."
+   },
+   {
+    "title": "Basculer en début de mois",
+    "text": "Choisir une date de bascule en début de mois, former l'équipe sur ses propres dossiers, vérifier les premières factures émises puis résilier les options ou l'abonnement devenus inutiles."
+   }
+  ],
+  "dataExtraction": "Axonaut permet d'exporter contacts, sociétés, opportunités, devis et factures en tableur, et son API donne accès aux données détaillées. Les factures émises restent archivées et consultables selon les obligations légales.",
+  "risks": [
+   "Une numérotation de factures mal reprise crée des trous ou des doublons problématiques lors d'un contrôle.",
+   "Reproduire tous les contournements de l'ancien outil alourdit le nouveau sans simplifier le travail des équipes.",
+   "Couper l'abonnement trop tôt empêche de consulter l'historique des documents pendant la transition."
+  ],
+  "effortWeeks": {
+   "min": 4,
+   "max": 9
+  },
+  "relatedSolutions": [
+   "application-gestion-commerciale",
+   "crm-b2b-sur-mesure",
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il forcément quitter Axonaut ?",
+    "a": "Non. Si la facturation et la trésorerie conviennent, une application métier reliée à Axonaut peut suffire. Le remplacement complet se justifie quand l'outil freine tout le cycle de vente."
+   },
+   {
+    "q": "Peut-on récupérer devis et factures ?",
+    "a": "Oui. Contacts, opportunités, devis et factures s'exportent et se reprennent avec leurs liens. Les factures déjà émises restent conservées et consultables selon les obligations légales."
+   },
+   {
+    "q": "Combien coûte la transition ?",
+    "a": "Selon le périmètre, compter de quatre à neuf semaines de travail, à prix ferme et plafonné, sans licence par utilisateur une fois l'outil sur-mesure livré et mis en service."
+   }
+  ]
+ },
+ {
+  "slug": "outlook-crm",
+  "name": "Outlook comme CRM",
+  "kind": "papier-email",
+  "signals": "Dans beaucoup de PME, la relation client vit dans Outlook : contacts, dossiers de messages par client, catégories de couleur, rappels et calendrier. Chaque commercial a son organisation, et l'historique d'un client se trouve dans la boîte de la personne qui l'a suivi. Quand quelqu'un part en congé ou quitte l'entreprise, une partie de la relation client disparaît avec lui.",
+  "problems": [
+   "L'historique de chaque client est dispersé dans les boîtes personnelles, invisible pour le reste de l'équipe commerciale.",
+   "Les relances reposent sur la mémoire et les rappels de chacun, et des opportunités se perdent faute de suivi partagé.",
+   "Le dirigeant n'a aucune vision fiable du portefeuille, des affaires en cours ni du chiffre attendu dans les prochains mois.",
+   "Le départ d'un commercial emporte une partie de la relation client, avec des contacts et des échanges impossibles à retrouver."
+  ],
+  "steps": [
+   {
+    "title": "Comprendre l'organisation actuelle",
+    "text": "Observer comment chaque commercial utilise ses dossiers, catégories, rappels et calendrier, pour identifier les informations vraiment utiles et les étapes de vente qui structurent déjà le travail."
+   },
+   {
+    "title": "Définir fiches et étapes de vente",
+    "text": "Concevoir les fiches clients et contacts, les étapes des affaires, les relances automatiques et les tableaux de bord, en partant des habitudes existantes pour faciliter l'adoption par l'équipe."
+   },
+   {
+    "title": "Construire le CRM relié à la messagerie",
+    "text": "Développer un CRM simple, relié à Outlook, qui rattache automatiquement les e-mails et rendez-vous aux bons clients, sans obliger les commerciaux à changer de messagerie au quotidien."
+   },
+   {
+    "title": "Reprendre contacts et historiques",
+    "text": "Importer les contacts de chaque boîte, dédoublonner, rattacher les échanges récents utiles aux bons clients et compléter les fiches avec les informations dispersées dans les tableurs existants."
+   },
+   {
+    "title": "Lancer et suivre l'adoption",
+    "text": "Former l'équipe sur ses propres clients, suivre l'usage les premières semaines, ajuster les écrans selon les retours, puis faire des tableaux de bord le support des réunions commerciales."
+   }
+  ],
+  "dataExtraction": "Les contacts, messages et rendez-vous d'Outlook se lisent par l'API de Microsoft 365 ou s'exportent en fichiers. Les dossiers et catégories aident ensuite à rattacher chaque échange au bon client.",
+  "risks": [
+   "Un CRM qui oblige à tout ressaisir est abandonné en quelques semaines au profit de la messagerie.",
+   "Importer tous les messages sans tri noie les fiches clients sous des échanges sans intérêt.",
+   "Des droits mal réglés exposent des échanges sensibles à des personnes qui ne devraient pas les lire."
+  ],
+  "effortWeeks": {
+   "min": 3,
+   "max": 8
+  },
+  "relatedSolutions": [
+   "crm-b2b-sur-mesure",
+   "outil-automatisation-metier",
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Les commerciaux devront-ils quitter Outlook ?",
+    "a": "Non. Ils continuent d'utiliser leur messagerie. Le CRM rattache automatiquement les e-mails et rendez-vous aux bons clients, et ajoute le suivi partagé qui manquait à l'équipe."
+   },
+   {
+    "q": "Peut-on récupérer l'historique des boîtes ?",
+    "a": "Oui, en partie. Les contacts et les échanges récents utiles sont repris et rattachés aux bons clients, sans importer des années de messages sans intérêt."
+   },
+   {
+    "q": "Que gagne le dirigeant ?",
+    "a": "Une vision fiable du portefeuille, des affaires en cours et du chiffre attendu, et une relation client qui reste dans l'entreprise même quand un commercial part."
+   }
+  ]
+ }
+]

@@ -1,0 +1,412 @@
+[
+ {
+  "slug": "sage-x3",
+  "noPairs": true,
+  "name": "Sage X3",
+  "vendor": "Sage",
+  "category": "erp",
+  "whatItIs": "Sage X3 est l'ERP de Sage destiné aux PME et ETI industrielles, de négoce et de distribution. Il couvre la finance, les achats, les ventes, les stocks, la production et la traçabilité, souvent sur plusieurs sociétés et plusieurs sites, avec un paramétrage poussé par un intégrateur.",
+  "integration": "Sage X3 expose ses données par des services web, historiquement en SOAP et désormais aussi par une API GraphQL selon la version installée. Les échanges de masse passent aussi par les modèles d'import et d'export du progiciel. Les règles de gestion, champs spécifiques et contrôles ajoutés par l'intégrateur doivent être respectés par chaque flux, ce qui impose de partir du paramétrage réel et pas de la documentation standard.",
+  "interfaces": [
+   "SOAP",
+   "GraphQL",
+   "SFTP/fichiers"
+  ],
+  "commonFlows": [
+   "Remontée des commandes saisies dans un portail client ou par les commerciaux vers les commandes de vente.",
+   "Publication des stocks par dépôt et des tarifs négociés vers un portail B2B ou une application mobile.",
+   "Envoi des déclarations de production et des temps saisis en atelier vers les ordres de fabrication.",
+   "Extraction des données de ventes et de marge vers un tableau de bord décisionnel."
+  ],
+  "pitfalls": [
+   "La version installée détermine les interfaces disponibles : une version ancienne limite souvent les échanges aux services SOAP et aux imports.",
+   "Les champs et règles spécifiques ajoutés par l'intégrateur ne figurent dans aucune documentation et doivent être inventoriés avec lui.",
+   "Les contrôles de cohérence du progiciel rejettent un document mal formé sans toujours expliquer clairement la cause."
+  ],
+  "effortDays": {
+   "min": 6,
+   "max": 14
+  },
+  "relatedSolutions": [
+   "portail-client-b2b",
+   "application-mobile-metier",
+   "dashboard-bi",
+   "application-logistique"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on connecter Sage X3 à un portail client ?",
+    "a": "Oui. Le portail lit les clients, tarifs, stocks et historiques dans Sage X3 et y crée les commandes, en respectant les règles de gestion paramétrées. Les données consultées souvent sont mises en cache pour garder un portail rapide."
+   },
+   {
+    "q": "Faut-il passer par l'intégrateur Sage X3 ?",
+    "a": "C'est recommandé pour inventorier les champs spécifiques et ouvrir les accès aux services web. Le développement du connecteur peut ensuite être mené indépendamment, avec une recette commune sur un environnement de test."
+   },
+   {
+    "q": "Peut-on saisir la production en atelier sans licence Sage X3 supplémentaire ?",
+    "a": "Souvent oui : une application sur tablette collecte les déclarations et les transmet par un compte technique. Le modèle de licence applicable se vérifie avec votre revendeur avant de concevoir les flux."
+   },
+   {
+    "q": "Combien coûte une intégration Sage X3 ?",
+    "a": "Six à quatorze jours de développement, soit environ 3 000 à 10 500 €, hors licences Sage X3. Le nombre de flux, la version installée et les spécificités du paramétrage expliquent l'écart. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "cegid",
+  "name": "Cegid",
+  "vendor": "Cegid",
+  "category": "erp",
+  "whatItIs": "Cegid est un éditeur français d'outils de gestion : comptabilité et production pour les experts-comptables, ERP pour les PME et ETI comme Cegid XRP Flex, gestion commerciale, paie et outils pour le commerce de détail. Les échanges possibles dépendent donc fortement du produit utilisé.",
+  "integration": "Selon le produit, Cegid propose des API REST documentées, notamment sur ses offres en ligne, ou des échanges par fichiers d'import et d'export structurés pour les versions installées. Les écritures comptables, tiers, articles et pièces commerciales sont les objets les plus échangés. L'accès aux API passe souvent par une activation ou un partenariat, à demander tôt dans le projet pour ne pas bloquer le planning.",
+  "interfaces": [
+   "REST",
+   "SFTP/fichiers"
+  ],
+  "commonFlows": [
+   "Envoi des factures et des écritures générées par l'outil métier vers la comptabilité Cegid.",
+   "Synchronisation des clients, fournisseurs et articles depuis l'ERP vers une application métier ou un portail.",
+   "Remontée des commandes prises dans un portail ou une application mobile vers la gestion commerciale.",
+   "Extraction des données financières et commerciales vers un tableau de bord consolidé."
+  ],
+  "pitfalls": [
+   "Le même nom recouvre des produits très différents : il faut identifier précisément l'outil et sa version avant tout chiffrage.",
+   "L'ouverture des API peut demander une activation par l'éditeur ou le revendeur, avec un délai à intégrer au planning.",
+   "Les plans comptables et codes analytiques propres à chaque société doivent être reproduits fidèlement dans les écritures envoyées."
+  ],
+  "effortDays": {
+   "min": 5,
+   "max": 12
+  },
+  "relatedSolutions": [
+   "application-facturation",
+   "portail-client-b2b",
+   "dashboard-bi",
+   "application-gestion-commerciale"
+  ],
+  "questions": [
+   {
+    "q": "Cegid a-t-il une API ?",
+    "a": "Oui pour plusieurs produits, notamment les offres en ligne. Pour les versions installées, les échanges passent souvent par des fichiers d'import et d'export structurés, tout aussi fiables s'ils sont automatisés et contrôlés."
+   },
+   {
+    "q": "Peut-on envoyer nos factures vers la comptabilité Cegid de notre expert-comptable ?",
+    "a": "Oui. L'outil métier génère les écritures selon le plan comptable du cabinet et les transmet par API ou par fichier, avec les pièces justificatives, ce qui supprime la ressaisie."
+   },
+   {
+    "q": "Peut-on garder Cegid et ajouter un portail client ?",
+    "a": "Oui. Cegid reste la référence pour la gestion et la comptabilité, et un portail sur-mesure lit les données utiles et y crée les commandes, sans changer d'ERP."
+   },
+   {
+    "q": "Combien coûte une intégration Cegid ?",
+    "a": "Cinq à douze jours de développement, soit environ 2 500 à 9 000 €, hors licences Cegid. Le produit Cegid utilisé et le mode d'échange disponible pèsent fortement sur l'effort. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "ebp",
+  "name": "EBP",
+  "vendor": "EBP",
+  "category": "erp",
+  "whatItIs": "EBP est un éditeur français d'outils de gestion pour TPE et PME : comptabilité, gestion commerciale, paie et outils pour le bâtiment. Très répandu chez les petites entreprises, il existe en versions installées et en offres en ligne, ce qui détermine les possibilités d'échange.",
+  "integration": "Les offres en ligne d'EBP s'appuient sur des services web qui permettent d'échanger tiers, articles, pièces commerciales et écritures. Les versions installées s'intègrent plutôt par les fonctions d'import et d'export de fichiers, automatisées et contrôlées, ou par des connecteurs spécialisés. Le choix se fait après avoir identifié précisément le produit, la version et l'usage de chaque base.",
+  "interfaces": [
+   "REST",
+   "SFTP/fichiers"
+  ],
+  "commonFlows": [
+   "Création dans EBP des factures émises par l'application métier, avec leurs règlements.",
+   "Synchronisation du fichier clients et du catalogue d'articles vers un portail ou une application de terrain.",
+   "Envoi des commandes prises en ligne vers la gestion commerciale EBP pour préparation et facturation.",
+   "Export des écritures vers le cabinet comptable en respectant son plan de comptes."
+  ],
+  "pitfalls": [
+   "Les versions installées n'exposent pas d'API : l'automatisation des imports doit gérer les rejets et prévenir l'utilisateur.",
+   "Une base EBP par société ou par exercice impose de bien router chaque flux vers la bonne base.",
+   "Les numéros de pièces doivent rester continus : un document créé deux fois ne peut pas simplement être supprimé."
+  ],
+  "effortDays": {
+   "min": 4,
+   "max": 10
+  },
+  "relatedSolutions": [
+   "application-facturation",
+   "application-gestion-commerciale",
+   "application-mobile-metier",
+   "application-chantier-btp"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on connecter EBP à une application métier ?",
+    "a": "Oui. Les offres en ligne passent par des services web ; les versions installées par des imports automatisés de fichiers. Dans les deux cas, l'application envoie factures, clients ou commandes sans ressaisie."
+   },
+   {
+    "q": "EBP suffit-il quand l'entreprise grandit ?",
+    "a": "Pour la comptabilité et la facturation, souvent oui. Ce sont les besoins métier autour, comme le terrain, le portail client ou la production, qui justifient une application sur-mesure connectée à EBP."
+   },
+   {
+    "q": "Que se passe-t-il si un import EBP échoue ?",
+    "a": "Le connecteur détecte le rejet, conserve le document en attente et prévient l'utilisateur avec la cause. Rien n'est perdu et le document repart une fois corrigé."
+   },
+   {
+    "q": "Combien coûte une intégration EBP ?",
+    "a": "Quatre à dix jours de développement, soit environ 2 000 à 7 500 €, hors licences EBP. Une version installée sans API demande plus de contrôles qu'une offre en ligne. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "zoho-crm",
+  "name": "Zoho CRM",
+  "vendor": "Zoho",
+  "category": "crm",
+  "whatItIs": "Zoho CRM est l'outil de gestion de la relation client de la suite Zoho, apprécié des PME pour son coût modéré et sa richesse fonctionnelle : pistes, contacts, comptes, opportunités, devis, automatisations et modules personnalisés.",
+  "integration": "Zoho CRM propose une API REST authentifiée en OAuth 2.0 qui couvre les modules standards et personnalisés, la recherche, les pièces jointes et les opérations en masse. Les notifications et règles de workflow peuvent appeler un webhook à chaque création ou modification. Les quotas d'appels quotidiens dépendent de l'édition et du nombre de licences, ce qui oriente le choix entre synchronisation en temps réel et traitements groupés.",
+  "interfaces": [
+   "REST",
+   "Webhooks",
+   "SDK"
+  ],
+  "commonFlows": [
+   "Création des comptes et opportunités gagnées dans l'ERP ou l'outil de facturation.",
+   "Remontée des factures, encours et commandes dans la fiche client pour les commerciaux.",
+   "Transmission des demandes reçues sur le site ou un simulateur vers les pistes du CRM.",
+   "Synchronisation des segments et consentements avec l'outil d'e-mailing."
+  ],
+  "pitfalls": [
+   "Les quotas d'appels quotidiens varient selon l'édition et peuvent bloquer une synchronisation trop bavarde en fin de journée.",
+   "Les modules et champs personnalisés changent de nom technique quand ils sont recréés, ce qui casse silencieusement les flux.",
+   "Les jetons OAuth expirés doivent être renouvelés automatiquement, sinon le connecteur s'arrête sans prévenir."
+  ],
+  "effortDays": {
+   "min": 3,
+   "max": 8
+  },
+  "relatedSolutions": [
+   "crm-b2b-sur-mesure",
+   "application-facturation",
+   "outil-automatisation-metier",
+   "dashboard-bi"
+  ],
+  "questions": [
+   {
+    "q": "Zoho CRM a-t-il une API exploitable ?",
+    "a": "Oui, une API REST complète en OAuth 2.0, avec opérations en masse et webhooks. Elle permet de relier le CRM à un ERP, un outil de facturation ou un portail sans saisie double."
+   },
+   {
+    "q": "Faut-il quitter Zoho CRM pour un CRM sur-mesure ?",
+    "a": "Pas forcément. Si Zoho couvre bien la prospection, il vaut mieux le garder et construire autour les écrans métier qui manquent. Le sur-mesure complet se justifie quand les licences et les contournements coûtent plus cher."
+   },
+   {
+    "q": "Peut-on alimenter Zoho CRM depuis notre site ?",
+    "a": "Oui. Les formulaires, simulateurs et demandes de devis créent directement des pistes qualifiées, avec la source et les réponses du visiteur, prêtes à être traitées par les commerciaux."
+   },
+   {
+    "q": "Combien coûte une intégration Zoho CRM ?",
+    "a": "Trois à huit jours de développement, soit environ 1 500 à 6 000 €, hors licences Zoho CRM. Les modules personnalisés et les volumes de synchronisation expliquent l'écart. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "sage-comptabilite",
+  "name": "Sage Comptabilité",
+  "vendor": "Sage",
+  "category": "compta",
+  "whatItIs": "Sage Comptabilité regroupe les outils comptables de Sage pour les petites et moyennes entreprises, notamment Sage 100 Comptabilité et les offres en ligne. Ils tiennent la comptabilité générale, analytique et les tiers, et restent très présents dans les PME françaises et chez leurs experts-comptables.",
+  "integration": "L'intégration se fait selon l'offre : par l'API de Sage pour les versions en ligne, par les objets métiers ou l'accès à la base pour Sage 100 en version installée, ou par l'import de fichiers d'écritures au format attendu. Les écritures, tiers, comptes et règlements sont les objets les plus échangés, et chaque flux doit respecter les journaux, le plan comptable et les règles analytiques de la société.",
+  "interfaces": [
+   "REST",
+   "SFTP/fichiers",
+   "SDK"
+  ],
+  "commonFlows": [
+   "Génération des écritures de ventes depuis l'outil de facturation métier, avec pièces justificatives.",
+   "Création des comptes clients et fournisseurs à partir de l'outil commercial ou du portail achats.",
+   "Remontée des règlements et des encours pour les relances et le blocage des commandes.",
+   "Extraction des soldes et de l'analytique vers un tableau de bord financier."
+  ],
+  "pitfalls": [
+   "Le plan comptable, les journaux et les axes analytiques diffèrent d'une société à l'autre et doivent être paramétrés, pas codés en dur.",
+   "Une écriture transmise sur une période clôturée est rejetée : le connecteur doit le détecter et proposer une date valide.",
+   "La version installée et les droits d'accès à la base conditionnent la méthode d'intégration possible."
+  ],
+  "effortDays": {
+   "min": 3,
+   "max": 7
+  },
+  "relatedSolutions": [
+   "application-facturation",
+   "application-gestion-commerciale",
+   "dashboard-bi"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on envoyer automatiquement nos factures dans Sage Comptabilité ?",
+    "a": "Oui. L'outil métier génère les écritures selon vos journaux et votre plan comptable, puis les transmet par API, objets métiers ou fichier d'import, avec le contrôle des périodes clôturées."
+   },
+   {
+    "q": "Quelle différence avec une intégration Sage 100 Gestion commerciale ?",
+    "a": "La gestion commerciale échange commandes, articles et stocks ; la comptabilité reçoit des écritures et des tiers. Beaucoup de projets n'ont besoin que de la seconde, plus simple et moins coûteuse."
+   },
+   {
+    "q": "Notre expert-comptable doit-il intervenir ?",
+    "a": "Il valide le schéma des écritures et les comptes utilisés. C'est une étape courte mais indispensable pour éviter des corrections en fin d'exercice."
+   },
+   {
+    "q": "Combien coûte une intégration Sage Comptabilité ?",
+    "a": "Trois à sept jours de développement, soit environ 1 500 à 5 000 €, hors licences Sage Comptabilité. La méthode d'intégration disponible et le nombre de sociétés expliquent l'écart. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "payfit",
+  "name": "PayFit",
+  "vendor": "PayFit",
+  "category": "rh-paie",
+  "whatItIs": "PayFit est un outil de paie et de gestion RH en ligne destiné aux TPE et PME. Il calcule les bulletins, gère les absences, les notes de frais et les déclarations sociales, avec un espace salarié en libre-service.",
+  "integration": "PayFit propose une API destinée aux partenaires et aux clients pour lire les données des salariés, des contrats et de l'organisation, et selon les accès ouverts pour transmettre certains éléments variables. Les possibilités exactes dépendent de l'abonnement et des droits accordés, à vérifier avant de concevoir les flux. À défaut, les variables de paie s'échangent par fichiers d'import structurés et contrôlés.",
+  "interfaces": [
+   "REST",
+   "SFTP/fichiers"
+  ],
+  "commonFlows": [
+   "Transmission des heures travaillées, heures supplémentaires et primes calculées par un outil de planning ou de pointage.",
+   "Synchronisation des arrivées, départs et changements de poste vers les outils métier et les accès.",
+   "Remontée des absences validées dans le planning des équipes pour éviter les doubles saisies.",
+   "Extraction de la masse salariale par service vers un tableau de bord de pilotage."
+  ],
+  "pitfalls": [
+   "Les données de paie sont sensibles : les accès doivent être limités au strict nécessaire et journalisés.",
+   "Les variables envoyées après la clôture du mois de paie basculent sur le mois suivant si le connecteur ne le gère pas.",
+   "Les droits d'API dépendent de l'abonnement et doivent être confirmés avant de promettre un flux en temps réel."
+  ],
+  "effortDays": {
+   "min": 3,
+   "max": 8
+  },
+  "relatedSolutions": [
+   "plateforme-rh",
+   "application-metier",
+   "application-chantier-btp"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on envoyer les heures de notre outil de planning vers PayFit ?",
+    "a": "Oui, selon les accès ouverts sur votre abonnement : par l'API ou par un fichier d'import des variables. Le connecteur contrôle les salariés, les périodes et les montants avant l'envoi."
+   },
+   {
+    "q": "Peut-on récupérer les salariés de PayFit dans une application métier ?",
+    "a": "Oui. Les arrivées, départs et changements de poste alimentent automatiquement les comptes et les droits de l'application, ce qui évite les accès oubliés."
+   },
+   {
+    "q": "Les données de paie sont-elles protégées ?",
+    "a": "Le connecteur ne lit que les champs nécessaires, chiffre les échanges, journalise les accès et héberge les données en France."
+   },
+   {
+    "q": "Combien coûte une intégration PayFit ?",
+    "a": "Trois à huit jours de développement, soit environ 1 500 à 6 000 €, hors licences PayFit. Le niveau d'accès à l'API et le nombre de variables expliquent l'écart. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "mailchimp",
+  "noPairs": true,
+  "name": "Mailchimp",
+  "vendor": "Intuit",
+  "category": "marketing",
+  "whatItIs": "Mailchimp est une plateforme d'e-mailing et d'automatisation marketing très répandue, utilisée pour les newsletters, les séquences automatiques et les campagnes ciblées. Elle appartient au groupe Intuit et propose aussi un service d'e-mails transactionnels distinct.",
+  "integration": "Mailchimp fournit une API REST de marketing pour gérer les audiences, contacts, champs personnalisés, étiquettes, segments et campagnes, ainsi que des webhooks pour les inscriptions, désinscriptions et changements de profil. Les e-mails transactionnels passent par un service séparé, Mailchimp Transactional, avec sa propre API et sa propre facturation, ce qu'il faut prévoir dès la conception.",
+  "interfaces": [
+   "REST",
+   "Webhooks"
+  ],
+  "commonFlows": [
+   "Synchronisation des clients et de leurs attributs métier pour segmenter les campagnes.",
+   "Ajout d'étiquettes selon le comportement dans l'application pour déclencher des séquences automatiques.",
+   "Remontée des désinscriptions vers l'outil métier pour respecter le consentement.",
+   "Envoi des inscrits à un événement ou une formation dans une audience dédiée."
+  ],
+  "pitfalls": [
+   "Une audience mal structurée, avec des doublons entre listes, gonfle la facture qui dépend du nombre de contacts.",
+   "Les e-mails transactionnels demandent un service et un compte distincts, souvent découverts tard dans le projet.",
+   "Le consentement marketing doit être suivi séparément, sans quoi une synchronisation peut réinscrire un contact désinscrit."
+  ],
+  "effortDays": {
+   "min": 3,
+   "max": 6
+  },
+  "relatedSolutions": [
+   "crm-b2b-sur-mesure",
+   "plateforme-saas-abonnement",
+   "plateforme-elearning"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on synchroniser notre outil métier avec Mailchimp ?",
+    "a": "Oui. Les contacts, leurs attributs et leurs étiquettes sont envoyés par l'API, et les désinscriptions reviennent par webhook, ce qui garde les deux outils cohérents."
+   },
+   {
+    "q": "Mailchimp peut-il envoyer les e-mails de notre application ?",
+    "a": "Par son service transactionnel séparé, oui. Pour des volumes modestes, un service transactionnel dédié est souvent plus simple ; le choix dépend de vos usages."
+   },
+   {
+    "q": "Comment éviter de payer des contacts en double ?",
+    "a": "En utilisant une seule audience segmentée par étiquettes plutôt que plusieurs listes, et en dédoublonnant à la synchronisation par adresse e-mail."
+   },
+   {
+    "q": "Combien coûte une intégration Mailchimp ?",
+    "a": "Trois à six jours de développement, soit environ 1 500 à 4 500 €, hors licences Mailchimp. Le nombre d'attributs synchronisés et l'usage transactionnel expliquent l'écart. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "power-bi",
+  "name": "Power BI",
+  "vendor": "Microsoft",
+  "category": "bi",
+  "whatItIs": "Power BI est l'outil de tableaux de bord et d'analyse de Microsoft, très utilisé par les PME et ETI déjà équipées de Microsoft 365. Il permet de construire des rapports interactifs, de les partager et de les consulter sur ordinateur ou téléphone.",
+  "integration": "Power BI se connecte aux données par de nombreux connecteurs : bases de données, fichiers, services en ligne et API. Pour une application sur-mesure, la méthode la plus robuste consiste à exposer une base ou des vues de reporting dédiées, rafraîchies selon un planning, plutôt que d'interroger la base de production. Les rapports peuvent aussi être intégrés dans une application avec Power BI Embedded, selon la licence choisie.",
+  "interfaces": [
+   "ODBC/SQL",
+   "REST"
+  ],
+  "commonFlows": [
+   "Exposition des données d'une application métier dans une base de reporting lue par Power BI.",
+   "Consolidation des données de l'ERP, du CRM et des outils métier dans un même modèle.",
+   "Intégration de rapports Power BI dans un portail client ou un intranet existant.",
+   "Rafraîchissement planifié des indicateurs de production, de ventes ou de qualité."
+  ],
+  "pitfalls": [
+   "Interroger directement la base de production ralentit l'application et expose des données brutes difficiles à interpréter.",
+   "Les licences nécessaires pour partager ou intégrer des rapports varient et doivent être chiffrées avant le projet.",
+   "Sans dictionnaire des indicateurs, chaque service calcule la marge ou le délai à sa façon."
+  ],
+  "effortDays": {
+   "min": 4,
+   "max": 10
+  },
+  "relatedSolutions": [
+   "dashboard-bi",
+   "erp-sur-mesure",
+   "portail-client-b2b",
+   "intranet-entreprise"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on brancher Power BI sur une application sur-mesure ?",
+    "a": "Oui. La méthode recommandée est une base ou des vues de reporting dédiées, alimentées par l'application, que Power BI lit selon un planning sans ralentir les utilisateurs."
+   },
+   {
+    "q": "Power BI ou tableau de bord sur-mesure ?",
+    "a": "Power BI convient aux analyses internes quand l'entreprise est déjà équipée Microsoft. Un tableau de bord intégré sur-mesure est préférable pour des clients externes ou des écrans très simples, sans licence par lecteur."
+   },
+   {
+    "q": "Peut-on afficher des rapports Power BI dans notre portail client ?",
+    "a": "Oui avec Power BI Embedded, qui demande une capacité dédiée. Le coût de cette licence est à comparer avec des graphiques développés directement dans le portail."
+   },
+   {
+    "q": "Combien coûte une intégration Power BI ?",
+    "a": "Quatre à dix jours de développement, soit environ 2 000 à 7 500 €, hors licences Power BI. Le nombre de sources à consolider et la modélisation des indicateurs expliquent l'écart. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ }
+]

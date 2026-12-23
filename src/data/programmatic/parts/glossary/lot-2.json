@@ -1,0 +1,1088 @@
+[
+ {
+  "slug": "application-web-sur-mesure",
+  "term": "Application web sur-mesure",
+  "category": "Développement",
+  "definition": "Une application web sur-mesure est un outil accessible depuis un navigateur, conçu à partir des règles de travail précises d’une entreprise : ses étapes, ses documents, ses droits d’accès et ses outils existants. Elle se distingue d’un outil du marché par le fait que l’organisation en possède le fonctionnement.",
+  "whyItMatters": "Elle devient pertinente quand un processus clé ne rentre pas dans un outil standard ou quand les abonnements cumulés dépassent un développement unique. Le budget initial est plus élevé, la maintenance est à prévoir, mais l’outil suit l’activité au lieu de la contraindre.",
+  "example": "Une PME de transport remplace trois fichiers partagés par une application qui suit les enlèvements, les retards et la facturation, avec des droits différents pour l’exploitation et la comptabilité.",
+  "commonMistake": "Vouloir tout construire d’emblée. Un premier lot centré sur le processus le plus coûteux se livre plus vite et se corrige avec les vrais utilisateurs avant d’aller plus loin.",
+  "related": [
+   "mvp",
+   "saas",
+   "no-code"
+  ],
+  "relatedSolutions": [
+   "application-metier",
+   "erp-sur-mesure"
+  ],
+  "questions": [
+   {
+    "q": "Quand une application sur-mesure vaut-elle mieux qu’un abonnement ?",
+    "a": "Quand le processus est spécifique, que le nombre d’utilisateurs est élevé, ou que les données doivent circuler vers d’autres outils. Comparez le coût total sur trois à cinq ans plutôt que le prix du premier mois."
+   },
+   {
+    "q": "Combien coûte une application web sur-mesure ?",
+    "a": "Entre 5 000 et 20 000 € pour un premier périmètre selon le modèle de chiffrage publié, avec une maintenance annuelle de 14 à 20 % du coût initial. Un devis ferme demande un cadrage."
+   }
+  ]
+ },
+ {
+  "slug": "crm",
+  "term": "CRM",
+  "expansion": "Customer Relationship Management",
+  "category": "Processus",
+  "definition": "Un CRM est un outil qui centralise, pour chaque client ou prospect, les coordonnées, l’historique des échanges, les devis et les prochaines actions. Il remplace les carnets d’adresses et les tableurs dispersés par une base unique, partagée par les commerciaux et la direction.",
+  "whyItMatters": "Sans CRM, la connaissance client dépend de la mémoire de chacun, et un départ efface des années de relation. Un CRM sur-mesure se justifie quand le cycle de vente a des étapes spécifiques ou doit dialoguer avec des outils internes mal reliés par les offres standards.",
+  "example": "Un bureau d’études suit chaque appel d’offres, de la détection à la réponse, avec une relance automatique avant la date limite et une vue par responsable.",
+  "commonMistake": "Configurer trop de champs obligatoires. Les équipes contournent alors l’outil, et la base se remplit de données fausses. Mieux vaut peu de champs, réellement utilisés.",
+  "related": [
+   "pipeline-commercial",
+   "erp",
+   "tableau-de-bord"
+  ],
+  "relatedSolutions": [
+   "crm-b2b-sur-mesure",
+   "micro-crm-sur-mesure"
+  ],
+  "questions": [
+   {
+    "q": "Un CRM sur-mesure est-il réservé aux grandes entreprises ?",
+    "a": "Non. Un micro-CRM centré sur le pipeline et les relances convient à une équipe de quelques personnes, avec un budget de départ modeste."
+   },
+   {
+    "q": "Peut-on importer notre fichier clients existant ?",
+    "a": "Oui. L’import passe par un nettoyage des doublons et des formats, puis des contrôles par échantillon validés par les commerciaux."
+   }
+  ]
+ },
+ {
+  "slug": "erp",
+  "term": "ERP",
+  "expansion": "Enterprise Resource Planning",
+  "category": "Processus",
+  "definition": "Un ERP est un système qui regroupe dans une base commune la comptabilité, les achats, le stock, la production et les ventes. Chaque information est saisie une seule fois et alimente toutes les fonctions concernées, ce qui limite les ressaisies et les écarts entre services.",
+  "whyItMatters": "Les ERP du marché couvrent des besoins génériques. Un ERP sur-mesure, ou un module complémentaire, cible les processus que l’offre standard gère mal. Le déploiement touche presque tous les métiers et demande un cadrage rigoureux et une conduite du changement.",
+  "example": "Un fabricant relie le stock, les ordres de fabrication et la facturation pour éviter les ruptures découvertes en atelier et les factures émises avec retard.",
+  "commonMistake": "Lancer un déploiement complet d’un seul bloc. Procéder par modules, en commençant par celui qui fait perdre le plus de temps, réduit le risque et rend la valeur visible.",
+  "related": [
+   "crm",
+   "migration-de-donnees",
+   "integration-par-api"
+  ],
+  "relatedSolutions": [
+   "erp-sur-mesure",
+   "application-gestion-metier"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il remplacer l’ERP existant pour automatiser un processus ?",
+    "a": "Pas forcément. Une application complémentaire reliée à l’ERP par connecteur couvre souvent le besoin sans toucher au cœur du système."
+   },
+   {
+    "q": "Combien de temps dure un projet d’ERP sur-mesure ?",
+    "a": "Plusieurs mois selon le périmètre. Un découpage en lots permet de mettre en service un premier module en quelques semaines."
+   }
+  ]
+ },
+ {
+  "slug": "intranet",
+  "term": "Intranet",
+  "category": "Processus",
+  "definition": "Un intranet est un espace interne réservé aux collaborateurs, qui regroupe actualités, procédures, annuaire, formulaires et accès aux outils de l’entreprise. Il offre un point d’entrée unique et applique des droits d’accès par service ou par rôle.",
+  "whyItMatters": "Sans intranet, l’information circule par e-mail et se perd. Un intranet bien tenu réduit les questions répétitives, accélère l’intégration des nouveaux et donne une version de référence aux procédures. Son adoption dépend davantage du contenu tenu à jour que de la technique.",
+  "example": "Une entreprise de 120 salariés regroupe procédures, formulaires de congés et annuaire dans un espace unique relié à son annuaire d’entreprise.",
+  "commonMistake": "Livrer l’outil sans responsable de contenu. Un intranet non mis à jour devient vite un cimetière de documents que plus personne ne consulte.",
+  "related": [
+   "sso",
+   "gestion-electronique-de-documents",
+   "gestion-des-droits"
+  ],
+  "relatedSolutions": [
+   "intranet-entreprise",
+   "gestion-documentaire-ged"
+  ],
+  "questions": [
+   {
+    "q": "Un intranet peut-il se connecter à notre annuaire ?",
+    "a": "Oui. La connexion à l’annuaire d’entreprise permet une authentification unique et une attribution des droits par service."
+   },
+   {
+    "q": "Qui doit maintenir le contenu d’un intranet ?",
+    "a": "Un référent par thème, avec un responsable global. Prévoir ce rôle dès le cadrage est plus important que le choix technique."
+   }
+  ]
+ },
+ {
+  "slug": "saas",
+  "term": "SaaS",
+  "expansion": "Software as a Service",
+  "category": "Architecture",
+  "definition": "Le SaaS désigne une application hébergée par un éditeur et utilisée contre un abonnement, sans installation ni maintenance côté client. L’éditeur met à jour et sécurise le service, et l’entreprise paie le plus souvent par utilisateur et par mois.",
+  "whyItMatters": "C’est rapide à démarrer et adapté aux besoins courants. Les limites apparaissent quand le besoin sort du standard, que les utilisateurs se multiplient ou que les données doivent circuler vers d’autres outils. Le comparatif doit se faire sur plusieurs années, intégrations et contournements inclus.",
+  "example": "Trois ans d’abonnements par utilisateur peuvent dépasser le coût d’un développement unique à périmètre comparable, surtout au-delà d’une trentaine de comptes.",
+  "commonMistake": "Comparer le prix du premier mois. Le coût réel inclut les licences, les modules payants, les intégrations et le temps perdu à contourner les limites.",
+  "related": [
+   "cout-total-de-possession",
+   "no-code",
+   "application-web-sur-mesure"
+  ],
+  "relatedSolutions": [
+   "plateforme-saas-abonnement",
+   "saas-startup"
+  ],
+  "questions": [
+   {
+    "q": "SaaS ou sur-mesure : comment trancher ?",
+    "a": "Calculez le coût total sur trois à cinq ans pour votre nombre d’utilisateurs, puis ajoutez le coût des contournements manuels. Si l’écart est faible, le SaaS suffit."
+   },
+   {
+    "q": "Peut-on quitter un SaaS en récupérant ses données ?",
+    "a": "C’est à vérifier avant de signer : formats d’export, délais et coût de sortie. Un export incomplet crée une dépendance."
+   }
+  ]
+ },
+ {
+  "slug": "no-code",
+  "term": "No-code",
+  "category": "Développement",
+  "definition": "Le no-code est une approche qui permet de construire une application en assemblant des blocs visuels, sans écrire de code. Il propose des tables, des écrans et des automatismes configurables depuis une interface graphique.",
+  "whyItMatters": "Il convient bien aux prototypes et aux processus simples. Ses limites sont la dépendance à la plateforme, les performances à grande échelle, les droits d’accès fins et la difficulté d’exporter ses données. Beaucoup d’entreprises l’utilisent pour valider un besoin avant un développement plus durable.",
+  "example": "Un prototype de suivi de chantier est testé en no-code pendant un mois, puis les écrans réellement utilisés sont repris dans une application sur-mesure.",
+  "commonMistake": "Pousser un outil no-code au-delà de ses limites. Quand les contournements s’accumulent, la migration coûte plus cher que si elle avait été planifiée.",
+  "related": [
+   "mvp",
+   "saas",
+   "application-web-sur-mesure"
+  ],
+  "relatedSolutions": [
+   "outil-automatisation-metier",
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Le no-code remplace-t-il le développement sur-mesure ?",
+    "a": "Pour un prototype ou un besoin simple, oui. Pour un processus critique avec des droits fins et beaucoup d’utilisateurs, le sur-mesure reste plus robuste."
+   },
+   {
+    "q": "Peut-on migrer du no-code vers du sur-mesure ?",
+    "a": "Oui, si les données sont exportables et le modèle documenté. Le prototype sert alors de cahier des charges vivant."
+   }
+  ]
+ },
+ {
+  "slug": "mvp",
+  "term": "MVP",
+  "expansion": "Minimum Viable Product",
+  "category": "Gestion de projet",
+  "definition": "Un MVP est une première version limitée d’une application, livrée pour valider l’usage avant d’investir davantage. Il réunit les seules fonctions indispensables pour résoudre un problème réel et fait remonter les retours des utilisateurs en quelques semaines.",
+  "whyItMatters": "Il réduit le risque financier : on corrige la direction avec de vraies données avant de construire le reste. Un MVP n’est pas une version bâclée, car sa base technique doit permettre d’ajouter des modules sans tout reconstruire.",
+  "example": "Un premier lot ne gère que la saisie et le suivi des demandes. Les rapports et les relances automatiques viennent au second lot, après usage.",
+  "commonMistake": "Confondre MVP et prototype jetable. Sans base technique saine, chaque ajout coûte plus cher que le précédent et la dette technique s’installe.",
+  "related": [
+   "cahier-des-charges",
+   "user-story",
+   "dette-technique"
+  ],
+  "relatedSolutions": [
+   "application-metier",
+   "saas-startup"
+  ],
+  "questions": [
+   {
+    "q": "Que doit contenir un MVP ?",
+    "a": "Le parcours principal de bout en bout pour un seul type d’utilisateur, avec les données réelles. Tout ce qui n’est pas nécessaire à ce parcours attend."
+   },
+   {
+    "q": "Combien de temps pour livrer un MVP ?",
+    "a": "Quelques semaines pour un périmètre simple. La durée dépend surtout du nombre d’intégrations et de la qualité des données de départ."
+   }
+  ]
+ },
+ {
+  "slug": "cahier-des-charges",
+  "term": "Cahier des charges",
+  "category": "Gestion de projet",
+  "definition": "Un cahier des charges est le document qui décrit le besoin, les utilisateurs, les fonctions attendues et les contraintes d’un projet. Il sert de référence commune au client et au prestataire pour chiffrer, développer et recetter l’application.",
+  "whyItMatters": "Trop vague, il rend les devis incomparables ; trop détaillé, il fige des choix prématurés. Le bon niveau décrit les processus, les cas limites, les données et les intégrations, puis priorise par lots.",
+  "example": "La liste des profils utilisateurs, des étapes de validation et des outils à relier précède toute estimation de budget.",
+  "commonMistake": "Décrire des écrans avant d’avoir décrit le processus. Les écrans changent, le processus reste, et c’est lui qui détermine le coût.",
+  "related": [
+   "user-story",
+   "recette",
+   "mvp"
+  ],
+  "relatedSolutions": [
+   "application-metier",
+   "outil-automatisation-metier"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il un cahier des charges complet avant de commencer ?",
+    "a": "Non. Un cadrage de quelques pages sur les processus, les données et les contraintes suffit pour chiffrer un premier lot. Le détail se précise ensuite."
+   },
+   {
+    "q": "Qui rédige le cahier des charges ?",
+    "a": "Le client connaît le métier, le prestataire sait le traduire en spécifications. Un atelier commun de cadrage donne le meilleur résultat."
+   }
+  ]
+ },
+ {
+  "slug": "user-story",
+  "term": "User story",
+  "category": "Gestion de projet",
+  "definition": "Une user story est une phrase courte qui décrit une fonction du point de vue de celui qui l’utilise, sous la forme « en tant que [rôle], je veux [action] afin de [bénéfice] ». Chaque story reçoit des critères d’acceptation précis qui permettent de vérifier qu’elle est terminée.",
+  "whyItMatters": "Elle déplace la discussion de la technique vers l’usage et sert de base à la priorisation. Un lot se compose de quelques stories choisies pour leur valeur, ce qui évite le périmètre flou.",
+  "example": "En tant que responsable de production, je veux voir les retards du jour afin de réaffecter les équipes avant midi.",
+  "commonMistake": "Écrire des stories trop larges. Une story qui demande plusieurs semaines doit être découpée jusqu’à tenir en quelques jours.",
+  "related": [
+   "cahier-des-charges",
+   "recette",
+   "mvp"
+  ],
+  "relatedSolutions": [
+   "application-gestion-projet"
+  ],
+  "questions": [
+   {
+    "q": "Combien de user stories pour un premier lot ?",
+    "a": "Quelques dizaines suffisent pour un premier périmètre. Au-delà, le lot est trop gros et gagne à être redécoupé."
+   },
+   {
+    "q": "Qui priorise les user stories ?",
+    "a": "Le client, avec l’appui du prestataire sur les dépendances techniques. La valeur métier décide de l’ordre."
+   }
+  ]
+ },
+ {
+  "slug": "recette",
+  "term": "Recette",
+  "category": "Gestion de projet",
+  "definition": "La recette est la phase de vérification pendant laquelle le client teste l’application sur des cas réels avant sa mise en service. Elle s’appuie sur des scénarios, des données de test et une liste d’anomalies classées par gravité.",
+  "whyItMatters": "Une recette préparée à l’avance évite les discussions subjectives en fin de projet : on valide des critères écrits, pas une impression. Elle conditionne la date de mise en production.",
+  "example": "Cinq utilisateurs rejouent un mois d’activité sur un environnement de test et signalent chaque écart dans une liste partagée.",
+  "commonMistake": "Tester uniquement les cas simples. Les erreurs coûteuses se cachent dans les exceptions : remboursement partiel, doublon, absence d’un valideur.",
+  "related": [
+   "user-story",
+   "mise-en-production",
+   "dette-technique"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Qui doit participer à la recette ?",
+    "a": "Des utilisateurs réels de chaque rôle, pas seulement le chef de projet. Leur regard révèle les écarts avec le travail quotidien."
+   },
+   {
+    "q": "Combien de temps dure une recette ?",
+    "a": "Quelques jours à deux semaines selon le périmètre. Elle est plus courte quand les scénarios sont préparés en amont."
+   }
+  ]
+ },
+ {
+  "slug": "mise-en-production",
+  "term": "Mise en production",
+  "category": "DevOps",
+  "definition": "La mise en production est le passage de l’application de l’environnement de test à l’environnement réel utilisé par les équipes. Elle comprend le déploiement, la reprise des données existantes, la formation des utilisateurs et un plan de retour en arrière.",
+  "whyItMatters": "C’est le moment de plus fort risque d’un projet. Une bascule planifiée en période calme, avec un suivi renforcé les premiers jours, limite l’impact d’un incident. Une migration progressive, service par service, réduit encore l’exposition.",
+  "example": "Le lancement se fait un vendredi après-midi pour un service pilote, puis le reste de l’entreprise bascule la semaine suivante.",
+  "commonMistake": "Ne pas prévoir de retour en arrière. Sans plan de repli testé, un incident de lancement bloque l’activité au lieu de la ralentir.",
+  "related": [
+   "recette",
+   "migration-de-donnees",
+   "maintenance-applicative"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on lancer sans interrompre l’activité ?",
+    "a": "Oui, avec un déploiement progressif et une période de fonctionnement en parallèle. La complexité augmente avec le nombre d’intégrations."
+   },
+   {
+    "q": "Que prévoir après la mise en production ?",
+    "a": "Un suivi renforcé les premiers jours, un canal de remontée des problèmes et un point de bilan à quatre semaines."
+   }
+  ]
+ },
+ {
+  "slug": "migration-de-donnees",
+  "term": "Migration de données",
+  "category": "Données",
+  "definition": "La migration de données est le transfert des informations d’un ancien outil vers une nouvelle application, avec nettoyage, conversion et contrôle. Elle comprend l’extraction, la transformation des formats, le chargement et la vérification des résultats.",
+  "whyItMatters": "Les doublons, les champs libres et les formats hétérogènes demandent souvent plus de temps que le développement lui-même. Des contrôles de comptage et des échantillons validés par les métiers sécurisent la bascule, qui doit être répétée avant le jour J.",
+  "example": "Dix ans de fiches clients sont dédoublonnées et normalisées avant l’import dans le nouveau CRM, avec une validation par les commerciaux.",
+  "commonMistake": "Reporter la migration en fin de projet. Les surprises sur la qualité des données arrivent alors quand il est trop tard pour ajuster le modèle.",
+  "related": [
+   "mise-en-production",
+   "base-de-donnees",
+   "erp"
+  ],
+  "relatedSolutions": [
+   "crm-b2b-sur-mesure",
+   "erp-sur-mesure"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il tout migrer ?",
+    "a": "Non. Les données anciennes peuvent être archivées en lecture seule. Ne migrer que l’utile réduit le coût et le risque."
+   },
+   {
+    "q": "Comment contrôler une migration ?",
+    "a": "Par des comptages avant et après, des échantillons relus par les utilisateurs et plusieurs répétitions à blanc."
+   }
+  ]
+ },
+ {
+  "slug": "integration-par-api",
+  "term": "Intégration par API",
+  "category": "Intégration",
+  "definition": "Une intégration par API est la connexion entre deux outils pour qu’ils échangent automatiquement des données via leurs interfaces de programmation. Elle relie par exemple l’application à la comptabilité, à la messagerie ou à une boutique en ligne.",
+  "whyItMatters": "Elle supprime les ressaisies et les écarts entre systèmes. Son coût dépend de la qualité de la documentation de l’outil, des limites d’appel et de la gestion des erreurs. Le modèle de chiffrage publié compte entre 1 200 et 2 500 € par intégration.",
+  "example": "Les factures validées dans l’application partent automatiquement vers la comptabilité, et le statut de paiement revient en sens inverse.",
+  "commonMistake": "Ignorer la gestion des erreurs. Une intégration qui échoue sans alerte laisse deux systèmes divergents sans que personne ne le sache.",
+  "related": [
+   "api",
+   "webhook",
+   "erp"
+  ],
+  "relatedSolutions": [
+   "outil-automatisation-metier"
+  ],
+  "questions": [
+   {
+    "q": "Combien coûte une intégration ?",
+    "a": "Entre 1 200 et 2 500 € en moyenne dans notre modèle de chiffrage, davantage si l’outil est ancien ou mal documenté."
+   },
+   {
+    "q": "Que faire si l’outil n’a pas d’API ?",
+    "a": "On peut passer par des exports planifiés ou une lecture assistée de fichiers. C’est moins robuste et à valider au cas par cas."
+   }
+  ]
+ },
+ {
+  "slug": "gestion-des-droits",
+  "term": "Gestion des droits d’accès",
+  "category": "Sécurité",
+  "definition": "La gestion des droits d’accès est l’ensemble des règles qui définissent qui peut voir, créer, modifier ou supprimer quoi dans une application. Elle attribue à chaque rôle des permissions précises, par module, par service ou par enregistrement.",
+  "whyItMatters": "Elle protège les données sensibles et limite l’effet d’une erreur ou d’une malveillance. Une matrice des rôles écrite en amont évite les exceptions improvisées qui compliquent ensuite la maintenance et les audits.",
+  "example": "Un commercial voit ses clients ; son responsable voit ceux de toute l’équipe ; la comptabilité voit les montants mais pas les notes de relation.",
+  "commonMistake": "Créer un rôle par personne. La gestion devient ingérable : mieux vaut quelques rôles clairs, avec des exceptions rares et documentées.",
+  "related": [
+   "sso",
+   "journal-d-audit",
+   "double-authentification"
+  ],
+  "relatedSolutions": [
+   "intranet-entreprise",
+   "portail-client-b2b"
+  ],
+  "questions": [
+   {
+    "q": "Combien de rôles prévoir ?",
+    "a": "Quelques rôles suffisent le plus souvent : consultation, saisie, validation, administration. Les cas particuliers se traitent en exceptions tracées."
+   },
+   {
+    "q": "Les droits peuvent-ils suivre l’annuaire de l’entreprise ?",
+    "a": "Oui, avec une authentification unique, les arrivées et départs mettent à jour les accès automatiquement."
+   }
+  ]
+ },
+ {
+  "slug": "journal-d-audit",
+  "term": "Journal d’audit",
+  "category": "Sécurité",
+  "definition": "Un journal d’audit est l’historique horodaté des actions réalisées dans une application : qui a fait quoi, quand et sur quelle donnée. Il enregistre par exemple une modification de prix, une validation de facture ou un export de données.",
+  "whyItMatters": "Il permet de comprendre une erreur, de répondre à un contrôle et de dissuader les abus. Il doit lui-même être protégé contre toute modification, sans quoi sa valeur probante disparaît.",
+  "example": "On retrouve qui a changé le taux de remise d’un devis le 14 du mois et à quelle heure.",
+  "commonMistake": "Tout enregistrer sans tri. Un journal illisible ne sert à personne ; il faut cibler les actions sensibles et prévoir une durée de conservation.",
+  "related": [
+   "gestion-des-droits",
+   "rgpd",
+   "double-authentification"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Quelles actions faut-il tracer ?",
+    "a": "Les changements de prix, les validations, les suppressions, les exports et les modifications de droits. Le reste est facultatif."
+   },
+   {
+    "q": "Combien de temps conserver le journal ?",
+    "a": "Selon l’usage et les règles applicables. À définir avec votre conseil juridique plutôt qu’à fixer par défaut."
+   }
+  ]
+ },
+ {
+  "slug": "double-authentification",
+  "term": "Double authentification",
+  "expansion": "2FA",
+  "category": "Sécurité",
+  "definition": "La double authentification est une vérification en deux étapes à la connexion : un mot de passe, puis un second facteur tel qu’un code temporaire ou une clé personnelle. Elle limite l’effet d’un mot de passe volé ou deviné.",
+  "whyItMatters": "Elle est recommandée pour les comptes d’administration et les applications contenant des données sensibles. Pour être adoptée, elle doit rester simple, avec une procédure de récupération claire en cas de perte du second facteur.",
+  "example": "Un administrateur saisit un code envoyé sur son téléphone en plus de son mot de passe pour accéder aux paramètres.",
+  "commonMistake": "Imposer un facteur peu pratique sans solution de secours. Les utilisateurs bloqués contournent alors la sécurité au lieu de la respecter.",
+  "related": [
+   "sso",
+   "gestion-des-droits",
+   "journal-d-audit"
+  ],
+  "relatedSolutions": [
+   "intranet-entreprise",
+   "portail-client-b2b"
+  ],
+  "questions": [
+   {
+    "q": "La double authentification est-elle obligatoire ?",
+    "a": "Pas toujours, mais elle est fortement conseillée pour les accès sensibles. Votre politique de sécurité en fixe le périmètre."
+   },
+   {
+    "q": "Quelles formes de second facteur existent ?",
+    "a": "Code par application, clé physique, message sur téléphone. Les applications et clés sont plus sûres que le message."
+   }
+  ]
+ },
+ {
+  "slug": "sauvegarde-et-reprise",
+  "term": "Sauvegarde et plan de reprise",
+  "category": "Résilience",
+  "definition": "La sauvegarde et le plan de reprise regroupent les copies régulières des données et la procédure testée pour redémarrer l’application après un incident. Ils précisent la perte de données acceptable, le délai de remise en service et les responsabilités.",
+  "whyItMatters": "Une sauvegarde n’a de valeur que si sa restauration a été testée. Les copies doivent être conservées hors du serveur principal, avec une durée de conservation conforme aux règles applicables.",
+  "example": "Une restauration complète est testée chaque trimestre sur un environnement séparé, et le temps réel de remise en service est noté.",
+  "commonMistake": "Ne jamais tester la restauration. On découvre alors, le jour d’un incident, que la sauvegarde est vide ou inutilisable.",
+  "related": [
+   "pra-pca",
+   "sauvegarde-3-2-1",
+   "maintenance-applicative"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "À quelle fréquence sauvegarder ?",
+    "a": "Selon la perte de données acceptable : quotidienne pour la plupart des applications, plus fréquente pour les données qui changent à la minute."
+   },
+   {
+    "q": "Où stocker les sauvegardes ?",
+    "a": "Hors du serveur principal, idéalement chez un autre hébergeur ou dans une autre zone, avec chiffrement."
+   }
+  ]
+ },
+ {
+  "slug": "maintenance-applicative",
+  "term": "Maintenance applicative",
+  "category": "Développement",
+  "definition": "La maintenance applicative est l’ensemble des corrections, mises à jour et évolutions qui maintiennent une application fiable après sa livraison. On distingue la maintenance corrective, préventive et évolutive.",
+  "whyItMatters": "Elle représente chaque année une part du coût initial : le modèle de chiffrage publié l’estime entre 14 et 20 %. Sans elle, les failles de sécurité et la dette technique s’accumulent. Un contrat précise les délais d’intervention.",
+  "example": "Un contrat annuel inclut les mises à jour de sécurité, la surveillance et un nombre d’heures d’évolution réservées.",
+  "commonMistake": "Considérer l’application comme terminée à la livraison. Une application non entretenue se dégrade, même sans nouvelle fonction.",
+  "related": [
+   "dette-technique",
+   "sauvegarde-et-reprise",
+   "cout-total-de-possession"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Que comprend la maintenance annuelle ?",
+    "a": "Les corrections, les mises à jour de sécurité, la surveillance et un volume d’évolutions. Le détail figure au contrat."
+   },
+   {
+    "q": "Peut-on changer de prestataire de maintenance ?",
+    "a": "Oui, si le code et la documentation vous appartiennent. C’est un point à sécuriser dès la signature."
+   }
+  ]
+ },
+ {
+  "slug": "cout-total-de-possession",
+  "term": "Coût total de possession",
+  "expansion": "TCO",
+  "category": "Finance",
+  "definition": "Le coût total de possession est le coût complet d’un outil sur plusieurs années : achat ou développement, abonnement, maintenance, évolutions et coûts cachés. Il se calcule souvent sur trois à cinq ans.",
+  "whyItMatters": "Il permet de comparer honnêtement un abonnement, un outil du marché personnalisé et un développement sur-mesure. Les coûts cachés (formation, intégrations, contournements manuels) renversent parfois la comparaison apparente.",
+  "example": "Sur cinq ans, un abonnement par utilisateur peut coûter plus qu’un développement unique, selon le nombre de comptes.",
+  "commonMistake": "Comparer des durées différentes. Un abonnement mensuel semble bon marché sur un an et pèse lourd sur cinq.",
+  "related": [
+   "saas",
+   "maintenance-applicative",
+   "application-web-sur-mesure"
+  ],
+  "relatedSolutions": [
+   "plateforme-saas-abonnement"
+  ],
+  "questions": [
+   {
+    "q": "Sur quelle durée calculer le coût total ?",
+    "a": "Trois à cinq ans est un bon compromis : assez long pour lisser l’investissement, assez court pour rester réaliste."
+   },
+   {
+    "q": "Quels coûts oublie-t-on souvent ?",
+    "a": "La formation, les intégrations, la migration de données, les licences complémentaires et le temps perdu en contournements."
+   }
+  ]
+ },
+ {
+  "slug": "dette-technique",
+  "term": "Dette technique",
+  "category": "Développement",
+  "definition": "La dette technique désigne l’ensemble des raccourcis pris en développement qui accélèrent le présent mais rendent les évolutions futures plus coûteuses. Comme une dette financière, elle se paie avec des intérêts.",
+  "whyItMatters": "Plus on attend, plus chaque modification devient lente et risquée. Elle naît de délais trop serrés, de choix non documentés ou de code jamais remanié. On la réduit par des revues, des tests automatisés et du temps dédié au remaniement.",
+  "example": "Un correctif qui prenait une heure demande une journée parce que personne n’ose toucher à un module mal compris.",
+  "commonMistake": "Nier la dette parce que l’application fonctionne. Elle reste invisible jusqu’au jour où une évolution simple devient très chère.",
+  "related": [
+   "maintenance-applicative",
+   "mvp",
+   "recette"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Comment repérer de la dette technique ?",
+    "a": "Des évolutions de plus en plus lentes, des régressions fréquentes et un code que seuls un ou deux développeurs comprennent."
+   },
+   {
+    "q": "Peut-on l’éviter ?",
+    "a": "On la limite avec des tests, une documentation et des revues, mais un MVP en accepte volontairement une part, à rembourser ensuite."
+   }
+  ]
+ },
+ {
+  "slug": "base-de-donnees",
+  "term": "Base de données",
+  "category": "Données",
+  "definition": "Une base de données est l’espace structuré où une application stocke ses informations pour les retrouver et les croiser. Elle organise les données en tables reliées, comme les clients, les commandes et les factures.",
+  "whyItMatters": "Sa conception conditionne les performances, la fiabilité et les évolutions futures. Un bon modèle de données est l’un des premiers livrables d’un projet sérieux, car le corriger tard coûte cher.",
+  "example": "Une commande est reliée à un client, à des lignes de produits et à une facture, avec l’historique des changements de statut.",
+  "commonMistake": "Dupliquer les mêmes informations dans plusieurs tables. Les copies divergent avec le temps et les chiffres ne concordent plus.",
+  "related": [
+   "base-de-donnees-relationnelle",
+   "migration-de-donnees",
+   "sauvegarde-et-reprise"
+  ],
+  "relatedSolutions": [
+   "application-metier",
+   "dashboard-bi"
+  ],
+  "questions": [
+   {
+    "q": "Qui est propriétaire des données ?",
+    "a": "L’entreprise. Le contrat doit le préciser, ainsi que le format et le délai d’export à tout moment."
+   },
+   {
+    "q": "Où héberger la base de données ?",
+    "a": "En France ou dans l’Union européenne pour la plupart des cas, avec chiffrement et sauvegardes testées."
+   }
+  ]
+ },
+ {
+  "slug": "workflow",
+  "term": "Workflow",
+  "expansion": "Flux de travail",
+  "category": "Processus",
+  "definition": "Un workflow est la suite d’étapes, automatisées ou guidées, par lesquelles passe un dossier, une demande ou un document. Il précise qui fait quoi, dans quel ordre, avec quelles validations et quels délais.",
+  "whyItMatters": "Automatisé, il envoie les notifications, relance en cas de retard et trace chaque étape. Il se modélise d’abord sur papier, avec les cas particuliers, avant d’être programmé, car un mauvais processus automatisé reste un mauvais processus.",
+  "example": "Une demande d’achat passe du demandeur au responsable, puis à la direction au-delà d’un seuil de montant, avec relance automatique.",
+  "commonMistake": "Automatiser sans avoir clarifié les règles. Les exceptions non décrites bloquent le circuit dès les premiers jours.",
+  "related": [
+   "automatisation-des-taches",
+   "validation-multi-niveaux",
+   "journal-d-audit"
+  ],
+  "relatedSolutions": [
+   "outil-automatisation-metier"
+  ],
+  "questions": [
+   {
+    "q": "Quels processus automatiser en premier ?",
+    "a": "Les plus fréquents, les mieux définis et ceux qui génèrent le plus d’erreurs ou de relances manuelles."
+   },
+   {
+    "q": "Un workflow peut-il évoluer sans développeur ?",
+    "a": "Selon la conception, certaines règles (seuils, délais, destinataires) peuvent être rendues paramétrables par un administrateur."
+   }
+  ]
+ },
+ {
+  "slug": "automatisation-des-taches",
+  "term": "Automatisation des tâches",
+  "category": "Processus",
+  "definition": "L’automatisation des tâches consiste à confier à l’application les actions répétitives, prévisibles et sans jugement : copier des données, relancer, générer un document, alerter. Elle remplace des gestes manuels par des règles exécutées automatiquement.",
+  "whyItMatters": "Le gain se mesure en heures évitées et en erreurs en moins. On commence par les tâches les plus fréquentes et les mieux définies, avant de traiter les cas plus rares. Une trace de chaque action reste indispensable.",
+  "example": "Les relances de factures impayées partent seules à J+7 et J+15, avec calcul des pénalités et copie au commercial.",
+  "commonMistake": "Automatiser un geste qui varie à chaque fois. Si une personne doit toujours décider, l’outil doit l’assister, pas la remplacer.",
+  "related": [
+   "workflow",
+   "integration-par-api",
+   "webhook"
+  ],
+  "relatedSolutions": [
+   "outil-automatisation-metier"
+  ],
+  "questions": [
+   {
+    "q": "Quel gain attendre d’une automatisation ?",
+    "a": "Il dépend du volume : mesurez le temps actuel passé sur la tâche et le nombre d’erreurs corrigées, puis comparez après trois mois."
+   },
+   {
+    "q": "Que reste-t-il à l’humain ?",
+    "a": "Les décisions, les exceptions et le contrôle. L’automatisation lui rend du temps pour ces tâches."
+   }
+  ]
+ },
+ {
+  "slug": "validation-multi-niveaux",
+  "term": "Validation multi-niveaux",
+  "category": "Processus",
+  "definition": "La validation multi-niveaux est un circuit d’approbation où un document passe par plusieurs responsables selon son montant ou sa nature. Elle applique des seuils, des délégations en cas d’absence et des relances automatiques.",
+  "whyItMatters": "Elle remplace les échanges d’e-mails et conserve une preuve de chaque décision. Elle réduit les blocages dus à un valideur absent et rend visibles les dossiers en attente.",
+  "example": "Une dépense au-delà d’un seuil demande l’accord du directeur financier en plus du manager, avec délégation si l’un des deux est absent.",
+  "commonMistake": "Multiplier les niveaux. Chaque validateur ajoute un délai : mieux vaut un circuit court avec des seuils bien placés.",
+  "related": [
+   "workflow",
+   "gestion-des-droits",
+   "journal-d-audit"
+  ],
+  "relatedSolutions": [
+   "outil-automatisation-metier",
+   "application-gestion-metier"
+  ],
+  "questions": [
+   {
+    "q": "Comment gérer l’absence d’un valideur ?",
+    "a": "Par une délégation temporaire paramétrée, tracée dans le journal d’audit."
+   },
+   {
+    "q": "Peut-on suivre les délais de validation ?",
+    "a": "Oui. Le délai moyen par étape est un indicateur utile pour repérer les goulots."
+   }
+  ]
+ },
+ {
+  "slug": "gestion-electronique-de-documents",
+  "term": "GED",
+  "expansion": "Gestion électronique de documents",
+  "category": "Données",
+  "definition": "Une GED est un système qui classe, retrouve et protège les documents de l’entreprise, avec gestion des versions et des droits d’accès. Elle indexe les contenus et conserve l’historique de chaque modification.",
+  "whyItMatters": "Elle accélère les recherches et sécurise les preuves. Les durées de conservation et la suppression programmée doivent respecter les règles applicables, notamment pour les données personnelles.",
+  "example": "Un contrat est retrouvé en quelques secondes avec toutes ses versions, ses avenants et la liste des personnes qui l’ont consulté.",
+  "commonMistake": "Reproduire l’arborescence de dossiers existante. Un bon classement repose sur des métadonnées (client, type, date) plus que sur des dossiers imbriqués.",
+  "related": [
+   "intranet",
+   "gestion-des-droits",
+   "rgpd"
+  ],
+  "relatedSolutions": [
+   "gestion-documentaire-ged"
+  ],
+  "questions": [
+   {
+    "q": "Une GED remplace-t-elle un partage de fichiers ?",
+    "a": "Elle ajoute les versions, les droits fins, la recherche dans le contenu et la traçabilité, que ne fournit pas un simple partage."
+   },
+   {
+    "q": "Combien de temps conserver un document ?",
+    "a": "Cela dépend de sa nature et des règles applicables. Faites valider les durées avec votre conseil."
+   }
+  ]
+ },
+ {
+  "slug": "tableau-de-bord",
+  "term": "Tableau de bord",
+  "category": "Données",
+  "definition": "Un tableau de bord est un écran de synthèse qui affiche les indicateurs clés d’une activité, mis à jour automatiquement à partir des données de l’application. Il répond à quelques questions précises : où en est-on, qu’est-ce qui dérape, que faire ensuite.",
+  "whyItMatters": "Un tableau de bord utile remplace les consolidations manuelles et fait gagner du temps de réunion. Chaque indicateur doit avoir une définition écrite et un responsable, sinon les chiffres sont contestés.",
+  "example": "Un directeur voit chaque matin les commandes en retard, le chiffre d’affaires du mois et les devis à relancer.",
+  "commonMistake": "Afficher trop d’indicateurs. Au-delà d’une dizaine, personne ne sait lesquels regarder, et l’écran perd son rôle de pilotage.",
+  "related": [
+   "business-intelligence",
+   "kpi",
+   "base-de-donnees"
+  ],
+  "relatedSolutions": [
+   "dashboard-bi"
+  ],
+  "questions": [
+   {
+    "q": "Combien d’indicateurs mettre sur un tableau de bord ?",
+    "a": "Cinq à dix, choisis pour déclencher une décision. Les autres se consultent dans des vues détaillées."
+   },
+   {
+    "q": "D’où viennent les données d’un tableau de bord ?",
+    "a": "De l’application elle-même et des outils reliés par connecteur, avec une définition unique de chaque indicateur."
+   }
+  ]
+ },
+ {
+  "slug": "business-intelligence",
+  "term": "Business intelligence",
+  "expansion": "BI",
+  "category": "Données",
+  "definition": "La business intelligence regroupe les méthodes qui transforment les données de l’entreprise en analyses pour décider. Elle collecte les données de plusieurs sources, les consolide et les présente en rapports et en graphiques.",
+  "whyItMatters": "Elle suppose des données fiables et des définitions partagées. Sans cela, elle produit des chiffres contradictoires plutôt que de l’éclairage. Un premier tableau de bord bien défini vaut mieux qu’un entrepôt de données complet.",
+  "example": "Les ventes, le stock et la marge sont croisés par produit sur une même vue, mise à jour chaque nuit.",
+  "commonMistake": "Acheter un outil d’analyse avant de nettoyer les données. La qualité des sources détermine celle des analyses.",
+  "related": [
+   "tableau-de-bord",
+   "kpi",
+   "base-de-donnees"
+  ],
+  "relatedSolutions": [
+   "dashboard-bi"
+  ],
+  "questions": [
+   {
+    "q": "La BI est-elle réservée aux grandes entreprises ?",
+    "a": "Non. Une PME tire déjà parti de quelques indicateurs bien définis, alimentés automatiquement."
+   },
+   {
+    "q": "Faut-il un entrepôt de données ?",
+    "a": "Pas pour un premier besoin. On l’envisage quand le nombre de sources et de volumes le justifie."
+   }
+  ]
+ },
+ {
+  "slug": "pipeline-commercial",
+  "term": "Pipeline commercial",
+  "category": "Processus",
+  "definition": "Un pipeline commercial est la représentation des opportunités de vente par étape, de la première prise de contact à la signature. Il donne une vue d’ensemble des affaires en cours, de leur valeur et de leur probabilité.",
+  "whyItMatters": "Il aide à prévoir l’activité et à repérer les dossiers qui stagnent. Ses étapes doivent refléter le cycle de vente réel de l’entreprise, sinon l’outil est abandonné.",
+  "example": "Chaque affaire passe de « contact » à « devis envoyé » puis « signé », avec une date de relance obligatoire à chaque étape.",
+  "commonMistake": "Copier les étapes d’un modèle générique. Un cycle de vente a ses spécificités : mieux vaut les décrire avec les commerciaux.",
+  "related": [
+   "crm",
+   "tableau-de-bord",
+   "kpi"
+  ],
+  "relatedSolutions": [
+   "crm-b2b-sur-mesure",
+   "micro-crm-sur-mesure"
+  ],
+  "questions": [
+   {
+    "q": "Combien d’étapes prévoir dans un pipeline ?",
+    "a": "Cinq à sept en général. Plus, et la saisie devient pesante ; moins, et le suivi perd son intérêt."
+   },
+   {
+    "q": "Comment fiabiliser les prévisions ?",
+    "a": "En exigeant une date de prochaine action et des critères clairs pour passer d’une étape à l’autre."
+   }
+  ]
+ },
+ {
+  "slug": "facture-electronique",
+  "term": "Facture électronique",
+  "category": "Conformité",
+  "definition": "La facture électronique est une facture émise et reçue sous forme de données structurées, échangée par des plateformes agréées. La réforme française l’impose progressivement aux entreprises, avec un calendrier qui dépend de leur taille.",
+  "whyItMatters": "Les entreprises doivent pouvoir émettre, recevoir et transmettre ces données dans les formats requis. Vérifiez les échéances applicables à votre situation auprès des sources officielles : le calendrier a déjà évolué.",
+  "example": "Une entreprise adapte son outil de facturation pour produire les formats exigés et raccorder une plateforme de transmission.",
+  "commonMistake": "Attendre la dernière échéance. Les adaptations touchent la facturation, la comptabilité et parfois la relation clients, et demandent plusieurs semaines.",
+  "related": [
+   "integration-par-api",
+   "workflow",
+   "gestion-electronique-de-documents"
+  ],
+  "relatedSolutions": [
+   "application-facturation"
+  ],
+  "questions": [
+   {
+    "q": "Qui est concerné par la facture électronique ?",
+    "a": "Les entreprises assujetties à la TVA établies en France, selon un calendrier échelonné. Consultez les sources officielles pour votre cas."
+   },
+   {
+    "q": "Mon outil de facturation actuel suffit-il ?",
+    "a": "À vérifier auprès de son éditeur ou de votre prestataire : formats, raccordement à une plateforme et conservation des données."
+   }
+  ]
+ },
+ {
+  "slug": "portail-client",
+  "term": "Portail client",
+  "category": "Processus",
+  "definition": "Un portail client est un espace en ligne sécurisé où les clients consultent leurs commandes, leurs factures, leurs documents et leurs demandes. Il leur évite d’appeler ou d’écrire pour obtenir une information.",
+  "whyItMatters": "Il réduit les demandes de suivi, accélère les paiements et renforce l’image de sérieux. Il s’appuie sur les mêmes données que les équipes internes, avec des droits restreints au périmètre de chaque client.",
+  "example": "Un client suit l’avancement de sa commande, télécharge ses factures et ouvre une demande de service sans passer par un échange d’e-mails.",
+  "commonMistake": "Ouvrir trop de fonctions d’emblée. Un portail qui répond bien aux deux ou trois demandes les plus fréquentes est adopté plus vite.",
+  "related": [
+   "gestion-des-droits",
+   "sso",
+   "integration-par-api"
+  ],
+  "relatedSolutions": [
+   "portail-client-b2b",
+   "extranet-partenaires"
+  ],
+  "questions": [
+   {
+    "q": "Un portail client doit-il se connecter à notre gestion interne ?",
+    "a": "Oui, c’est ce qui évite la ressaisie. Les données affichées proviennent des outils internes via des connecteurs."
+   },
+   {
+    "q": "Comment les clients se connectent-ils ?",
+    "a": "Avec un compte personnel, une double authentification possible, et des droits limités à leurs propres données."
+   }
+  ]
+ },
+ {
+  "slug": "rgpd",
+  "term": "RGPD",
+  "expansion": "Règlement général sur la protection des données",
+  "category": "Conformité",
+  "definition": "Le RGPD est le règlement européen qui encadre la collecte, l’usage et la conservation des données personnelles. Il impose notamment une base légale pour chaque traitement, une information des personnes, des durées de conservation et des mesures de sécurité.",
+  "whyItMatters": "Toute application qui traite des données de clients, de salariés ou de candidats est concernée. Intégrer le registre des traitements, les droits d’accès et d’effacement et les durées de conservation dès la conception coûte moins cher que l’ajouter ensuite.",
+  "example": "Les candidatures non retenues sont supprimées automatiquement après la durée définie, et chaque accès à une fiche est tracé.",
+  "commonMistake": "Considérer la conformité comme un sujet de fin de projet. Les règles de conservation et d’accès structurent la base de données dès le départ.",
+  "related": [
+   "journal-d-audit",
+   "gestion-des-droits",
+   "gestion-electronique-de-documents"
+  ],
+  "relatedSolutions": [
+   "plateforme-rh",
+   "portail-patient-sante"
+  ],
+  "questions": [
+   {
+    "q": "Une application sur-mesure peut-elle être conforme au RGPD ?",
+    "a": "Elle peut être conçue pour faciliter la conformité. Celle-ci reste de la responsabilité de l’entreprise et se valide avec son conseil."
+   },
+   {
+    "q": "Où héberger les données personnelles ?",
+    "a": "Dans l’Union européenne dans la plupart des cas, avec des garanties de sécurité et un contrat de sous-traitance clair."
+   }
+  ]
+ },
+ {
+  "slug": "sla",
+  "term": "SLA",
+  "expansion": "Service Level Agreement",
+  "category": "Résilience",
+  "definition": "Un SLA est l’engagement écrit d’un prestataire sur la qualité de service : disponibilité visée, délais d’intervention et de résolution, et conséquences en cas de non-respect. Il fixe ce que l’on peut attendre d’un service en production.",
+  "whyItMatters": "Il traduit une promesse floue en critères mesurables. Un niveau de disponibilité plus élevé coûte plus cher, d’où l’intérêt de le calibrer sur l’impact réel d’une interruption pour l’activité.",
+  "example": "Un contrat prévoit une prise en compte d’un incident bloquant en quelques heures ouvrées et un suivi mensuel des interruptions.",
+  "commonMistake": "Exiger le niveau maximal par principe. Il faut mettre en regard le coût de l’engagement et celui d’une heure d’arrêt réelle.",
+  "related": [
+   "maintenance-applicative",
+   "sauvegarde-et-reprise",
+   "pra-pca"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Que doit contenir un SLA ?",
+    "a": "La disponibilité visée, les délais de prise en compte et de résolution par gravité, les heures de couverture et les pénalités."
+   },
+   {
+    "q": "Un SLA est-il nécessaire pour une petite application ?",
+    "a": "Pas toujours formalisé, mais des délais d’intervention écrits évitent les malentendus en cas d’incident."
+   }
+  ]
+ },
+ {
+  "slug": "gestion-de-stock",
+  "term": "Gestion de stock",
+  "category": "Processus",
+  "definition": "La gestion de stock est le suivi des quantités de produits ou de matières disponibles, de leurs entrées, de leurs sorties et de leurs emplacements. Elle déclenche des alertes de réapprovisionnement avant la rupture.",
+  "whyItMatters": "Un stock mal suivi immobilise de la trésorerie ou provoque des ruptures. Des seuils calculés à partir de l’historique des ventes et des délais fournisseurs rendent le réapprovisionnement plus fiable qu’une estimation à l’œil.",
+  "example": "Une alerte se déclenche quand le stock passe sous le seuil d’un produit, et une commande fournisseur est préparée pour validation.",
+  "commonMistake": "Régler un seuil unique pour tous les produits. Les délais et la rotation varient : chaque référence mérite son propre seuil.",
+  "related": [
+   "workflow",
+   "tableau-de-bord",
+   "integration-par-api"
+  ],
+  "relatedSolutions": [
+   "application-logistique",
+   "application-gestion-metier"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il un inventaire papier en plus ?",
+    "a": "Un inventaire périodique reste utile pour fiabiliser les écarts, mais il peut se faire sur mobile avec saisie directe."
+   },
+   {
+    "q": "Peut-on relier le stock à la boutique en ligne ?",
+    "a": "Oui, par connecteur, pour afficher la disponibilité réelle et éviter les ventes sans stock."
+   }
+  ]
+ },
+ {
+  "slug": "application-mobile-metier",
+  "term": "Application mobile métier",
+  "category": "Développement",
+  "definition": "Une application mobile métier est un outil destiné aux équipes de terrain, utilisable sur téléphone ou tablette, pour saisir des informations sur place : comptes rendus, photos, signatures, pointages. Elle peut fonctionner hors connexion et se synchroniser ensuite.",
+  "whyItMatters": "Elle supprime la ressaisie au bureau et rend l’information disponible en temps réel. Dans beaucoup de cas, une application web installable suffit et coûte moins cher qu’une application native.",
+  "example": "Un technicien remplit son compte rendu, prend des photos et fait signer le client sur sa tablette, et la facture est déclenchée immédiatement.",
+  "commonMistake": "Concevoir pour le bureau puis réduire pour le mobile. Les écrans de terrain doivent être pensés d’abord, avec peu de champs et de gros boutons.",
+  "related": [
+   "workflow",
+   "integration-par-api",
+   "base-de-donnees"
+  ],
+  "relatedSolutions": [
+   "application-mobile-metier",
+   "application-chantier-btp"
+  ],
+  "questions": [
+   {
+    "q": "Application native ou web installable ?",
+    "a": "Web installable pour la plupart des cas métier. Native si l’on a besoin de capteurs avancés ou de fonctionnements très spécifiques."
+   },
+   {
+    "q": "L’application fonctionne-t-elle sans réseau ?",
+    "a": "Oui, avec une synchronisation différée. Il faut alors prévoir la gestion des conflits de saisie."
+   }
+  ]
+ },
+ {
+  "slug": "portail-rh",
+  "term": "Espace salarié",
+  "category": "Processus",
+  "definition": "Un espace salarié est un portail interne où les collaborateurs consultent leurs documents, posent leurs congés, déclarent leurs frais et accèdent aux informations RH. Il centralise des échanges qui passaient par e-mail ou papier.",
+  "whyItMatters": "Il réduit la charge administrative des équipes RH et accélère les validations. Les données étant personnelles, la gestion des droits, la conservation et la traçabilité y sont déterminantes.",
+  "example": "Un salarié pose un congé, son manager le valide et le planning de l’équipe se met à jour sans ressaisie.",
+  "commonMistake": "Mélanger données RH sensibles et informations générales dans les mêmes droits. Les accès doivent être strictement séparés.",
+  "related": [
+   "gestion-des-droits",
+   "rgpd",
+   "workflow"
+  ],
+  "relatedSolutions": [
+   "plateforme-rh",
+   "intranet-entreprise"
+  ],
+  "questions": [
+   {
+    "q": "Un espace salarié se relie-t-il à la paie ?",
+    "a": "Oui, par export ou connecteur, selon l’outil de paie. L’objectif est d’éviter la double saisie des absences."
+   },
+   {
+    "q": "Qui administre l’espace salarié ?",
+    "a": "Le service RH, avec des droits distincts de ceux des managers et des salariés."
+   }
+  ]
+ },
+ {
+  "slug": "relance-automatique",
+  "term": "Relance automatique",
+  "category": "Processus",
+  "definition": "Une relance automatique est un message envoyé sans intervention humaine lorsqu’un événement n’a pas eu lieu à la date prévue : facture impayée, devis sans réponse, document manquant. Elle suit une séquence définie à l’avance.",
+  "whyItMatters": "Elle garantit que personne n’est oublié et libère du temps. Une séquence graduée, avec un ton adapté et la possibilité d’intervenir à la main, évite les relances maladroites envers de bons clients.",
+  "example": "Un devis envoyé sans réponse reçoit un rappel à J+5, puis une alerte au commercial à J+10 pour un appel.",
+  "commonMistake": "Relancer tous les clients de la même manière. Un client historique et un nouveau prospect ne méritent pas le même ton ni le même rythme.",
+  "related": [
+   "automatisation-des-taches",
+   "workflow",
+   "pipeline-commercial"
+  ],
+  "relatedSolutions": [
+   "outil-automatisation-metier",
+   "application-facturation"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on suspendre une relance ?",
+    "a": "Oui. Un statut « litige » ou « promesse de paiement » suspend la séquence pour ce client."
+   },
+   {
+    "q": "Les relances sont-elles conformes aux règles de communication ?",
+    "a": "Elles doivent respecter les règles applicables sur les messages et les coordonnées. À faire valider par votre conseil."
+   }
+  ]
+ },
+ {
+  "slug": "tracabilite",
+  "term": "Traçabilité",
+  "category": "Conformité",
+  "definition": "La traçabilité est la capacité à retrouver l’historique et l’origine d’un produit, d’un document ou d’une décision : qui, quand, avec quoi, dans quel état. Elle repose sur des identifiants et des enregistrements horodatés.",
+  "whyItMatters": "Dans certains secteurs, elle est exigée par la réglementation ; dans tous, elle accélère la résolution d’un litige ou d’un rappel de produit. Elle suppose que chaque étape soit enregistrée au moment où elle se produit.",
+  "example": "Un lot de pièces est suivi de la réception de la matière à la livraison, avec les contrôles réalisés et l’opérateur concerné.",
+  "commonMistake": "Reconstituer la traçabilité après coup. Une saisie en fin de journée oublie ou déforme ; l’enregistrement doit se faire à la source.",
+  "related": [
+   "journal-d-audit",
+   "gestion-de-stock",
+   "application-mobile-metier"
+  ],
+  "relatedSolutions": [
+   "application-logistique",
+   "application-gestion-metier"
+  ],
+  "questions": [
+   {
+    "q": "La traçabilité est-elle obligatoire ?",
+    "a": "Elle l’est dans certains secteurs réglementés. Vérifiez les exigences propres à votre activité auprès des sources officielles."
+   },
+   {
+    "q": "Comment saisir la traçabilité sans ralentir les équipes ?",
+    "a": "Par lecture de codes sur mobile et pré-remplissage des informations connues."
+   }
+  ]
+ },
+ {
+  "slug": "prototype",
+  "term": "Prototype",
+  "category": "Gestion de projet",
+  "definition": "Un prototype est une maquette interactive ou une version jetable destinée à tester une idée ou un parcours avec des utilisateurs, sans vocation à devenir l’application finale. Il se construit vite et sert à apprendre.",
+  "whyItMatters": "Il évite de développer à grands frais une fonction que personne n’utilisera. Contrairement à un MVP, il ne repose pas sur une base technique pensée pour durer : il se jette ou se reconstruit.",
+  "example": "Une maquette cliquable du circuit de validation est testée avec cinq utilisateurs avant de décider de ce qui sera développé.",
+  "commonMistake": "Transformer un prototype en produit sans le reconstruire. Le code rapide d’un prototype devient une charge dès la mise en service.",
+  "related": [
+   "mvp",
+   "no-code",
+   "user-story"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Prototype ou MVP ?",
+    "a": "Le prototype valide une idée ; le MVP livre une première version réellement utilisable, sur une base durable."
+   },
+   {
+    "q": "Combien coûte un prototype ?",
+    "a": "Nettement moins qu’une application, car il simule les parcours sans les données ni la sécurité d’une version de production."
+   }
+  ]
+ },
+ {
+  "slug": "kpi",
+  "term": "KPI",
+  "expansion": "Key Performance Indicator",
+  "category": "Données",
+  "definition": "Un KPI est un indicateur chiffré choisi pour suivre l’atteinte d’un objectif précis, comme le délai de traitement d’une demande ou le taux de relances tenues. Il est défini par une formule écrite, une source de données et un responsable.",
+  "whyItMatters": "Un KPI bien choisi déclenche une décision ; un KPI sans propriétaire ni définition alimente seulement les débats. Dans une application, il se calcule automatiquement à partir des données saisies, ce qui supprime les consolidations manuelles.",
+  "example": "Le délai moyen entre la réception d’une demande et sa clôture est calculé chaque jour et comparé à l’objectif de l’équipe.",
+  "commonMistake": "Suivre un indicateur facile à mesurer plutôt qu’utile. Un chiffre qui ne change aucune décision encombre l’écran sans rien apporter.",
+  "related": [
+   "tableau-de-bord",
+   "business-intelligence",
+   "pipeline-commercial"
+  ],
+  "relatedSolutions": [
+   "dashboard-bi"
+  ],
+  "questions": [
+   {
+    "q": "Combien de KPI suivre par équipe ?",
+    "a": "Trois à cinq, reliés à des actions concrètes. Au-delà, l’attention se disperse."
+   },
+   {
+    "q": "Comment éviter les indicateurs contestés ?",
+    "a": "Par une définition écrite de la formule et de la source, validée par les personnes concernées."
+   }
+  ]
+ }
+]

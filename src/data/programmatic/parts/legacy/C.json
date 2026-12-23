@@ -1,0 +1,317 @@
+[
+ {
+  "slug": "power-apps",
+  "name": "Power Apps",
+  "kind": "no-code-limite",
+  "signals": "Power Apps a permis de créer vite des applications internes autour de Microsoft 365, souvent sur des listes SharePoint ou Dataverse, avec des flux Power Automate. Quand l'usage grandit, les licences premium nécessaires aux connecteurs et à Dataverse s'ajoutent par utilisateur, les performances se dégradent sur les listes volumineuses, et la maintenance repose sur une ou deux personnes qui connaissent les formules et les flux. L'application critique devient difficile à faire évoluer sereinement.",
+  "problems": [
+   "Les connecteurs premium et Dataverse imposent des licences supplémentaires par utilisateur, qui pèsent dès que l'application s'ouvre largement.",
+   "Les listes SharePoint volumineuses atteignent des seuils de délégation et renvoient des résultats incomplets sans erreur visible.",
+   "Les règles métier dispersées entre formules, écrans et flux Power Automate deviennent difficiles à relire et à tester.",
+   "Ouvrir l'application à des clients ou partenaires extérieurs demande des licences et une configuration coûteuses."
+  ],
+  "steps": [
+   {
+    "title": "Inventorier écrans, données et flux",
+    "text": "Lister les applications, écrans, sources de données, flux Power Automate et utilisateurs actifs, et repérer les règles métier cachées dans les formules et les déclencheurs."
+   },
+   {
+    "title": "Chiffrer licences et alternatives",
+    "text": "Additionner licences Power Apps, connecteurs premium et capacité Dataverse sur trois ans, puis comparer avec une application sur-mesure hébergée et sa maintenance."
+   },
+   {
+    "title": "Reconstruire le cœur métier",
+    "text": "Développer d'abord les écrans les plus utilisés et les règles critiques, en conservant l'authentification Microsoft pour que les utilisateurs gardent leurs habitudes de connexion."
+   },
+   {
+    "title": "Reprendre les données",
+    "text": "Extraire les listes SharePoint ou les tables Dataverse, contrôler les volumes et les pièces jointes, puis importer dans la base de la nouvelle application."
+   },
+   {
+    "title": "Basculer et retirer les flux",
+    "text": "Basculer par groupe d'utilisateurs en gardant l'ancienne application en lecture seule quelques semaines, désactiver les flux Power Automate remplacés, puis réduire les licences premium devenues inutiles."
+   }
+  ],
+  "dataExtraction": "Les listes SharePoint s'exportent et se lisent par l'API Microsoft Graph, pièces jointes comprises. Les tables Dataverse sont accessibles par leur API Web au format OData. Les flux Power Automate s'exportent en paquets pour documenter leur logique.",
+  "risks": [
+   "Des flux Power Automate oubliés continuent d'écrire dans les anciennes listes après la bascule.",
+   "Les formules de délégation masquent parfois des données jamais affichées, découvertes seulement à la reprise.",
+   "Reproduire chaque écran à l'identique au lieu de repenser les parcours alourdit le projet sans bénéfice."
+  ],
+  "effortWeeks": {
+   "min": 4,
+   "max": 8
+  },
+  "relatedSolutions": [
+   "application-metier",
+   "intranet-entreprise",
+   "outil-automatisation-metier"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il quitter Microsoft 365 pour remplacer Power Apps ?",
+    "a": "Non. La nouvelle application garde la connexion Microsoft des utilisateurs, peut continuer à lire SharePoint ou Teams, et ne remplace que l'application devenue trop limitée ou trop coûteuse."
+   },
+   {
+    "q": "Le sur-mesure revient-il moins cher que Power Apps ?",
+    "a": "Cela dépend du nombre d'utilisateurs et des licences premium. Au-delà de quelques dizaines d'utilisateurs premium, une application à vous coûte souvent moins cher sur trois ans, sans dépendre de l'évolution des tarifs."
+   },
+   {
+    "q": "Peut-on reprendre les données des listes SharePoint ?",
+    "a": "Oui, par l'API Microsoft Graph, avec les pièces jointes et l'historique utile. Les volumes sont contrôlés liste par liste avant la bascule."
+   }
+  ]
+ },
+ {
+  "slug": "macros-vba",
+  "name": "des macros Excel VBA",
+  "kind": "tableur",
+  "signals": "Un classeur Excel enrichi de macros VBA fait tourner un processus clé : devis, planning, calcul de prix ou consolidation. Il a été écrit il y a des années par une personne qui n'est plus forcément là. Chaque mise à jour d'Excel, chaque nouvel utilisateur et chaque fichier copié fait craindre une panne, et personne n'ose plus toucher au code. Le processus dépend d'un fichier, d'un poste et d'une mémoire.",
+  "problems": [
+   "Les macros cessent de fonctionner après une mise à jour d'Excel, un changement de sécurité ou un passage en ligne.",
+   "Plusieurs copies du classeur circulent, avec des versions différentes du code et des données.",
+   "Le code VBA n'est ni documenté ni testé, et la seule personne qui le comprend devient un point de fragilité.",
+   "Le classeur ne gère ni les droits par utilisateur, ni l'historique des modifications, ni le travail à plusieurs."
+  ],
+  "steps": [
+   {
+    "title": "Lire le code et les règles",
+    "text": "Analyser les modules VBA, formules et feuilles cachées pour extraire les règles de calcul, puis les valider avec les utilisateurs sur des cas réels."
+   },
+   {
+    "title": "Écrire les cas de test",
+    "text": "Constituer un jeu de cas d'entrée et de résultats attendus tirés du classeur actuel, qui servira à vérifier que la nouvelle application calcule pareil."
+   },
+   {
+    "title": "Développer l'application web",
+    "text": "Reprendre les règles dans une application partagée, avec droits par utilisateur, historique, et exports Excel pour ceux qui en ont encore besoin."
+   },
+   {
+    "title": "Reprendre les données",
+    "text": "Importer les données utiles des feuilles, en dédoublonnant les copies, et contrôler les totaux avec le classeur d'origine."
+   },
+   {
+    "title": "Basculer en parallèle",
+    "text": "Faire tourner les deux outils côte à côte quelques semaines, comparer les résultats, puis archiver le classeur en lecture seule."
+   }
+  ],
+  "dataExtraction": "Les données se lisent directement dans les feuilles du classeur. Le code VBA s'exporte module par module pour être analysé. Les feuilles masquées et les plages nommées contiennent souvent des paramètres à ne pas oublier.",
+  "risks": [
+   "Une règle implicite cachée dans une formule de cellule échappe à l'analyse du seul code VBA.",
+   "Les utilisateurs attachés au tableur rejettent un outil qui ne propose plus d'export Excel.",
+   "Comparer les résultats sur trop peu de cas laisse passer des écarts de calcul."
+  ],
+  "effortWeeks": {
+   "min": 3,
+   "max": 6
+  },
+  "relatedSolutions": [
+   "application-metier",
+   "outil-automatisation-metier",
+   "configurateur-cpq"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on reprendre exactement les calculs de nos macros ?",
+    "a": "Oui. Les règles sont extraites du code et des formules, puis vérifiées sur un jeu de cas réels : la nouvelle application doit donner les mêmes résultats avant la bascule."
+   },
+   {
+    "q": "Pourquoi ne pas simplement corriger les macros ?",
+    "a": "C'est possible pour une panne ponctuelle. Mais si le processus est critique, partagé par plusieurs personnes ou bloqué par les mises à jour d'Excel, une application web devient plus fiable et plus simple à faire évoluer."
+   },
+   {
+    "q": "Les utilisateurs pourront-ils encore exporter vers Excel ?",
+    "a": "Oui. Les exports et parfois les imports Excel sont conservés là où ils servent, mais les calculs et les données de référence vivent désormais dans l'application."
+   }
+  ]
+ },
+ {
+  "slug": "clickup",
+  "name": "ClickUp",
+  "kind": "saas-limite",
+  "signals": "ClickUp a servi à organiser les projets, les tâches et les demandes de l'équipe, avec des vues, des champs personnalisés et des automatisations. Avec la croissance, l'outil devient lourd à configurer, les quotas d'automatisations et les paliers obligent à monter en gamme, et les processus propres à votre métier restent modélisés par des contournements. Les données de pilotage sont dispersées entre espaces, listes et champs dont personne ne maîtrise plus l'ensemble.",
+  "problems": [
+   "Les champs personnalisés multipliés au fil des ans rendent les vues et les rapports difficiles à maintenir.",
+   "Les quotas d'automatisations du palier souscrit bloquent des processus aux périodes de forte activité.",
+   "Les calculs de charge, de marge ou de facturation se font hors de l'outil, dans des tableurs à part.",
+   "Donner un accès limité à des clients ou des prestataires reste peu adapté et coûteux en licences."
+  ],
+  "steps": [
+   {
+    "title": "Cartographier espaces et listes",
+    "text": "Recenser espaces, dossiers, listes, statuts, champs personnalisés et automatisations, identifier ceux réellement utilisés par les équipes, et noter les tableurs annexes qui compensent ce que l'outil ne fait pas."
+   },
+   {
+    "title": "Comparer le coût sur trois ans",
+    "text": "Additionner licences, paliers et outils annexes, puis comparer avec une application sur-mesure et sa maintenance sur trois à cinq ans."
+   },
+   {
+    "title": "Construire le cœur métier",
+    "text": "Développer en priorité les calculs et circuits que ClickUp gère mal, avec des droits fins pour les clients et prestataires concernés."
+   },
+   {
+    "title": "Reprendre par l'API",
+    "text": "Lire tâches, sous-tâches, commentaires, champs personnalisés et pièces jointes par l'API REST de ClickUp, puis contrôler les volumes liste par liste."
+   },
+   {
+    "title": "Basculer avant l'échéance",
+    "text": "Basculer équipe par équipe quelques semaines avant le renouvellement, conserver un export complet consultable, vérifier que plus aucune automatisation n'écrit dans ClickUp, puis résilier les licences inutiles."
+   }
+  ],
+  "dataExtraction": "ClickUp propose une API REST qui donne accès aux espaces, listes, tâches, sous-tâches, commentaires et champs personnalisés. Des exports en fichiers sont aussi disponibles. Les pièces jointes se téléchargent pendant la reprise.",
+  "risks": [
+   "Les statuts différents d'une liste à l'autre doivent être harmonisés avant l'import.",
+   "Une échéance de contrat mal suivie oblige à repayer douze mois de sièges alors que la migration est presque finie.",
+   "Recréer toutes les vues de ClickUp au lieu des seules utiles alourdit le projet."
+  ],
+  "effortWeeks": {
+   "min": 3,
+   "max": 5
+  },
+  "relatedSolutions": [
+   "application-gestion-projet",
+   "outil-automatisation-metier",
+   "portail-client-b2b"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on récupérer tout l'historique ClickUp ?",
+    "a": "Oui, par l'API : tâches, sous-tâches, commentaires, champs personnalisés et pièces jointes. Les volumes sont vérifiés liste par liste avant la bascule."
+   },
+   {
+    "q": "Quand un outil sur-mesure devient-il préférable à ClickUp ?",
+    "a": "Quand les contournements, les licences et les tableurs annexes coûtent plus que l'outil, ou quand des clients et prestataires doivent accéder à une partie précise des données."
+   },
+   {
+    "q": "Faut-il tout migrer d'un coup ?",
+    "a": "Non. On bascule souvent une équipe ou un processus d'abord, en gardant ClickUp le temps de valider la nouvelle application."
+   }
+  ]
+ },
+ {
+  "slug": "glide",
+  "name": "Glide",
+  "kind": "no-code-limite",
+  "signals": "Glide a permis de créer rapidement une application mobile ou web à partir d'un tableur ou des tables Glide, pour une équipe terrain ou un petit portail. Avec l'usage, la tarification liée au nombre d'utilisateurs et de mises à jour augmente, les règles métier se compliquent, les performances baissent avec les volumes, et l'application reste dépendante d'une plateforme dont vous ne maîtrisez ni le prix ni les limites.",
+  "problems": [
+   "La facturation liée aux utilisateurs et aux mises à jour de données grimpe avec l'activité, de façon difficile à prévoir.",
+   "Les règles métier complexes se traduisent par des colonnes calculées en cascade, difficiles à comprendre et à tester.",
+   "Le fonctionnement hors ligne et les droits fins restent limités pour un usage terrain exigeant.",
+   "Les intégrations avec l'ERP ou la comptabilité reposent sur des outils d'automatisation intermédiaires fragiles."
+  ],
+  "steps": [
+   {
+    "title": "Recenser écrans et colonnes",
+    "text": "Lister les écrans, tables, colonnes calculées, actions et utilisateurs, et repérer les règles métier cachées dans les colonnes calculées."
+   },
+   {
+    "title": "Définir le périmètre utile",
+    "text": "Garder les parcours réellement utilisés, ajouter ce qui manque, comme le hors ligne ou les droits, et chiffrer l'application sur-mesure."
+   },
+   {
+    "title": "Développer l'application",
+    "text": "Construire une application web ou mobile hébergée, avec une vraie base de données, des droits par rôle et des connecteurs directs vers vos outils."
+   },
+   {
+    "title": "Reprendre les données",
+    "text": "Exporter les tables Glide ou le tableur source, contrôler les volumes et les images, puis importer dans la nouvelle base."
+   },
+   {
+    "title": "Basculer les utilisateurs",
+    "text": "Installer la nouvelle application, former les utilisateurs en une courte session, puis arrêter l'application Glide et son abonnement."
+   }
+  ],
+  "dataExtraction": "Les données d'une application Glide vivent dans le tableur source ou dans les tables Glide, exportables en fichiers. Les images et fichiers stockés par Glide se récupèrent par leurs liens pendant la reprise.",
+  "risks": [
+   "Les colonnes calculées non documentées cachent des règles découvertes tard.",
+   "Les liens vers des fichiers stockés par la plateforme peuvent expirer après la résiliation.",
+   "Une application reconstruite à l'identique ne règle pas les limites qui motivaient le changement."
+  ],
+  "effortWeeks": {
+   "min": 3,
+   "max": 6
+  },
+  "relatedSolutions": [
+   "application-mobile-metier",
+   "application-metier",
+   "portail-client-b2b"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on garder une application mobile après Glide ?",
+    "a": "Oui. Une application web installable ou une application mobile sur-mesure reprend les parcours, avec en plus le hors ligne, des droits par rôle et des connexions directes à vos outils."
+   },
+   {
+    "q": "Les données de Glide sont-elles récupérables ?",
+    "a": "Oui, depuis le tableur source ou par l'export des tables Glide. Les images et fichiers sont téléchargés pendant la reprise, avant la fin de l'abonnement."
+   },
+   {
+    "q": "Combien de temps dure la migration ?",
+    "a": "Trois à six semaines en général pour une application de taille courante, reprise des données et formation comprises."
+   }
+  ]
+ },
+ {
+  "slug": "smartsheet",
+  "name": "Smartsheet",
+  "kind": "saas-limite",
+  "signals": "Smartsheet a permis de structurer des projets et des processus dans des feuilles collaboratives, avec des formulaires, des automatisations et des tableaux de bord. Avec la croissance, les licences par utilisateur et les modules complémentaires s'additionnent, les feuilles reliées entre elles deviennent fragiles, et les processus métier restent contraints par le modèle en lignes et colonnes. Les données critiques dépendent d'un outil coûteux que peu de personnes savent encore maintenir.",
+  "problems": [
+   "Les feuilles reliées par des références croisées cassent dès qu'une colonne est renommée ou déplacée.",
+   "Les licences et modules complémentaires augmentent avec le nombre de contributeurs et de projets.",
+   "Les règles métier reposent sur des formules longues, difficiles à relire et sans vrai historique de modification.",
+   "Les droits d'accès par ligne ou par client restent limités pour des partenaires extérieurs."
+  ],
+  "steps": [
+   {
+    "title": "Cartographier feuilles et liens",
+    "text": "Recenser feuilles, rapports, formulaires, automatisations et références croisées, identifier les feuilles réellement utilisées, et repérer celles qui alimentent les tableaux de bord de la direction."
+   },
+   {
+    "title": "Modéliser les vraies données",
+    "text": "Transformer les feuilles en objets métier, comme projets, demandes, ressources ou coûts, avec leurs relations et leurs règles de calcul."
+   },
+   {
+    "title": "Développer l'application",
+    "text": "Construire les écrans et circuits prioritaires, avec des droits par rôle et des exports pour les utilisateurs habitués aux tableaux."
+   },
+   {
+    "title": "Reprendre par l'API",
+    "text": "Lire feuilles, lignes, pièces jointes et commentaires par l'API REST de Smartsheet, puis contrôler les totaux feuille par feuille."
+   },
+   {
+    "title": "Basculer avant le renouvellement",
+    "text": "Basculer équipe par équipe, garder un export Excel complet de chaque feuille, couper les formulaires publics encore actifs, puis réduire les licences avant l'échéance du contrat annuel."
+   }
+  ],
+  "dataExtraction": "Smartsheet propose une API REST pour lire feuilles, lignes, colonnes, pièces jointes et commentaires. Chaque feuille s'exporte aussi en Excel. Les références entre feuilles doivent être reconstruites comme des relations.",
+  "risks": [
+   "Les références croisées entre feuilles se perdent si elles ne sont pas recréées comme des relations.",
+   "Un renouvellement automatique passé inaperçu facture une nouvelle année de sièges au milieu du projet.",
+   "Reprendre toutes les feuilles, même abandonnées, alourdit inutilement la base."
+  ],
+  "effortWeeks": {
+   "min": 3,
+   "max": 6
+  },
+  "relatedSolutions": [
+   "application-gestion-projet",
+   "dashboard-bi",
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on reprendre nos feuilles Smartsheet ?",
+    "a": "Oui, par l'API ou les exports Excel, avec pièces jointes et commentaires. Les références entre feuilles deviennent de vraies relations dans la nouvelle base."
+   },
+   {
+    "q": "Le sur-mesure revient-il moins cher que Smartsheet ?",
+    "a": "Souvent au-delà de quelques dizaines de contributeurs et de modules complémentaires, sur trois ans, surtout si des tableurs annexes compensent ce que l'outil ne fait pas."
+   },
+   {
+    "q": "Garde-t-on des vues en tableau ?",
+    "a": "Oui, là où elles sont utiles. Les utilisateurs retrouvent des listes filtrables et exportables, mais avec des règles et des droits plus solides."
+   }
+  ]
+ }
+]

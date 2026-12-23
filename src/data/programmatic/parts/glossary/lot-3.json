@@ -1,0 +1,793 @@
+[
+ {
+  "slug": "extranet",
+  "term": "Extranet",
+  "category": "Processus",
+  "definition": "Un extranet est un espace en ligne sécurisé réservé aux partenaires d’une entreprise (revendeurs, fournisseurs, sous-traitants). Chacun y consulte les documents, tarifs et commandes qui le concernent, avec des droits propres.",
+  "whyItMatters": "Il remplace les envois de fichiers par e-mail et les versions qui circulent en parallèle. Les partenaires trouvent toujours la dernière information, et l’entreprise réduit les demandes répétitives.",
+  "example": "Un fabricant donne à ses revendeurs un espace où ils voient leurs tarifs, déposent leurs commandes et suivent les livraisons.",
+  "commonMistake": "Ouvrir l’accès à tous les partenaires d’un coup. Un groupe pilote d’un ou deux partenaires permet d’ajuster les droits et les écrans avant la généralisation.",
+  "related": [
+   "portail-client",
+   "gestion-des-droits",
+   "intranet"
+  ],
+  "relatedSolutions": [
+   "extranet-partenaires",
+   "portail-client-b2b"
+  ],
+  "questions": [
+   {
+    "q": "Quelle différence entre un extranet et un portail client ?",
+    "a": "Le principe est proche. L’extranet s’adresse à des partenaires professionnels, le portail client à des clients finaux, avec des droits et des contenus différents."
+   },
+   {
+    "q": "Un extranet est-il sécurisé ?",
+    "a": "Il l’est s’il repose sur des comptes nominatifs, des droits par partenaire, une double authentification pour les comptes sensibles et des traces d’accès."
+   }
+  ]
+ },
+ {
+  "slug": "systeme-d-information",
+  "term": "Système d’information",
+  "category": "Architecture",
+  "definition": "Le système d’information d’une entreprise est l’ensemble des outils, données et règles qui servent à collecter, stocker, traiter et diffuser l’information : applications, bases de données, échanges entre outils et droits d’accès.",
+  "whyItMatters": "Un système d’information cohérent évite les ressaisies, fiabilise les chiffres et permet de faire évoluer un outil sans casser les autres. Sa cartographie est le point de départ de tout projet.",
+  "example": "Une PME recense ses sept outils, les données qu’ils échangent et les ressaisies entre eux avant de décider lequel remplacer.",
+  "commonMistake": "Ajouter des outils sans jamais cartographier. Chaque nouvel outil crée alors des doublons de données et des dépendances cachées.",
+  "related": [
+   "api",
+   "integration-par-api",
+   "base-de-donnees"
+  ],
+  "relatedSolutions": [
+   "application-gestion-metier",
+   "erp-sur-mesure"
+  ],
+  "questions": [
+   {
+    "q": "Comment cartographier son système d’information ?",
+    "a": "En listant les outils, les données qu’ils contiennent, les flux entre eux et les personnes responsables, sur une simple page puis un schéma."
+   },
+   {
+    "q": "À quoi sert une cartographie des outils ?",
+    "a": "À repérer les doublons, les ressaisies et les dépendances avant de budgéter un projet."
+   }
+  ]
+ },
+ {
+  "slug": "donnee-de-reference",
+  "term": "Donnée de référence",
+  "category": "Données",
+  "definition": "Une donnée de référence est une information partagée par plusieurs outils (client, produit, fournisseur) dont une seule source fait foi. Les autres outils la lisent ou la reçoivent, mais ne la modifient pas librement.",
+  "whyItMatters": "Sans source unique, chaque outil garde sa version et les écarts s’accumulent. Désigner l’outil qui fait foi est la première décision d’une intégration réussie.",
+  "example": "Le CRM est la référence pour les coordonnées des clients : la facturation les reçoit et ne les modifie pas.",
+  "commonMistake": "Laisser deux outils modifier la même donnée. Les versions divergent et personne ne sait laquelle est juste.",
+  "related": [
+   "base-de-donnees",
+   "integration-par-api",
+   "systeme-d-information"
+  ],
+  "relatedSolutions": [
+   "application-gestion-metier",
+   "erp-sur-mesure"
+  ],
+  "questions": [
+   {
+    "q": "Comment choisir l’outil de référence ?",
+    "a": "On retient l’outil où la donnée est créée et validée le plus tôt, puis les autres la reçoivent en lecture."
+   },
+   {
+    "q": "Que faire en cas de conflit entre deux outils ?",
+    "a": "Appliquer la règle de référence, corriger à la source et tracer la correction."
+   }
+  ]
+ },
+ {
+  "slug": "doublon",
+  "term": "Doublon",
+  "category": "Données",
+  "definition": "Un doublon est un même client, produit ou contact enregistré plusieurs fois, souvent avec de légères différences d’écriture. Il fausse les statistiques et provoque des relances ou des envois en double.",
+  "whyItMatters": "Les doublons coûtent du temps et de la crédibilité. Les détecter avant une migration évite de les recopier dans le nouvel outil.",
+  "example": "Une même société existe sous trois noms dans le fichier clients : le commercial relance un contact déjà traité par un collègue.",
+  "commonMistake": "Fusionner automatiquement sans contrôle. Les cas ambigus doivent être validés par une personne qui connaît les clients.",
+  "related": [
+   "migration-de-donnees",
+   "crm",
+   "base-de-donnees"
+  ],
+  "relatedSolutions": [
+   "micro-crm-sur-mesure",
+   "crm-b2b-sur-mesure"
+  ],
+  "questions": [
+   {
+    "q": "Comment éviter les doublons ?",
+    "a": "Par des champs d’identification contrôlés (numéro d’entreprise, e-mail), une recherche avant création et un nettoyage périodique."
+   },
+   {
+    "q": "Faut-il nettoyer avant de migrer ?",
+    "a": "Oui : un nettoyage préalable évite de reproduire les erreurs dans la nouvelle base."
+   }
+  ]
+ },
+ {
+  "slug": "referentiel",
+  "term": "Référentiel",
+  "category": "Données",
+  "definition": "Un référentiel est la liste maîtrisée des éléments communs à l’entreprise : clients, produits, tarifs, sites, fonctions. Tous les outils s’y réfèrent pour parler des mêmes choses avec les mêmes noms.",
+  "whyItMatters": "Un référentiel propre rend les rapports comparables et permet de relier les outils sans traduction manuelle.",
+  "example": "Une entreprise de services tient un référentiel des prestations avec leur code, leur tarif et leur taux de TVA, utilisé par les devis et la facturation.",
+  "commonMistake": "Multiplier les listes locales. Chaque équipe crée sa propre variante et les chiffres ne se recoupent plus.",
+  "related": [
+   "donnee-de-reference",
+   "base-de-donnees",
+   "systeme-d-information"
+  ],
+  "relatedSolutions": [
+   "application-gestion-commerciale",
+   "erp-sur-mesure"
+  ],
+  "questions": [
+   {
+    "q": "Qui maintient un référentiel ?",
+    "a": "Un responsable désigné par domaine, avec un circuit de modification validé."
+   },
+   {
+    "q": "Un référentiel doit-il être un outil à part ?",
+    "a": "Pas forcément : il peut vivre dans l’application principale tant qu’il a un propriétaire et des règles."
+   }
+  ]
+ },
+ {
+  "slug": "informatique-parallele",
+  "term": "Informatique parallèle",
+  "category": "Sécurité",
+  "definition": "L’informatique parallèle désigne les outils et tableurs adoptés par des équipes sans validation du service informatique ou de la direction. Ils répondent à un besoin réel mais échappent aux règles de sécurité et de sauvegarde.",
+  "whyItMatters": "Elle signale presque toujours un besoin mal servi par les outils officiels. La traiter comme un signal permet de construire l’outil qui manque plutôt que d’interdire.",
+  "example": "Le service logistique tient ses expéditions dans un fichier partagé personnel parce que l’outil officiel est trop lent à utiliser.",
+  "commonMistake": "Interdire sans proposer d’alternative. Les usages se déplacent simplement vers des outils encore moins visibles.",
+  "related": [
+   "systeme-d-information",
+   "gestion-des-droits",
+   "sauvegarde-et-reprise"
+  ],
+  "relatedSolutions": [
+   "application-gestion-metier",
+   "outil-automatisation-metier"
+  ],
+  "questions": [
+   {
+    "q": "Comment repérer l’informatique parallèle ?",
+    "a": "En demandant aux équipes quels fichiers et outils elles utilisent chaque semaine, sans jugement."
+   },
+   {
+    "q": "Faut-il tout interdire ?",
+    "a": "Non : mieux vaut intégrer ce qui répond à un besoin réel et sécuriser le reste."
+   }
+  ]
+ },
+ {
+  "slug": "ressaisie",
+  "term": "Ressaisie",
+  "category": "Processus",
+  "definition": "La ressaisie consiste à retaper à la main dans un outil une information déjà enregistrée ailleurs. Elle est lente, source d’erreurs et souvent invisible dans les budgets.",
+  "whyItMatters": "C’est l’un des gisements de gain les plus courants d’un projet d’application : chaque ressaisie supprimée libère du temps et réduit les écarts entre outils.",
+  "example": "Une assistante recopie chaque commande reçue par e-mail dans l’outil de facturation, une cinquantaine de fois par semaine.",
+  "commonMistake": "Ne pas mesurer avant d’agir. Un comptage des ressaisies sur deux semaines donne l’argument du retour sur investissement.",
+  "related": [
+   "integration-par-api",
+   "automatisation-des-taches",
+   "donnee-de-reference"
+  ],
+  "relatedSolutions": [
+   "outil-automatisation-metier",
+   "application-gestion-metier"
+  ],
+  "questions": [
+   {
+    "q": "Comment mesurer le coût des ressaisies ?",
+    "a": "En comptant le nombre de saisies par semaine, le temps unitaire et le coût horaire, avec le calculateur gratuit du site."
+   },
+   {
+    "q": "Quelles ressaisies supprimer en premier ?",
+    "a": "Celles qui sont fréquentes, sujettes aux erreurs et entre deux outils déjà identifiés."
+   }
+  ]
+ },
+ {
+  "slug": "tache-manuelle",
+  "term": "Tâche manuelle répétitive",
+  "category": "Processus",
+  "definition": "Une tâche manuelle répétitive est une opération que quelqu’un refait selon les mêmes règles à chaque occurrence : relances, copies de données, mises en forme de rapports. C’est le premier candidat à l’automatisation.",
+  "whyItMatters": "Ces tâches consomment du temps sans valeur ajoutée et dépendent de la mémoire de la personne qui les réalise.",
+  "example": "Chaque lundi, un responsable consolide trois fichiers pour produire le point hebdomadaire de l’équipe.",
+  "commonMistake": "Automatiser une tâche qui n’est pas stable. Il faut d’abord clarifier la règle, sinon l’automatisation fige un mauvais processus.",
+  "related": [
+   "automatisation-des-taches",
+   "workflow",
+   "ressaisie"
+  ],
+  "relatedSolutions": [
+   "outil-automatisation-metier"
+  ],
+  "questions": [
+   {
+    "q": "Comment repérer les tâches à automatiser ?",
+    "a": "Par les tâches fréquentes, à règles claires et chronophages, listées avec les équipes."
+   },
+   {
+    "q": "Toutes les tâches doivent-elles être automatisées ?",
+    "a": "Non : seules celles dont le gain dépasse le coût de mise en place et de maintenance."
+   }
+  ]
+ },
+ {
+  "slug": "fichier-partage",
+  "term": "Fichier partagé",
+  "category": "Processus",
+  "definition": "Un fichier partagé est un tableur ou document utilisé par plusieurs personnes comme outil de travail commun. Il est pratique au départ, mais ses versions, ses formules et ses droits deviennent vite difficiles à maîtriser.",
+  "whyItMatters": "Quand un fichier partagé devient indispensable à l’activité, il constitue un risque : erreurs de saisie, perte, dépendance à son auteur.",
+  "example": "Le planning des chantiers est géré dans un tableur dont une seule personne comprend les formules.",
+  "commonMistake": "Ajouter des onglets et des macros pour pallier les limites. Chaque ajout accroît la dépendance à son auteur.",
+  "related": [
+   "informatique-parallele",
+   "ressaisie",
+   "sauvegarde-et-reprise"
+  ],
+  "relatedSolutions": [
+   "application-metier",
+   "application-gestion-metier"
+  ],
+  "questions": [
+   {
+    "q": "Quand un fichier partagé doit-il devenir une application ?",
+    "a": "Quand plusieurs personnes y saisissent, que les erreurs coûtent cher ou qu’il alimente d’autres outils."
+   },
+   {
+    "q": "Comment sécuriser un fichier partagé en attendant ?",
+    "a": "Par des droits clairs, des sauvegardes testées et une documentation des formules."
+   }
+  ]
+ },
+ {
+  "slug": "macro",
+  "term": "Macro",
+  "category": "Développement",
+  "definition": "Une macro est un petit programme enregistré dans un tableur pour répéter une série d’opérations. Elle automatise localement, mais reste liée au fichier et à la personne qui l’a écrite.",
+  "whyItMatters": "Les macros accélèrent le travail jusqu’au jour où elles cassent, ou que leur auteur part. Les remplacer par une application documentée réduit ce risque.",
+  "example": "Une macro génère chaque mois un état des heures et plante dès qu’une colonne est ajoutée.",
+  "commonMistake": "Empiler des macros sans documentation. Personne ne peut les corriger lorsqu’un format change.",
+  "related": [
+   "fichier-partage",
+   "automatisation-des-taches",
+   "tache-manuelle"
+  ],
+  "relatedSolutions": [
+   "outil-automatisation-metier"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on reprendre une macro dans une application ?",
+    "a": "Oui : on documente sa règle puis on la réécrit dans l’application, avec des tests."
+   },
+   {
+    "q": "Les macros sont-elles dangereuses ?",
+    "a": "Pas en soi, mais elles présentent un risque quand elles portent un processus critique sans documentation."
+   }
+  ]
+ },
+ {
+  "slug": "onboarding-utilisateur",
+  "term": "Intégration des utilisateurs",
+  "category": "Gestion de projet",
+  "definition": "L’intégration des utilisateurs regroupe les actions qui permettent aux équipes de prendre en main une nouvelle application : formation, supports courts, référents, assistance. Elle conditionne l’adoption réelle de l’outil.",
+  "whyItMatters": "Une application non adoptée ne produit pas de bénéfice. Prévoir la formation dès le cadrage évite l’abandon après le lancement.",
+  "example": "Chaque équipe dispose d’un référent formé et d’une fiche d’une page pour ses trois actions principales.",
+  "commonMistake": "Former tout le monde au même contenu. La formation par rôle est plus courte et mieux retenue.",
+  "related": [
+   "conduite-du-changement",
+   "recette",
+   "mise-en-production"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Combien de temps prévoir pour la formation ?",
+    "a": "Souvent une à deux heures par rôle, complétées par des supports courts et un référent."
+   },
+   {
+    "q": "Comment mesurer l’adoption ?",
+    "a": "Par le nombre d’utilisateurs actifs, les actions réalisées dans l’outil et la baisse des anciens usages."
+   }
+  ]
+ },
+ {
+  "slug": "conduite-du-changement",
+  "term": "Conduite du changement",
+  "category": "Gestion de projet",
+  "definition": "La conduite du changement est la démarche qui accompagne les équipes lors du passage à un nouvel outil ou une nouvelle méthode : explications, implication des utilisateurs, formation, suivi des résistances.",
+  "whyItMatters": "La plupart des échecs de projets d’outils viennent de l’adoption, pas de la technique. Impliquer les utilisateurs tôt réduit les blocages.",
+  "example": "Des utilisateurs testent des maquettes avant le développement et signalent des écrans inutiles.",
+  "commonMistake": "Annoncer l’outil le jour du lancement. Les équipes qui découvrent l’outil à ce moment-là le contournent.",
+  "related": [
+   "onboarding-utilisateur",
+   "recette",
+   "prototype"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Quand commencer la conduite du changement ?",
+    "a": "Dès le cadrage, en associant des utilisateurs aux choix d’écrans et de règles."
+   },
+   {
+    "q": "Qui porte le changement ?",
+    "a": "Un sponsor de direction, un chef de projet et des référents dans chaque équipe."
+   }
+  ]
+ },
+ {
+  "slug": "tests-automatises",
+  "term": "Tests automatisés",
+  "category": "DevOps",
+  "definition": "Les tests automatisés sont des vérifications écrites sous forme de code qui contrôlent, à chaque modification, que l’application continue de se comporter comme prévu. Ils détectent les régressions avant la mise en production.",
+  "whyItMatters": "Ils rendent les évolutions moins risquées et moins coûteuses dans la durée. Une application sans tests devient difficile à modifier.",
+  "example": "Avant chaque livraison, une centaine de tests vérifient les calculs de prix et les droits d’accès.",
+  "commonMistake": "Tester uniquement à la main. Les oublis s’accumulent et les régressions arrivent en production.",
+  "related": [
+   "ci-cd",
+   "recette",
+   "mise-en-production"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Les tests automatisés rallongent-ils le projet ?",
+    "a": "Un peu au départ, mais ils réduisent les corrections et sécurisent les évolutions suivantes."
+   },
+   {
+    "q": "Quels tests prioriser ?",
+    "a": "Les calculs, les droits d’accès et les parcours qui touchent à l’argent ou aux données sensibles."
+   }
+  ]
+ },
+ {
+  "slug": "environnement-de-test",
+  "term": "Environnement de test",
+  "category": "DevOps",
+  "definition": "Un environnement de test est une copie de l’application, isolée de la production, où l’on essaie les nouveautés avec des données fictives ou anonymisées avant de les déployer.",
+  "whyItMatters": "Il permet de valider les évolutions sans risquer les données réelles et de former les utilisateurs sans conséquences.",
+  "example": "Les équipes valident une nouvelle règle de remise sur l’environnement de test avant sa mise en ligne.",
+  "commonMistake": "Tester directement en production. Une erreur peut alors toucher des clients ou des factures réels.",
+  "related": [
+   "mise-en-production",
+   "recette",
+   "tests-automatises"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il un environnement de test pour une petite application ?",
+    "a": "Oui, même simple : il évite les erreurs en production et sert à la formation."
+   },
+   {
+    "q": "Les données de test sont-elles réelles ?",
+    "a": "Elles doivent être fictives ou anonymisées pour respecter la confidentialité."
+   }
+  ]
+ },
+ {
+  "slug": "versionnage",
+  "term": "Gestion de versions",
+  "category": "Développement",
+  "definition": "La gestion de versions est un système qui conserve l’historique de chaque modification du code source, avec son auteur et sa date. Elle permet de revenir en arrière et de travailler à plusieurs sans écraser le travail des autres.",
+  "whyItMatters": "Elle garantit que le code livré est complet et traçable, et facilite le changement de prestataire.",
+  "example": "Chaque évolution est enregistrée avec un message expliquant son objet, ce qui permet de retrouver l’origine d’un bug.",
+  "commonMistake": "Livrer du code sans historique. Le client ne peut alors ni reprendre ni auditer le travail.",
+  "related": [
+   "ci-cd",
+   "devops",
+   "dette-technique"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Le client a-t-il accès au dépôt de code ?",
+    "a": "Il doit y avoir accès ou en recevoir une copie complète à chaque livraison, selon le contrat."
+   },
+   {
+    "q": "Pourquoi l’historique compte-t-il ?",
+    "a": "Il permet de comprendre une évolution, de corriger un défaut et de transmettre le projet à un autre prestataire."
+   }
+  ]
+ },
+ {
+  "slug": "documentation-technique",
+  "term": "Documentation technique",
+  "category": "Gestion de projet",
+  "definition": "La documentation technique décrit comment l’application est construite, déployée et exploitée : architecture, base de données, intégrations, procédures de reprise. Elle accompagne la livraison du code.",
+  "whyItMatters": "Sans elle, changer de prestataire ou corriger un incident devient long et coûteux. Elle fait partie des livrables à exiger.",
+  "example": "Un dossier de quelques pages décrit les intégrations, les sauvegardes et la procédure de remise en service.",
+  "commonMistake": "La rédiger après coup, de mémoire. Elle est alors incomplète et rarement à jour.",
+  "related": [
+   "versionnage",
+   "maintenance-applicative",
+   "sla"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Que doit contenir la documentation livrée ?",
+    "a": "L’architecture, les accès, les intégrations, les sauvegardes, les procédures d’exploitation et les règles métier."
+   },
+   {
+    "q": "Qui met à jour la documentation ?",
+    "a": "Le prestataire à chaque livraison, selon le contrat de maintenance."
+   }
+  ]
+ },
+ {
+  "slug": "licence-open-source",
+  "term": "Licence open source",
+  "category": "Conformité",
+  "definition": "Une licence open source autorise l’utilisation, la modification et la redistribution d’un composant selon des conditions précises. Une application sur-mesure s’appuie presque toujours sur de tels composants.",
+  "whyItMatters": "Connaître les licences utilisées évite les mauvaises surprises : certaines imposent des obligations de diffusion, d’autres sont très permissives.",
+  "example": "Le prestataire livre la liste des composants et de leurs licences avec le code.",
+  "commonMistake": "Ignorer les licences. Une obligation non respectée peut poser des difficultés lors d’une revente ou d’un audit.",
+  "related": [
+   "versionnage",
+   "documentation-technique",
+   "cahier-des-charges"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Le client doit-il connaître les licences ?",
+    "a": "Oui : la liste des composants et licences fait partie des livrables utiles."
+   },
+   {
+    "q": "Les composants open source sont-ils fiables ?",
+    "a": "Beaucoup le sont, à condition d’être maintenus et mis à jour régulièrement."
+   }
+  ]
+ },
+ {
+  "slug": "propriete-du-code",
+  "term": "Propriété du code",
+  "category": "Conformité",
+  "definition": "La propriété du code désigne à qui appartiennent les droits sur le programme développé. Dans un contrat sur-mesure, elle doit être précisée : cession complète, licence d’usage ou composants réservés.",
+  "whyItMatters": "Sans clause claire, l’entreprise peut dépendre de son prestataire pour toute évolution. La cession du code protège la liberté de changer de partenaire.",
+  "example": "Le contrat prévoit la cession des droits sur le code développé, à l’exception de composants génériques listés.",
+  "commonMistake": "Ne pas lire la clause de propriété. Elle conditionne la réversibilité du projet.",
+  "related": [
+   "licence-open-source",
+   "versionnage",
+   "documentation-technique"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Le code développé m’appartient-il ?",
+    "a": "Cela dépend du contrat : demandez une cession explicite des droits et la liste des composants réservés."
+   },
+   {
+    "q": "Que faire pour changer de prestataire ?",
+    "a": "Disposer du code, de la documentation, des accès et des données, puis organiser une passation."
+   }
+  ]
+ },
+ {
+  "slug": "reversibilite",
+  "term": "Réversibilité",
+  "category": "Résilience",
+  "definition": "La réversibilité est la capacité de quitter un prestataire ou une plateforme en récupérant ses données, son code et sa documentation, sans perdre le fonctionnement de l’outil.",
+  "whyItMatters": "Elle limite la dépendance et rend les négociations plus équilibrées. C’est un critère décisif de choix entre sur-mesure et abonnement.",
+  "example": "Le contrat prévoit l’export des données en format ouvert et la remise du code à la fin de la prestation.",
+  "commonMistake": "La découvrir à la rupture. Les conditions de sortie doivent être écrites dès la signature.",
+  "related": [
+   "propriete-du-code",
+   "sauvegarde-et-reprise",
+   "saas"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Quelles clauses de réversibilité demander ?",
+    "a": "Export des données en format ouvert, remise du code, documentation et accompagnement de passation."
+   },
+   {
+    "q": "Un abonnement offre-t-il la réversibilité ?",
+    "a": "Souvent partielle : vérifiez les formats d’export et ce qui n’est pas récupérable."
+   }
+  ]
+ },
+ {
+  "slug": "rpo-rto",
+  "term": "RPO et RTO",
+  "category": "Résilience",
+  "definition": "Le RPO est la quantité maximale de données que l’on accepte de perdre après un incident, exprimée en temps. Le RTO est la durée maximale acceptable pour remettre l’application en service.",
+  "whyItMatters": "Ces deux valeurs dimensionnent les sauvegardes et le plan de reprise. Les fixer évite de payer trop cher ou de découvrir une perte inacceptable.",
+  "example": "L’entreprise accepte de perdre au plus une heure de données et une demi-journée d’indisponibilité.",
+  "commonMistake": "Ne pas les définir. Chacun suppose alors une garantie différente.",
+  "related": [
+   "pra-pca",
+   "sauvegarde-3-2-1",
+   "sla"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Comment fixer son RPO ?",
+    "a": "En évaluant combien d’heures de saisie l’entreprise peut refaire sans dommage."
+   },
+   {
+    "q": "RPO et RTO sont-ils dans le contrat ?",
+    "a": "Ils devraient figurer dans l’accord de service ou le plan de reprise."
+   }
+  ]
+ },
+ {
+  "slug": "anonymisation",
+  "term": "Anonymisation",
+  "category": "Conformité",
+  "definition": "L’anonymisation consiste à transformer des données personnelles de façon irréversible pour qu’on ne puisse plus identifier les personnes. Elle diffère de la pseudonymisation, qui reste réversible avec une clé.",
+  "whyItMatters": "Elle permet d’utiliser des données réelles pour les tests ou les statistiques sans exposer les personnes, dans le cadre du RGPD.",
+  "example": "Une base de test est constituée à partir des données réelles dont les noms et coordonnées sont remplacés.",
+  "commonMistake": "Croire qu’il suffit de retirer le nom. Des recoupements peuvent réidentifier les personnes.",
+  "related": [
+   "rgpd",
+   "environnement-de-test",
+   "journal-d-audit"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Quelle différence avec la pseudonymisation ?",
+    "a": "La pseudonymisation remplace les identifiants mais reste réversible avec une clé, l’anonymisation ne l’est pas."
+   },
+   {
+    "q": "Quand anonymiser ?",
+    "a": "Pour les environnements de test, les statistiques partagées et les archives de longue durée."
+   }
+  ]
+ },
+ {
+  "slug": "politique-de-conservation",
+  "term": "Durée de conservation",
+  "category": "Conformité",
+  "definition": "La durée de conservation est le temps pendant lequel une donnée peut être gardée, selon sa nature et les obligations légales. Passé ce délai, elle doit être supprimée ou archivée de manière encadrée.",
+  "whyItMatters": "Définir des durées évite de conserver inutilement des données personnelles et facilite la mise en conformité.",
+  "example": "Les candidatures non retenues sont supprimées au bout d’une durée fixée, les factures conservées selon la règle applicable.",
+  "commonMistake": "Tout garder par précaution. C’est contraire au principe de minimisation et augmente les risques.",
+  "related": [
+   "rgpd",
+   "anonymisation",
+   "journal-d-audit"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Qui fixe les durées de conservation ?",
+    "a": "L’entreprise, en s’appuyant sur ses obligations légales et ses besoins, avec son conseil ou son délégué."
+   },
+   {
+    "q": "Comment appliquer les durées dans l’application ?",
+    "a": "Par des règles de suppression ou d’archivage automatiques et un contrôle périodique."
+   }
+  ]
+ },
+ {
+  "slug": "registre-des-traitements",
+  "term": "Registre des traitements",
+  "category": "Conformité",
+  "definition": "Le registre des traitements est le document qui recense les usages de données personnelles par l’entreprise : finalité, catégories de données, destinataires, durée de conservation et mesures de sécurité.",
+  "whyItMatters": "Il est une obligation dans de nombreux cas et sert de base à toute application manipulant des données personnelles.",
+  "example": "Chaque application ajoutée au système d’information donne lieu à une ligne du registre.",
+  "commonMistake": "Le remplir une fois puis l’oublier. Il doit suivre les évolutions des outils.",
+  "related": [
+   "rgpd",
+   "politique-de-conservation",
+   "anonymisation"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Mon application doit-elle figurer au registre ?",
+    "a": "Oui si elle traite des données personnelles : à vérifier avec votre conseil."
+   },
+   {
+    "q": "Qui tient le registre ?",
+    "a": "L’entreprise, avec l’appui du prestataire pour les aspects techniques."
+   }
+  ]
+ },
+ {
+  "slug": "maquette",
+  "term": "Maquette",
+  "category": "Gestion de projet",
+  "definition": "Une maquette est une représentation des écrans d’une application, sans développement, qui permet de valider les parcours avec les utilisateurs avant de construire. Elle va du simple croquis à un prototype cliquable.",
+  "whyItMatters": "Modifier une maquette coûte beaucoup moins cher que modifier du code. Elle réduit les malentendus entre équipe métier et prestataire.",
+  "example": "Les utilisateurs parcourent une maquette de la saisie d’un devis et demandent de retirer deux champs.",
+  "commonMistake": "Valider une maquette sans la faire tester aux utilisateurs finaux.",
+  "related": [
+   "prototype",
+   "user-story",
+   "mvp"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Quelle différence entre maquette et prototype ?",
+    "a": "La maquette montre les écrans, le prototype ajoute une navigation cliquable qui simule l’usage."
+   },
+   {
+    "q": "Faut-il toujours une maquette ?",
+    "a": "Elle est utile pour tout projet avec plusieurs écrans ou plusieurs profils d’utilisateurs."
+   }
+  ]
+ },
+ {
+  "slug": "backlog",
+  "term": "Liste des besoins priorisés",
+  "category": "Gestion de projet",
+  "definition": "La liste des besoins priorisés (backlog) rassemble toutes les fonctions et évolutions souhaitées, classées par valeur et par effort. Elle sert à décider ce que l’on construit en premier et ce que l’on reporte.",
+  "whyItMatters": "Elle évite que le périmètre gonfle sans arbitrage et rend visibles les compromis entre budget et délais.",
+  "example": "Le comité de pilotage retient les cinq fonctions du premier lot et reporte les autres.",
+  "commonMistake": "Tout classer en priorité haute. Sans arbitrage, le premier lot devient trop lourd.",
+  "related": [
+   "user-story",
+   "mvp",
+   "cahier-des-charges"
+  ],
+  "relatedSolutions": [
+   "application-gestion-projet"
+  ],
+  "questions": [
+   {
+    "q": "Qui priorise ?",
+    "a": "Un responsable côté entreprise, avec le prestataire pour l’estimation de l’effort."
+   },
+   {
+    "q": "À quelle fréquence mettre à jour ?",
+    "a": "À chaque livraison ou comité, selon le rythme du projet."
+   }
+  ]
+ },
+ {
+  "slug": "indicateur-de-performance",
+  "term": "Taux d’utilisation",
+  "category": "Gestion de projet",
+  "definition": "Le taux d’utilisation mesure la part des utilisateurs prévus qui se servent réellement d’une application sur une période donnée. C’est l’un des indicateurs clés pour juger du succès d’un projet.",
+  "whyItMatters": "Un outil livré mais peu utilisé n’apporte pas son bénéfice. Suivre ce taux permet de corriger rapidement la formation ou les écrans.",
+  "example": "Après un mois, 80 % des commerciaux se connectent chaque semaine et saisissent leurs relances dans l’outil.",
+  "commonMistake": "Ne pas suivre l’usage. On découvre l’abandon trop tard.",
+  "related": [
+   "onboarding-utilisateur",
+   "kpi",
+   "tableau-de-bord"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Quel taux d’utilisation viser ?",
+    "a": "Cela dépend du projet : fixez un objectif réaliste avec les équipes et suivez l’évolution."
+   },
+   {
+    "q": "Comment le mesurer ?",
+    "a": "Par les connexions et actions réalisées, extraites de l’application elle-même."
+   }
+  ]
+ },
+ {
+  "slug": "refonte",
+  "term": "Refonte",
+  "category": "Développement",
+  "definition": "Une refonte consiste à reconstruire tout ou partie d’une application existante pour corriger ses limites techniques ou fonctionnelles, tout en conservant ses données et ses usages utiles.",
+  "whyItMatters": "Elle est souvent préférable à un empilement de correctifs lorsque la dette technique freine chaque évolution.",
+  "example": "Une application vieillissante est reconstruite par étapes, module par module, sans interrompre l’activité.",
+  "commonMistake": "Tout refaire d’un coup. Une refonte par lots limite les risques et les coûts de pilotage.",
+  "related": [
+   "dette-technique",
+   "migration-de-donnees",
+   "maintenance-applicative"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Refonte ou évolution ?",
+    "a": "On évolue tant que chaque changement reste maîtrisé, on refond quand le coût des correctifs dépasse celui de la reconstruction."
+   },
+   {
+    "q": "Peut-on refondre sans arrêter l’activité ?",
+    "a": "Oui, par étapes et avec une période de fonctionnement en parallèle."
+   }
+  ]
+ },
+ {
+  "slug": "goulot-d-etranglement",
+  "term": "Goulot d’étranglement",
+  "category": "Processus",
+  "definition": "Un goulot d’étranglement est l’étape d’un processus qui limite le débit de l’ensemble : une validation, un fichier, une personne dont tout dépend. L’améliorer accélère tout le flux.",
+  "whyItMatters": "Automatiser ailleurs que sur le goulot ne change presque rien. L’identifier oriente l’investissement vers le gain réel.",
+  "example": "Toutes les commandes attendent la validation d’une seule personne, ce qui retarde les expéditions.",
+  "commonMistake": "Optimiser des étapes secondaires. Le temps total reste inchangé.",
+  "related": [
+   "workflow",
+   "validation-multi-niveaux",
+   "automatisation-des-taches"
+  ],
+  "relatedSolutions": [
+   "outil-automatisation-metier"
+  ],
+  "questions": [
+   {
+    "q": "Comment repérer un goulot ?",
+    "a": "Par les files d’attente, les délais par étape et les dossiers bloqués."
+   },
+   {
+    "q": "Un outil suffit-il à le lever ?",
+    "a": "Souvent oui s’il automatise la règle, mais il faut parfois aussi revoir l’organisation."
+   }
+  ]
+ },
+ {
+  "slug": "cycle-de-vie-d-une-application",
+  "term": "Cycle de vie d’une application",
+  "category": "Gestion de projet",
+  "definition": "Le cycle de vie d’une application décrit ses étapes : cadrage, conception, développement, recette, mise en production, exploitation, évolution puis retrait. Chaque étape a ses coûts et ses responsabilités.",
+  "whyItMatters": "Raisonner sur le cycle complet évite de ne budgéter que la construction, alors que l’exploitation dure beaucoup plus longtemps.",
+  "example": "Le budget annuel prévoit maintenance, hébergement et évolutions en plus du coût de construction.",
+  "commonMistake": "Oublier la fin de vie. Les données et dépendances doivent pouvoir être reprises.",
+  "related": [
+   "maintenance-applicative",
+   "cout-total-de-possession",
+   "refonte"
+  ],
+  "relatedSolutions": [
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Quelle durée de vie pour une application ?",
+    "a": "Elle dépend de son entretien : bien maintenue, elle peut durer de nombreuses années avec des évolutions."
+   },
+   {
+    "q": "Que budgéter après la livraison ?",
+    "a": "La maintenance, l’hébergement et un volume d’évolutions, de l’ordre de 14 à 20 % du coût initial par an pour la maintenance."
+   }
+  ]
+ }
+]

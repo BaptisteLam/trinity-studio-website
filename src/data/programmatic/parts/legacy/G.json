@@ -1,0 +1,191 @@
+[
+ {
+  "slug": "wordpress-detourne",
+  "name": "un site WordPress détourné en application",
+  "kind": "no-code-limite",
+  "signals": "Beaucoup d'entreprises ont transformé leur site WordPress en outil de gestion : espace client avec une extension d'adhésion, formulaires qui alimentent des tableaux, réservations, devis ou extranet partenaires. Au fil des années, les extensions s'empilent, les mises à jour cassent des fonctions, le site ralentit et chaque évolution métier devient un bricolage risqué que plus personne n'ose toucher sans sauvegarde complète.",
+  "problems": [
+   "Chaque mise à jour d'extension risque de casser un formulaire, un espace client ou un paiement sans que personne ne s'en aperçoive.",
+   "Les données métier sont dispersées entre plusieurs extensions et tables, et sont difficiles à exporter ou à croiser proprement.",
+   "Le site public ralentit car il porte aussi la charge de l'application interne et de ses traitements.",
+   "Les failles des extensions peu maintenues exposent à la fois le site vitrine et les données des clients."
+  ],
+  "steps": [
+   {
+    "title": "Inventorier extensions et usages",
+    "text": "Lister les extensions actives, ce que chacune apporte réellement au métier, les formulaires, les rôles utilisateurs et les données qu'elles stockent, puis distinguer le site vitrine de l'application cachée derrière."
+   },
+   {
+    "title": "Séparer le site et l'application",
+    "text": "Garder WordPress pour ce qu'il fait bien, le contenu et le référencement, et sortir l'espace client, les réservations ou l'extranet vers une application dédiée, reliée au site par des liens et une connexion unique."
+   },
+   {
+    "title": "Modéliser les données métier",
+    "text": "Décrire les objets réels, comme le client, la commande ou le dossier, et leurs règles, au lieu des champs génériques des extensions, pour construire une base propre et facile à faire évoluer."
+   },
+   {
+    "title": "Reprendre les données utiles",
+    "text": "Extraire les données des tables WordPress et des extensions, les nettoyer, les dédoublonner et les charger dans la nouvelle application, en vérifiant les comptes clients et les historiques importants."
+   },
+   {
+    "title": "Basculer les utilisateurs",
+    "text": "Ouvrir la nouvelle application, rediriger les anciennes adresses de l'espace client, prévenir les utilisateurs, puis désactiver les extensions devenues inutiles pour alléger et sécuriser le site."
+   }
+  ],
+  "dataExtraction": "Les données de WordPress vivent dans une base MySQL, avec des tables propres à chaque extension et beaucoup d'informations rangées en métadonnées génériques. Une analyse table par table permet de retrouver le sens réel des champs avant la reprise.",
+  "risks": [
+   "Des automatisations cachées dans une extension, comme un e-mail ou un export, disparaissent à la désactivation sans que personne ne le remarque.",
+   "Les mots de passe des comptes clients ne se reprennent pas toujours et imposent une réinitialisation bien expliquée aux utilisateurs.",
+   "Casser les adresses de l'espace client sans redirections fait perdre du trafic et génère des appels au support."
+  ],
+  "effortWeeks": {
+   "min": 3,
+   "max": 8
+  },
+  "relatedSolutions": [
+   "portail-client-b2b",
+   "plateforme-reservation",
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il abandonner WordPress ?",
+    "a": "Non. WordPress reste un bon outil pour le site vitrine, le contenu et le référencement. Seule la partie application, comme l'espace client ou les réservations, gagne à vivre dans un outil dédié relié au site."
+   },
+   {
+    "q": "Peut-on récupérer les données de nos extensions ?",
+    "a": "Oui. Elles sont dans la base MySQL du site, souvent sous forme de métadonnées. Une analyse table par table permet de les retrouver, de les nettoyer et de les reprendre dans la nouvelle application."
+   },
+   {
+    "q": "Les utilisateurs devront-ils recréer leur compte ?",
+    "a": "Leurs comptes sont repris avec leurs données. Selon la façon dont les mots de passe sont stockés, une réinitialisation peut être demandée, accompagnée d'un message clair et d'un lien simple."
+   }
+  ]
+ },
+ {
+  "slug": "listes-sharepoint",
+  "name": "des listes SharePoint et Power Automate",
+  "kind": "no-code-limite",
+  "signals": "Dans beaucoup d'entreprises équipées de Microsoft 365, des processus entiers reposent sur des listes SharePoint reliées par des flux Power Automate : demandes d'achat, suivi de dossiers, validations, inventaires. Ces solutions démarrent vite, mais atteignent leurs limites quand les volumes augmentent, que les règles se compliquent ou que plusieurs listes doivent rester cohérentes entre elles, avec des droits fins par utilisateur.",
+  "problems": [
+   "Les listes ralentissent et deviennent difficiles à filtrer dès que les volumes dépassent quelques milliers d'éléments.",
+   "Les flux Power Automate échouent parfois en silence et laissent des demandes bloquées sans que personne ne soit prévenu.",
+   "Les relations entre listes et les calculs complexes restent limités, et obligent à des contournements fragiles.",
+   "Les droits fins par ligne, par rôle ou par service sont difficiles à mettre en place et à maintenir correctement."
+  ],
+  "steps": [
+   {
+    "title": "Cartographier listes et flux",
+    "text": "Inventorier les listes, leurs colonnes, leurs volumes, les flux Power Automate qui les relient et les personnes qui en dépendent, puis repérer les processus critiques et ceux qui peuvent rester tels quels."
+   },
+   {
+    "title": "Modéliser le processus métier",
+    "text": "Décrire les objets, les statuts, les règles de validation et les droits réels, pour concevoir une application qui reflète le processus plutôt qu'une juxtaposition de listes reliées."
+   },
+   {
+    "title": "Construire en gardant Microsoft 365",
+    "text": "Développer l'application avec connexion par les comptes Microsoft de l'entreprise, documents rangés dans SharePoint et notifications dans Teams ou Outlook, pour que les utilisateurs gardent leurs repères."
+   },
+   {
+    "title": "Reprendre l'historique des listes",
+    "text": "Exporter les listes et leurs pièces jointes, transformer les données vers le nouveau modèle, contrôler les volumes et les statuts, puis importer l'historique utile dans l'application."
+   },
+   {
+    "title": "Basculer et désactiver",
+    "text": "Faire coexister l'ancien et le nouveau processus quelques semaines, comparer les résultats, puis passer les listes en lecture seule et désactiver les flux devenus inutiles."
+   }
+  ],
+  "dataExtraction": "Les listes SharePoint s'exportent en fichier ou se lisent par l'API Microsoft Graph, avec leurs colonnes, leurs versions et leurs pièces jointes. Les flux Power Automate se relisent pour retrouver les règles et conditions qu'ils appliquent.",
+  "risks": [
+   "Un flux Power Automate oublié continue de tourner sur l'ancienne liste et crée des doublons après la bascule.",
+   "Les colonnes de recherche entre listes sont mal reprises et cassent les liens entre les données si elles ne sont pas vérifiées.",
+   "Changer trop vite les habitudes des utilisateurs de Microsoft 365 crée une résistance qu'une intégration soignée évite."
+  ],
+  "effortWeeks": {
+   "min": 3,
+   "max": 8
+  },
+  "relatedSolutions": [
+   "outil-automatisation-metier",
+   "application-gestion-metier",
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on rester dans l'écosystème Microsoft 365 ?",
+    "a": "Oui. L'application se connecte avec les comptes Microsoft de l'entreprise, range les documents dans SharePoint et envoie les notifications dans Teams ou Outlook, ce qui préserve les habitudes des équipes."
+   },
+   {
+    "q": "Que deviennent nos flux Power Automate ?",
+    "a": "Les flux critiques sont repris dans l'application avec un journal et des alertes. Les petits flux accessoires peuvent rester en place, avec une règle claire sur ce qui peut y vivre."
+   },
+   {
+    "q": "Peut-on récupérer l'historique des listes ?",
+    "a": "Oui. Les listes et leurs pièces jointes s'exportent ou se lisent par l'API Microsoft Graph, puis sont transformées et contrôlées avant d'être importées dans l'application."
+   }
+  ]
+ },
+ {
+  "slug": "odoo-trop-personnalise",
+  "name": "un Odoo trop personnalisé",
+  "kind": "erp-rigide",
+  "signals": "Odoo séduit par sa richesse fonctionnelle et son coût d'entrée. Mais beaucoup d'entreprises l'ont tellement adapté, à coups de modules spécifiques et de développements maison, que chaque montée de version devient un projet en soi. Les modules ne suivent plus, le prestataire facture chaque migration, et l'équipe reste bloquée sur une version ancienne, avec des fonctions métier fragiles et coûteuses à maintenir.",
+  "problems": [
+   "Chaque montée de version demande de réécrire les modules spécifiques, avec un coût et un délai difficiles à prévoir.",
+   "Les développements maison sont mal documentés et dépendent d'un prestataire ou d'un développeur difficile à remplacer.",
+   "Rester sur une version ancienne prive l'entreprise des correctifs et des nouveautés, et augmente les risques de sécurité.",
+   "Les processus métier forcés dans le modèle d'Odoo deviennent lourds pour les utilisateurs qui contournent avec des tableurs."
+  ],
+  "steps": [
+   {
+    "title": "Auditer modules et usages",
+    "text": "Lister les modules standards et spécifiques, mesurer ce qui est réellement utilisé, identifier les développements qui bloquent les montées de version et chiffrer les options possibles avec leurs risques."
+   },
+   {
+    "title": "Revenir au standard quand c'est possible",
+    "text": "Remplacer les personnalisations qui ne font que contourner le standard par la configuration native d'Odoo, pour alléger les futures montées de version et réduire la dette."
+   },
+   {
+    "title": "Sortir le spécifique d'Odoo",
+    "text": "Déplacer les processus vraiment propres au métier dans une application dédiée, connectée à Odoo par son API, plutôt que dans des modules qui cassent à chaque version."
+   },
+   {
+    "title": "Monter de version proprement",
+    "text": "Une fois Odoo allégé, réaliser la montée de version sur un environnement de test, contrôler les données et les processus, puis basculer en production avec un plan de retour."
+   },
+   {
+    "title": "Documenter et transmettre",
+    "text": "Documenter l'architecture, les échanges entre Odoo et l'application dédiée et les règles métier, pour ne plus dépendre d'une seule personne pour faire évoluer le système."
+   }
+  ],
+  "dataExtraction": "Les données d'Odoo vivent dans une base PostgreSQL et sont accessibles par son API, avec les modèles standards et ceux ajoutés par les modules spécifiques. Les champs personnalisés demandent une analyse pour comprendre leur usage réel avant toute reprise.",
+  "risks": [
+   "Des automatisations cachées dans un module spécifique cessent de fonctionner après la montée de version sans alerte visible.",
+   "Sortir trop de fonctions d'Odoo d'un coup crée des doubles saisies si les échanges entre outils ne sont pas prêts à temps.",
+   "Une montée de version sans environnement de test complet expose à des erreurs sur la facturation ou les stocks en production."
+  ],
+  "effortWeeks": {
+   "min": 4,
+   "max": 10
+  },
+  "relatedSolutions": [
+   "erp-sur-mesure",
+   "application-gestion-metier",
+   "outil-automatisation-metier"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il quitter Odoo ?",
+    "a": "Pas forcément. Souvent, il suffit de revenir au standard pour la gestion courante et de sortir le spécifique métier dans une application dédiée, connectée à Odoo par son API. Odoo redevient alors simple à faire évoluer."
+   },
+   {
+    "q": "Pourquoi nos montées de version coûtent-elles si cher ?",
+    "a": "Parce que chaque module spécifique doit être réécrit pour la nouvelle version. Moins il y a de personnalisation dans Odoo, plus les montées de version deviennent rapides et prévisibles."
+   },
+   {
+    "q": "L'application dédiée parle-t-elle avec Odoo ?",
+    "a": "Oui. Elle échange avec Odoo par son API pour les clients, les produits, les commandes ou les factures, ce qui évite toute double saisie entre les deux outils au quotidien."
+   }
+  ]
+ }
+]

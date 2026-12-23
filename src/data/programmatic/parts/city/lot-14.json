@@ -1,0 +1,246 @@
+[
+  {
+    "slug": "brive-la-gaillarde",
+    "digitalEcosystem": "Brive-la-Gaillarde ne revendique pas de label French Tech propre et son écosystème numérique reste modeste, porté par l'agglomération et quelques pépinières d'entreprises. La présence d'un site de Thales sur la commune entretient toutefois un savoir-faire en électronique et en systèmes embarqués rare pour une ville de cette taille. L'aéroport Brive Vallée de la Dordogne et l'autoroute A20 relient le bassin corrézien à Paris et à Toulouse, ce qui facilite les allers-retours d'une équipe projet venue de l'extérieur.",
+    "employers": [
+      {"name": "Centre hospitalier de Brive", "sector": "Santé"},
+      {"name": "Thales (site de Brive-la-Gaillarde)", "sector": "Électronique de défense"},
+      {"name": "Blédina (usine de Brive)", "sector": "Agroalimentaire"},
+      {"name": "Ville de Brive-la-Gaillarde", "sector": "Administration locale"}
+    ],
+    "fabric": "Principale ville de Corrèze sans en être la préfecture, Brive concentre le commerce, les services et une part importante de l'emploi industriel du département. Le tissu mêle une usine agroalimentaire de premier plan, un site d'électronique de défense et une multitude de PME de négoce, de transport et d'artisanat tournées vers le bassin rural environnant. Les entreprises y sont souvent familiales, avec des systèmes d'information hérités et des besoins de numérisation concrets plutôt qu'expérimentaux.",
+    "talentPool": "La formation supérieure locale repose sur un site de l'IUT rattaché à l'Université de Limoges et sur des sections de BTS. Les profils de développeurs expérimentés sont rares sur place : les entreprises recrutent souvent à Limoges, à Toulouse ou en télétravail.",
+    "industries": [
+      {
+        "industry": "agroalimentaire",
+        "strength": "moyenne",
+        "hook": "Entre l'usine Blédina de nutrition infantile et la Distillerie Denoix, célèbre pour sa moutarde violette, Brive réunit production de masse très normée et fabrication artisanale. Les deux imposent traçabilité des lots, gestion des recettes et suivi qualité, que les outils génériques couvrent mal.",
+        "entities": ["Blédina", "Distillerie Denoix"]
+      }
+    ],
+    "costFactor": 0.9,
+    "collaboration": "Pour une entreprise briviste, Trinity Studio pilote le projet à distance depuis Paris, avec démonstrations en visio toutes les deux semaines, et se rend en Corrèze pour le cadrage initial et la recette utilisateur sur site.",
+    "verified": false
+  },
+  {
+    "slug": "angouleme",
+    "digitalEcosystem": "Angoulême s'est construit une spécialité nationale dans l'image : bande dessinée, animation et jeu vidéo. Le Pôle Image Magelis fédère studios et écoles, l'Enjmin (École nationale du jeu et des médias interactifs numériques, rattachée au Cnam) forme aux métiers du jeu, et l'EMCA prépare au cinéma d'animation. Ce voisinage de graphistes, de développeurs de moteurs et de producteurs crée une culture du pipeline de production et de la gestion d'assets, que l'on retrouve rarement hors des grandes métropoles.",
+    "employers": [
+      {"name": "Centre hospitalier d'Angoulême", "sector": "Santé"},
+      {"name": "Leroy-Somer (groupe Nidec)", "sector": "Industrie électromécanique"},
+      {"name": "Préfecture de la Charente", "sector": "Administration d'État"},
+      {"name": "Cité de la bande dessinée", "sector": "Culture et patrimoine"}
+    ],
+    "fabric": "Préfecture de la Charente, Angoulême associe une tradition industrielle en électromécanique, dont Leroy-Somer est le symbole historique, à une filière de l'image qui attire studios d'animation et éditeurs. Autour, un tissu de PME industrielles, de sous-traitants et de services aux entreprises vit à proximité du vignoble de Cognac. La ligne à grande vitesse vers Bordeaux et Paris a rapproché le territoire des donneurs d'ordres des deux métropoles.",
+    "talentPool": "L'Enjmin, l'EMCA et l'École européenne supérieure de l'image forment des profils rares en jeu vidéo, animation et création numérique. L'IUT d'Angoulême, rattaché à l'Université de Poitiers, complète le vivier avec des techniciens en informatique et en gestion.",
+    "industries": [
+      {
+        "industry": "media-edition",
+        "strength": "forte",
+        "hook": "Le Festival international de la bande dessinée, la Cité de la BD et les écoles d'animation font d'Angoulême un centre de l'édition graphique. Studios et éditeurs y gèrent droits d'auteur, versions de planches et plannings de fabrication que les outils comptables ne savent pas suivre.",
+        "entities": ["Festival international de la bande dessinée", "Cité internationale de la bande dessinée et de l'image", "Pôle Image Magelis", "Enjmin"]
+      }
+    ],
+    "costFactor": 0.93,
+    "collaboration": "Les équipes angoumoisines travaillent avec Trinity Studio à distance ; un consultant fait le trajet en TGV depuis Paris pour les ateliers de conception et la mise en production, le reste passant par des points hebdomadaires.",
+    "verified": false
+  },
+  {
+    "slug": "agen",
+    "digitalEcosystem": "Agen dispose de l'Agropole, technopôle dédié à l'agroalimentaire situé à Estillac aux portes de la ville, qui héberge entreprises, centres techniques et incubation autour de la transformation alimentaire. Aucun label French Tech local n'est à signaler avec certitude ; l'animation numérique passe surtout par l'agglomération et les chambres consulaires. La position sur l'axe Bordeaux-Toulouse permet aux entreprises agenaises de mobiliser des prestataires des deux métropoles sans dépendre d'une offre technologique locale très dense.",
+    "employers": [
+      {"name": "Centre hospitalier Agen-Nérac", "sector": "Santé"},
+      {"name": "UPSA", "sector": "Industrie pharmaceutique"},
+      {"name": "École nationale d'administration pénitentiaire (ENAP)", "sector": "Formation publique"},
+      {"name": "Préfecture de Lot-et-Garonne", "sector": "Administration d'État"}
+    ],
+    "fabric": "Préfecture de Lot-et-Garonne, Agen vit d'une économie agricole et agroalimentaire marquée par le pruneau, les fruits et les légumes du Sud-Ouest, complétée par un site pharmaceutique historique, UPSA. Les services publics pèsent lourd, notamment avec l'ENAP qui forme les personnels pénitentiaires. Les PME locales sont souvent des coopératives, des conditionneurs ou des négociants, avec de fortes saisonnalités de production et d'expédition.",
+    "talentPool": "Le campus agenais accueille des formations rattachées à l'Université de Bordeaux, des BTS et l'ENAP pour les métiers pénitentiaires. Les compétences en développement d’applications web restent limitées sur place ; le vivier toulousain et bordelais est à environ une heure.",
+    "industries": [
+      {
+        "industry": "agroalimentaire",
+        "strength": "forte",
+        "hook": "Le pruneau d'Agen, sous indication géographique protégée, structure une filière de séchage, de calibrage et de conditionnement adossée à l'Agropole. Les transformateurs doivent concilier campagnes de récolte courtes, traçabilité par lot de producteur et exigences des cahiers des charges de la grande distribution.",
+        "entities": ["Pruneau d'Agen (IGP)", "Agropole"]
+      }
+    ],
+    "costFactor": 0.92,
+    "collaboration": "Avec une PME agenaise, Trinity Studio organise le cadrage lors d'une visite sur site, idéalement hors pic de récolte, puis conduit les développements à distance avec des livraisons régulières testées par les opérateurs.",
+    "verified": false
+  },
+  {
+    "slug": "toulouse",
+    "digitalEcosystem": "Toulouse porte le label French Tech Toulouse et accueille le pôle de compétitivité Aerospace Valley, partagé avec la Nouvelle-Aquitaine. Le campus de l'Oncopole réunit recherche et industrie de santé, tandis que le Centre spatial de Toulouse du CNES structure la filière spatiale. Les grandes écoles d'ingénieurs (ISAE-SUPAERO, ENAC, INSA, ENSEEIHT) nourrissent un écosystème d’outil embarqué, de systèmes critiques et de traitement de données satellitaires, avec de nombreuses start-up issues de ces laboratoires.",
+    "employers": [
+      {"name": "Airbus", "sector": "Aéronautique"},
+      {"name": "CHU de Toulouse", "sector": "Santé"},
+      {"name": "CNES – Centre spatial de Toulouse", "sector": "Spatial"},
+      {"name": "Thales Alenia Space", "sector": "Spatial"},
+      {"name": "Université Toulouse III – Paul Sabatier", "sector": "Enseignement supérieur et recherche"},
+      {"name": "Météo-France", "sector": "Météorologie"}
+    ],
+    "fabric": "Préfecture de la région Occitanie, Toulouse est dominée par l'aéronautique et le spatial : Airbus a son siège à Blagnac et entraîne des centaines de sous-traitants de rang 1 et 2 en usinage, câblage, ingénierie et essais. S'y ajoutent la santé autour de l'Oncopole, l'automobile embarquée et un secteur des services numériques très développé. Les PME du territoire sont souvent soumises aux exigences qualité de donneurs d'ordres aéronautiques.",
+    "talentPool": "ISAE-SUPAERO, l'ENAC, l'INSA Toulouse et Toulouse INP-ENSEEIHT forment chaque année des ingénieurs en informatique, systèmes et aéronautique. L'Université Toulouse III et la Toulouse School of Economics complètent un vivier dense, mais très sollicité par les grands industriels.",
+    "industries": [
+      {
+        "industry": "industrie-manufacturing",
+        "strength": "forte",
+        "hook": "Autour d'Airbus, d'ATR et de Latécoère, des centaines de sous-traitants produisent sous référentiel EN 9100. Leurs outils métier doivent gérer la configuration des pièces, les dossiers de fabrication, la traçabilité par numéro de série et les non-conformités exigées par les donneurs d'ordres.",
+        "entities": ["Airbus", "ATR", "Latécoère", "Aerospace Valley"]
+      },
+      {
+        "industry": "pharma-biotech",
+        "strength": "moyenne",
+        "hook": "L'Oncopole rassemble l'IUCT-Oncopole, Pierre Fabre et Evotec sur un même campus consacré au cancer. Ces acteurs manipulent essais, échantillons et données de recherche où l'intégrité des enregistrements et l'audit des accès priment sur la rapidité de développement.",
+        "entities": ["Oncopole", "Pierre Fabre", "Evotec", "IUCT-Oncopole"]
+      },
+      {
+        "industry": "sante-cliniques",
+        "strength": "moyenne",
+        "hook": "Le CHU de Toulouse, parmi les plus grands de France, et l'IUCT-Oncopole irriguent un réseau de cliniques et de laboratoires. Les outils de coordination de parcours y doivent s'interfacer avec le dossier patient et respecter l'hébergement de données de santé.",
+        "entities": ["CHU de Toulouse", "IUCT-Oncopole"]
+      }
+    ],
+    "costFactor": 1.03,
+    "collaboration": "À Toulouse, Trinity Studio intervient à distance depuis Paris et se déplace pour les ateliers d'expression de besoin et les revues de conception ; les rituels agiles se tiennent en visio, adaptés aux contraintes de sécurité des sous-traitants.",
+    "verified": false
+  },
+  {
+    "slug": "montpellier",
+    "digitalEcosystem": "Montpellier est le siège de la French Tech Méditerranée et de son incubateur BIC de Montpellier Méditerranée Métropole, régulièrement cité parmi les plus actifs d'Europe. Le studio Ubisoft Montpellier ancre une communauté du jeu vidéo, tandis qu'Agropolis International fédère les instituts de recherche agronomique (Cirad, INRAE, Institut Agro). La densité d'étudiants et de chercheurs alimente des start-up en e-santé, en agritech et en outil, souvent issues des laboratoires de l'Université de Montpellier.",
+    "employers": [
+      {"name": "CHU de Montpellier", "sector": "Santé"},
+      {"name": "Université de Montpellier", "sector": "Enseignement supérieur et recherche"},
+      {"name": "Sanofi (site de recherche de Montpellier)", "sector": "Pharmaceutique"},
+      {"name": "Dell Technologies (site de Montpellier)", "sector": "Informatique"},
+      {"name": "Préfecture de l'Hérault", "sector": "Administration d'État"}
+    ],
+    "fabric": "Préfecture de l'Hérault et métropole à forte croissance démographique, Montpellier a une économie tertiaire dominée par la santé, la recherche, l'enseignement et les services numériques, avec peu de grande industrie. Le tissu compte beaucoup de jeunes entreprises et de TPE, un secteur public important et des activités liées à la recherche agronomique internationale. Les ETI y sont moins nombreuses qu'à Toulouse, ce qui oriente les projets vers des structures agiles et des budgets maîtrisés.",
+    "talentPool": "L'Université de Montpellier, Polytech Montpellier, l'Institut Agro Montpellier et l'École nationale supérieure de chimie de Montpellier forment ingénieurs et scientifiques. Le vivier de développeurs est abondant, soutenu par l'attractivité de la ville auprès des jeunes diplômés.",
+    "industries": [
+      {
+        "industry": "sante-cliniques",
+        "strength": "forte",
+        "hook": "Le CHU de Montpellier, l'Institut régional du cancer de Montpellier et une faculté de médecine historique font de la santé un pilier local. Les porteurs de projets e-santé y conçoivent des outils qui doivent passer par l'hébergement certifié HDS et l'interopérabilité avec les systèmes hospitaliers.",
+        "entities": ["CHU de Montpellier", "Institut régional du cancer de Montpellier (ICM)", "Faculté de médecine de Montpellier"]
+      },
+      {
+        "industry": "agroalimentaire",
+        "strength": "moyenne",
+        "hook": "Agropolis International, le Cirad, INRAE et l'Institut Agro concentrent à Montpellier une recherche agronomique de rang mondial. Les entreprises agritech qui en émergent traitent des données d'essais au champ, de parcelles et de capteurs, nécessitant des modèles de données propres à l'agronomie.",
+        "entities": ["Agropolis International", "Cirad", "INRAE", "Institut Agro Montpellier"]
+      }
+    ],
+    "costFactor": 1.01,
+    "collaboration": "Pour les structures montpelliéraines, Trinity Studio combine travail à distance et venues ponctuelles pour les ateliers utilisateurs ; les start-up issues du BIC apprécient souvent un rythme de livraison hebdomadaire suivi en visio.",
+    "verified": false
+  },
+  {
+    "slug": "nimes",
+    "digitalEcosystem": "Nîmes ne dispose pas de technopôle numérique de grande envergure, mais la proximité de Montpellier, à moins d'une heure, lui donne accès à la dynamique French Tech Méditerranée. L'Université de Nîmes et l'IUT de Nîmes fournissent des formations en informatique, en design et en gestion. La base d'avions de la Sécurité civile installée à Nîmes-Garons apporte une activité aéronautique et de maintenance, rare pour une ville de cette taille, avec des besoins logistiques et documentaires spécifiques.",
+    "employers": [
+      {"name": "CHU de Nîmes", "sector": "Santé"},
+      {"name": "Université de Nîmes", "sector": "Enseignement supérieur"},
+      {"name": "Préfecture du Gard", "sector": "Administration d'État"},
+      {"name": "Base d'avions de la Sécurité civile (Nîmes-Garons)", "sector": "Sécurité civile"}
+    ],
+    "fabric": "Préfecture du Gard, Nîmes a une économie largement tertiaire : administrations, santé autour du CHU, commerce et tourisme patrimonial. L'industrie est plus présente dans le reste du département, notamment dans le bassin d'Alès et la Vallée du Rhône. Les PME nîmoises sont surtout des entreprises de services, de BTP et de distribution, dont les besoins applicatifs portent sur la planification des interventions et la relation client.",
+    "talentPool": "L'Université de Nîmes, l'IUT de Nîmes rattaché à l'Université de Montpellier et, à 45 kilomètres, IMT Mines Alès constituent le vivier local. Les profils seniors en développement se recrutent souvent vers Montpellier.",
+    "industries": [
+      {
+        "industry": "hotellerie-tourisme",
+        "strength": "moyenne",
+        "hook": "Les Arènes, la Maison Carrée, inscrite au patrimoine mondial de l'UNESCO, et le Musée de la Romanité attirent un tourisme patrimonial marqué par les Férias. Billetterie, gestion des flux de visiteurs et pics d'affluence saisonniers dictent les besoins des exploitants.",
+        "entities": ["Arènes de Nîmes", "Maison Carrée", "Musée de la Romanité"]
+      }
+    ],
+    "costFactor": 0.95,
+    "collaboration": "Trinity Studio suit les projets nîmois à distance, avec un déplacement au lancement pour observer les processus sur le terrain, puis des démonstrations mensuelles en présentiel ou en visio selon la préférence de l'équipe.",
+    "verified": false
+  },
+  {
+    "slug": "perpignan",
+    "digitalEcosystem": "L'écosystème numérique de Perpignan s'organise autour de l'Université de Perpignan Via Domitia, de pépinières d'entreprises et d'une coopération transfrontalière avec la Catalogne espagnole. Sans label French Tech identifié, la ville tire sa spécificité de la logistique internationale : les flux de fruits et légumes venus d'Espagne y créent une demande en outils de suivi des arrivages, de facturation transfrontalière et de conformité douanière et sanitaire.",
+    "employers": [
+      {"name": "Centre hospitalier de Perpignan", "sector": "Santé"},
+      {"name": "Université de Perpignan Via Domitia", "sector": "Enseignement supérieur et recherche"},
+      {"name": "Préfecture des Pyrénées-Orientales", "sector": "Administration d'État"},
+      {"name": "Saint-Charles International", "sector": "Logistique et négoce de fruits et légumes"}
+    ],
+    "fabric": "Préfecture des Pyrénées-Orientales, Perpignan est la porte d'entrée routière des marchandises venues de la péninsule ibérique par l'A9. Le tissu est dominé par le négoce et la logistique de fruits et légumes, le commerce, le tourisme du littoral voisin et les services publics. Beaucoup d'entreprises sont des PME de transport, de mûrissage et de conditionnement travaillant avec des partenaires espagnols, donc en contexte bilingue.",
+    "talentPool": "L'Université de Perpignan Via Domitia, avec son IUT, forme en informatique, en énergie solaire et en gestion. Le bassin de développeurs reste restreint ; Montpellier et Barcelone sont les pôles de recrutement complémentaires.",
+    "industries": [
+      {
+        "industry": "logistique-transport",
+        "strength": "forte",
+        "hook": "Saint-Charles International, plateforme de réception des fruits et légumes venus d'Espagne, réunit transporteurs, importateurs et murisseries. Un outil métier doit y gérer créneaux de quai, lots périssables, températures, litiges qualité et facturation d'un négoce transfrontalier.",
+        "entities": ["Saint-Charles International", "Autoroute A9", "Frontière du Perthus"]
+      }
+    ],
+    "costFactor": 0.94,
+    "collaboration": "Les entreprises perpignanaises échangent avec Trinity Studio en visio et partagent leurs documents en ligne ; l'équipe descend sur site pour cartographier les flux de quai et lors de la bascule, souvent en dehors de la haute saison.",
+    "verified": false
+  },
+  {
+    "slug": "beziers",
+    "digitalEcosystem": "Béziers a un écosystème numérique limité, porté par l'agglomération Béziers Méditerranée et par l'IUT de Béziers, rattaché à l'Université de Montpellier. La ville n'affiche pas de label French Tech propre, mais elle bénéficie de sa position sur l'A9 et l'A75, entre Montpellier et Perpignan, ce qui permet aux entreprises biterroises de recourir à des compétences numériques régionales sans devoir les trouver sur place.",
+    "employers": [
+      {"name": "Centre hospitalier de Béziers", "sector": "Santé"},
+      {"name": "Sous-préfecture de Béziers", "sector": "Administration d'État"},
+      {"name": "Ville de Béziers", "sector": "Administration locale"},
+      {"name": "IUT de Béziers (Université de Montpellier)", "sector": "Enseignement supérieur"}
+    ],
+    "fabric": "Sous-préfecture de l'Hérault, Béziers est historiquement liée au commerce du vin du Biterrois, dont la ville a été une capitale au XIXe siècle. L'économie actuelle repose sur les services, le commerce, la santé, la construction et le tourisme, avec un tissu de TPE et de petites PME. Les caves coopératives et négociants des environs restent des acteurs économiques notables du territoire.",
+    "talentPool": "L'IUT de Béziers forme des techniciens en réseaux, en informatique et en gestion. Pour des profils d'ingénieurs outil, les entreprises se tournent vers l'Université de Montpellier et ses écoles, à environ une heure de route.",
+    "industries": [
+      {
+        "industry": "hotellerie-tourisme",
+        "strength": "moyenne",
+        "hook": "Le Canal du Midi, avec les neuf écluses de Fonseranes, et la cathédrale Saint-Nazaire attirent plaisanciers et visiteurs vers Béziers. Loueurs de bateaux et hébergeurs gèrent réservations, disponibilités de flotte et pics estivaux, souvent avec des outils disparates.",
+        "entities": ["Canal du Midi", "Écluses de Fonseranes", "Cathédrale Saint-Nazaire de Béziers"]
+      }
+    ],
+    "costFactor": 0.91,
+    "collaboration": "Une entreprise de Béziers travaille avec Trinity Studio sur un mode majoritairement distant : cadrage lors d'une journée sur place, puis sprints courts présentés en visio, avec un retour en présentiel pour la formation des utilisateurs.",
+    "verified": false
+  },
+  {
+    "slug": "montauban",
+    "digitalEcosystem": "Montauban ne possède pas de technopôle numérique identifié ni de label French Tech propre ; son atout est la proximité de Toulouse, à une cinquantaine de kilomètres par l'A62 et l'A20. Les entreprises montalbanaises profitent ainsi indirectement de l'écosystème toulousain, de ses écoles d'ingénieurs et de ses prestataires. Localement, l'accompagnement numérique passe surtout par l'agglomération, la CCI de Tarn-et-Garonne et les pépinières d'entreprises.",
+    "employers": [
+      {"name": "Centre hospitalier de Montauban", "sector": "Santé"},
+      {"name": "Préfecture de Tarn-et-Garonne", "sector": "Administration d'État"},
+      {"name": "17e régiment du génie parachutiste", "sector": "Défense"},
+      {"name": "Ville de Montauban", "sector": "Administration locale"}
+    ],
+    "fabric": "Préfecture de Tarn-et-Garonne, Montauban combine fonctions administratives, présence militaire et une économie tournée vers l'agriculture du département, notamment l'arboriculture fruitière. Sa situation au croisement de l'A20 et de l'A62 favorise la logistique et l'implantation d'activités desserrées de l'aire toulousaine. Le tissu se compose surtout de PME de commerce, de BTP, de transport et de transformation agricole.",
+    "talentPool": "Montauban propose des formations de BTS et quelques antennes universitaires rattachées à Toulouse. Le vivier technique se trouve principalement dans la métropole toulousaine voisine, accessible en train ou en voiture pour les salariés pendulaires.",
+    "industries": [],
+    "costFactor": 0.92,
+    "collaboration": "Trinity Studio suit ses clients montalbanais à distance et combine, quand c'est utile, une visite à Montauban avec des rendez-vous toulousains ; les ateliers de conception et la recette se tiennent sur site, le reste en visio.",
+    "verified": false
+  },
+  {
+    "slug": "narbonne",
+    "digitalEcosystem": "Narbonne ne revendique pas de label French Tech ni de technopôle numérique d'envergure ; l'animation économique passe par l'agglomération du Grand Narbonne et ses pépinières. Le territoire se distingue plutôt par les énergies renouvelables et la transition énergétique, avec des projets éoliens et le développement du port de Port-La Nouvelle, qui génèrent des besoins en suivi d'actifs, en maintenance et en données de production.",
+    "employers": [
+      {"name": "Centre hospitalier de Narbonne", "sector": "Santé"},
+      {"name": "Orano Malvési", "sector": "Industrie nucléaire"},
+      {"name": "Sous-préfecture de Narbonne", "sector": "Administration d'État"},
+      {"name": "Musée Narbo Via", "sector": "Culture et patrimoine"}
+    ],
+    "fabric": "Sous-préfecture de l'Aude, Narbonne associe viticulture, tourisme du littoral de Gruissan à Narbonne-Plage, et quelques activités industrielles dont le site d'Orano Malvési, qui transforme le concentré d'uranium. Les énergies renouvelables, éolien terrestre et projets en mer au large du golfe du Lion, prennent une place croissante. Les PME locales sont surtout commerciales, viticoles et touristiques, avec une forte saisonnalité estivale.",
+    "talentPool": "Le territoire compte des formations de BTS et des antennes universitaires ; les principaux viviers d'ingénieurs et de développeurs se trouvent à Montpellier, Perpignan et Toulouse, que Narbonne relie par l'A9 et l'A61.",
+    "industries": [
+      {
+        "industry": "energie-environnement",
+        "strength": "moyenne",
+        "hook": "Entre le site nucléaire d'Orano Malvési et le port de Port-La Nouvelle, aménagé pour accueillir l'éolien en mer flottant, le Narbonnais concentre des activités énergétiques très réglementées. Suivi des équipements, traçabilité des interventions et reporting environnemental y structurent les besoins applicatifs.",
+        "entities": ["Orano Malvési", "Port de Port-La Nouvelle"]
+      }
+    ],
+    "costFactor": 0.9,
+    "collaboration": "Pour un projet narbonnais, Trinity Studio fixe dès le départ un calendrier de visites sur site, pour l'analyse initiale puis la mise en service, et assure entre-temps le développement à distance avec un interlocuteur unique côté client.",
+    "verified": false
+  }
+]

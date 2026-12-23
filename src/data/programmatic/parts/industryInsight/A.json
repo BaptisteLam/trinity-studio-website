@@ -1,0 +1,249 @@
+[
+{
+"slug": "industrie-manufacturing",
+"landscape": "Dans une PMI, l'ordre de fabrication naît souvent dans un ERP (Sage X3, Divalto, Silog, Clipper, SAP Business One ou Microsoft Dynamics 365 Business Central) puis vit sa vraie vie sur papier au pied de la machine. Déclarations de production, arrêts et non-conformités remontent dans des fichiers Excel ressaisis en fin de poste, et la GPAO installée il y a quinze ans ne dialogue ni avec les automates ni avec la CAO (SolidWorks, TopSolid). Contraintes propres : réseau atelier isolé du bureautique, postes partagés utilisés en gants, nomenclatures multiniveaux et traçabilité lot par lot exigée par les donneurs d'ordres automobiles ou aéronautiques.",
+"buyingProcess": "Le dirigeant, souvent propriétaire, tranche ; le directeur industriel ou le responsable méthodes porte le besoin, le DAF vérifie le retour sur investissement et, en ETI, une DSI de deux à cinq personnes impose ses contraintes réseau. Compter trois à neuf mois entre le premier constat et la commande, démonstration en atelier comprise. L'intégrateur ERP historique pèse lourd : il est consulté, parfois juge et partie, sur tout module qui touche aux ordres de fabrication.",
+"budgetContext": "Estimations 2026 : une PMI de 20 à 50 salariés consacre généralement 15 à 60 k€ à un chantier applicatif ciblé (suivi d'atelier, traçabilité, portail fournisseurs). Entre 50 et 250 salariés, 40 à 150 k€ par an toutes briques confondues, hors ERP, est un ordre de grandeur courant. Au-delà, un projet MES ou un changement d'ERP dépasse facilement 300 k€.",
+"regulation": [
+"Norme ISO 9001:2015 : maîtrise documentaire, enregistrements qualité et traitement des non-conformités, souvent exigés contractuellement par les clients.",
+"Règlement (UE) 2023/1230 sur les machines, qui remplace la directive 2006/42/CE à partir de janvier 2027 et intègre la cybersécurité des commandes.",
+"IATF 16949 pour les sous-traitants automobiles et EN 9100 pour l'aéronautique : traçabilité renforcée par lot et par numéro de série.",
+"Règlement REACH (CE) n° 1907/2006 : suivi des substances contenues dans les articles et réponses aux demandes d'information des clients.",
+"Directive NIS 2 (UE) 2022/2555 : certains fabricants entrent dans son périmètre, transposition française selon le calendrier connu."
+],
+"triggers2026": [
+"Facture électronique selon le calendrier connu : réception obligatoire au 1er septembre 2026 pour toutes les entreprises, ce qui oblige à relier la plateforme agréée au rapprochement commande-réception.",
+"Émission obligatoire au 1er septembre 2026 pour les ETI industrielles, au 1er septembre 2027 pour les PMI : le flux de facturation sortant de l'ERP doit être revu.",
+"Préparation du règlement machines applicable en janvier 2027 : les constructeurs d'équipements documentent la cybersécurité et les mises à jour applicatives de leurs commandes.",
+"Questionnaires carbone des donneurs d'ordres : collecte des consommations d'énergie par ligne et par lot pour chiffrer l'empreinte des pièces livrées."
+],
+"buyingMistakes": [
+"Choisir un outil de suivi de production sur démonstration au bureau, sans test avec un opérateur en poste, gants aux mains et écran partagé.",
+"Dupliquer nomenclatures et gammes hors de l'ERP au lieu de les lire, ce qui crée deux vérités dès la première modification d'article.",
+"Lancer un MES complet sur toutes les lignes d'un coup, quand une ligne pilote aurait validé la saisie des arrêts et le calcul du TRS."
+],
+"questions": [
+{"q": "Faut-il changer d'ERP pour suivre la production en temps réel ?", "a": "Non, dans la plupart des PMI. Un module de suivi d'atelier connecté à l'ERP existant (Sage X3, Divalto, Silog…) peut lire les ordres de fabrication et restituer déclarations de production, temps et rebuts. Changer d'ERP se justifie plutôt quand les nomenclatures ou le calcul des besoins sont eux-mêmes défaillants ; sinon, un connecteur estimé entre 15 et 40 k€ coûte bien moins qu'une migration."},
+{"q": "Comment calculer le TRS d'une ligne sans MES ?", "a": "Le TRS (taux de rendement synthétique) multiplie trois taux : disponibilité (temps de fonctionnement sur temps requis), performance (cadence réelle sur cadence nominale) et qualité (pièces bonnes sur pièces produites). Sans MES, une tablette par poste où l'opérateur déclare arrêts et rebuts suffit à produire un TRS fiable, à condition de fixer une liste fermée de 10 à 15 causes d'arrêt."},
+{"q": "Combien coûte un outil de traçabilité des lots pour une PMI ?", "a": "Un outil de traçabilité des lots sur-mesure pour une PMI se situe, en estimation 2026, entre 25 et 60 k€ selon le nombre d'étapes tracées et les interfaces (ERP, étiqueteuses, balances). Le critère décisif est la traçabilité ascendante et descendante : retrouver en moins de quinze minutes tous les produits finis contenant un lot de matière, ce qu'exige une procédure de rappel crédible."},
+{"q": "Peut-on connecter des automates anciens à un outil web ?", "a": "Oui, dans la plupart des cas. Les automates récents exposent OPC UA ou Modbus TCP ; les plus anciens se lisent via une passerelle industrielle ou un comptage d'impulsions sur une entrée tout-ou-rien. Le point de vigilance est la séparation réseau : la passerelle pousse les données vers l’outil sans ouvrir l'atelier sur Internet, conformément aux recommandations de l'ANSSI."},
+{"q": "Quels écrans prévoir pour les opérateurs en atelier ?", "a": "Les opérateurs en atelier ont besoin d'écrans à trois ou quatre actions : démarrer un OF, déclarer une quantité, signaler un arrêt, appeler la qualité. Des boutons d'au moins 15 mm, un contraste élevé, un fonctionnement avec gants et l'identification par badge ou code-barres évitent la ressaisie. Un écran pensé pour le bureau d'études échoue presque toujours au pied de la presse."}
+]
+},
+{
+"slug": "logistique-transport",
+"landscape": "Un transporteur routier de taille moyenne combine souvent un TMS d'exploitation (Dashdoc chez les plus récents, progiciels installés de longue date ailleurs), une télématique de type Webfleet pour la géolocalisation et les données du chronotachygraphe, et un outil de paie qui digère mal les heures de conduite. Côté entrepôt, le WMS (Reflex de Hardis, Generix ou un développement maison) tourne parfois encore sur AS400. Dettes typiques : plannings de tournées sur Excel, prises de rendez-vous par téléphone, lettres de voiture papier scannées en fin de mois et EDI chargeurs maintenu par un seul prestataire.",
+"buyingProcess": "Le directeur d'exploitation porte le projet parce qu'il vit les appels d'affréteurs et les litiges ; le dirigeant, souvent fondateur ou héritier, signe. Le DAF intervient dès qu'on touche au coût au kilomètre ou à la facturation. Les cycles sont courts, deux à quatre mois, mais les mises en production évitent les pics de rentrée et de fin d'année. Un grand chargeur peut imposer un format EDI ou un portail de suivi comme condition de renouvellement.",
+"budgetContext": "Estimations 2026 : un transporteur de 20 à 50 conducteurs mobilise en général 15 à 50 k€ pour un outil ciblé (planification, portail chargeurs, preuve de livraison). Un logisticien multisite de 100 à 250 salariés investit plutôt 50 à 150 k€ par an, abonnements TMS et WMS compris. Les connecteurs EDI et télématiques représentent souvent 20 à 30 % du budget.",
+"regulation": [
+"Règlement (CE) n° 561/2006 sur les temps de conduite et de repos, contrôlés via le chronotachygraphe régi par le règlement (UE) n° 165/2014.",
+"Loi d'orientation des transports intérieurs (LOTI) de 1982 et Code des transports : inscription au registre, capacité professionnelle, mentions de la lettre de voiture.",
+"Règlement (UE) 2020/1056 dit eFTI : acceptation par les autorités des informations de fret électroniques, application progressive selon le calendrier connu.",
+"Code des douanes de l'Union, règlement (UE) n° 952/2013 : statut douanier des marchandises et traçabilité des entrepôts sous régime suspensif.",
+"RGPD appliqué à la géolocalisation des conducteurs : finalité déclarée, information préalable et désactivation possible hors temps de travail, selon la CNIL."
+],
+"triggers2026": [
+"Facture électronique selon le calendrier connu : réception obligatoire dès le 1er septembre 2026, qui impose de rapprocher automatiquement les factures d'affrétés avec les ordres de transport.",
+"Émission obligatoire au 1er septembre 2026 pour les ETI de transport, au 1er septembre 2027 pour les PME : surcharges gazole et frais annexes doivent sortir du tableur.",
+"Montée en charge de l'eFTI selon le calendrier connu : les exploitants préparent la lettre de voiture électronique et le partage des données de fret avec les autorités.",
+"Transition des flottes vers l'électrique ou le bioGNV : planification des tournées sous contrainte d'autonomie et de créneaux de recharge au dépôt."
+],
+"buyingMistakes": [
+"Acheter un optimiseur de tournées sans nettoyer adresses et créneaux clients : l'algorithme produit des tournées que les exploitants refont à la main.",
+"Choisir un TMS sans vérifier qu'il exporte la facturation par lane, surcharge gazole comprise, vers la comptabilité.",
+"Négliger l'application conducteur : écran illisible en cabine, preuve de livraison sans mode hors ligne, photos de réserves qui ne remontent jamais."
+],
+"questions": [
+{"q": "Un TMS du marché suffit-il pour un transporteur de 30 camions ?", "a": "Pour un transporteur de 30 camions en lots complets ou en messagerie standard, un TMS du marché comme Dashdoc couvre généralement l'essentiel : ordres de transport, affectation, lettre de voiture électronique, facturation. Le sur-mesure devient pertinent pour une activité atypique (convoi exceptionnel, citerne, frigorifique avec relevés de température) ou pour un portail chargeur que le TMS ne sait pas personnaliser."},
+{"q": "Comment mesurer l'OTIF de manière fiable ?", "a": "L'OTIF (On Time In Full) compare pour chaque livraison le créneau promis et l'heure réelle, puis la quantité commandée et la quantité livrée sans réserve. La fiabilité dépend de l'horodatage : il doit venir de l'application conducteur ou de la télématique, jamais d'une saisie au bureau le lendemain. Mieux vaut viser d'abord 95 % mesuré honnêtement que 99 % déclaratif."},
+{"q": "Peut-on relier la télématique des camions à notre outil de planification ?", "a": "Oui. Webfleet et la plupart des boîtiers télématiques exposent une API qui fournit position, kilométrage et parfois données du chronotachygraphe. Relier cette API à l'outil de planification permet de recalculer l'heure d'arrivée estimée et d'alerter le destinataire en cas de retard. Il faut prévoir les flottes multimarques, chaque constructeur ayant son propre flux de données."},
+{"q": "Quel budget pour un portail de suivi d'expéditions destiné aux chargeurs ?", "a": "Un portail de suivi d'expéditions pour chargeurs coûte en estimation 2026 entre 20 et 45 k€ lorsqu'il s'appuie sur le TMS existant : statuts, preuves de livraison téléchargeables, réserves et exports. Le budget grimpe si chaque grand compte exige ses propres statuts ou un flux EDI dédié. Commencer par les trois chargeurs qui génèrent le plus d'appels au service client."},
+{"q": "La géolocalisation des chauffeurs est-elle légale en France ?", "a": "La géolocalisation des conducteurs est légale en France si elle poursuit une finalité légitime (sécurité, facturation, optimisation des tournées), si les salariés sont informés et le CSE consulté, et si elle ne sert pas à contrôler en continu le temps de travail quand un autre moyen existe. La CNIL recommande de permettre la désactivation pendant les pauses et hors temps de travail."}
+]
+},
+{
+"slug": "distribution-negoce",
+"landscape": "Chez un grossiste ou un négociant, l'ERP de gestion commerciale (Sage 100, Divalto, Cegid, EBP ou un Microsoft Dynamics NAV sorti du support de l'éditeur) porte articles, conditions tarifaires et encours, mais la prise de commande passe encore par le téléphone, le fax et des bons scannés que l'ADV ressaisit. Les grilles de remises par client, par famille et par palier de quantité débordent dans Excel, les catalogues partent en PDF et le stock multidépôt n'est juste qu'après l'inventaire tournant. Beaucoup de négociants en matériaux ou en fournitures industrielles tournent encore sur AS400.",
+"buyingProcess": "Le directeur commercial pousse le portail de commande, le responsable ADV en mesure l'effet sur la ressaisie et le DAF protège les encours et les conditions générales de vente. Le dirigeant, souvent actionnaire familial, décide après avoir testé l'idée auprès de deux ou trois gros clients. Compter trois à six mois. Les groupements et coopératives dont le négociant est adhérent recommandent parfois un éditeur, ce qui oriente le choix.",
+"budgetContext": "Estimations 2026 : un distributeur de 20 à 50 salariés peut viser 20 à 50 k€ pour un portail de commande B2B relié à l'ERP. Entre 50 et 250 salariés, l'enveloppe annuelle pour les outils se situe souvent entre 60 et 200 k€, ERP compris. Le poste le plus sous-estimé reste la reprise et la normalisation des conditions tarifaires clients.",
+"regulation": [
+"Article L441-9 du Code de commerce : mentions obligatoires de la facture, dont les conditions d'escompte et les pénalités de retard.",
+"Article L441-10 du Code de commerce : délais de paiement plafonnés à 60 jours date de facture ou 45 jours fin de mois.",
+"Lois EGalim pour les négociants de produits alimentaires : encadrement des négociations annuelles et des promotions, à tracer dans l'outil tarifaire.",
+"Ordonnance n° 2021-1190 sur la facturation électronique : factures structurées via plateforme agréée et e-reporting des ventes aux particuliers et à l'étranger.",
+"RGPD appliqué aux contacts acheteurs B2B : base légale de la prospection et durée de conservation des fiches contacts."
+],
+"triggers2026": [
+"Facture électronique selon le calendrier connu : réception obligatoire au 1er septembre 2026, avec rapprochement automatique des factures fournisseurs, des ristournes de fin d'année et des avoirs.",
+"Émission obligatoire au 1er septembre 2026 pour les ETI de négoce, au 1er septembre 2027 pour les PME : avoirs et factures de ristournes doivent sortir structurés.",
+"Acheteurs professionnels qui comparent chaque prix aux places de marché B2B et exigent un portail avec leur tarif net, le stock disponible et leurs réassorts.",
+"ERP anciens hébergés sur site en fin de support, qui poussent à découpler portail et moteur tarifaire avant de migrer le cœur de gestion."
+],
+"buyingMistakes": [
+"Lancer un portail B2B qui affiche un prix public alors que chaque client a ses remises : les acheteurs rappellent le commercial et le portail meurt.",
+"Afficher un stock théorique sans déduire réservations et transferts interdépôts, ce qui produit des promesses de livraison intenables.",
+"Sous-estimer la qualité de la base articles : libellés tronqués, photos absentes et unités de vente incohérentes ruinent la recherche en ligne."
+],
+"questions": [
+{"q": "Comment afficher des tarifs négociés par client sur un portail B2B ?", "a": "Un portail B2B doit calculer le prix net à la volée à partir des conditions de l'ERP : tarif de base, remise par famille, remise par client, prix nets spécifiques et paliers de quantité. Recopier ces grilles dans le portail crée deux sources de vérité. La bonne pratique consiste à interroger l'ERP ou un moteur tarifaire synchronisé au moins toutes les heures, puis à tester sur les 50 clients les plus actifs."},
+{"q": "Faut-il un PIM pour un catalogue de 20 000 références ?", "a": "Pour 20 000 références avec fiches techniques, déclinaisons et plusieurs canaux (portail, catalogue imprimé, marketplaces), un PIM ou un module d'enrichissement produit devient utile. En dessous de quelques milliers d'articles simples, enrichir directement l'ERP suffit souvent. Le déclencheur réel est le nombre de personnes qui modifient les fiches et le nombre de canaux à alimenter, pas le seul volume."},
+{"q": "Quelle part des commandes un portail B2B peut-il retirer à l'ADV ?", "a": "Un portail B2B bien alimenté absorbe surtout les commandes récurrentes et les réassorts, qui forment souvent la majorité des lignes chez un grossiste en fournitures. Un objectif réaliste la première année est de faire passer 30 à 50 % des commandes des clients actifs en ligne, l'ADV se concentrant sur les devis complexes, les litiges et les dérogations tarifaires."},
+{"q": "Comment gérer le stock sur plusieurs dépôts en temps réel ?", "a": "Un stock multidépôt fiable se calcule dépôt par dépôt en disponible vendable : physique, moins réservé, moins en préparation, plus réceptions confirmées à date. La synchronisation doit s'appuyer sur les mouvements de l'ERP ou du WMS, pas sur des exports nocturnes. Afficher au client un délai par dépôt, et ne proposer un transfert interdépôt que si la navette est réellement planifiée."},
+{"q": "Notre ERP tourne sur AS400 : peut-on quand même lancer un portail de commande ?", "a": "Oui, un portail de commande peut fonctionner avec un ERP sur AS400 (IBM i). La base DB2 est accessible par ODBC ou JDBC et les programmes RPG peuvent être exposés en services web. La méthode prudente lit tarifs et stocks en base et injecte les commandes par le programme de création existant, pour conserver les contrôles métier de l'ERP. Compter 10 à 20 jours de connecteur."}
+]
+},
+{
+"slug": "btp-construction",
+"landscape": "Une entreprise générale ou un second œuvre structuré chiffre ses affaires dans un outil de devis et métré (Batigest, EBP Bâtiment ou une solution plus récente comme Graneet ou Onaya), tient sa comptabilité ailleurs et suit chaque chantier dans un fichier Excel par affaire. Les heures des compagnons remontent sur fiches papier le vendredi, les bons de livraison de matériaux s'égarent dans les camionnettes et les situations de travaux se préparent en recopiant l'avancement. Le terrain vit sur smartphone et messageries, le bureau sur tableur : l'écart budget-réalisé n'apparaît qu'à la clôture de l'affaire.",
+"buyingProcess": "Le dirigeant, souvent issu du terrain, décide seul sous 50 salariés ; au-delà, le directeur de travaux et le responsable administratif et financier pèsent. Le déclencheur est presque toujours une affaire qui a perdu sa marge. Le cycle dure deux à six mois, mais aucun déploiement ne se fait en pleine saison de chantiers. L'expert-comptable, très écouté dans le BTP, influence fortement le choix des outils de gestion.",
+"budgetContext": "Estimations 2026 : une entreprise de 10 à 50 salariés dépense rarement plus de 10 à 30 k€ pour un outil de suivi de chantier ou de pointage. Entre 50 et 250 salariés, 40 à 120 k€ pour relier devis, heures, achats et situations devient courant. Les majors disposent de leurs propres ERP ; le sur-mesure y vise des applications terrain ciblées.",
+"regulation": [
+"Loi n° 75-1334 du 31 décembre 1975 relative à la sous-traitance : acceptation du sous-traitant, agrément des conditions de paiement, paiement direct en marché public.",
+"Loi n° 71-584 du 16 juillet 1971 : retenue de garantie plafonnée à 5 % du montant du marché, libérée un an après la réception.",
+"Article 283-2 nonies du Code général des impôts : autoliquidation de la TVA sur les travaux de construction sous-traités, à mentionner sur les factures.",
+"Obligation de vigilance, article L8222-1 du Code du travail : attestations URSSAF des sous-traitants à collecter tous les six mois.",
+"CCAG-Travaux 2021 et norme NF P 03-001 : cadre des situations mensuelles, du décompte général définitif et des réserves à la réception."
+],
+"triggers2026": [
+"Facture électronique selon le calendrier connu : réception obligatoire au 1er septembre 2026, y compris pour les factures de sous-traitants autoliquidées et les situations de travaux.",
+"Émission obligatoire au 1er septembre 2026 pour les ETI du BTP et au 1er septembre 2027 pour les PME : situations, retenues de garantie et comptes prorata à structurer.",
+"Rénovation énergétique soutenue par les aides publiques : dossiers, preuves de travaux et contrôles qualité RGE à documenter chantier par chantier.",
+"Pénurie de conducteurs de travaux, qui pousse à outiller le terrain pour qu'un même conducteur suive davantage de chantiers sans perdre le contrôle des marges."
+],
+"buyingMistakes": [
+"Imposer aux chefs d'équipe une application pensée au bureau, avec vingt champs à remplir sur un chantier sans réseau et en gants.",
+"Acheter un outil de suivi de chantier qui ignore la structure du devis : impossible ensuite de comparer budget et réalisé par lot et par ouvrage.",
+"Déployer le pointage sans l'adhésion des chefs de chantier ni règle claire sur les trajets et les paniers, ce qui déclenche un rejet immédiat."
+],
+"questions": [
+{"q": "Comment connaître la marge réelle d'un chantier en cours ?", "a": "La marge réelle d'un chantier en cours se calcule en comparant, lot par lot, le montant facturable à l'avancement et les coûts engagés : heures pointées valorisées au coût chargé, matériaux réceptionnés, sous-traitance et location de matériel. Sans pointage hebdomadaire ni rattachement des bons de livraison à l'affaire, la marge n'apparaît qu'en fin de chantier. Viser un point d'étape mensuel par affaire."},
+{"q": "Batigest ou outil sur-mesure pour gérer nos chantiers ?", "a": "Batigest, EBP Bâtiment ou Graneet couvrent bien le devis, la facturation et les situations standard d'une entreprise du bâtiment. Le sur-mesure se justifie pour un process atypique (maintenance multisite, travaux publics aux métrés complexes, préfabrication) ou pour une application terrain reliée à l’outil de devis existant. Souvent, la bonne réponse combine les deux : garder l'outil de devis, construire le suivi terrain."},
+{"q": "Une application de pointage chantier doit-elle fonctionner hors ligne ?", "a": "Oui : une application de pointage chantier doit fonctionner hors ligne, car sous-sols, zones rurales et structures en béton coupent souvent le réseau. Les saisies sont stockées sur le téléphone puis synchronisées au retour de la couverture, avec l'horodatage d'origine. Prévoir aussi la saisie par le chef d'équipe pour toute son équipe, ce qui évite d'équiper chaque compagnon."},
+{"q": "Comment automatiser les situations de travaux mensuelles ?", "a": "Les situations de travaux mensuelles s'automatisent quand l'avancement est saisi par ligne du devis, en pourcentage ou en quantité mise en œuvre. L’outil calcule alors le cumul, déduit les situations précédentes, applique retenue de garantie, révision de prix et compte prorata, puis produit le document attendu par le maître d'œuvre. Objectif réaliste : moins d'une heure par affaire au lieu de plusieurs."},
+{"q": "Quel budget pour digitaliser le suivi de chantier d'une PME du BTP ?", "a": "Pour une PME du BTP de 20 à 80 salariés, digitaliser le suivi de chantier représente en estimation 2026 entre 15 et 45 k€ en sur-mesure : application terrain (pointage, photos, bons de livraison, réserves) et tableau de bord par affaire relié à l’outil de devis. Un SaaS spécialisé coûte plutôt quelques dizaines d'euros par utilisateur et par mois, mais impose son propre modèle d'affaire."}
+]
+},
+{
+"slug": "immobilier",
+"landscape": "L'immobilier juxtapose des mondes d’outils qui communiquent peu. Les agences de transaction travaillent sur Apimo, Hektor ou Netty pour diffuser leurs annonces vers SeLoger, Leboncoin et Bien'ici ; administrateurs de biens et syndics s'appuient sur des suites de gérance et de copropriété installées de longue date, souvent peu ouvertes. Promoteurs et foncières suivent lots, réservations, appels de fonds et état locatif dans Excel. Dettes typiques : registre des mandats tenu à part, pièces justificatives LCB-FT stockées en pièces jointes d'e-mails, reporting investisseurs recomposé à la main chaque trimestre.",
+"buyingProcess": "Dans un réseau d'agences, le dirigeant ou le directeur de réseau décide, souvent sur recommandation de confrères ou d'une fédération professionnelle comme la FNAIM. Chez un administrateur de biens, le directeur de la gestion et le comptable mandant pèsent autant que la direction. Foncières et promoteurs, plus structurés, passent par un DAF et un contrôle de gestion exigeants sur le reporting. Cycle de trois à neuf mois.",
+"budgetContext": "Estimations 2026 : une agence ou un petit réseau de 10 à 30 collaborateurs consacre 15 à 40 k€ à un outil complémentaire (suivi des acquéreurs, extranet vendeurs). Un administrateur de biens ou un promoteur de 50 à 200 salariés investit plutôt 40 à 150 k€, souvent pour un portail propriétaires ou un reporting de programme. Les foncières raisonnent en coût par lot géré.",
+"regulation": [
+"Loi n° 70-9 du 2 janvier 1970 dite loi Hoguet : carte professionnelle, registre des mandats numérotés et garantie financière.",
+"Loi n° 65-557 du 10 juillet 1965 sur la copropriété, complétée par le registre national d'immatriculation des copropriétés tenu par le syndic.",
+"Article L561-2 du Code monétaire et financier : les professionnels de l'immobilier sont assujettis à la LCB-FT et doivent tracer leur vigilance client.",
+"Loi Climat et Résilience de 2021 : calendrier d'interdiction de louer les logements les moins performants au DPE, classe G depuis 2025.",
+"Dispositif éco-énergie tertiaire (décret tertiaire) : déclaration annuelle des consommations sur la plateforme OPERAT pour les bâtiments tertiaires de plus de 1 000 m²."
+],
+"triggers2026": [
+"Facture électronique selon le calendrier connu : réception obligatoire au 1er septembre 2026 pour syndics, gérants et promoteurs, qui reçoivent des volumes élevés de factures fournisseurs par immeuble.",
+"Émission obligatoire au 1er septembre 2026 pour les ETI immobilières et au 1er septembre 2027 pour les PME, notamment pour les honoraires de transaction et de gestion.",
+"Étiquette DPE devenue argument de prix : les gestionnaires croisent état locatif, classe énergétique et échéances d'interdiction de location lot par lot.",
+"Marché de la transaction resserré, qui oblige les réseaux à mieux exploiter leur fichier acquéreurs et à suivre la transformation mandat-vente par négociateur."
+],
+"buyingMistakes": [
+"Remplacer l’outil de transaction au lieu de le compléter : diffusion multiportail et registre des mandats sont rarement là où le sur-mesure apporte quelque chose.",
+"Construire un extranet propriétaires sans accès aux données comptables de gérance, ce qui le réduit à une vitrine que personne ne consulte.",
+"Oublier la conservation des pièces LCB-FT et des mandats : les durées légales imposent un archivage probant, pas un dossier partagé."
+],
+"questions": [
+{"q": "Un CRM généraliste convient-il à une agence immobilière ?", "a": "Un CRM généraliste convient mal à une agence immobilière s'il ignore les notions de mandat, de bien, de critères de recherche acquéreur et de rapprochement bien-acquéreur. Les outils de transaction comme Apimo, Hektor ou Netty intègrent déjà ces objets et la diffusion vers les portails. Un développement sur-mesure prend son sens autour d'eux : scoring des acquéreurs, pilotage du réseau, reporting par négociateur."},
+{"q": "Comment automatiser le reporting trimestriel aux investisseurs ?", "a": "Le reporting trimestriel aux investisseurs s'automatise en connectant état locatif, encaissements de la gérance, travaux engagés et valorisations à un modèle de données unique par actif. Le rapport est ensuite généré avec les indicateurs attendus : taux d'occupation financier, loyers facturés et encaissés, vacance, capex. Compter en estimation 2026 entre 25 et 60 k€ selon le nombre de sources."},
+{"q": "Le registre des mandats peut-il être tenu de façon électronique ?", "a": "Oui, le registre des mandats prévu par la loi Hoguet peut être tenu sous forme électronique, à condition de garantir la numérotation continue, l'horodatage et l'impossibilité de modifier une inscription après coup. Les outils de transaction le proposent généralement ; un outil maison doit reproduire ces garanties, par exemple par scellement ou archivage probant, sous peine de fragiliser les mandats."},
+{"q": "Que doit contenir un extranet propriétaires chez un administrateur de biens ?", "a": "Un extranet propriétaires utile affiche les comptes rendus de gérance, les loyers encaissés et impayés, les travaux en cours avec devis à valider, les documents du bail et l'aide à la déclaration des revenus fonciers. Il réduit les appels au gestionnaire si les données viennent directement de l’outil de gérance. Sans cette connexion, les documents se déposent à la main et l'extranet devient vite obsolète."},
+{"q": "Comment suivre les échéances DPE sur un parc locatif ?", "a": "Le suivi des échéances DPE d'un parc locatif rattache chaque lot à son étiquette, à la date de validité du diagnostic et au calendrier d'interdiction de location de la loi Climat et Résilience : classe G depuis 2025, F en 2028, E en 2034. Un tableau de bord signale alors les lots à traiter avant le prochain renouvellement de bail et chiffre les travaux nécessaires."}
+]
+},
+{
+"slug": "sante-cliniques",
+"landscape": "Une clinique ou un groupe de centres de santé s'appuie sur un SIH ou un dossier patient informatisé d'éditeur (Dedalus, Maincare ou Softway Medical selon les établissements), un outil de facturation relié à l'Assurance Maladie et, pour les rendez-vous, Doctolib ou une solution concurrente. Autour, les plannings de bloc et d'infirmiers vivent souvent dans Excel, certains services envoient encore les courriers par fax et les comptes rendus arrivent en PDF à ressaisir. Toute nouvelle brique doit utiliser l'identité nationale de santé (INS), la messagerie MSSanté et un hébergement certifié HDS.",
+"buyingProcess": "Le directeur d'établissement arbitre, mais rien ne se signe sans la commission médicale d'établissement, le responsable qualité et le DPO. En groupe, la DSI centrale impose ses référentiels et son hébergeur. Centres de santé et laboratoires décident plus vite ; les établissements publics passent par la commande publique, souvent via des centrales d'achat comme le Resah ou UniHA. Compter six à douze mois, validation sécurité comprise.",
+"budgetContext": "Estimations 2026 : un centre de santé ou un cabinet de groupe consacre 15 à 40 k€ à une application ciblée (pré-admission, coordination, portail patient). Une clinique de 100 à 300 salariés peut mobiliser 50 à 150 k€ sur un projet de parcours. L'hébergement HDS et l'audit de sécurité ajoutent un coût annuel récurrent à provisionner dès le devis.",
+"regulation": [
+"Article L1111-8 du Code de la santé publique : hébergement des données de santé chez un hébergeur certifié HDS, référentiel révisé en 2024.",
+"RGPD, article 9 : données de santé classées en catégorie particulière, analyse d'impact (AIPD) quasi systématique pour tout nouveau traitement.",
+"Identifiant national de santé (INS) obligatoire pour référencer les données de santé depuis le 1er janvier 2021, avec qualification de l'identité.",
+"Règlement (UE) 2017/745 relatif aux dispositifs médicaux : un outil d'aide au diagnostic ou au traitement peut devenir dispositif médical marqué CE.",
+"Directive NIS 2 (UE) 2022/2555 : les établissements de santé figurent parmi les entités concernées, transposition française selon le calendrier connu."
+],
+"triggers2026": [
+"Facture électronique selon le calendrier connu : réception obligatoire au 1er septembre 2026 pour les cliniques privées, qui rapprochent factures de fournitures médicales et commandes de pharmacie.",
+"Émission obligatoire au 1er septembre 2026 pour les groupes de santé de taille ETI et au 1er septembre 2027 pour les PME, pour leurs factures entre entreprises.",
+"Montée en puissance de Mon espace santé et du Ségur du numérique : les outils doivent alimenter le DMP et échanger via MSSanté avec les praticiens de ville.",
+"Cyberattaques répétées contre hôpitaux et cliniques : sauvegardes isolées, gestion fine des accès et journalisation deviennent des conditions d'achat de tout outil."
+],
+"buyingMistakes": [
+"Héberger un portail patient chez un fournisseur cloud sans certification HDS, puis devoir tout migrer au premier audit du DPO.",
+"Dupliquer l'identité patient dans un nouvel outil sans INS qualifiée, créant doublons et risques d'erreur d'identification au lit du patient.",
+"Concevoir sans les soignants : un écran qui ajoute trois clics par patient se fait contourner dès la première garde chargée."
+],
+"questions": [
+{"q": "Un outil de clinique doit-il obligatoirement être hébergé HDS ?", "a": "Oui, dès qu'un outil de clinique stocke des données de santé à caractère personnel pour le compte de l'établissement, l'hébergeur doit être certifié HDS en application de l'article L1111-8 du Code de la santé publique. Cela vaut pour un portail patient, une application de coordination ou un planning nominatif. Les grands clouds et plusieurs hébergeurs français proposent des offres certifiées."},
+{"q": "Peut-on connecter un outil maison à Doctolib ?", "a": "Doctolib ne publie pas d'API ouverte à tout développeur : ses intégrations passent par des partenariats avec des éditeurs d’applications métier. Un outil maison récupère donc les rendez-vous via un partenariat, un export ou l’outil de gestion de l'établissement déjà interfacé. Avant tout projet, vérifier avec l'interlocuteur Doctolib de l'établissement les flux réellement disponibles."},
+{"q": "Qu'est-ce que l'INS et pourquoi l'intégrer dans un outil ?", "a": "L'identité nationale de santé (INS) est l'identifiant unique de chaque patient, issu du NIR et associé à des traits d'identité de référence. Son usage est obligatoire depuis le 1er janvier 2021 pour référencer les données de santé échangées. L'intégrer suppose d'appeler le téléservice INSi avec un outil autorisé par le CNDA de l'Assurance Maladie et de qualifier l'identité sur pièce à l'accueil."},
+{"q": "Combien coûte un portail patient pour une clinique ?", "a": "Un portail patient de clinique (pré-admission en ligne, dépôt des pièces, consentements, documents de sortie) coûte en estimation 2026 entre 40 et 90 k€ en sur-mesure, hébergement HDS et intégration au SIH compris. L'interface avec le SIH représente souvent le tiers du budget. Prévoir aussi une analyse d'impact RGPD et un test d'intrusion avant ouverture."},
+{"q": "Comment réduire les rendez-vous non honorés en consultation ?", "a": "Les rendez-vous non honorés se réduisent par des rappels SMS à J-2 et H-24 avec lien d'annulation en un clic, la réattribution automatique du créneau libéré à une liste d'attente et, pour les examens coûteux comme l'IRM ou le bloc, une confirmation active du patient. Viser un taux de no-show inférieur à 5 % sur les consultations programmées est réaliste."}
+]
+},
+{
+"slug": "finance-assurance",
+"landscape": "Un cabinet de courtage jongle avec autant d'extranets que d'assureurs partenaires, un outil de gestion de portefeuille souvent fermé et des dossiers clients éclatés entre messagerie et Excel. Les conseillers en gestion de patrimoine utilisent fréquemment O2S de Harvest pour l'agrégation et le suivi des contrats. Chez les assureurs et mutuelles, le cœur de gestion (Guidewire, Sapiens ou un développement historique en COBOL) évolue lentement, et les projets portent sur les couches périphériques : souscription en ligne, gestion des sinistres, espace client. Partout, piste d'audit et vigilance LCB-FT imposent de tracer chaque décision.",
+"buyingProcess": "Chez un courtier ou un CGP, l'associé gérant décide avec le responsable conformité, qui vérifie la traçabilité du devoir de conseil. Chez un assureur, une mutuelle ou une fintech agréée, la DSI, le RSSI et la direction des risques valident tout prestataire ; DORA impose d'évaluer le risque lié aux prestataires TIC et d'encadrer le contrat. Compter quatre à douze mois, questionnaire de sécurité compris.",
+"budgetContext": "Estimations 2026 : un cabinet de courtage de 10 à 40 personnes finance généralement 20 à 60 k€ pour un espace client ou un outil de gestion des dossiers. Un courtier grossiste ou une mutuelle régionale investit plutôt 80 à 250 k€ par projet. Les exigences d'audit, de chiffrement et de réversibilité ajoutent souvent 15 à 25 % au budget.",
+"regulation": [
+"Règlement (UE) 2022/2554 dit DORA, applicable depuis le 17 janvier 2025 : résilience opérationnelle numérique et registre des prestataires TIC.",
+"Directive (UE) 2016/97 sur la distribution d'assurances (DDA) : devoir de conseil, recueil des exigences et besoins du client, gouvernance produit.",
+"Articles L561-1 et suivants du Code monétaire et financier : obligations LCB-FT, identification du client et déclaration de soupçon à Tracfin.",
+"Directive (UE) 2015/2366 dite DSP2 : authentification forte et accès aux comptes par API pour l'agrégation et l'initiation de paiement.",
+"Immatriculation à l'ORIAS et contrôle de l'ACPR pour les intermédiaires, avec conservation des preuves du conseil délivré."
+],
+"triggers2026": [
+"Facture électronique selon le calendrier connu : réception obligatoire au 1er septembre 2026, les courtiers et cabinets recevant leurs factures fournisseurs via une plateforme agréée.",
+"Émission obligatoire au 1er septembre 2026 pour les ETI financières et au 1er septembre 2027 pour les PME, avec des règles propres aux opérations exonérées à valider avec l'expert-comptable.",
+"Conformité DORA qui se prolonge : registre d'information des prestataires TIC, tests de résilience et clauses contractuelles à revoir avec chaque éditeur.",
+"Résiliation facilitée (loi Lemoine en assurance emprunteur, résiliation en trois clics) qui accélère les départs et impose des parcours de souscription rapides."
+],
+"buyingMistakes": [
+"Retenir un prestataire sans clause d'audit, de réversibilité ni de localisation des données, ce que DORA ou l'ACPR finiront par exiger.",
+"Numériser la souscription sans conserver la preuve du devoir de conseil : questionnaire, recommandation et documents remis doivent être horodatés et archivés.",
+"Multiplier les connecteurs vers les extranets assureurs par lecture d'écran automatisée, fragile à chaque changement d'interface côté compagnie."
+],
+"questions": [
+{"q": "DORA s'applique-t-il à un cabinet de courtage ?", "a": "DORA (règlement UE 2022/2554) vise les intermédiaires d'assurance et de réassurance, mais exclut, selon son article 2, ceux qui sont des microentreprises ou des petites et moyennes entreprises au sens européen. Un courtier de taille intermédiaire doit donc vérifier son statut avec sa conformité. Même hors champ, les assureurs partenaires répercutent souvent ces exigences dans leurs conventions de distribution."},
+{"q": "Comment tracer le devoir de conseil dans une souscription en ligne ?", "a": "Le devoir de conseil se trace en enregistrant, pour chaque souscription, le questionnaire d'exigences et de besoins, les réponses du client, la recommandation motivée et les documents remis (IPID, conditions générales), le tout horodaté et rattaché au contrat. En cas de contrôle ACPR ou de litige, le cabinet doit restituer ce dossier en quelques minutes, plusieurs années après la vente."},
+{"q": "Combien coûte un espace client pour un courtier en assurance ?", "a": "Un espace client de courtier (contrats, attestations, déclarations de sinistre, pièces justificatives, signature électronique) coûte en estimation 2026 entre 25 et 60 k€ en sur-mesure. Le principal facteur de coût est l'alimentation des données de contrats depuis les assureurs : flux normalisés quand ils existent, sinon import de fichiers. Un connecteur par compagnie peut représenter 3 à 8 k€."},
+{"q": "Peut-on automatiser le KYC sans dégrader la conformité LCB-FT ?", "a": "Oui, un KYC automatisé reste conforme s'il vérifie l'identité avec un prestataire fiable, contrôle les listes de sanctions et de personnes politiquement exposées, attribue un niveau de risque et laisse un analyste trancher les cas atypiques. La conformité exige surtout la traçabilité : qui a validé, sur quelles pièces, à quelle date. Viser un taux de complétude des dossiers supérieur à 95 %."},
+{"q": "Faut-il remplacer notre outil de gestion de portefeuille pour digitaliser ?", "a": "Rarement en premier. Un outil de gestion de portefeuille de courtage ou de CGP contient l'historique des contrats et des commissions, et sa migration est longue. La voie la plus sûre consiste à construire autour : espace client, parcours de souscription, tableau de bord de conformité, alimentés par API ou exports planifiés. Le remplacement se justifie si l'éditeur n'offre aucun accès aux données."}
+]
+},
+{
+"slug": "conseil-services",
+"landscape": "Un cabinet de conseil, une agence ou une ESN pilote son activité avec un empilement d'outils : HubSpot ou Salesforce pour le commercial, BoondManager ou Furious pour le staffing et les temps, Pennylane ou un outil comptable pour la facturation, SharePoint, Google Drive ou Notion pour les livrables. La rentabilité par mission se reconstitue en fin de mois dans Excel, à partir de feuilles de temps saisies en retard et de taux journaliers renégociés client par client. Les propositions commerciales repartent de zéro, faute de base structurée de références et de CV.",
+"buyingProcess": "Les associés décident collégialement, ce qui allonge les arbitrages : un projet interne concurrence toujours des jours facturables. Le directeur administratif et financier porte les sujets de temps et de facturation, le directeur des opérations ou le responsable staffing ceux de planification. Le cycle est court, deux à quatre mois, mais le projet s'arrête dès qu'une grosse mission démarre. Au-delà de 250 personnes, une DSI impose SSO et hébergement.",
+"budgetContext": "Estimations 2026 : un cabinet de 10 à 50 consultants consacre 10 à 40 k€ à un outil ciblé (staffing, base de références, portail client). Entre 50 et 250 personnes, 40 à 120 k€ pour relier CRM, temps, facturation et planification est un ordre de grandeur courant. Le coût caché principal reste le temps des consultants mobilisés pendant la conception.",
+"regulation": [
+"RGPD, article 28 : le cabinet agit souvent en sous-traitant des données de ses clients et doit encadrer contractuellement chaque outil utilisé.",
+"Convention collective Syntec (IDCC 1486) : forfaits jours, suivi de la charge de travail et modalités de décompte des heures.",
+"Article L441-10 du Code de commerce : délais de paiement et pénalités de retard, critiques quand la facturation au temps passé est tardive.",
+"Norme ISO/IEC 27001, fréquemment exigée par les grands comptes dans les questionnaires de sécurité de leurs appels d'offres."
+],
+"triggers2026": [
+"Facture électronique selon le calendrier connu : réception obligatoire au 1er septembre 2026, qui pousse à relier factures de sous-traitants et de freelances aux missions refacturées.",
+"Émission obligatoire au 1er septembre 2026 pour les ETI de services et au 1er septembre 2027 pour les PME, à partir des feuilles de temps validées.",
+"Pression des clients sur les taux journaliers et les forfaits : besoin de connaître la marge réelle par mission avant de renouveler un contrat-cadre.",
+"Usage de l'IA générative sur les livrables : besoin d'une base de connaissances interne maîtrisée, avec droits d'accès par mission et confidentialité contractuelle."
+],
+"buyingMistakes": [
+"Imposer une feuille de temps au quart d'heure à des consultants au forfait, qui la remplissent de mémoire le vendredi soir.",
+"Choisir un outil de staffing sans modéliser compétences et disponibilités futures : il montre qui est occupé, pas qui peut partir sur la prochaine mission.",
+"Stocker les livrables clients dans un espace partagé ouvert à tout le cabinet, en contradiction avec les clauses de confidentialité signées."
+],
+"questions": [
+{"q": "Comment calculer la rentabilité réelle d'une mission de conseil ?", "a": "La rentabilité réelle d'une mission de conseil compare le chiffre d'affaires reconnu, au temps passé ou à l'avancement du forfait, au coût complet des jours consommés : salaire chargé ramené au jour, frais non refacturés et sous-traitance. La condition est une saisie des temps hebdomadaire par mission. Un écart de plus de 10 % entre jours vendus et consommés doit déclencher une revue."},
+{"q": "BoondManager ou outil sur-mesure pour une ESN ?", "a": "BoondManager couvre bien les besoins standards d'une ESN : CRM, ressources, temps, notes de frais, facturation. Un outil sur-mesure se justifie pour un modèle spécifique : centre de services au forfait avec unités d'œuvre, plateforme de freelances, marge multiniveau avec sous-traitants ou portail client intégré. Souvent, la bonne option garde l’outil de gestion d'activité et développe la couche manquante connectée par API."},
+{"q": "Quel taux de staffing viser dans un cabinet de conseil ?", "a": "Un taux de staffing de 75 à 85 % des jours ouvrés est un objectif fréquent pour des consultants opérationnels, plus bas pour les managers et associés qui vendent et encadrent. Au-delà de 90 % durablement, formation et avant-vente disparaissent. Le suivi utile distingue jours facturés, intercontrat, avant-vente et formation, semaine par semaine et par practice."},
+{"q": "Comment capitaliser les livrables sans violer la confidentialité client ?", "a": "La capitalisation des livrables respecte la confidentialité client en séparant deux niveaux : les documents bruts, réservés à l'équipe de la mission, et des fiches de référence anonymisées (problème, méthode, résultat qualitatif) ouvertes au cabinet après validation de l'associé. Les clauses de chaque contrat-cadre doivent être rattachées à la mission pour appliquer automatiquement les droits d'accès."},
+{"q": "Faut-il un portail client pour une agence ou un cabinet de conseil ?", "a": "Un portail client devient utile pour une agence ou un cabinet dès que validations, livrables et factures se perdent dans les e-mails, typiquement au-delà de 15 à 20 missions simultanées. Il centralise jalons, documents à valider, comptes rendus et consommation du forfait. En dessous, un espace partagé bien structuré et un outil de gestion de projet suffisent largement."}
+]
+}
+]

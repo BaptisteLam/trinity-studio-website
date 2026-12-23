@@ -1,0 +1,615 @@
+[
+ {
+  "slug": "sage-100",
+  "name": "Sage 100",
+  "vendor": "Sage",
+  "category": "erp",
+  "whatItIs": "Sage 100 est une suite de gestion très répandue dans les PME françaises : comptabilité, gestion commerciale, immobilisations et trésorerie. Elle est le plus souvent installée sur un serveur de l'entreprise ou chez un hébergeur, avec une base de données SQL Server dans ses versions récentes.",
+  "integration": "L'intégration passe en général par les Objets Métiers, une bibliothèque fournie par l'éditeur qui permet de lire et créer des pièces en respectant les règles de Sage, ou par les imports et exports paramétrables. La lecture directe de la base SQL est possible pour du reporting, mais l'écriture directe est à proscrire. Selon la version, des connecteurs complémentaires existent ; l'architecture exacte dépend de votre installation et de votre licence.",
+  "interfaces": [
+   "SDK",
+   "ODBC/SQL",
+   "SFTP/fichiers"
+  ],
+  "commonFlows": [
+   "Création des commandes clients saisies sur le terrain directement en pièces de vente Sage.",
+   "Synchronisation des articles, tarifs et stocks vers un portail client ou un site B2B.",
+   "Remontée des factures et des encours clients pour les commerciaux et le recouvrement.",
+   "Export des écritures d'une application métier vers la comptabilité Sage, sans ressaisie."
+  ],
+  "pitfalls": [
+   "Écrire directement dans les tables SQL contourne les contrôles de Sage et peut corrompre les pièces ou les numérotations.",
+   "Les Objets Métiers s'exécutent sur un poste ou un serveur Windows disposant de Sage : il faut prévoir où tourne le connecteur.",
+   "Les champs libres et paramétrages propres à chaque installation doivent être cartographiés avant de chiffrer les flux."
+  ],
+  "effortDays": {
+   "min": 5,
+   "max": 12
+  },
+  "relatedSolutions": [
+   "application-gestion-commerciale",
+   "portail-client-b2b",
+   "application-mobile-metier",
+   "dashboard-bi"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on connecter Sage 100 à une application web ?",
+    "a": "Oui. Un petit service installé à côté de Sage utilise les Objets Métiers ou les imports pour échanger avec l'application web hébergée. Les données circulent dans les deux sens selon des règles définies flux par flux."
+   },
+   {
+    "q": "Faut-il changer de version de Sage pour l'intégrer ?",
+    "a": "Pas forcément. Les versions sur base SQL Server facilitent les échanges, mais des imports et exports de fichiers fonctionnent aussi avec des versions plus anciennes. L'audit vérifie votre version et vos licences."
+   },
+   {
+    "q": "Les commandes saisies sur tablette arrivent-elles dans Sage ?",
+    "a": "Oui, elles sont créées comme pièces de vente Sage, avec les tarifs et remises du client. Le commercial n'a plus à les ressaisir au bureau."
+   },
+   {
+    "q": "Combien coûte un connecteur Sage 100 ?",
+    "a": "Comptez cinq à douze jours de développement selon le nombre de flux et le sens des échanges, soit environ 3 000 à 9 000 €, intégré au lot de l'application. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "odoo",
+  "name": "Odoo",
+  "vendor": "Odoo SA",
+  "category": "erp",
+  "whatItIs": "Odoo est un progiciel de gestion modulaire et open source à la base, utilisé par de nombreuses PME pour la vente, les achats, les stocks, la comptabilité et la production. Il existe en version communautaire gratuite et en version entreprise sous abonnement, hébergée ou installée.",
+  "integration": "Odoo expose une API externe en XML-RPC et JSON-RPC qui donne accès aux modèles de données : lire, créer, modifier et rechercher des enregistrements avec les droits d'un utilisateur technique. Il est aussi possible de développer un module Odoo spécifique, mais un outil externe connecté par l'API évite d'alourdir l'ERP et facilite les montées de version.",
+  "interfaces": [
+   "REST",
+   "SDK",
+   "Webhooks"
+  ],
+  "commonFlows": [
+   "Synchronisation des clients, articles et listes de prix entre Odoo et une application métier.",
+   "Création de commandes et de devis dans Odoo depuis un portail client ou un configurateur.",
+   "Remontée des mouvements de stock et des livraisons vers un outil logistique ou terrain.",
+   "Alimentation d'un tableau de bord à partir des ventes, factures et achats d'Odoo."
+  ],
+  "pitfalls": [
+   "Les modules spécifiques développés dans Odoo doivent être réécrits à chaque montée de version majeure, d'où l'intérêt d'un outil externe.",
+   "Les champs personnalisés et les règles automatisées propres à votre base doivent être identifiés avant de concevoir les flux.",
+   "Les appels massifs à l'API pendant les heures ouvrées peuvent ralentir l'ERP s'ils ne sont pas regroupés."
+  ],
+  "effortDays": {
+   "min": 4,
+   "max": 10
+  },
+  "relatedSolutions": [
+   "erp-sur-mesure",
+   "configurateur-cpq",
+   "portail-client-b2b",
+   "application-logistique"
+  ],
+  "questions": [
+   {
+    "q": "Vaut-il mieux développer un module Odoo ou un outil externe ?",
+    "a": "Un module Odoo convient aux petites adaptations proches du standard. Pour un parcours métier spécifique, un outil externe connecté par l'API reste indépendant des montées de version et plus simple à faire évoluer."
+   },
+   {
+    "q": "L'API est-elle disponible en version communautaire ?",
+    "a": "Oui, l'API externe XML-RPC et JSON-RPC est disponible dans les deux versions. Certaines fonctions dépendent des modules installés, ce que l'audit vérifie avant le chiffrage."
+   },
+   {
+    "q": "Peut-on connecter Odoo à un portail client ?",
+    "a": "Oui. Le portail lit les commandes, factures et livraisons du client dans Odoo et peut créer des demandes ou des commandes, avec une identité visuelle et un parcours propres."
+   },
+   {
+    "q": "Combien coûte une intégration Odoo ?",
+    "a": "Quatre à dix jours de développement selon les flux, soit environ 2 000 à 7 500 €, inclus dans le lot de l'outil connecté. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "business-central",
+  "name": "Business Central",
+  "vendor": "Microsoft",
+  "category": "erp",
+  "whatItIs": "Microsoft Dynamics 365 Business Central est l'ERP de Microsoft destiné aux PME : finance, ventes, achats, stocks et projets. Il est surtout utilisé en mode cloud, mis en place et adapté par un partenaire intégrateur, et s'intègre naturellement avec Microsoft 365.",
+  "integration": "Business Central propose des API REST standard en OData, authentifiées par l'identité Microsoft, pour lire et écrire clients, articles, commandes, factures et écritures. Des API personnalisées peuvent être publiées par extension, et des notifications de changement permettent de réagir aux modifications sans interroger l'ERP en boucle.",
+  "interfaces": [
+   "REST",
+   "Webhooks"
+  ],
+  "commonFlows": [
+   "Création des commandes de vente depuis une application terrain ou un portail client B2B.",
+   "Synchronisation des articles, prix et disponibilités vers un outil commercial ou un site marchand.",
+   "Remontée des factures et des encours pour le pilotage commercial et le recouvrement.",
+   "Export des temps et des frais d'un outil de projet vers les projets de Business Central."
+  ],
+  "pitfalls": [
+   "Les extensions installées par l'intégrateur modifient parfois les objets standard : il faut les connaître avant de concevoir les flux.",
+   "Les limites d'appels de l'API imposent de regrouper les échanges et de prévoir une reprise en cas de refus temporaire.",
+   "Le compte technique et ses autorisations doivent être créés avec l'administrateur Microsoft de l'entreprise."
+  ],
+  "effortDays": {
+   "min": 4,
+   "max": 10
+  },
+  "relatedSolutions": [
+   "erp-sur-mesure",
+   "application-mobile-metier",
+   "portail-client-b2b",
+   "application-gestion-projet"
+  ],
+  "questions": [
+   {
+    "q": "Business Central a-t-il une API standard ?",
+    "a": "Oui, des API REST documentées par Microsoft couvrent les principaux objets. Des API personnalisées peuvent compléter, via une extension développée par vous ou par votre intégrateur."
+   },
+   {
+    "q": "Peut-on se connecter avec les comptes Microsoft des salariés ?",
+    "a": "Oui. L'application sur-mesure utilise la même identité Microsoft, ce qui évite un nouveau mot de passe et permet de reprendre les droits déjà définis."
+   },
+   {
+    "q": "Faut-il passer par notre intégrateur ?",
+    "a": "Ce n'est pas obligatoire, mais il est utile de l'associer pour connaître les extensions installées et éviter qu'une mise à jour ne casse les flux."
+   },
+   {
+    "q": "Combien coûte une intégration Business Central ?",
+    "a": "Quatre à dix jours de développement selon le nombre de flux, soit environ 2 000 à 7 500 €, inclus dans le lot de l'outil. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "pennylane",
+  "name": "Pennylane",
+  "vendor": "Pennylane",
+  "category": "compta",
+  "whatItIs": "Pennylane est une plateforme française de comptabilité et de gestion financière utilisée par les PME et leurs experts-comptables : facturation, rapprochement bancaire, pré-comptabilité et pilotage de trésorerie, dans un même outil en ligne partagé avec le cabinet.",
+  "integration": "Pennylane propose une API publique REST qui permet notamment de créer des factures clients, de gérer clients et produits, d'envoyer des pièces et de lire certaines données comptables. Les droits dépendent du type de jeton et de l'offre souscrite ; la documentation de l'éditeur précise les objets disponibles, à vérifier pour votre version.",
+  "interfaces": [
+   "REST",
+   "Webhooks"
+  ],
+  "commonFlows": [
+   "Création automatique des factures clients dans Pennylane depuis une application métier ou un outil de devis.",
+   "Synchronisation de la liste des clients et des produits entre l'outil de gestion et Pennylane.",
+   "Envoi des justificatifs et factures fournisseurs collectés dans un outil interne.",
+   "Remontée du statut de paiement des factures pour automatiser les relances commerciales."
+  ],
+  "pitfalls": [
+   "Créer les factures à la fois dans l'outil métier et dans Pennylane provoque des doublons : une seule source doit émettre.",
+   "Les plans de comptes et codes analytiques doivent être validés avec l'expert-comptable avant d'automatiser les envois.",
+   "Les fonctions disponibles par l'API varient selon l'offre : vérifier tôt ce que votre abonnement autorise."
+  ],
+  "effortDays": {
+   "min": 3,
+   "max": 8
+  },
+  "relatedSolutions": [
+   "application-facturation",
+   "application-gestion-commerciale",
+   "plateforme-saas-abonnement"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on créer les factures dans Pennylane depuis notre outil ?",
+    "a": "Oui, l'API publique permet de créer des factures clients avec leurs lignes. L'outil métier produit la facture à partir de ses données, et Pennylane la comptabilise sans ressaisie."
+   },
+   {
+    "q": "Notre expert-comptable doit-il intervenir ?",
+    "a": "Il est utile de le consulter pour valider les comptes, les codes analytiques et les taux de TVA utilisés. Une fois le flux validé, il gagne du temps sur chaque clôture."
+   },
+   {
+    "q": "Pennylane gère-t-il la facture électronique ?",
+    "a": "Pennylane s'inscrit dans la réforme de la facturation électronique. Le choix de la plateforme qui émettra vos factures se fait avec votre cabinet ; l'outil sur-mesure s'y connecte."
+   },
+   {
+    "q": "Combien coûte une intégration Pennylane ?",
+    "a": "Trois à huit jours de développement selon les flux, soit environ 1 500 à 6 000 €, inclus dans le lot de l'outil connecté. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "hubspot",
+  "name": "HubSpot",
+  "vendor": "HubSpot",
+  "category": "crm",
+  "whatItIs": "HubSpot est une plateforme de CRM et de marketing en ligne : contacts, entreprises, transactions, e-mails, formulaires et automatisations. Son CRM de base est gratuit, et les fonctions avancées de vente, de marketing ou de service client sont payantes par utilisateur.",
+  "integration": "HubSpot dispose d'une API REST complète pour les contacts, entreprises, transactions, tickets et objets personnalisés, accessible par une application privée ou publique. Les webhooks signalent les créations et modifications. Les limites d'appels dépendent de l'abonnement, ce qui impose de regrouper les échanges pour les gros volumes.",
+  "interfaces": [
+   "REST",
+   "Webhooks"
+  ],
+  "commonFlows": [
+   "Création d'une transaction HubSpot à chaque demande de devis issue d'un configurateur ou d'un portail.",
+   "Remontée des commandes et factures de l'ERP sur la fiche entreprise pour les commerciaux.",
+   "Synchronisation des contacts entre HubSpot et une application métier ou un extranet client.",
+   "Déclenchement d'une séquence marketing quand un statut change dans l'outil interne."
+  ],
+  "pitfalls": [
+   "Sans règle de dédoublonnage commune, les contacts créés par plusieurs outils se multiplient dans le CRM.",
+   "Les propriétés personnalisées créées au fil des années doivent être nettoyées avant de concevoir la synchronisation.",
+   "Les limites d'appels varient selon l'abonnement : un import massif doit être découpé et rejouable."
+  ],
+  "effortDays": {
+   "min": 3,
+   "max": 8
+  },
+  "relatedSolutions": [
+   "crm-b2b-sur-mesure",
+   "configurateur-cpq",
+   "portail-client-b2b",
+   "outil-automatisation-metier"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il remplacer HubSpot par un CRM sur-mesure ?",
+    "a": "Pas toujours. Si HubSpot convient au marketing et au suivi commercial, on le garde et on y connecte les outils métier. Le sur-mesure se justifie quand le cycle de vente sort vraiment du standard."
+   },
+   {
+    "q": "Les devis de notre configurateur peuvent-ils arriver dans HubSpot ?",
+    "a": "Oui. Chaque devis crée ou met à jour une transaction, avec le montant et le document attaché, et le commercial reçoit la tâche de relance."
+   },
+   {
+    "q": "Peut-on afficher les commandes de l'ERP dans HubSpot ?",
+    "a": "Oui, sur la fiche entreprise, sous forme de propriétés ou d'objets personnalisés selon l'abonnement. Les commerciaux voient l'historique sans quitter le CRM."
+   },
+   {
+    "q": "Combien coûte une intégration HubSpot ?",
+    "a": "Trois à huit jours de développement selon les objets synchronisés, soit environ 1 500 à 6 000 €, intégré au lot de l'outil. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "salesforce",
+  "name": "Salesforce",
+  "vendor": "Salesforce",
+  "category": "crm",
+  "whatItIs": "Salesforce est la plateforme de CRM la plus répandue dans les grandes entreprises et les ETI : comptes, opportunités, devis, service client et portails. Très personnalisable, elle est souvent adaptée par un intégrateur, avec des objets et des automatisations propres à chaque organisation.",
+  "integration": "Salesforce offre plusieurs API : REST pour les échanges courants, Bulk pour les gros volumes, des événements de plateforme et de capture de modifications pour réagir en temps réel. L'accès passe par une application connectée et un utilisateur d'intégration. Les quotas d'appels quotidiens dépendent de l'édition et du nombre de licences.",
+  "interfaces": [
+   "REST",
+   "SOAP",
+   "Webhooks"
+  ],
+  "commonFlows": [
+   "Création d'opportunités et de devis depuis un configurateur ou un portail de revendeurs.",
+   "Remontée des commandes, factures et contrats de l'ERP sur le compte client Salesforce.",
+   "Synchronisation des tickets entre un outil de service après-vente métier et le service client.",
+   "Alimentation d'un tableau de bord commercial consolidé avec des données hors CRM."
+  ],
+  "pitfalls": [
+   "Les objets et champs personnalisés diffèrent d'une organisation à l'autre : la cartographie précède toujours le chiffrage.",
+   "Les quotas d'appels quotidiens se consomment vite si chaque modification déclenche un appel individuel.",
+   "Les automatisations existantes peuvent réagir aux écritures du connecteur et provoquer des effets en cascade."
+  ],
+  "effortDays": {
+   "min": 5,
+   "max": 12
+  },
+  "relatedSolutions": [
+   "configurateur-cpq",
+   "extranet-partenaires",
+   "application-sav-ticketing",
+   "dashboard-bi"
+  ],
+  "questions": [
+   {
+    "q": "Pourquoi développer un outil à côté de Salesforce ?",
+    "a": "Pour des parcours que Salesforce rend coûteux : configurateur technique, portail de revendeurs très spécifique, outil terrain. L'outil sur-mesure reste connecté et Salesforce garde la vue client."
+   },
+   {
+    "q": "Les licences Salesforce sont-elles nécessaires pour les utilisateurs de l'outil ?",
+    "a": "Non, si les utilisateurs travaillent dans l'outil sur-mesure qui échange avec Salesforce par un compte d'intégration. Les règles de licence de l'éditeur sont à vérifier pour votre cas."
+   },
+   {
+    "q": "Comment éviter de dépasser les quotas d'API ?",
+    "a": "En regroupant les échanges, en utilisant l'API Bulk pour les volumes et les événements pour le temps réel, plutôt qu'un appel par modification."
+   },
+   {
+    "q": "Combien coûte une intégration Salesforce ?",
+    "a": "Cinq à douze jours de développement selon la personnalisation de votre organisation, soit environ 3 000 à 9 000 €. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "pipedrive",
+  "name": "Pipedrive",
+  "vendor": "Pipedrive",
+  "category": "crm",
+  "whatItIs": "Pipedrive est un CRM en ligne centré sur le pipeline de vente, apprécié des équipes commerciales de PME pour sa simplicité : affaires, étapes, activités et relances. Il est facturé par utilisateur, avec des fonctions d'automatisation selon l'offre choisie.",
+  "integration": "Pipedrive propose une API REST documentée couvrant affaires, personnes, organisations, activités, produits et champs personnalisés, avec des webhooks sur les créations et modifications. L'authentification se fait par jeton personnel ou par une application OAuth. Les limites de débit dépendent de l'offre.",
+  "interfaces": [
+   "REST",
+   "Webhooks"
+  ],
+  "commonFlows": [
+   "Création d'une affaire dans Pipedrive à chaque demande entrante qualifiée par un formulaire ou un configurateur.",
+   "Passage automatique d'une affaire gagnée en commande dans l'outil de gestion ou l'ERP.",
+   "Remontée du chiffre d'affaires facturé par client sur l'organisation Pipedrive.",
+   "Création des activités de relance quand un devis reste sans réponse dans l'outil métier."
+  ],
+  "pitfalls": [
+   "Les champs personnalisés sont identifiés par des clés techniques qu'il faut cartographier avant de les synchroniser.",
+   "Une affaire gagnée transformée deux fois en commande crée des doublons : prévoir un identifiant de rapprochement.",
+   "Les limites de débit imposent de traiter les imports massifs par lots rejouables."
+  ],
+  "effortDays": {
+   "min": 3,
+   "max": 7
+  },
+  "relatedSolutions": [
+   "crm-b2b-sur-mesure",
+   "micro-crm-sur-mesure",
+   "application-gestion-commerciale"
+  ],
+  "questions": [
+   {
+    "q": "Pipedrive suffit-il ou faut-il un CRM sur-mesure ?",
+    "a": "Pipedrive suffit tant que le cycle de vente suit un pipeline classique. Le sur-mesure devient pertinent quand le métier exige des données, des calculs ou des parcours propres."
+   },
+   {
+    "q": "Une affaire gagnée peut-elle créer la commande automatiquement ?",
+    "a": "Oui. Un webhook signale l'affaire gagnée, et le connecteur crée la commande dans l'outil de gestion avec les produits et le client."
+   },
+   {
+    "q": "Peut-on reprendre nos données Pipedrive dans un outil sur-mesure ?",
+    "a": "Oui, l'API donne accès aux affaires, contacts, activités et notes, ce qui permet une reprise complète si vous décidez de quitter l'outil."
+   },
+   {
+    "q": "Combien coûte une intégration Pipedrive ?",
+    "a": "Trois à sept jours de développement selon les flux, soit environ 1 500 à 5 500 €, intégrés au lot de l'outil. Le chiffrage précis suit l'inventaire des champs personnalisés de votre compte. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "shopify",
+  "name": "Shopify",
+  "vendor": "Shopify",
+  "category": "ecommerce",
+  "whatItIs": "Shopify est une plateforme de commerce en ligne hébergée qui permet de créer et gérer une boutique : catalogue, paiement, commandes et expéditions. Elle est utilisée par des marques de toutes tailles, avec une version Plus pour les volumes importants et le B2B.",
+  "integration": "Shopify expose une API d'administration en GraphQL, qui remplace progressivement l'ancienne API REST, pour les produits, stocks, commandes, clients et exécutions de commandes. Les webhooks signalent les nouvelles commandes et les changements. L'accès passe par une application personnalisée avec des autorisations limitées aux besoins.",
+  "interfaces": [
+   "GraphQL",
+   "REST",
+   "Webhooks"
+  ],
+  "commonFlows": [
+   "Transmission des commandes Shopify à l'ERP ou à l'outil de préparation logistique.",
+   "Mise à jour des stocks et des prix de la boutique depuis l'outil de gestion.",
+   "Retour des numéros de suivi et des statuts d'expédition vers la commande Shopify.",
+   "Création des clients professionnels et de leurs tarifs dans un parcours B2B dédié."
+  ],
+  "pitfalls": [
+   "Les limites de coût des requêtes GraphQL imposent des requêtes ciblées et paginées pour les gros catalogues.",
+   "Une commande reçue deux fois par webhook doit être reconnue pour ne pas être préparée en double.",
+   "Les mises à jour de stock simultanées depuis plusieurs canaux exigent une source de vérité unique."
+  ],
+  "effortDays": {
+   "min": 4,
+   "max": 10
+  },
+  "relatedSolutions": [
+   "application-logistique",
+   "erp-sur-mesure",
+   "marketplace-sur-mesure",
+   "application-gestion-commerciale"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on relier Shopify à notre ERP ?",
+    "a": "Oui. Les commandes partent vers l'ERP dès leur création, et les stocks et prix reviennent vers la boutique, avec une source de vérité définie pour chaque donnée."
+   },
+   {
+    "q": "Faut-il une application Shopify publique ?",
+    "a": "Non. Une application personnalisée, installée sur votre seule boutique, suffit pour un connecteur sur-mesure et limite les autorisations au strict nécessaire."
+   },
+   {
+    "q": "Shopify convient-il au B2B ?",
+    "a": "Shopify propose des fonctions B2B dans certaines offres. Pour des tarifs, des validations ou des catalogues très spécifiques, un portail sur-mesure connecté reste souvent plus adapté."
+   },
+   {
+    "q": "Combien coûte une intégration Shopify ?",
+    "a": "Quatre à dix jours de développement selon les flux, soit environ 2 000 à 7 500 €. Le volume du catalogue et le nombre de canaux de vente sont les deux facteurs qui font varier l'effort. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "stripe",
+  "name": "Stripe",
+  "vendor": "Stripe",
+  "category": "paiement",
+  "whatItIs": "Stripe est une plateforme de paiement en ligne qui gère les paiements par carte et autres moyens, les abonnements, la facturation récurrente et les paiements pour le compte de tiers sur les places de marché. Elle est facturée à la transaction, sans abonnement fixe.",
+  "integration": "Stripe propose une API REST très documentée, avec des bibliothèques officielles pour les principaux langages, et des webhooks pour chaque événement : paiement réussi, échec, renouvellement d'abonnement. Les clés d'idempotence évitent les doubles débits. Le paiement se fait sur une page hébergée ou des composants intégrés, ce qui limite le périmètre de conformité.",
+  "interfaces": [
+   "REST",
+   "Webhooks",
+   "SDK"
+  ],
+  "commonFlows": [
+   "Encaissement en ligne d'une réservation, d'une commande ou d'un acompte depuis l'application.",
+   "Gestion des abonnements, changements de formule et relances d'échecs de paiement d'un service SaaS.",
+   "Reversement aux vendeurs d'une place de marché après déduction de la commission.",
+   "Rapprochement des paiements et des remboursements avec les factures dans l'outil comptable."
+  ],
+  "pitfalls": [
+   "Se fier au retour du navigateur plutôt qu'au webhook laisse des commandes payées marquées impayées, ou l'inverse.",
+   "Les montants, taxes et devises doivent être calculés côté serveur, jamais transmis par le navigateur.",
+   "Les comptes de vendeurs d'une place de marché demandent des vérifications d'identité à intégrer au parcours."
+  ],
+  "effortDays": {
+   "min": 3,
+   "max": 8
+  },
+  "relatedSolutions": [
+   "plateforme-saas-abonnement",
+   "marketplace-sur-mesure",
+   "plateforme-reservation",
+   "saas-startup"
+  ],
+  "questions": [
+   {
+    "q": "Stripe gère-t-il les abonnements ?",
+    "a": "Oui, avec les formules, les périodes d'essai, les changements d'offre au prorata et les relances automatiques en cas d'échec de paiement, pilotés depuis votre application."
+   },
+   {
+    "q": "Faut-il être certifié pour accepter les cartes ?",
+    "a": "En utilisant la page de paiement hébergée ou les composants de Stripe, les données de carte ne transitent pas par vos serveurs, ce qui réduit fortement les obligations de conformité."
+   },
+   {
+    "q": "Peut-on reverser de l'argent à des vendeurs ?",
+    "a": "Oui, Stripe Connect gère les comptes des vendeurs, la vérification de leur identité et les reversements, ce qui est la base d'une place de marché."
+   },
+   {
+    "q": "Combien coûte une intégration Stripe ?",
+    "a": "Trois à huit jours de développement selon les cas d'usage, soit environ 1 500 à 6 000 €, hors commissions de transaction. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "yousign",
+  "name": "Yousign",
+  "vendor": "Yousign",
+  "category": "signature",
+  "whatItIs": "Yousign est un service français de signature électronique utilisé pour faire signer contrats, devis, mandats et documents RH en ligne. Il propose plusieurs niveaux de signature, de la signature simple à des niveaux renforcés avec vérification d'identité.",
+  "integration": "Yousign fournit une API REST qui permet de créer une demande de signature, d'y joindre un document, de placer les champs, d'inviter les signataires puis de récupérer le document signé et son dossier de preuve. Des webhooks signalent chaque étape. Un environnement de test permet de valider le parcours avant la mise en production.",
+  "interfaces": [
+   "REST",
+   "Webhooks"
+  ],
+  "commonFlows": [
+   "Envoi en signature du devis généré par l'outil commercial, puis passage automatique en commande.",
+   "Signature des contrats de location ou de prestation depuis un portail client.",
+   "Signature des documents d'embauche et avenants depuis un outil RH interne.",
+   "Archivage du document signé et du dossier de preuve dans la gestion documentaire."
+  ],
+  "pitfalls": [
+   "Le niveau de signature doit être choisi selon la valeur juridique attendue : à valider avant le développement.",
+   "Les documents générés doivent avoir une mise en page stable pour placer les champs de signature automatiquement.",
+   "Sans traitement des webhooks d'expiration et de refus, des dossiers restent bloqués sans relance."
+  ],
+  "effortDays": {
+   "min": 3,
+   "max": 6
+  },
+  "relatedSolutions": [
+   "configurateur-cpq",
+   "portail-client-b2b",
+   "plateforme-rh",
+   "gestion-documentaire-ged"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on faire signer un devis directement depuis notre outil ?",
+    "a": "Oui. L'outil génère le devis, l'envoie en signature par l'API, et passe automatiquement en commande dès que le webhook confirme la signature."
+   },
+   {
+    "q": "Quelle valeur juridique a une signature Yousign ?",
+    "a": "Elle dépend du niveau choisi, de la signature simple aux niveaux renforcés avec vérification d'identité. Le niveau adapté se décide selon le type de document et le risque."
+   },
+   {
+    "q": "Où sont conservés les documents signés ?",
+    "a": "Yousign conserve le document et le dossier de preuve, et l'outil sur-mesure peut les récupérer pour les archiver avec le dossier client."
+   },
+   {
+    "q": "Combien coûte une intégration Yousign ?",
+    "a": "Trois à six jours de développement, soit environ 1 500 à 4 500 €, hors abonnement à la signature. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "microsoft-365",
+  "name": "Microsoft 365",
+  "vendor": "Microsoft",
+  "category": "collab",
+  "whatItIs": "Microsoft 365 regroupe la messagerie Outlook, Teams, SharePoint, OneDrive et les applications Office, avec l'identité Microsoft Entra ID. C'est l'environnement de travail de la majorité des PME et ETI françaises équipées en solutions Microsoft.",
+  "integration": "Microsoft Graph est l'API unifiée qui donne accès aux utilisateurs, groupes, agendas, messages, fichiers SharePoint et OneDrive, et canaux Teams, avec des abonnements aux changements pour être notifié. L'application est déclarée dans Entra ID avec des autorisations précises, validées par l'administrateur, ce qui permet aussi la connexion unique des salariés.",
+  "interfaces": [
+   "REST",
+   "Webhooks"
+  ],
+  "commonFlows": [
+   "Connexion unique des salariés à l'application métier avec leur compte Microsoft.",
+   "Création de rendez-vous dans les agendas Outlook à partir d'un planning ou d'une réservation.",
+   "Rangement automatique des documents générés dans le bon dossier SharePoint ou Teams.",
+   "Envoi de notifications dans un canal Teams quand un dossier change de statut."
+  ],
+  "pitfalls": [
+   "Les autorisations demandées doivent être minimales : un administrateur refusera à juste titre un accès à toutes les boîtes.",
+   "Les jetons et secrets d'application expirent : prévoir leur renouvellement et une alerte avant échéance.",
+   "Les abonnements aux changements doivent être renouvelés régulièrement, sinon les notifications s'arrêtent sans bruit."
+  ],
+  "effortDays": {
+   "min": 3,
+   "max": 8
+  },
+  "relatedSolutions": [
+   "intranet-entreprise",
+   "application-metier",
+   "gestion-documentaire-ged",
+   "plateforme-rh"
+  ],
+  "questions": [
+   {
+    "q": "Les salariés peuvent-ils se connecter avec leur compte Microsoft ?",
+    "a": "Oui, par la connexion unique Entra ID. Pas de nouveau mot de passe, et le départ d'un salarié coupe aussi son accès à l'application."
+   },
+   {
+    "q": "Peut-on enregistrer les documents dans SharePoint ?",
+    "a": "Oui. Microsoft Graph permet de déposer les fichiers dans la bonne bibliothèque, avec les métadonnées et les droits du site concerné."
+   },
+   {
+    "q": "Faut-il l'accord de notre administrateur ?",
+    "a": "Oui, il valide les autorisations de l'application dans Entra ID. Une demande précise et limitée est acceptée beaucoup plus facilement."
+   },
+   {
+    "q": "Combien coûte une intégration Microsoft 365 ?",
+    "a": "Trois à huit jours de développement selon les services utilisés, soit environ 1 500 à 6 000 €. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ },
+ {
+  "slug": "lucca",
+  "name": "Lucca",
+  "vendor": "Lucca",
+  "category": "rh-paie",
+  "whatItIs": "Lucca est une suite française d'outils RH en ligne : congés et absences, temps, notes de frais, entretiens, dossiers des salariés et préparation de la paie. Chaque module est facturé séparément, ce qui permet aux PME de n'adopter que ce dont elles ont besoin.",
+  "integration": "Lucca propose une API REST qui donne accès notamment aux collaborateurs, établissements, absences et notes de frais, selon les modules souscrits et les droits de la clé d'API. Elle permet d'alimenter un outil métier avec l'annuaire et les absences, ou de remonter des données vers Lucca. La documentation de l'éditeur précise les objets accessibles.",
+  "interfaces": [
+   "REST"
+  ],
+  "commonFlows": [
+   "Alimentation de l'annuaire de l'application métier avec les salariés, services et responsables.",
+   "Prise en compte des absences validées dans un planning d'interventions ou de production.",
+   "Export des temps saisis dans un outil terrain vers le module de temps ou la paie.",
+   "Création automatique des accès à l'outil interne à l'arrivée d'un salarié."
+  ],
+  "pitfalls": [
+   "Les objets disponibles dépendent des modules souscrits : vérifier les droits de la clé avant de concevoir les flux.",
+   "Une demande d'absence non encore validée ne doit pas bloquer le planning comme une absence confirmée.",
+   "Les données RH sont sensibles : limiter les champs synchronisés au strict nécessaire et tracer les accès."
+  ],
+  "effortDays": {
+   "min": 3,
+   "max": 7
+  },
+  "relatedSolutions": [
+   "plateforme-rh",
+   "intranet-entreprise",
+   "application-chantier-btp"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on afficher les absences Lucca dans notre planning ?",
+    "a": "Oui. Les absences validées sont lues par l'API et bloquent automatiquement les créneaux dans le planning d'interventions ou de production."
+   },
+   {
+    "q": "Lucca peut-il alimenter l'annuaire de notre intranet ?",
+    "a": "Oui, avec les salariés, services et responsables. Les arrivées et départs se répercutent automatiquement, sans saisie en double."
+   },
+   {
+    "q": "Les données RH restent-elles protégées ?",
+    "a": "Seuls les champs nécessaires sont synchronisés, les accès sont tracés, et l'outil sur-mesure est hébergé en France avec des droits par profil."
+   },
+   {
+    "q": "Combien coûte une intégration Lucca ?",
+    "a": "Trois à sept jours de développement selon les modules, soit environ 1 500 à 5 500 €. Un simple import de l'annuaire et des absences se situe dans le bas de la fourchette. Ce montant s'ajoute à un projet sur-mesure ; commandé seul, un connecteur démarre à 5 000 €."
+   }
+  ]
+ }
+]

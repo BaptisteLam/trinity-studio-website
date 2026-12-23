@@ -1,0 +1,167 @@
+[
+  {
+    "slug": "marseille",
+    "digitalEcosystem": "Marseille partage avec Aix-en-Provence la communauté Aix-Marseille French Tech, retenue parmi les Capitales French Tech en 2019. La ville est l'un des principaux points d'atterrissement des câbles sous-marins en Méditerranée, ce qui a attiré des centres de données comme ceux de Digital Realty (ex-Interxion) sur la zone portuaire. Le technopôle de Château-Gombert réunit écoles d'ingénieurs et laboratoires, le parc scientifique de Luminy associe recherche et formation, et le Pôle Média de la Belle de Mai regroupe audiovisuel et production numérique.",
+    "employers": [
+      { "name": "Grand Port Maritime de Marseille", "sector": "Port et logistique" },
+      { "name": "CMA CGM", "sector": "Transport maritime (siège mondial)" },
+      { "name": "AP-HM", "sector": "Santé (CHU)" },
+      { "name": "Aix-Marseille Université", "sector": "Enseignement supérieur et recherche" },
+      { "name": "RTM", "sector": "Transports urbains" },
+      { "name": "Région Provence-Alpes-Côte d'Azur", "sector": "Collectivité régionale" }
+    ],
+    "fabric": "Deuxième commune de France par la population, Marseille combine une économie portuaire et logistique, un poids public élevé (préfecture de région, Hôtel de Région, hôpitaux universitaires) et un quartier d'affaires, Euroméditerranée, où CMA CGM a installé sa tour. Le tissu de PME reste surtout orienté vers les services, le commerce, le BTP et la sous-traitance maritime, tandis que l'industrie lourde se situe autour de l'étang de Berre et de Fos-sur-Mer, hors de la commune.",
+    "talentPool": "Aix-Marseille Université, l'une des plus grandes universités francophones, forme sur ses campus marseillais de Luminy, Saint-Jérôme et Château-Gombert des informaticiens et ingénieurs, notamment via Polytech Marseille. KEDGE Business School (Luminy) et Epitech Marseille complètent un vivier où armateurs, logisticiens et ESN recrutent profils data et développeurs.",
+    "industries": [
+      {
+        "industry": "logistique-transport",
+        "strength": "forte",
+        "hook": "Le port de Marseille-Fos traite conteneurs, vracs, rouliers et passagers sur deux sites, les bassins Est en ville et les bassins Ouest à Fos. Un outil métier local doit dialoguer avec le système communautaire portuaire, gérer dédouanement et rendez-vous de terminaux, et suivre des escales dont les horaires bougent.",
+        "entities": ["Grand Port Maritime de Marseille", "CMA CGM", "bassins Est de Marseille", "bassins Ouest de Fos-sur-Mer"]
+      },
+      {
+        "industry": "sante-cliniques",
+        "strength": "moyenne",
+        "hook": "L'AP-HM répartit son activité entre la Timone, l'hôpital Nord, la Conception et Sainte-Marguerite, à côté de centres spécialisés comme l'Institut Paoli-Calmettes. Pour un éditeur ou un intégrateur, cela signifie interopérabilité HL7 ou FHIR, hébergement HDS et circuits patients répartis entre plusieurs établissements.",
+        "entities": ["AP-HM", "Hôpital de la Timone", "Institut Paoli-Calmettes", "IHU Méditerranée Infection"]
+      },
+      {
+        "industry": "secteur-public",
+        "strength": "moyenne",
+        "hook": "La préfecture de région, l'Hôtel de Région, le Département des Bouches-du-Rhône et la Métropole Aix-Marseille-Provence sont installés à Marseille. Les projets publics y passent par la commande publique et le RGAA, et doivent croiser des référentiels gérés par plusieurs niveaux de collectivités.",
+        "entities": ["Préfecture de la région Provence-Alpes-Côte d'Azur", "Région Provence-Alpes-Côte d'Azur", "Département des Bouches-du-Rhône", "Métropole Aix-Marseille-Provence"]
+      }
+    ],
+    "costFactor": 1.02,
+    "collaboration": "Trinity Studio suit les projets marseillais à distance, en visioconférence et sur un outil de tickets partagé, et fait le trajet Paris–Marseille, un peu plus de trois heures en TGV, pour le cadrage et la recette ; pas de bureau sur place.",
+    "verified": false
+  },
+  {
+    "slug": "nice",
+    "digitalEcosystem": "Nice fait partie de la French Tech Côte d'Azur, l'une des Capitales French Tech désignées en 2019. Dans la plaine du Var, l'opération d'intérêt national Eco-Vallée accueille la technopole urbaine Nice Méridia. Université Côte d'Azur, dont le siège est au parc Valrose, a obtenu un IDEX en 2016. Les grands centres de R&D applicatives se trouvent en revanche à Sophia Antipolis, hors de la commune : Nice pèse surtout comme bassin de donneurs d'ordre publics, touristiques et hospitaliers.",
+    "employers": [
+      { "name": "CHU de Nice", "sector": "Santé" },
+      { "name": "Université Côte d'Azur", "sector": "Enseignement supérieur et recherche" },
+      { "name": "Métropole Nice Côte d'Azur", "sector": "Collectivité" },
+      { "name": "Aéroports de la Côte d'Azur", "sector": "Transport aérien" },
+      { "name": "Centre Antoine Lacassagne", "sector": "Santé (cancérologie)" },
+      { "name": "Fondation Lenval", "sector": "Santé (pédiatrie)" }
+    ],
+    "fabric": "Cinquième commune de France, Nice vit d'une économie résidentielle et touristique : hôtellerie, commerce, congrès et services à la personne pèsent lourd, à côté d'un secteur public étoffé (préfecture des Alpes-Maritimes, Métropole, CHU). L'industrie y est peu présente ; les PME locales sont surtout des entreprises de services, de BTP et d'immobilier, avec une clientèle internationale qui impose souvent un fonctionnement multilingue.",
+    "talentPool": "Université Côte d'Azur forme à Nice en sciences (campus Valrose), droit, économie et santé, tandis que son école d'ingénieurs, Polytech Nice Sophia, enseigne à Sophia Antipolis. EDHEC Business School dispose d'un campus sur la promenade des Anglais. Les développeurs expérimentés sont aussi courtisés par les centres de R&D de la technopole voisine.",
+    "industries": [
+      {
+        "industry": "hotellerie-tourisme",
+        "strength": "forte",
+        "hook": "Avec l'aéroport Nice Côte d'Azur, le palais des congrès Nice Acropolis et une hôtellerie de luxe incarnée par le Negresco, la ville vit de flux internationaux saisonniers. Les outils métier doivent gérer réservations multilingues, tarification dynamique, groupes de congressistes et pics estivaux sans surdimensionner l'infrastructure hors saison.",
+        "entities": ["Aéroport Nice Côte d'Azur", "Nice Acropolis", "Hôtel Negresco"]
+      },
+      {
+        "industry": "sante-cliniques",
+        "strength": "moyenne",
+        "hook": "Le CHU de Nice (Pasteur, l'Archet), le Centre Antoine Lacassagne en cancérologie et l'hôpital pédiatrique de la Fondation Lenval forment un pôle de soins pour une population plus âgée que la moyenne nationale. Les outils attendus portent sur la coordination ville-hôpital, le suivi de parcours chroniques et l'échange sécurisé avec les médecins libéraux.",
+        "entities": ["CHU de Nice", "Centre Antoine Lacassagne", "Fondation Lenval"]
+      }
+    ],
+    "costFactor": 1.03,
+    "collaboration": "Pour un client niçois, Trinity Studio organise l'essentiel du travail en ligne et prévoit des déplacements ciblés (vol Paris–Nice ou train) pour l'atelier de lancement et la mise en production ; l'équipe n'a pas d'antenne sur la Côte d'Azur.",
+    "verified": false
+  },
+  {
+    "slug": "toulon",
+    "digitalEcosystem": "À Toulon, l'innovation numérique est tirée par la mer et la défense : le pôle de compétitivité Mer Méditerranée, installé dans l'agglomération, anime des projets de sûreté maritime, de construction navale et d'exploitation des ressources marines. L'ISEN forme des ingénieurs du numérique à Toulon et l'Université de Toulon combine le campus de La Garde et des sites en centre-ville. Les besoins en systèmes embarqués, cybersécurité et simulation liés aux programmes navals orientent la demande locale.",
+    "employers": [
+      { "name": "Marine nationale (base navale de Toulon)", "sector": "Défense" },
+      { "name": "Naval Group", "sector": "Maintenance et construction navales" },
+      { "name": "Université de Toulon", "sector": "Enseignement supérieur et recherche" },
+      { "name": "CHITS (hôpital Sainte-Musse)", "sector": "Santé" },
+      { "name": "HIA Sainte-Anne", "sector": "Santé militaire" },
+      { "name": "Métropole Toulon Provence Méditerranée", "sector": "Collectivité" }
+    ],
+    "fabric": "Toulon est d'abord une ville de défense : la base navale, port d'attache du porte-avions Charles-de-Gaulle, entraîne une sous-traitance de maintenance navale, d'électronique et de services. S'y ajoutent les fonctions de préfecture du Var et de préfecture maritime de la Méditerranée, un port de ferries vers la Corse et un tissu de petites entreprises du nautisme, du BTP et du commerce.",
+    "talentPool": "L'Université de Toulon forme ses ingénieurs à SeaTech, son école interne installée à La Garde, avec des spécialités tournées vers les matériaux, la mécanique et le numérique appliqués à la mer. L'ISEN et l'IUT de Toulon complètent l'offre, mais les profils expérimentés en outil embarqué sont très demandés par l'écosystème naval.",
+    "industries": [
+      {
+        "industry": "industrie-manufacturing",
+        "strength": "forte",
+        "hook": "Autour de la base navale, Naval Group et ses sous-traitants assurent l'entretien des bâtiments de la Marine nationale. Les outils de ce milieu doivent tracer pièces et interventions sur des arrêts techniques planifiés, respecter des exigences de sécurité défense et souvent fonctionner sur des réseaux isolés d'internet.",
+        "entities": ["Naval Group", "Base navale de Toulon", "Pôle Mer Méditerranée"]
+      },
+      {
+        "industry": "secteur-public",
+        "strength": "moyenne",
+        "hook": "Préfecture du Var, préfecture maritime de la Méditerranée et Métropole Toulon Provence Méditerranée concentrent des missions de sécurité civile, d'action de l'État en mer et de gestion du littoral. Les outils publics locaux croisent donc données géographiques, gestion d'événements de crise et coordination entre services civils et militaires.",
+        "entities": ["Préfecture du Var", "Préfecture maritime de la Méditerranée", "Métropole Toulon Provence Méditerranée"]
+      },
+      {
+        "industry": "sante-cliniques",
+        "strength": "moyenne",
+        "hook": "Le CHITS, centré sur l'hôpital Sainte-Musse, et l'hôpital d'instruction des armées Sainte-Anne cohabitent dans la même ville. Un outil de coordination ou de planification doit ici composer avec deux cultures, civile et militaire, des circuits d'habilitation distincts et une activité estivale gonflée par la fréquentation touristique du Var.",
+        "entities": ["CHITS", "Hôpital Sainte-Musse", "HIA Sainte-Anne"]
+      }
+    ],
+    "costFactor": 0.96,
+    "collaboration": "Trinity Studio accompagne les structures toulonnaises sans implantation locale : échanges hebdomadaires en visio, environnement de recette accessible en ligne, et venue sur place pour les ateliers métier. Pour les projets soumis à des contraintes défense, les modalités d'accès sont fixées au cadrage.",
+    "verified": false
+  },
+  {
+    "slug": "aix-en-provence",
+    "digitalEcosystem": "Aix-en-Provence partage le label French Tech avec Marseille au sein d'Aix-Marseille French Tech. Le pôle d'activités d'Aix-en-Provence, aux Milles, rassemble éditeurs, ESN et PME technologiques. Le Pays d'Aix compte aussi une filière microélectronique ancienne, avec le site STMicroelectronics de Rousset et le centre de microélectronique de Provence de Mines Saint-Étienne à Gardanne, et le technopôle de l'Arbois oriente une partie de la recherche vers l'environnement.",
+    "employers": [
+      { "name": "Aix-Marseille Université", "sector": "Enseignement supérieur (facultés aixoises)" },
+      { "name": "Cour d'appel d'Aix-en-Provence", "sector": "Justice" },
+      { "name": "Centre hospitalier du Pays d'Aix", "sector": "Santé" },
+      { "name": "Arts et Métiers (campus d'Aix)", "sector": "École d'ingénieurs" },
+      { "name": "Sciences Po Aix", "sector": "Enseignement supérieur" }
+    ],
+    "fabric": "Ville universitaire et judiciaire, Aix-en-Provence concentre des emplois de cadres dans le droit, l'enseignement supérieur et les services aux entreprises. Son économie productive se trouve surtout en périphérie, au pôle d'activités des Milles, tandis que l'industrie du Pays d'Aix (microélectronique à Rousset, énergie avec le CEA de Cadarache à Saint-Paul-lès-Durance) se situe hors de la commune. Les PME aixoises sont nombreuses dans le conseil, l'immobilier et l'ingénierie.",
+    "talentPool": "Aix-Marseille Université y installe sa faculté de droit et de science politique et ses lettres et sciences humaines ; Sciences Po Aix, l'IAE Aix-Marseille et le campus Arts et Métiers complètent l'offre. Le vivier local est riche en juristes, gestionnaires et ingénieurs mécaniciens, et partage avec Marseille celui des développeurs.",
+    "industries": [
+      {
+        "industry": "juridique",
+        "strength": "forte",
+        "hook": "La cour d'appel d'Aix-en-Provence, l'une des plus importantes de France, le tribunal judiciaire et le barreau local font vivre cabinets d'avocats, études et services juridiques. Les outils attendus gèrent échéances procédurales, échanges électroniques avec les juridictions via le RPVA, facturation au temps passé et contrôle des conflits d'intérêts.",
+        "entities": ["Cour d'appel d'Aix-en-Provence", "Tribunal judiciaire d'Aix-en-Provence", "Barreau d'Aix-en-Provence", "Faculté de droit et de science politique (AMU)"]
+      },
+      {
+        "industry": "education-formation",
+        "strength": "moyenne",
+        "hook": "Sciences Po Aix, l'IAE Aix-Marseille, le campus Arts et Métiers et les facultés aixoises d'Aix-Marseille Université font de la ville un pôle étudiant majeur. Les établissements ont besoin d'outils d'admission, de gestion des stages et de suivi de l'alternance qui s'articulent avec Parcoursup, Mon Master et les OPCO.",
+        "entities": ["Sciences Po Aix", "IAE Aix-Marseille", "Arts et Métiers (campus d'Aix-en-Provence)", "Aix-Marseille Université"]
+      }
+    ],
+    "costFactor": 0.98,
+    "collaboration": "Les entreprises aixoises travaillent avec Trinity Studio en mode distant : cadrage en atelier sur leur site, puis sprints suivis en visio avec démonstration toutes les deux semaines. La gare d'Aix-en-Provence TGV facilite les allers-retours depuis Paris pour les étapes décisives.",
+    "verified": false
+  },
+  {
+    "slug": "avignon",
+    "digitalEcosystem": "Avignon Université abrite le Laboratoire Informatique d'Avignon (LIA), reconnu pour ses travaux en traitement automatique de la parole et du langage. La zone d'Agroparc réunit le campus Jean-Henri Fabre, le centre INRAE et des entreprises de l'agroalimentaire et des services. L'écosystème numérique reste de taille modeste : il se compose surtout d'ESN, d'agences web et d'intégrateurs qui servent les PME du Vaucluse, avec Marseille et Montpellier comme recours pour les compétences rares.",
+    "employers": [
+      { "name": "Centre hospitalier d'Avignon (Henri-Duffaut)", "sector": "Santé" },
+      { "name": "Avignon Université", "sector": "Enseignement supérieur et recherche" },
+      { "name": "INRAE (centre d'Avignon)", "sector": "Recherche agronomique" },
+      { "name": "Naturex (groupe Givaudan)", "sector": "Ingrédients végétaux" },
+      { "name": "Département de Vaucluse", "sector": "Collectivité" }
+    ],
+    "fabric": "Préfecture du Vaucluse, Avignon combine administration, santé et une économie touristique et culturelle rythmée par le Festival d'Avignon chaque mois de juillet. Son arrière-pays agricole, fruits, légumes et vins des Côtes du Rhône, alimente une filière de transformation, de conditionnement et de logistique du frais. Le tissu productif est composé surtout de PME et de TPE, avec peu de grands sièges sociaux.",
+    "talentPool": "Avignon Université, établissement à taille humaine, structure ses formations autour de deux axes, agrosciences et culture-patrimoine-sociétés numériques, et dispose d'un IUT à Agroparc. Ses formations en informatique sont adossées au LIA. Pour des développeurs confirmés, les employeurs recrutent souvent au-delà du Vaucluse.",
+    "industries": [
+      {
+        "industry": "agroalimentaire",
+        "strength": "moyenne",
+        "hook": "Autour du centre INRAE d'Avignon et de Naturex, installé à Agroparc, gravitent producteurs, expéditeurs et transformateurs de fruits et légumes du Vaucluse. Leurs outils doivent gérer traçabilité par lot, calibrage, certifications comme GlobalG.A.P. et campagnes où les volumes changent d'une semaine à l'autre.",
+        "entities": ["INRAE (centre d'Avignon)", "Naturex", "Agroparc"]
+      },
+      {
+        "industry": "hotellerie-tourisme",
+        "strength": "forte",
+        "hook": "Le Palais des Papes, le pont Saint-Bénezet et le Festival d'Avignon, avec son Off qui compte plus d'un millier de spectacles, concentrent une fréquentation très forte sur l'été. Billetterie, gestion des hébergements et planification du personnel doivent encaisser ce pic de juillet puis revenir à un usage modeste.",
+        "entities": ["Palais des Papes", "Pont Saint-Bénezet", "Festival d'Avignon", "Festival Off Avignon"]
+      }
+    ],
+    "costFactor": 0.94,
+    "collaboration": "Avec un client avignonnais, Trinity Studio fonctionne à distance et réserve ses déplacements au recueil des besoins et à la formation des utilisateurs. Paris est à moins de trois heures en TGV ; pas de bureau local.",
+    "verified": false
+  }
+]

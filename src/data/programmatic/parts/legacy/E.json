@@ -1,0 +1,254 @@
+[
+ {
+  "slug": "as400-ibm-i",
+  "name": "une application AS/400 (IBM i)",
+  "kind": "application-vieillissante",
+  "signals": "Beaucoup d'industriels, de distributeurs et de transporteurs font encore tourner leur gestion sur une application AS/400, aujourd'hui IBM i, développée en RPG ou en COBOL il y a des décennies. Le système est robuste, mais les écrans verts rebutent les nouveaux collaborateurs, les développeurs RPG partent à la retraite, chaque évolution prend des semaines et l'ouverture vers le web, le mobile ou les partenaires passe par des passerelles bricolées.",
+  "problems": [
+   "Les développeurs RPG et COBOL se raréfient, et chaque départ emporte une partie de la connaissance des programmes.",
+   "Les écrans en mode texte allongent la formation des nouveaux arrivants et multiplient les erreurs de saisie.",
+   "Ouvrir les données à un portail client, une application mobile ou un partenaire demande des développements lourds et lents.",
+   "Le coût du matériel, des licences et de la maintenance reste élevé alors que l'usage réel se concentre sur quelques modules."
+  ],
+  "steps": [
+   {
+    "title": "Cartographier programmes et fichiers",
+    "text": "Inventorier les bibliothèques, programmes, fichiers physiques et logiques, travaux planifiés et interfaces, puis identifier avec les utilisateurs les traitements réellement utilisés au quotidien et ceux devenus inutiles."
+   },
+   {
+    "title": "Ouvrir les données sans tout casser",
+    "text": "Exposer les données utiles par une API au-dessus de la base DB2 for i, pour construire de nouveaux écrans sans toucher aux programmes historiques pendant la transition."
+   },
+   {
+    "title": "Moderniser par module",
+    "text": "Reconstruire d'abord les écrans les plus utilisés et les besoins nouveaux, comme le portail client ou le mobile, en application web connectée à cette API."
+   },
+   {
+    "title": "Reprendre la logique métier",
+    "text": "Relire les programmes RPG ou COBOL des modules à remplacer, réécrire les règles en langage moderne avec des tests, et comparer les résultats sur des jeux de données réels."
+   },
+   {
+    "title": "Arrêter le système progressivement",
+    "text": "Basculer les modules un par un, réduire la charge de l'AS/400 à mesure, puis l'arrêter ou le limiter à l'archive quand plus aucun traitement critique n'en dépend."
+   }
+  ],
+  "dataExtraction": "Les données d'un AS/400 vivent dans la base DB2 for i, lisible en SQL par ODBC ou JDBC. Les fichiers physiques sans description complète demandent une analyse des formats, notamment des champs numériques condensés et des dates stockées en nombres.",
+  "risks": [
+   "Des travaux planifiés de nuit, invisibles pour les utilisateurs, alimentent d'autres systèmes et sont découverts après leur arrêt.",
+   "Les champs numériques condensés et les dates codées en nombres faussent la reprise s'ils ne sont pas convertis avec soin.",
+   "Vouloir tout réécrire d'un bloc retarde le projet de plusieurs années et fait perdre la confiance des équipes."
+  ],
+  "effortWeeks": {
+   "min": 6,
+   "max": 12
+  },
+  "relatedSolutions": [
+   "erp-sur-mesure",
+   "application-gestion-metier",
+   "portail-client-b2b"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il arrêter l'AS/400 tout de suite ?",
+    "a": "Non. La méthode la plus sûre ouvre d'abord ses données par une API, construit les nouveaux écrans autour, puis remplace les modules un par un jusqu'à pouvoir l'arrêter."
+   },
+   {
+    "q": "Peut-on lire les données DB2 de l'AS/400 ?",
+    "a": "Oui, en SQL par ODBC ou JDBC. Les formats particuliers, comme les numériques condensés et les dates stockées en nombres, sont convertis et contrôlés pendant la reprise."
+   },
+   {
+    "q": "Nos développeurs RPG ont-ils un rôle dans le projet ?",
+    "a": "Un rôle central. Ils connaissent la logique des programmes et les traitements cachés, et leur participation réduit fortement le risque d'oubli pendant la modernisation, module après module."
+   }
+  ]
+ },
+ {
+  "slug": "application-delphi",
+  "name": "une application Delphi",
+  "kind": "application-vieillissante",
+  "signals": "Des milliers d'entreprises utilisent une application de gestion écrite en Delphi dans les années 1990 ou 2000, souvent par un prestataire local, avec une base Paradox, Interbase, Firebird ou SQL Server. Elle rend service mais s'installe poste par poste, fonctionne mal à distance, dépend de composants tiers anciens et d'un développeur qui ne trouve plus le temps ou n'est plus joignable pour la faire évoluer.",
+  "problems": [
+   "L'application s'installe sur chaque poste et le télétravail passe par un bureau à distance lent.",
+   "Des composants tiers anciens bloquent la compilation avec les versions récentes de l'environnement de développement.",
+   "Une base Paradox ou Interbase ancienne se corrompt parfois et manque d'outils de sauvegarde fiables.",
+   "Le prestataire d'origine n'assure plus les évolutions, et chaque correction, même minime, devient une négociation longue et coûteuse."
+  ],
+  "steps": [
+   {
+    "title": "Récupérer sources et base",
+    "text": "Obtenir le code source, les composants utilisés et une copie de la base, vérifier qu'ils correspondent bien à la version en production, puis documenter les modules et les états imprimés."
+   },
+   {
+    "title": "Comprendre les règles métier",
+    "text": "Lire les unités de code et les requêtes pour isoler les calculs et contrôles, puis les valider avec les utilisateurs clés lors d'ateliers courts menés sur des cas réels."
+   },
+   {
+    "title": "Construire la version web",
+    "text": "Développer une application web accessible depuis un navigateur, avec une base centralisée, une gestion des droits et des tests automatisés sur chaque règle reprise depuis l'ancienne application."
+   },
+   {
+    "title": "Migrer la base",
+    "text": "Convertir les tables Paradox, Interbase, Firebird ou SQL Server vers une base moderne, nettoyer les doublons et les champs détournés, puis contrôler les volumes et les totaux."
+   },
+   {
+    "title": "Basculer et archiver",
+    "text": "Mettre la version web en service par équipe, garder l'ancienne application en lecture le temps de la transition, puis la désinstaller et archiver ses sources et sa base."
+   }
+  ],
+  "dataExtraction": "Les bases Firebird, Interbase et SQL Server se lisent directement en SQL. Les tables Paradox se convertissent avec des outils dédiés ou par export. Les états construits avec un générateur d'impression ancien sont relevés un par un pour être refaits.",
+  "risks": [
+   "Des tables Paradox endommagées révèlent des incohérences qu'il faut arbitrer avec les utilisateurs avant la reprise.",
+   "Des fichiers de paramètres locaux différents selon les postes modifient le comportement de l'application et sont oubliés.",
+   "Les états imprimés réglementaires ou contractuels doivent être reproduits fidèlement, sous peine de blocage à la bascule."
+  ],
+  "effortWeeks": {
+   "min": 4,
+   "max": 9
+  },
+  "relatedSolutions": [
+   "application-metier",
+   "application-gestion-metier",
+   "application-gestion-commerciale"
+  ],
+  "questions": [
+   {
+    "q": "Notre application Delphi peut-elle être reprise sans le code source ?",
+    "a": "C'est plus long mais possible. L'application est observée en fonctionnement et la base analysée pour reconstituer les règles, validées ensuite avec les utilisateurs qui connaissent les cas particuliers."
+   },
+   {
+    "q": "Peut-on reprendre une base Paradox ?",
+    "a": "Oui. Les tables sont converties vers une base moderne, avec un contrôle des volumes et une correction des enregistrements endommagés, arbitrée avec les utilisateurs avant la bascule définitive."
+   },
+   {
+    "q": "Pourquoi passer au web ?",
+    "a": "Pour supprimer l'installation poste par poste, travailler à distance sans bureau virtuel et mettre à jour tout le monde en une fois, avec des sauvegardes fiables."
+   }
+  ]
+ },
+ {
+  "slug": "google-forms",
+  "name": "Google Forms",
+  "kind": "no-code-limite",
+  "signals": "Google Forms a permis de lancer en une heure un formulaire de demande, d'inscription, d'inspection ou de commande interne, relié à une feuille Google Sheets. Le succès crée le problème : des dizaines de formulaires, des réponses qui s'accumulent dans des feuilles, des suivis faits à la main, aucun statut ni circuit de validation, et des notifications par e-mail que plus personne ne lit vraiment.",
+  "problems": [
+   "Les réponses atterrissent dans une feuille sans statut, sans responsable et sans suivi, ce qui oblige à relancer à la main.",
+   "Aucun circuit de validation n'existe : les demandes sont approuvées par e-mail et la trace se perd.",
+   "Le demandeur ne voit jamais où en est sa demande et rappelle pour savoir si elle a été traitée.",
+   "Les formulaires dupliqués au fil du temps produisent des données incohérentes d'une feuille à l'autre."
+  ],
+  "steps": [
+   {
+    "title": "Recenser formulaires et feuilles",
+    "text": "Lister les formulaires actifs, leurs feuilles de réponses, les scripts éventuels et les personnes qui traitent les réponses, puis regrouper ceux qui servent le même processus."
+   },
+   {
+    "title": "Dessiner le circuit de traitement",
+    "text": "Définir pour chaque processus les statuts, les responsables, les validations et les délais attendus, en partant de la façon dont les équipes travaillent réellement aujourd'hui."
+   },
+   {
+    "title": "Construire l'outil de suivi",
+    "text": "Développer des formulaires reliés à une vraie base, avec statuts, affectations, validations, relances automatiques et un espace où le demandeur suit sa demande à chaque étape."
+   },
+   {
+    "title": "Reprendre l'historique utile",
+    "text": "Importer les réponses des feuilles Google Sheets utiles, harmoniser les colonnes divergentes et rattacher les pièces jointes stockées dans Google Drive à chaque demande importée."
+   },
+   {
+    "title": "Fermer les anciens formulaires",
+    "text": "Rediriger les liens des anciens formulaires vers les nouveaux, fermer les réponses à une date annoncée et archiver les feuilles en lecture seule pour garder la trace des anciennes demandes."
+   }
+  ],
+  "dataExtraction": "Les réponses de Google Forms sont enregistrées dans Google Sheets, lisible par l'API Google Sheets. Les fichiers déposés par les répondants se trouvent dans un dossier Google Drive. La structure de chaque formulaire se lit par l'API Google Forms.",
+  "risks": [
+   "Des liens vers les anciens formulaires restent diffusés dans des e-mails et des affichages, et continuent de recevoir des réponses.",
+   "Les colonnes renommées ou ajoutées au fil du temps rendent certaines réponses anciennes difficiles à rapprocher.",
+   "Transformer chaque formulaire à l'identique sans regrouper les processus multiplie les écrans sans simplifier le travail."
+  ],
+  "effortWeeks": {
+   "min": 3,
+   "max": 5
+  },
+  "relatedSolutions": [
+   "outil-automatisation-metier",
+   "application-metier",
+   "intranet-entreprise"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il quitter Google Workspace ?",
+    "a": "Non. Les utilisateurs gardent leur connexion Google, et les documents peuvent continuer à être stockés dans Google Drive. Seuls les formulaires sans suivi sont remplacés par un vrai outil."
+   },
+   {
+    "q": "Le demandeur pourra-t-il suivre sa demande ?",
+    "a": "Oui. Il voit le statut, le responsable et les échanges dans son espace, et reçoit une notification à chaque étape, ce qui supprime les appels de relance."
+   },
+   {
+    "q": "Peut-on reprendre les anciennes réponses ?",
+    "a": "Oui, depuis les feuilles Google Sheets, avec les fichiers déposés dans Google Drive. Les colonnes divergentes sont harmonisées pendant l'import et contrôlées avec les équipes."
+   }
+  ]
+ },
+ {
+  "slug": "ebp-gestion-commerciale",
+  "name": "EBP Gestion Commerciale",
+  "kind": "erp-rigide",
+  "signals": "EBP Gestion Commerciale équipe de nombreuses TPE et PME pour les devis, commandes, factures et stocks. Avec la croissance, les limites se font sentir : processus métier impossibles à paramétrer, champs personnalisés détournés, tableurs annexes pour la production ou le suivi des affaires, besoin d'un portail client ou d'une application terrain que l'application web ne propose pas, et multi-sites difficile à suivre.",
+  "problems": [
+   "Les processus propres à l'entreprise ne se paramètrent pas et finissent dans des tableurs tenus en parallèle.",
+   "Les champs personnalisés sont détournés pour stocker des informations qu'aucun écran ni aucun rapport n'exploite vraiment.",
+   "L'application web ne propose ni portail client ni application terrain adaptés aux équipes et aux clients.",
+   "Le suivi multi-sites et les tableaux de bord demandent des exports et des consolidations manuelles."
+  ],
+  "steps": [
+   {
+    "title": "Mesurer l'écart avec le métier",
+    "text": "Lister les tableurs annexes, les contournements et les besoins non couverts, puis chiffrer le temps qu'ils coûtent chaque semaine aux équipes commerciales, logistiques et administratives."
+   },
+   {
+    "title": "Garder ou remplacer",
+    "text": "Décider si EBP reste en place pour la facturation et la comptabilité, avec des modules sur-mesure autour, ou s'il est remplacé par une gestion commerciale sur-mesure."
+   },
+   {
+    "title": "Développer les modules manquants",
+    "text": "Construire les écrans métier, le portail client ou l'application terrain, connectés à EBP tant qu'il reste en place, pour éviter toute double saisie entre les deux outils."
+   },
+   {
+    "title": "Reprendre clients, articles et pièces",
+    "text": "Exporter tiers, articles, tarifs et historique des pièces, nettoyer les champs détournés et importer dans la nouvelle base avec un contrôle des chiffres d'affaires par période."
+   },
+   {
+    "title": "Basculer en fin de période",
+    "text": "Choisir une date de bascule alignée sur une clôture, garder EBP en consultation pour l'historique, et vérifier ensemble les premiers cycles complets de facturation et de relance."
+   }
+  ],
+  "dataExtraction": "EBP permet d'exporter tiers, articles, tarifs et pièces commerciales en fichiers structurés, et certaines versions proposent un accès aux données par API ou par la base. Le périmètre exact dépend de la gamme et de la version, vérifiées au cadrage.",
+  "risks": [
+   "Les champs personnalisés détournés portent des informations critiques dont personne n'a documenté le sens.",
+   "Une bascule en milieu d'exercice complique la comptabilité et les déclarations de TVA de la période.",
+   "Les modèles de documents personnalisés, comme les devis et les factures, doivent être refaits avant la mise en service."
+  ],
+  "effortWeeks": {
+   "min": 3,
+   "max": 6
+  },
+  "relatedSolutions": [
+   "application-gestion-commerciale",
+   "application-facturation",
+   "portail-client-b2b"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il abandonner EBP ?",
+    "a": "Pas forcément. Il peut rester pour la facturation et la comptabilité, avec des modules sur-mesure connectés pour les besoins qu'il ne couvre pas, comme un portail client ou une application terrain."
+   },
+   {
+    "q": "Peut-on reprendre l'historique des pièces commerciales ?",
+    "a": "Oui, par les exports structurés d'EBP, avec un contrôle des chiffres d'affaires par période pour vérifier que rien n'a été perdu pendant la reprise des données."
+   },
+   {
+    "q": "Quand basculer hors d'EBP ?",
+    "a": "Idéalement en fin de période comptable, pour simplifier la TVA et la clôture. EBP reste ensuite consultable pour l'historique pendant toute la durée nécessaire aux contrôles."
+   }
+  ]
+ }
+]

@@ -1,0 +1,561 @@
+[
+ {
+  "slug": "api",
+  "term": "API",
+  "expansion": "Interface de programmation applicative",
+  "category": "Intégration",
+  "definition": "Une API est un contrat applicatif qui permet à deux applications de communiquer en échangeant des requêtes et des réponses structurées. Elle définit les fonctions, les paramètres et les formats de données acceptés par un système.",
+  "whyItMatters": "Pour un DSI, les API déterminent si vous pouvez connecter vos outils critiques sans refonte. Une mauvaise API coûte des années de maintenance ; une bonne API réduit les coûts d'intégration et accélère vos déploiements.",
+  "example": "Un ERP échange chaque nuit les commandes clients avec l'API de votre transporteur logistique : pas de copie manuelle, pas d'erreur de saisie, synchronisation automatique des statuts de livraison.",
+  "commonMistake": "Croire qu'une API générique suffit pour tous les cas métier. Un ERP pharmaceutique a besoin de numéros de lot et de dates d'expiration ; une API générique les ignore.",
+  "related": [
+   "api-rest",
+   "webhook",
+   "microservices"
+  ],
+  "relatedSolutions": [
+   "application-metier",
+   "crm-b2b-sur-mesure"
+  ],
+  "questions": [
+   {
+    "q": "Comment savoir si une API est fiable pour notre système critique ?",
+    "a": "Vérifiez sa disponibilité garantie (SLA), ses webhooks pour les alertes critiques, sa documentation avec des schémas, et demandez des références chez des clients en production depuis plus de 2 ans."
+   },
+   {
+    "q": "Faut-il écrire une API spécifique pour chaque partenaire ?",
+    "a": "Non, si votre API expose les entités métier réelles (commande, livraison, facture). Chaque partenaire adapte son connecteur ; vous maintenez une API."
+   }
+  ]
+ },
+ {
+  "slug": "api-rest",
+  "term": "API REST",
+  "expansion": "Interface REpresentational State Transfer",
+  "category": "Intégration",
+  "definition": "Une API REST utilise les verbes HTTP standard (GET, POST, PUT, DELETE) et les codes de statut HTTP pour manipuler des ressources identifiées par des URL uniques. C'est le standard de facto pour les intégrations B2B modernes et les architectures cloud.",
+  "whyItMatters": "REST simplifie considérablement le développement : vos équipes utilisent des protocoles et des outils que tout le monde connaît et maîtrise. Moins de code propriétaire, plus d'outils standard testés, moins de bugs et d'incidents.",
+  "example": "Votre ERP envoie une commande via POST /orders avec les détails client et articles. Le système de facturation répond avec le numéro de facture en JSON. Chaque ordre crée une ressource identifiée par une URL unique.",
+  "commonMistake": "Confondre REST avec « avoir une URL ». Une API HTTP chaotique avec une logique métier dans les paramètres n'est pas REST ; elle rend la maintenance cauchemardesque.",
+  "related": [
+   "api",
+   "webhook"
+  ],
+  "relatedSolutions": [
+   "application-metier",
+   "plateforme-saas-abonnement"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on utiliser REST pour les transferts de fichiers volumineux ?",
+    "a": "REST fonctionne techniquement, mais n'est pas optimal pour les gros fichiers. Préférez des protocoles de streaming spécialisés (SFTP, S3) pour les fichiers > 100 Mo et limitez les payloads JSON de l'API à maximum 10 Mo."
+   },
+   {
+    "q": "REST suffit-il pour un système temps réel critique ?",
+    "a": "Pas pour les délais < 100 ms. REST ajoute la latence du polling. Préférez WebSockets ou MQTT pour l'événementiel ; REST reste excellent pour les données transactionnelles."
+   }
+  ]
+ },
+ {
+  "slug": "webhook",
+  "term": "Webhook",
+  "category": "Intégration",
+  "definition": "Un webhook est un callback HTTP : système A pousse un événement à système B en lui envoyant une requête POST avec les données pertinentes dans le body. B ne doit pas interroger A en boucle ; A le notifie directement et instantanément.",
+  "whyItMatters": "Les webhooks éliminent complètement le polling coûteux et inefficace. Votre serveur ne demande plus « y a-t-il du nouveau ? » toutes les minutes ; le système source vous prévient directement et instantanément quand quelque chose se produit.",
+  "example": "Quand un client paie une facture dans votre système de paiement, un webhook POST envoie immédiatement le reçu à votre ERP. L'ERP met à jour le statut en 2 secondes, sans délai de synchronisation.",
+  "commonMistake": "Ne pas valider la signature du webhook. Un attaquant peut simuler un événement. Toujours vérifier la clé HMAC envoyée par la source.",
+  "related": [
+   "api",
+   "api-rest",
+   "ci-cd"
+  ],
+  "relatedSolutions": [
+   "application-metier",
+   "chatbot-ia-entreprise"
+  ],
+  "questions": [
+   {
+    "q": "Que faire si notre endpoint webhook tombe en panne ?",
+    "a": "La plupart des systèmes relancent le webhook exponentiellement (après 1 min, 10 min, 1 h). Implémenter une file d'attente locale pour traiter les rattrapages sans perdre d'événement."
+   },
+   {
+    "q": "Faut-il un webhook pour chaque type d'événement ?",
+    "a": "Non, un webhook générique avec un champ « type » est plus maintenable et scalable. Votre endpoint reçoit tous les événements d'une famille (ex. « order.* »), filtre les pertinents et délègue au bon service."
+   }
+  ]
+ },
+ {
+  "slug": "sso",
+  "term": "SSO (authentification unique)",
+  "category": "Sécurité",
+  "definition": "Le SSO permet à un utilisateur de s'authentifier une seule fois auprès d'une autorité d'identité centralisée et d'accéder ensuite à plusieurs applications sans resaisir ses identifiants. L'authentification se fait une fois ; les autorisations sont gérées par chaque application.",
+  "whyItMatters": "Un SSO réduit les mots de passe oubliés, centralise les audits d'accès (qui s'est connecté quand), et impose une authentification forte à la source. Un utilisateur révoqué perd l'accès à tous les outils en même temps.",
+  "example": "Un collaborateur de PME se connecte une fois via l'Active Directory d'entreprise. Il accède ensuite à l'ERP, la GED, le CRM et le portail client sans relancer de login, mais avec des droits différents par app.",
+  "commonMistake": "Croire que SSO = sans contrôle d'accès granulaire. SSO authentifie (tu es bien toi) ; les permissions restent par application (tu peux faire quoi).",
+  "related": [
+   "oauth",
+   "saml"
+  ],
+  "relatedSolutions": [
+   "intranet-entreprise",
+   "plateforme-rh"
+  ],
+  "questions": [
+   {
+    "q": "SSO est-il compatible avec une architecture multi-tenant ?",
+    "a": "Oui, mais avec prudence. Vous devez garantir qu'un utilisateur du client A ne peut pas accéder aux données du client B. Centraliser l'auth, partitionner les données."
+   },
+   {
+    "q": "Quel protocole SSO choisir : OAuth 2.0 ou SAML ?",
+    "a": "OAuth 2.0 pour les API et applications mobiles modernes, SAML pour les applications web d'entreprise traditionnelles avec navigateurs. Aujourd'hui, OAuth 2.0 + OpenID Connect est devenu le standard dominant pour le SSO."
+   }
+  ]
+ },
+ {
+  "slug": "oauth",
+  "term": "OAuth 2.0",
+  "category": "Sécurité",
+  "definition": "OAuth 2.0 est un protocole d'autorisation qui permet à un utilisateur d'accorder à une application tierce le droit d'accéder à ses données sans partager son mot de passe. Conçu initialement pour les scénarios mobiles et distribués, il est devenu le standard universal.",
+  "whyItMatters": "OAuth élimine complètement le stockage de mots de passe chez les tiers et permet un contrôle granulaire et révocable des permissions. Vos utilisateurs gardent le contrôle total ; vous auditez chaque accès délégué précisément et pouvez le révoquer instantanément.",
+  "example": "Une startup propose une application d'automatisation marketing. Elle demande à l'utilisateur un accès OAuth à ses emails Outlook. Outlook ne révèle jamais le mot de passe ; l'app obtient un token limité à la lecture des contacts.",
+  "commonMistake": "Confondre OAuth (qui peut accéder ?) avec authentification (qui êtes-vous ?). OAuth seul ne dit pas qui est connecté. Combinez avec OpenID Connect pour le SSO.",
+  "related": [
+   "sso",
+   "saml"
+  ],
+  "relatedSolutions": [
+   "plateforme-saas-abonnement",
+   "chatbot-ia-entreprise"
+  ],
+  "questions": [
+   {
+    "q": "Comment révoquer un token OAuth ?",
+    "a": "L'utilisateur le révoque dans les paramètres de sécurité de l'app d'origine (ex. Google, GitHub). L'app reçoit une notification (si elle implémente le webhook de révocation) et perd immédiatement tous les accès sans action supplémentaire."
+   },
+   {
+    "q": "OAuth est-il assez sécurisé pour l'accès aux données bancaires ?",
+    "a": "Oui, si implémenté correctement (PKCE, HTTPS obligatoire, refresh tokens sécurisés). De nombreuses banques l'utilisent pour les API PSD2."
+   }
+  ]
+ },
+ {
+  "slug": "saml",
+  "term": "SAML",
+  "expansion": "Security Assertion Markup Language",
+  "category": "Sécurité",
+  "definition": "SAML est un protocole XML pour exprimer des assertions d'identité et d'autorisation. Un fournisseur d'identité (IdP) émet des certificats numériques signés ; chaque application consommatrice (SP) les vérifie.",
+  "whyItMatters": "SAML est le standard des grandes organisations pour fédérer les accès. Une DSI peut imposer du SSO sans forcer chaque app à réimplémenter l'auth ; l'IdP central gouverne.",
+  "example": "Une holding bancaire déploie Okta comme IdP. Chaque filiale utilise son propre ERP, GED, portail intranet. Tous acceptent les assertions SAML d'Okta ; un seul login pour tous.",
+  "commonMistake": "Implémenter SAML sans chiffrer les assertions. Les données d'identité voyagent souvent en clair ; vous devez imposer HTTPS et signer avec des certificats valides.",
+  "related": [
+   "sso",
+   "oauth"
+  ],
+  "relatedSolutions": [
+   "intranet-entreprise",
+   "plateforme-rh",
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "SAML peut-il remplacer OAuth pour les APIs ?",
+    "a": "Techniquement oui, mais c'est contre l'esprit. SAML est lourd (XML, redirects) ; OAuth 2.0 est conçu pour les APIs modernes avec tokens légers."
+   },
+   {
+    "q": "Que faire si le certificat SAML de l'IdP expire ?",
+    "a": "Les utilisateurs perdent l'accès à toutes les apps simultanément. L'IdP doit renouveler le certificat avant expiration ; les SPs rechargent le metadata automatiquement (ou manuellement si le renouvellement échoue)."
+   }
+  ]
+ },
+ {
+  "slug": "microservices",
+  "term": "Architecture microservices",
+  "category": "Architecture",
+  "definition": "Une architecture microservices découpe une application monolithique en services autonomes et déployables indépendamment. Chaque service possède sa base de données, son API, ses responsabilités métier bien circonscrites.",
+  "whyItMatters": "Les microservices permettent aux équipes de se paralléliser : chaque service est développé et déployé par une équipe indépendante. Vous gagnez en vélocité mais perdez en simplicité opérationnelle.",
+  "example": "Au lieu d'un ERP géant, vous avez un service de commandes, un de facturation, un d'inventory, un de livraison. Chacun monte en charge indépendamment ; la commande peut tenir 1000 requêtes/sec tandis que la facturation en gère 10.",
+  "commonMistake": "Passer aux microservices sans une organization prête. Microservices = besoin de DevOps, de monitoring distribué, d'une vraie culture d'automatisation.",
+  "related": [
+   "monolithe",
+   "conteneur-docker",
+   "kubernetes",
+   "ci-cd"
+  ],
+  "relatedSolutions": [
+   "application-metier",
+   "outil-automatisation-metier"
+  ],
+  "questions": [
+   {
+    "q": "À partir de quelle taille passer aux microservices ?",
+    "a": "Généralement 8-10 développeurs et plusieurs produits indépendants. Avant, un monolithe bien structuré est plus rapide. Après, microservices deviennent une nécessité organisationnelle."
+   },
+   {
+    "q": "Microservices impliquent-ils obligatoirement un coût infrastructure énorme ?",
+    "a": "Non si vous les déployez en Kubernetes ou Serverless. Mais oui, les frais opérationnels augmentent (monitoring, logs centralisés, sécurité réseau). Quantifiez avant d'adopter."
+   }
+  ]
+ },
+ {
+  "slug": "monolithe",
+  "term": "Architecture monolithique",
+  "category": "Architecture",
+  "definition": "Un monolithe est une application unique, déployée en un seul bloc, où tous les modules partagent une base de données et un processus commun. Historiquement le standard ; beaucoup le sont encore.",
+  "whyItMatters": "Les monolithes sont simples à déployer, debugger et tester au début. Mais ils ralentissent à mesure qu'ils grandissent : une petite dégradation en facturation ralentit les commandes.",
+  "example": "Un ERP classique : 500 000 lignes de code, une seule base de données, déploiement une fois par mois. Un changement mineur en facturation demande une nouvelle version, des tests complets, un déploiement où tout peut casser.",
+  "commonMistake": "Penser que « monolithe » = mauvaise architecture. Un bon monolithe bien modulé tient facilement 10 ans. Le vrai problème : un monolithe mal structuré devient vite un bourbier.",
+  "related": [
+   "microservices",
+   "architecture-multi-tenant"
+  ],
+  "relatedSolutions": [
+   "application-metier",
+   "application-gestion-metier"
+  ],
+  "questions": [
+   {
+    "q": "Est-il possible de refactoriser un monolithe en microservices sans tout réécrire ?",
+    "a": "Oui, progressivement. Identifiez les sous-domaines métier (commandes, facturation, stocks), extrayez les dépendances, migrez service par service. Cela prend 1-2 ans."
+   },
+   {
+    "q": "Un monolithe peut-il servir 1 million d'utilisateurs ?",
+    "a": "Oui, s'il est bien pensé (cache, indexation, optimisation DB). Mais à cette échelle, beaucoup préfèrent microservices pour scaler chaque fonction indépendamment."
+   }
+  ]
+ },
+ {
+  "slug": "architecture-multi-tenant",
+  "term": "Architecture multi-tenant",
+  "category": "Architecture",
+  "definition": "Une architecture multi-tenant héberge plusieurs clients (tenants) isolés logiquement dans une seule instance d'application partageant infrastructure et code. Chaque tenant voit exclusivement ses données, ses configurations, ses règles métier, jamais celles d'un autre.",
+  "whyItMatters": "Le multi-tenant réduit vos coûts opérationnels drastiquement : une base de données, une application, N clients. Mais c'est techniquement risqué : une faille peut exposer les données d'un client à un autre.",
+  "example": "Un SaaS de CRM héberge 500 agences immobilières dans une seule instance. Chacune paie un abonnement mensuel, accède à son propre pipeline de clients, voit ses métriques. Vous ne maintenez qu'une version.",
+  "commonMistake": "Négliger l'isolation des données. Une seule requête mal filtrée et le client A voit les leads du client B. Toujours filtrer par tenant_id à la base de données, jamais en application.",
+  "related": [
+   "microservices",
+   "monolithe",
+   "base-de-donnees-relationnelle"
+  ],
+  "relatedSolutions": [
+   "plateforme-saas-abonnement",
+   "crm-b2b-sur-mesure"
+  ],
+  "questions": [
+   {
+    "q": "Comment garantir l'isolation tenant en multi-tenant ?",
+    "a": "Partitionnez la DB par tenant (clé de partition), appliquer les filtres au niveau de la base de données (row-level security), auditer tous les accès, tester les failles d'isolation avant chaque déploiement."
+   },
+   {
+    "q": "Multi-tenant est-il possible avec une architecture microservices ?",
+    "a": "Oui, chaque service est multi-tenant et filtre par tenant_id. C'est plus complexe (coordonner les déploiements) mais ça monte mieux en charge qu’un monolithe multi-tenant."
+   }
+  ]
+ },
+ {
+  "slug": "base-de-donnees-relationnelle",
+  "term": "Base de données relationnelle",
+  "category": "Données",
+  "definition": "Une base de données relationnelle organise les données en tables avec des lignes et des colonnes, liées par des clés étrangères. Elle garantit l'intégrité, la cohérence et supporte SQL.",
+  "whyItMatters": "Les DB relationnelles sont la fondation des systèmes critiques depuis 40 ans. Elles garantissent qu'une facture et sa commande associée ne peuvent pas être désynchronisées. C'est crucial pour la paie, la comptabilité.",
+  "example": "Une table Commandes liée à une table Clients via une clé étrangère. Une requête SQL JOIN récupère en une seule requête toutes les commandes d'un client avec ses coordonnées. Les transactions ACID garantissent la cohérence.",
+  "commonMistake": "Utiliser une DB relationnelle pour des données chaotiques (logs, événements) ou pour du machine learning (features non structurées). Chaque type de données a son optimum.",
+  "related": [
+   "orm",
+   "architecture-multi-tenant"
+  ],
+  "relatedSolutions": [
+   "application-metier",
+   "application-gestion-metier",
+   "dashboard-bi"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il dénormaliser une DB relationnelle pour la performance ?",
+    "a": "Rarement au départ. Optimisez d'abord les index et requêtes. Dénormalisez seulement si les profils d'accès justifient la perte d'intégrité."
+   },
+   {
+    "q": "Les DB relationnelles peuvent-elles scaler horizontalement ?",
+    "a": "Difficilement sans sacrifier les transactions ACID. Des solutions existent (sharding, réplication), mais c'est complexe. Au-delà de plusieurs téraoctets, des bases NoSQL spécialisées sont souvent plus simples."
+   }
+  ]
+ },
+ {
+  "slug": "orm",
+  "term": "ORM",
+  "expansion": "Object-Relational Mapping",
+  "category": "Développement",
+  "definition": "Un ORM est une couche applicatives qui traduit automatiquement les objets du code (classes, instances) en enregistrements relationnels (lignes de tables) et inversement. Il abstrait la complexité SQL et gère les relations.",
+  "whyItMatters": "Un bon ORM réduit les bugs liés aux requêtes SQL manuelles et accélère le développement. Un mauvais ORM génère des requêtes horribles (N+1 queries) qui ralentissent l'application de façon imperceptible au départ, catastrophique en production.",
+  "example": "Au lieu d'écrire SELECT * FROM clients WHERE id = 42 et mapper manuellement les colonnes, vous écrivez Client.find(42) qui retourne un objet Client directement. L'ORM gère les conversions de types et les jointures.",
+  "commonMistake": "Croire qu'un ORM élimine le besoin de comprendre SQL. Un ORM mal utilisé génère des requêtes 100 fois plus lentes qu'une requête SQL optimale.",
+  "related": [
+   "base-de-donnees-relationnelle",
+   "microservices"
+  ],
+  "relatedSolutions": [
+   "application-metier",
+   "application-gestion-metier"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on toujours éviter d'écrire du SQL directement ?",
+    "a": "Non. Les requêtes très complexes (agrégations, fenêtres, unions) sont souvent plus claires et plus rapides en SQL pur. Un ORM accepte les requêtes SQL brutes pour les cas limites."
+   },
+   {
+    "q": "Un ORM ralentit-il significativement une application ?",
+    "a": "Pas si bien utilisé (pagination, eager loading, cache query results). Mal utilisé (N+1 queries, absence d'indexation), l'ORM devient un bouc émissaire de problèmes d'architecture."
+   }
+  ]
+ },
+ {
+  "slug": "ci-cd",
+  "term": "CI/CD",
+  "expansion": "Continuous Integration / Continuous Deployment",
+  "category": "DevOps",
+  "definition": "CI/CD est un pipeline automatisé : chaque commit déclenche des tests, des builds, des déploiements de façon reproductible sans intervention manuelle. CI = intégration continue (tester à chaque commit) ; CD = déploiement continu (déployer en production automatiquement).",
+  "whyItMatters": "CI/CD réduit les risques de déploiement et accélère les cycles de développement d'un ordre de grandeur. Une hotfix passe de 4 heures (tests manuels, déploiement, monitoring) à 15 minutes (pipeline automatisé).",
+  "example": "Un développeur push un commit. GitHub Actions lance les tests, compile le code, déploie en staging, lance des smoke tests, et si tout passe, déploie en production sans clic humain. Tout en 5 minutes.",
+  "commonMistake": "Implémenter CI sans CD : tester beaucoup mais déployer rarement à la main. Cela crée un énorme gap entre staging et production.",
+  "related": [
+   "devops",
+   "conteneur-docker",
+   "kubernetes"
+  ],
+  "relatedSolutions": [
+   "application-metier",
+   "outil-automatisation-metier"
+  ],
+  "questions": [
+   {
+    "q": "Comment gérer les données de production dans un pipeline CI/CD ?",
+    "a": "Ne jamais utiliser de vraies données prod. Utiliser des données synthétiques anonymisées, des copies chiffrées restreintes pour les tests d'intégration, jamais la prod brute."
+   },
+   {
+    "q": "Peut-on faire du CD plusieurs fois par jour ?",
+    "a": "Oui, c'est l'idée : déployer 10-50 fois par jour en petites portions. Chaque déploiement est peu risqué. Les rollbacks sont aussi rapides que les déploiements."
+   }
+  ]
+ },
+ {
+  "slug": "devops",
+  "term": "DevOps",
+  "category": "Infrastructure",
+  "definition": "DevOps est une pratique et une culture fusionnant développement et opérations : développeurs participent au déploiement et à la maintenance ; exploitants participent à la conception. Objectif : cycles courts, déploiements stables, responsabilité partagée.",
+  "whyItMatters": "Le DevOps casse le mur entre Dev (« on change le code ») et Ops (« on garde le système stable »). Cela accélère les déploiements et réduit les incidents de déploiement catastrophiques.",
+  "example": "Au lieu de développeurs qui poussent du code à une équipe Ops qui déploie sur des serveurs opaques, chaque développeur peut déployer son propre code en staging, monitor les logs, les alertes. Ops fournit l'infrastructure ; Dev l'utilise responsablement.",
+  "commonMistake": "Penser que DevOps = donner des serveurs aux développeurs. DevOps = partager la responsabilité avec outils (IaC, observabilité, automatisation) qui rendent cela sûr.",
+  "related": [
+   "ci-cd",
+   "conteneur-docker",
+   "kubernetes"
+  ],
+  "relatedSolutions": [
+   "outil-automatisation-metier",
+   "dashboard-bi"
+  ],
+  "questions": [
+   {
+    "q": "Comment DevOps réduit-il les incidents de déploiement ?",
+    "a": "Par plusieurs petits déploiements fréquents plutôt qu'un gros déploiement rare. Chaque changement est petit et testable. Les rollbacks sont rapides."
+   },
+   {
+    "q": "DevOps signifie-t-il que les développeurs font tout ?",
+    "a": "Non. DevOps signifie que chacun comprend l'autre chaîne : Dev connaît les alertes et les logs ; Ops comprend le code et le besoin métier. L'automatisation réduit les tâches répétitives."
+   }
+  ]
+ },
+ {
+  "slug": "conteneur-docker",
+  "term": "Conteneur Docker",
+  "category": "Infrastructure",
+  "definition": "Un conteneur Docker empaquète une application, ses dépendances, et sa configuration dans une image isolée et portable. Déployer un conteneur démarre l'app exactement comme sur votre portable ou en production.",
+  "whyItMatters": "Les conteneurs éliminent « ça marche sur ma machine » : le même Docker tourne partout (votre ordinateur, staging, prod). Cela réduit les bugs liés aux différences d'environnement.",
+  "example": "Vous écrivez une app Node.js, vous la packagez dans un Dockerfile avec npm install et npm start. Vous pouvez la deployer sur 100 serveurs en parallèle ; chacun run le même conteneur.",
+  "commonMistake": "Mettre trop de choses dans un conteneur. Un conteneur = une seule responsabilité (l'app), pas la DB, pas le cache. Autrement les logs sont fouillis, le scaling impossible.",
+  "related": [
+   "kubernetes",
+   "ci-cd",
+   "devops"
+  ],
+  "relatedSolutions": [
+   "application-metier",
+   "outil-automatisation-metier"
+  ],
+  "questions": [
+   {
+    "q": "Un conteneur Docker est-il une machine virtuelle ?",
+    "a": "Non. Une VM émule le hardware ; un conteneur partage le kernel du système hôte. Docker est donc beaucoup plus léger et démarrage moins d'une seconde contre 1-2 min pour une VM."
+   },
+   {
+    "q": "Comment gérer les données persistantes dans Docker ?",
+    "a": "Les données éphémères (logs, cache) vivent dans le conteneur. Les données persistantes (DB, fichiers utilisateur) se stockent en volumes externes. Sinon le conteneur qui crash perd tout."
+   }
+  ]
+ },
+ {
+  "slug": "kubernetes",
+  "term": "Kubernetes",
+  "category": "Infrastructure",
+  "definition": "Kubernetes est un orchestrateur de conteneurs : il automatise le déploiement, le scaling horizontal, la résilience de conteneurs sur un cluster de machines. Vous décrivez l'état désiré ; Kubernetes le maintient.",
+  "whyItMatters": "Kubernetes permet de scaler une app de 10 à 10 000 requêtes/sec en modifiant un nombre. Il remplace et rebalance automatiquement les conteneurs qui crashent. C'est crucial pour les apps modernes.",
+  "example": "Vous déployez 3 réplicas de votre app. Kubernetes le monitore. Si un crash, il redémarre automatiquement ; si le trafic monte, il crée 2 réplicas supplémentaires ; si le trafic baisse, il en ferme.",
+  "commonMistake": "Deployer Kubernetes trop tôt. Avant 100 requêtes/sec ou 10 services, Docker Compose suffit. Kubernetes ajoute 6 mois de complexité pour un bénéfice purement opérationnel.",
+  "related": [
+   "conteneur-docker",
+   "ci-cd",
+   "microservices"
+  ],
+  "relatedSolutions": [
+   "application-metier",
+   "outil-automatisation-metier"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il toujours utiliser Kubernetes pour les conteneurs ?",
+    "a": "Non. Pour une petite app (< 10 conteneurs), Docker Compose ou un PaaS (Heroku, Vercel) est plus simple. Kubernetes brille à partir de 20+ conteneurs et besoin de scaling automatique."
+   },
+   {
+    "q": "Gérer Kubernetes est-il compliqué ?",
+    "a": "Oui, il y a une courbe d'apprentissage. Mais il existe des services managés (AWS EKS, GCP GKE) qui gèrent le cluster. Vous vous concentrez sur vos apps."
+   }
+  ]
+ },
+ {
+  "slug": "serverless",
+  "term": "Serverless",
+  "category": "Infrastructure",
+  "definition": "Serverless est un modèle où vous n'exploitez pas de serveurs. Vous déployez juste du code (fonction, conteneur léger) ; le provider facture à l'exécution, monte en charge automatiquement, gère la résilience.",
+  "whyItMatters": "Serverless supprime la gestion d'infrastructure et réduit les coûts si l'app n'est pas à 100 % de charge constante. Vous payez ce que vous utilisez, pas des serveurs toujours allumés.",
+  "example": "Au lieu de provisionner 10 serveurs pour traiter 100 factures/jour, vous déployez une fonction (Lambda AWS, Cloud Function Google). Elle ne coûte que pendant les exécutions : 1 centime par jour.",
+  "commonMistake": "Utiliser Serverless pour une app toujours chargée. Si elle tourne 24/7 à 100 %, un serveur dédié coûte moins cher.",
+  "related": [
+   "kubernetes",
+   "conteneur-docker"
+  ],
+  "relatedSolutions": [
+   "chatbot-ia-entreprise",
+   "plateforme-saas-abonnement"
+  ],
+  "questions": [
+   {
+    "q": "Serverless peut-il remplacer Kubernetes ?",
+    "a": "Non, ce sont deux modèles différents. Serverless pour les pics et l'événementiel (« call me when X happens »). Kubernetes pour les apps avec charge prévisible et services interconnectés."
+   },
+   {
+    "q": "Quel est le délai de démarrage d'une fonction Serverless ?",
+    "a": "Typiquement 100-500 ms. Pour les appels très fréquents, il existe le « warm start » : garder une instance prête. Pour les APIs ultrarapides, un Kubernetes est mieux."
+   }
+  ]
+ },
+ {
+  "slug": "cloud-souverain",
+  "term": "Cloud souverain",
+  "category": "Infrastructure",
+  "definition": "Un cloud souverain est une infrastructure cloud localisée géographiquement et légalement dans un pays donné, avec une gouvernance indépendante des grandes grands groupes technologiques. Objectif : conformité nationale et contrôle des données.",
+  "whyItMatters": "Pour les données sensibles (santé, défense, finances critiques), un cloud souverain garantit que les serveurs et l'accès restent sous juridiction nationale. Cela répond aux besoins légaux stricts de certains secteurs.",
+  "example": "Une ETI de santé héberge son portail patient chez un hébergeur français certifié HDS et qualifié SecNumCloud : les données restent en France et les contrats échappent aux lois extraterritoriales.",
+  "commonMistake": "Croire qu'un cloud est souverain parce que ses serveurs sont en France : la nationalité de l'opérateur et le droit applicable au contrat comptent autant que la localisation.",
+  "related": [
+   "hebergement-hds",
+   "pra-pca"
+  ],
+  "relatedSolutions": [
+   "application-metier",
+   "portail-patient-sante"
+  ],
+  "questions": [
+   {
+    "q": "Cloud souverain coûte-t-il plus cher que AWS ou Azure ?",
+    "a": "Souvent un peu plus cher à service égal, car l'offre est moins large et les exigences de qualification sont élevées. L'écart dépend des services utilisés : pour des données sensibles ou réglementées, il se compare au coût d'une non-conformité, pas seulement au prix d'AWS ou d'Azure."
+   },
+   {
+    "q": "Peut-on utiliser un cloud souverain français avec des services tiers américains ?",
+    "a": "Partiellement. Le calcul reste français, mais les SaaS (Salesforce, Slack) posent un risque légal si les données transitent aux USA. À valider avec juridique et CNIL."
+   }
+  ]
+ },
+ {
+  "slug": "hebergement-hds",
+  "term": "Hébergement HDS",
+  "expansion": "Hébergement de Données de Santé",
+  "category": "Conformité",
+  "definition": "HDS (Hébergement de Données de Santé) est une certification française qui atteste qu'un hébergeur respecte les normes de sécurité, de chiffrement, d'audit pour les données médicales. Obligatoire pour traiter des données patient.",
+  "whyItMatters": "En France, toute application traitant des dossiers patient doit s'héberger chez un hébergeur HDS certifié. C'est une exigence légale ; sans cela, vous violez le RGPD et les réglementations de santé.",
+  "example": "Un cabinet médical déploie son outil métier sur un hébergeur HDS (ex. Outscale, Orange). Les données patient restent chiffrées, backupées régulièrement, auditées. Le cabinet satisfait à la conformité légale.",
+  "commonMistake": "Chiffrer les données ne suffit pas. HDS requiert aussi l'authentification forte, le logging des accès, les audits réguliers, les tests de PRA.",
+  "related": [
+   "cloud-souverain",
+   "pra-pca",
+   "sauvegarde-3-2-1"
+  ],
+  "relatedSolutions": [
+   "portail-patient-sante",
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Où trouver la liste des hébergeurs HDS ?",
+    "a": "L'Agence Nationale de Santé (ANS) publie la liste officielle sur son site. Vérifier que l'hébergeur est HDS avant de signer."
+   },
+   {
+    "q": "HDS certifie-t-il aussi les sauvegardes et les backups ?",
+    "a": "Oui, HDS impose explicitement les sauvegardes chiffrées, redondantes et testées régulièrement pour garantir la récupération en cas de perte. Les certifications incluent un audit complet du PRA et du PCA."
+   }
+  ]
+ },
+ {
+  "slug": "pra-pca",
+  "term": "PRA et PCA",
+  "expansion": "Plan de Reprise d'Activité et Plan de Continuité d'Activité",
+  "category": "Résilience",
+  "definition": "PRA (Plan de Reprise d'Activité) : restaurer l'IT après une catastrophe. PCA (Plan de Continuité d'Activité) : continuer les opérations critiques pendant une catastrophe. PRA = redémarrage ; PCA = zéro arrêt.",
+  "whyItMatters": "Pour une banque ou un hôpital, une heure d'indisponibilité coûte des millions. Un bon PCA / PRA garantit qu'une catastrophe (incendie, cyberattaque, panne générale) n'interrompt pas le métier.",
+  "example": "Un e-commerce a un PCA : les commandes continuent sur un data center de secours si le principal explose. Un PRA suffit pour une PME : si le serveur plante, vous restaurez depuis une sauvegarde en 4 heures.",
+  "commonMistake": "Rédiger un PRA sur papier sans l'avoir jamais testé. Un PRA non exercé ne marche jamais. Vous devez le tester au moins une fois par an.",
+  "related": [
+   "hebergement-hds",
+   "sauvegarde-3-2-1"
+  ],
+  "relatedSolutions": [
+   "application-metier",
+   "outil-automatisation-metier"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il toujours un PCA ? Quand un PRA suffit ?",
+    "a": "PRA suffit si quelques heures d'arrêt sont tolérables (PME, startup). PCA est nécessaire pour les services critiques (banque, santé, télécom). Évaluez l'RTO (Recovery Time Objective)."
+   },
+   {
+    "q": "Peut-on tester un PCA sans arrêter le système en production ?",
+    "a": "Oui, tester les failovers et les restaurations sur une copie de production (staging qui reçoit les vraies données en différé). Passer en PCA complet 1-2 fois par an, planifié."
+   }
+  ]
+ },
+ {
+  "slug": "sauvegarde-3-2-1",
+  "term": "Règle de sauvegarde 3-2-1",
+  "category": "Résilience",
+  "definition": "La règle 3-2-1 de sauvegarde : conserver 3 copies des données, sur 2 supports différents, dont 1 copie hors site. Objectif : tolérer la perte d'un support et d'un site sans perdre les données.",
+  "whyItMatters": "Une seule sauvegarde, c'est pas une sauvegarde. La règle 3-2-1 garantit que même en cas de ransomware, incendie du data center ou faille de stockage, une copie reste exploitable.",
+  "example": "Vos données métier existent : (1) sur vos serveurs en production, (2) sauvegarde chaque nuit sur un NAS local, (3) sauvegarde chiffrée en cloud AWS. Si le NAS plante ET le serveur plante, AWS vous sauve.",
+  "commonMistake": "Avoir 3 copies du même stockage (ex. 3 copies sur AWS régions différentes) sans copie locale ou hors cloud. Si AWS subit une catastrophe, les 3 copies disparaissent.",
+  "related": [
+   "hebergement-hds",
+   "pra-pca"
+  ],
+  "relatedSolutions": [
+   "application-metier",
+   "gestion-documentaire-ged"
+  ],
+  "questions": [
+   {
+    "q": "Les backups incrémentiels comptent-ils pour la règle 3-2-1 ?",
+    "a": "Techniquement oui, mais attention : chaque backup dépend du précédent. Si un backup incrément plante, tous les suivants sont corrompus. Alternez avec des backups complets."
+   },
+   {
+    "q": "Tester une restauration est-il obligatoire ?",
+    "a": "Absolument. Une sauvegarde non testée ne vaut rien. Chaque trimestre, restaurez une copie et vérifiez que les données sont exploitables."
+   }
+  ]
+ }
+]

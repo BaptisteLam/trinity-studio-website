@@ -1,0 +1,191 @@
+[
+ {
+  "slug": "progress-openedge",
+  "name": "une application Progress OpenEdge",
+  "kind": "application-vieillissante",
+  "signals": "Progress, devenu OpenEdge, fait tourner depuis des décennies des ERP et applications de gestion dans l'industrie, le négoce et la distribution. Les écrans en mode caractère restent rapides pour les anciens, mais rebutent les nouveaux arrivants, les licences coûtent cher, les développeurs se raréfient et chaque connexion avec un site, un portail client ou un outil récent devient un projet compliqué.",
+  "problems": [
+   "Les développeurs qui maîtrisent le langage Progress se raréfient et leurs interventions coûtent toujours plus cher.",
+   "Les écrans en mode caractère ralentissent la formation des nouveaux salariés et découragent les utilisateurs occasionnels.",
+   "Le coût des licences et de l'hébergement pèse lourd pour une application dont on utilise seulement une partie des fonctions.",
+   "Ouvrir les données à un portail client, à une application mobile ou à un outil de pilotage demande des développements lourds."
+  ],
+  "steps": [
+   {
+    "title": "Mesurer l'usage réel",
+    "text": "Recenser les programmes, écrans et traitements réellement lancés, avec leurs utilisateurs, pour distinguer le cœur indispensable des fonctions mortes qu'il serait coûteux et inutile de reprendre."
+   },
+   {
+    "title": "Extraire les règles métier",
+    "text": "Relire le code Progress des traitements critiques, comme les calculs de prix, d'approvisionnement ou de facturation, et les documenter avec les utilisateurs clés avant de concevoir la nouvelle application."
+   },
+   {
+    "title": "Ouvrir les données d'abord",
+    "text": "Brancher une première couche d'accès en lecture sur la base pour alimenter un portail ou des tableaux de bord, ce qui apporte un gain rapide et prépare la reprise complète."
+   },
+   {
+    "title": "Remplacer par domaines",
+    "text": "Reconstruire l'application domaine par domaine, par exemple les ventes puis les achats, en gardant une synchronisation avec Progress tant que tout n'est pas basculé, pour limiter les risques."
+   },
+   {
+    "title": "Arrêter Progress proprement",
+    "text": "Une fois tous les domaines basculés, vérifier les totaux et historiques, conserver une archive consultable, puis résilier les licences et arrêter le serveur devenu inutile."
+   }
+  ],
+  "dataExtraction": "Les bases OpenEdge s'interrogent en SQL par un pilote ODBC ou JDBC, et s'exportent table par table. Les champs à valeurs multiples et les formats de dates propres à Progress demandent une conversion soignée et des contrôles de cohérence.",
+  "risks": [
+   "Une règle métier codée dans un déclencheur de base oublié disparaît si le code n'est pas relu entièrement.",
+   "Une synchronisation mal conçue entre Progress et la nouvelle application crée des doublons pendant la période de transition.",
+   "Arrêter les licences trop tôt empêche de consulter l'historique en cas de contrôle ou de litige client."
+  ],
+  "effortWeeks": {
+   "min": 8,
+   "max": 16
+  },
+  "relatedSolutions": [
+   "erp-sur-mesure",
+   "application-gestion-commerciale",
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Peut-on lire les données sans arrêter Progress ?",
+    "a": "Oui. Un accès en lecture par pilote SQL permet d'alimenter un portail ou des tableaux de bord pendant que l'application historique continue de tourner, sans perturber les utilisateurs."
+   },
+   {
+    "q": "Faut-il tout réécrire d'un coup ?",
+    "a": "Non. La reprise se fait domaine par domaine, avec une synchronisation temporaire entre les deux systèmes, ce qui réduit fortement les risques par rapport à une bascule complète en une seule fois."
+   },
+   {
+    "q": "Combien de temps dure une sortie de Progress ?",
+    "a": "Il faut compter de huit à seize semaines selon le nombre de domaines, de traitements et d'interfaces à reprendre, avec une bascule progressive et une archive conservée en lecture."
+   }
+  ]
+ },
+ {
+  "slug": "magento-1",
+  "name": "une boutique Magento 1",
+  "kind": "application-vieillissante",
+  "signals": "Magento 1 n'est plus maintenu par son éditeur depuis 2020, mais de nombreuses boutiques B2B et B2C tournent encore dessus, souvent très personnalisées, avec des tarifs clients, des catalogues par compte et des connexions à l'ERP. Chaque correctif de sécurité repose sur des contributions communautaires, les extensions ne suivent plus et l'hébergement devient difficile à maintenir dans de bonnes conditions.",
+  "problems": [
+   "La boutique n'a plus de correctifs officiels, ce qui expose les données clients et les paiements à des failles connues.",
+   "Les extensions et développements spécifiques ne fonctionnent plus avec les versions récentes de PHP et des serveurs.",
+   "Les tarifs par client, les catalogues B2B et les connexions à l'ERP sont noyés dans du code que personne ne maîtrise.",
+   "La migration vers Magento 2 est en réalité une reconstruction complète, souvent chiffrée bien au-delà du budget prévu."
+  ],
+  "steps": [
+   {
+    "title": "Inventorier fonctions et extensions",
+    "text": "Lister les fonctions réellement utilisées, les extensions, les développements spécifiques et les connexions à l'ERP ou aux transporteurs, pour savoir ce qu'il faut reprendre et ce qui peut disparaître."
+   },
+   {
+    "title": "Choisir la bonne cible",
+    "text": "Comparer une plateforme standard comme Shopify ou PrestaShop pour la vente grand public et une application sur-mesure pour les besoins B2B complexes, comme les tarifs négociés ou la commande en masse."
+   },
+   {
+    "title": "Reprendre catalogue et clients",
+    "text": "Exporter les produits, catégories, clients, adresses et historiques de commandes, les nettoyer et les charger dans la nouvelle solution, en vérifiant les tarifs et les comptes professionnels."
+   },
+   {
+    "title": "Préserver le référencement",
+    "text": "Recenser toutes les adresses indexées, préparer les redirections vers les nouvelles pages produits et catégories, et contrôler les métadonnées pour ne pas perdre le trafic acquis."
+   },
+   {
+    "title": "Basculer et surveiller",
+    "text": "Ouvrir la nouvelle boutique, activer les redirections, surveiller les erreurs, les commandes et le trafic les premières semaines, puis archiver l'ancienne base et arrêter le serveur."
+   }
+  ],
+  "dataExtraction": "Les données de Magento 1 vivent dans une base MySQL très normalisée, avec un modèle à attributs dynamiques pour les produits et les clients. Les exports demandent de reconstituer ces attributs avant de les charger dans la nouvelle plateforme.",
+  "risks": [
+   "Oublier des redirections fait chuter le trafic organique et les ventes dans les semaines qui suivent la bascule.",
+   "Les mots de passe clients ne se reprennent pas toujours et imposent une réinitialisation bien accompagnée.",
+   "Les connexions à l'ERP ou aux transporteurs oubliées dans le cadrage bloquent les commandes le jour de l'ouverture."
+  ],
+  "effortWeeks": {
+   "min": 6,
+   "max": 14
+  },
+  "relatedSolutions": [
+   "portail-client-b2b",
+   "application-gestion-commerciale",
+   "marketplace-sur-mesure"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il passer à Magento 2 ?",
+    "a": "Pas forcément. Magento 2 demande une reconstruction complète. Selon vos besoins, une plateforme standard pour le grand public ou une application sur-mesure pour le B2B peut coûter moins cher et rester plus simple à faire évoluer."
+   },
+   {
+    "q": "Va-t-on perdre notre référencement ?",
+    "a": "Non, si les redirections sont préparées avec soin. Chaque ancienne adresse de produit ou de catégorie est redirigée vers sa nouvelle page, et le trafic est surveillé de près après la bascule."
+   },
+   {
+    "q": "Peut-on garder les tarifs négociés par client ?",
+    "a": "Oui. Les grilles de prix, remises et catalogues par compte sont repris et contrôlés, et une application B2B sur-mesure gère facilement ces règles, même lorsqu'elles sont nombreuses et complexes."
+   }
+  ]
+ },
+ {
+  "slug": "softr",
+  "name": "un portail Softr",
+  "kind": "no-code-limite",
+  "signals": "Softr permet de construire en quelques jours un portail client, un annuaire ou un espace partenaires au-dessus d'Airtable ou de Google Sheets. C'est idéal pour tester une idée. Avec la croissance, les limites apparaissent : droits d'accès difficiles à affiner, performances qui baissent avec les volumes, design contraint, coûts qui montent par utilisateur et logique métier répartie entre plusieurs outils.",
+  "problems": [
+   "Les droits d'accès par client, par rôle ou par dossier deviennent difficiles à configurer et à vérifier avec certitude.",
+   "Les pages ralentissent quand la base Airtable ou le tableur grossit, et les limites de lignes approchent.",
+   "La logique métier est éclatée entre Softr, la base de données et des automatisations Zapier ou Make fragiles.",
+   "Le coût par utilisateur et par fonction augmente rapidement à mesure que le nombre de clients connectés grandit."
+  ],
+  "steps": [
+   {
+    "title": "Cartographier portail et automatisations",
+    "text": "Lister les pages, les rôles, les règles de visibilité, la base sous-jacente et les automatisations reliées, pour comprendre comment le portail fonctionne vraiment au quotidien."
+   },
+   {
+    "title": "Concevoir le modèle de données",
+    "text": "Remplacer les tables Airtable ou les feuilles par une base relationnelle avec de vraies relations, des contraintes et des droits par ligne, conçue pour les volumes attendus."
+   },
+   {
+    "title": "Reconstruire le portail",
+    "text": "Développer le portail avec les mêmes parcours pour les utilisateurs, une identité visuelle libre, des performances stables et des règles d'accès vérifiées par des tests automatiques."
+   },
+   {
+    "title": "Reprendre comptes et données",
+    "text": "Importer les données de la base et les comptes utilisateurs, vérifier les droits de chacun sur un échantillon, puis préparer un message clair pour la première connexion."
+   },
+   {
+    "title": "Basculer et retirer les automatisations",
+    "text": "Ouvrir le nouveau portail, rediriger l'ancienne adresse, intégrer les automatisations utiles dans l'application, puis désactiver les scénarios externes devenus inutiles et résilier les abonnements Softr et Airtable qui ne servent plus."
+   }
+  ],
+  "dataExtraction": "Les données d'un portail Softr vivent dans sa source, le plus souvent Airtable ou Google Sheets, et s'exportent par leur API ou en fichier. Les règles de visibilité configurées dans Softr se relèvent écran par écran pour être reproduites.",
+  "risks": [
+   "Une règle de visibilité mal reprise expose les données d'un client à un autre, d'où l'importance des tests d'accès.",
+   "Une automatisation Zapier ou Make oubliée continue d'écrire dans l'ancienne base après la bascule.",
+   "Changer l'adresse du portail sans redirection perd les utilisateurs qui avaient enregistré l'ancien lien."
+  ],
+  "effortWeeks": {
+   "min": 3,
+   "max": 7
+  },
+  "relatedSolutions": [
+   "portail-client-b2b",
+   "application-metier",
+   "outil-automatisation-metier"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il quitter Airtable en même temps que Softr ?",
+    "a": "Le plus souvent oui, car les limites viennent autant de la base que du portail. Les données sont reprises dans une base relationnelle conçue pour vos volumes et vos droits d'accès."
+   },
+   {
+    "q": "Les utilisateurs devront-ils changer leurs habitudes ?",
+    "a": "Très peu. Les parcours du portail sont conservés, avec une interface plus rapide et plus claire. Un message accompagne la première connexion et l'ancienne adresse redirige vers la nouvelle."
+   },
+   {
+    "q": "Combien coûte la sortie d'un portail Softr ?",
+    "a": "Le projet représente en général trois à sept semaines de travail selon le nombre de pages, de rôles et d'automatisations, et le simulateur de prix donne une fourchette adaptée."
+   }
+  ]
+ }
+]

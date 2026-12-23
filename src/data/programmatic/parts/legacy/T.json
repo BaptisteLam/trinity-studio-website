@@ -1,0 +1,191 @@
+[
+ {
+  "slug": "intranet-obsolete",
+  "name": "un intranet obsolète",
+  "kind": "logiciel-vieillissant",
+  "signals": "Beaucoup d'entreprises ont un intranet monté il y a dix ou quinze ans, sur un vieux SharePoint, un CMS maison ou un portail d'éditeur abandonné. Plus personne n'y publie, les documents sont périmés, il ne s'ouvre pas correctement sur téléphone et les équipes terrain n'y ont pas accès. L'information circule alors par e-mails et messageries, sans contrôle.",
+  "problems": [
+   "Plus personne ne publie car l'interface est lente et compliquée, et les contenus se périment sans que personne ne s'en rende compte.",
+   "L'intranet ne s'affiche pas correctement sur téléphone, ce qui exclut de fait les équipes terrain, les ateliers et les magasins.",
+   "Les documents utiles sont introuvables, noyés dans une arborescence vieille de dix ans que personne n'ose réorganiser.",
+   "Les mises à jour de sécurité ne sont plus assurées, ce qui expose l'entreprise à un risque que la direction ne mesure pas toujours."
+  ],
+  "steps": [
+   {
+    "title": "Faire l'inventaire des contenus",
+    "text": "Recenser les pages, documents, formulaires et espaces réellement consultés, avec les statistiques disponibles, pour séparer ce qui doit être repris de ce qui peut être archivé ou supprimé."
+   },
+   {
+    "title": "Définir les usages prioritaires",
+    "text": "Avec la direction, la communication et quelques salariés terrain, choisir les usages qui comptent : actualités, consignes, annuaire, documents, demandes internes, et les publics qui doivent y accéder depuis leur téléphone."
+   },
+   {
+    "title": "Construire le nouvel intranet",
+    "text": "Développer une application web rapide, utilisable sur ordinateur et téléphone, avec une publication simple, des accusés de lecture, un annuaire, une recherche efficace et une connexion par le compte de l'entreprise."
+   },
+   {
+    "title": "Reprendre les contenus utiles",
+    "text": "Migrer les documents et les pages retenus en les réorganisant par usage, avec leurs dates et leurs responsables, et archiver le reste en lecture pour les recherches occasionnelles."
+   },
+   {
+    "title": "Lancer et animer",
+    "text": "Ouvrir le nouvel intranet par service, former les contributeurs, publier régulièrement les premières semaines, puis fermer définitivement l'ancien portail une fois les usages bien installés."
+   }
+  ],
+  "dataExtraction": "Les pages et documents de l'ancien intranet s'exportent par ses outils d'administration, son API ou directement depuis sa base. Chaque contenu repris garde sa date, son auteur et son service de rattachement.",
+  "risks": [
+   "Reprendre tous les contenus sans tri transfère dans le nouvel intranet le désordre qui avait fait fuir les salariés.",
+   "Oublier les équipes terrain dans la conception recrée un intranet réservé aux bureaux.",
+   "Lancer sans contributeurs désignés laisse l'outil vide au bout de quelques semaines."
+  ],
+  "effortWeeks": {
+   "min": 3,
+   "max": 8
+  },
+  "relatedSolutions": [
+   "intranet-entreprise",
+   "gestion-documentaire-ged",
+   "application-metier"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il tout reprendre de l'ancien intranet ?",
+    "a": "Non. Seuls les contenus réellement consultés et à jour sont repris. Le reste est archivé en lecture, ce qui allège le nouvel intranet et rend la recherche enfin efficace pour tous."
+   },
+   {
+    "q": "Les salariés sans ordinateur pourront-ils y accéder ?",
+    "a": "Oui. Le nouvel intranet est une application web pensée pour le téléphone, avec une connexion simple, y compris pour les salariés qui n'ont pas d'adresse e-mail professionnelle."
+   },
+   {
+    "q": "Combien coûte un nouvel intranet ?",
+    "a": "Un premier intranet, avec actualités, consignes, annuaire, documents et reprise des contenus utiles, coûte entre 10 000 et 18 000 € chez Trinity Studio, livré en trois à huit semaines selon le périmètre."
+   }
+  ]
+ },
+ {
+  "slug": "lumapps-limite",
+  "name": "un LumApps limité",
+  "kind": "saas-limite",
+  "signals": "LumApps et les intranets SaaS du même type séduisent par leur rapidité de mise en place. Avec le temps, les entreprises de taille moyenne constatent que la facture par utilisateur pèse lourd, que les besoins métier comme les demandes internes, les check-lists ou les processus de validation restent hors de portée, et que la personnalisation dépend entièrement de l'éditeur.",
+  "problems": [
+   "La facture par utilisateur pèse lourd dès qu'on veut ouvrir l'intranet à toutes les équipes, y compris terrain et saisonniers.",
+   "Les besoins métier comme les demandes internes, les check-lists ou les validations ne trouvent pas leur place dans l'outil.",
+   "La personnalisation dépend de la feuille de route de l'éditeur, sans moyen d'adapter l'outil aux processus de l'entreprise.",
+   "Les données et les contenus restent chez l'éditeur, ce qui complique la réversibilité et la maîtrise de l'hébergement."
+  ],
+  "steps": [
+   {
+    "title": "Mesurer l'usage réel",
+    "text": "Analyser les statistiques de consultation, les espaces actifs et les fonctions réellement utilisées, pour savoir ce que le nouvel intranet doit reprendre et ce qui peut disparaître sans regret."
+   },
+   {
+    "title": "Ajouter les besoins métier",
+    "text": "Recenser les processus qui vivent à côté de l'intranet, dans des formulaires, des e-mails ou des tableurs, pour les intégrer au nouvel outil sous forme de demandes et de validations suivies."
+   },
+   {
+    "title": "Construire l'intranet sur-mesure",
+    "text": "Développer une application web avec actualités, espaces, annuaire, documents et processus métier, reliée à Microsoft 365 ou Google Workspace pour la connexion et les fichiers."
+   },
+   {
+    "title": "Reprendre les contenus",
+    "text": "Exporter les pages, actualités et documents encore utiles, les réorganiser et les charger dans le nouvel intranet, en conservant leurs dates, leurs auteurs et leurs espaces de rattachement."
+   },
+   {
+    "title": "Basculer et résilier",
+    "text": "Former les contributeurs, ouvrir le nouvel intranet à toutes les équipes, vérifier l'adoption les premières semaines, puis résilier l'abonnement une fois les contenus et les usages transférés."
+   }
+  ],
+  "dataExtraction": "Les contenus de LumApps s'exportent par son API et ses outils d'administration. Les fichiers stockés dans Google Drive ou SharePoint restent en place et sont simplement reliés au nouvel intranet.",
+  "risks": [
+   "Reproduire tous les espaces existants sans tri recrée un intranet trop complexe pour les salariés.",
+   "Oublier les processus métier fait perdre le principal gain attendu du sur-mesure.",
+   "Résilier l'abonnement avant la reprise complète des contenus fait perdre des pages encore utiles."
+  ],
+  "effortWeeks": {
+   "min": 4,
+   "max": 9
+  },
+  "relatedSolutions": [
+   "intranet-entreprise",
+   "outil-automatisation-metier",
+   "gestion-documentaire-ged"
+  ],
+  "questions": [
+   {
+    "q": "Un intranet sur-mesure coûte-t-il moins cher qu'un abonnement ?",
+    "a": "Souvent sur trois à cinq ans, car il n'y a pas de facture par utilisateur. L'écart est d'autant plus net que l'intranet doit être ouvert à toutes les équipes, terrain et saisonniers compris."
+   },
+   {
+    "q": "Les fichiers dans Drive ou SharePoint doivent-ils bouger ?",
+    "a": "Non. Les fichiers restent dans Google Drive ou SharePoint, et le nouvel intranet les affiche et les relie aux espaces, ce qui évite une migration lourde des documents."
+   },
+   {
+    "q": "Peut-on ajouter des demandes internes et des validations ?",
+    "a": "Oui. C'est un des principaux avantages du sur-mesure : congés, achats, demandes de travaux ou validations de documents deviennent des processus suivis directement dans l'intranet."
+   }
+  ]
+ },
+ {
+  "slug": "sage-x3-rigide",
+  "name": "un Sage X3 trop rigide",
+  "kind": "erp-rigide",
+  "signals": "Sage X3 équipe de nombreuses ETI et PME industrielles pour la finance, les achats, les ventes, les stocks et la production. L'ERP est solide, mais chaque adaptation passe par des développements spécifiques coûteux, les mises à jour deviennent délicates, et les équipes terrain, les clients et les fournisseurs n'ont pas d'accès simple aux informations dont ils ont besoin.",
+  "problems": [
+   "Chaque adaptation passe par des développements spécifiques coûteux, qui compliquent ensuite chaque montée de version de l'ERP.",
+   "Les équipes terrain n'ont pas d'écran mobile simple pour consulter les stocks, saisir une commande ou déclarer une intervention.",
+   "Les clients et fournisseurs ne disposent d'aucun portail pour suivre leurs commandes, leurs livraisons et leurs documents.",
+   "Des tableurs parallèles se développent autour de l'ERP pour couvrir les processus mal pris en charge, avec des ressaisies."
+  ],
+  "steps": [
+   {
+    "title": "Repérer les besoins mal couverts",
+    "text": "Recenser les tableurs, les ressaisies et les demandes des équipes, des clients et des fournisseurs qui ne trouvent pas de réponse dans l'ERP, puis les classer selon le temps perdu chaque semaine."
+   },
+   {
+    "title": "Garder l'ERP comme socle",
+    "text": "Sage X3 reste la référence pour la finance, les achats, les ventes et les stocks. Les besoins particuliers sont traités par des applications web reliées plutôt que par de nouveaux spécifiques."
+   },
+   {
+    "title": "Construire les applications reliées",
+    "text": "Développer un portail client ou fournisseur, une application terrain ou un outil métier, accessibles sur navigateur et mobile, avec des écrans simples conçus pour chaque public."
+   },
+   {
+    "title": "Relier par les services web",
+    "text": "Échanger clients, articles, tarifs, stocks et commandes avec Sage X3 par ses services web, afin que chaque information soit saisie une seule fois et partagée automatiquement entre les outils."
+   },
+   {
+    "title": "Alléger les spécifiques",
+    "text": "Mesurer le temps gagné sur le premier besoin, supprimer les tableurs remplacés, puis étudier quels développements spécifiques de l'ERP peuvent être retirés pour simplifier ses prochaines montées de version."
+   }
+  ],
+  "dataExtraction": "Sage X3 expose ses données par ses services web et ses exports. Les applications reliées lisent et écrivent clients, articles, stocks et commandes en continu, avec un journal des échanges pour chaque flux.",
+  "risks": [
+   "Vouloir remplacer tout l'ERP pour un besoin ciblé allonge le projet et augmente fortement les risques.",
+   "Des échanges mal conçus entre l'ERP et les applications créent des écarts de stock ou de tarifs.",
+   "Continuer d'ajouter des spécifiques dans l'ERP en parallèle complique encore ses montées de version."
+  ],
+  "effortWeeks": {
+   "min": 5,
+   "max": 12
+  },
+  "relatedSolutions": [
+   "erp-sur-mesure",
+   "portail-client-b2b",
+   "application-mobile-metier"
+  ],
+  "questions": [
+   {
+    "q": "Faut-il remplacer Sage X3 ?",
+    "a": "Rarement. L'ERP reste le socle de la gestion. Les besoins mal couverts sont traités par des applications web reliées, plus rapides à livrer et plus simples à faire évoluer que des spécifiques."
+   },
+   {
+    "q": "Les clients pourront-ils suivre leurs commandes en ligne ?",
+    "a": "Oui. Un portail relié à l'ERP leur montre leurs commandes, leurs livraisons, leurs factures et leurs documents, et leur permet de passer commande sans appeler le service commercial."
+   },
+   {
+    "q": "Combien coûte une application reliée à Sage X3 ?",
+    "a": "Un premier besoin, comme un portail client ou une application terrain reliée à l'ERP, se livre en cinq à douze semaines selon les échanges nécessaires, à prix ferme par lot."
+   }
+  ]
+ }
+]

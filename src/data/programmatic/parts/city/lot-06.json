@@ -1,0 +1,253 @@
+[
+  {
+    "slug": "arras",
+    "digitalEcosystem": "Arras ne revendique pas de technopôle numérique de grande taille : son écosystème repose sur l'Université d'Artois, dont le siège est installé dans la ville, sur la Communauté urbaine d'Arras et sur un réseau d'éditeurs et d'ESN de taille modeste. Les entreprises arrageoises s'appuient volontiers sur la métropole lilloise, à une cinquantaine de kilomètres, où se trouve EuraTechnologies, et sur la liaison TGV qui met Paris à moins d'une heure.",
+    "employers": [
+      { "name": "Préfecture du Pas-de-Calais", "sector": "Administration de l'État" },
+      { "name": "Conseil départemental du Pas-de-Calais", "sector": "Collectivité territoriale" },
+      { "name": "Université d'Artois", "sector": "Enseignement supérieur et recherche" },
+      { "name": "Centre hospitalier d'Arras", "sector": "Santé" }
+    ],
+    "fabric": "Chef-lieu du Pas-de-Calais, Arras concentre une forte part d'emplois administratifs : préfecture, conseil départemental, services déconcentrés et hôpital structurent le marché du travail. Autour de ce socle public gravitent des PME de services, du commerce de centre-ville et des entreprises installées le long des autoroutes A1 et A26, dont le croisement aux portes de la ville favorise l'entreposage et la distribution régionale.",
+    "talentPool": "L'Université d'Artois, dont la présidence siège à Arras, forme sur place en lettres, droit, économie et gestion, ses composantes scientifiques étant réparties entre Lens et Béthune. Les profils d'ingénieurs en développement d’applications se recrutent souvent à Lille, joignable en train régional.",
+    "industries": [
+      {
+        "industry": "secteur-public",
+        "strength": "moyenne",
+        "hook": "Préfecture, conseil départemental et université font d'Arras une ville de donneurs d'ordre publics. Les outils métier y répondent à des marchés publics, doivent respecter le RGAA pour l'accessibilité et s'interfacer avec des référentiels d'État plutôt qu'avec des outils grand public.",
+        "entities": ["Préfecture du Pas-de-Calais", "Conseil départemental du Pas-de-Calais", "Université d'Artois"]
+      }
+    ],
+    "costFactor": 0.93,
+    "collaboration": "Depuis Arras, l'essentiel du projet se mène à distance avec des points hebdomadaires en visio ; Trinity Studio se déplace pour le cadrage et la recette, le TGV depuis Paris-Nord rendant l'aller-retour faisable dans la journée.",
+    "verified": false
+  },
+  {
+    "slug": "compiegne",
+    "digitalEcosystem": "Le numérique compiégnois gravite autour de l'Université de technologie de Compiègne (UTC), école d'ingénieurs publique dont les laboratoires en informatique, mécanique et génie des procédés travaillent régulièrement avec des industriels. L'ESCOM, école d'ingénieurs en chimie, complète ce pôle académique. La ville ne dispose pas d'un grand campus de startups ; les jeunes entreprises issues de l'UTC restent souvent proches de leurs laboratoires d'origine ou rejoignent l'Île-de-France, accessible en moins d'une heure de train depuis Paris-Nord.",
+    "employers": [
+      { "name": "Université de technologie de Compiègne (UTC)", "sector": "Enseignement supérieur et recherche" },
+      { "name": "Centre hospitalier de Compiègne-Noyon", "sector": "Santé" },
+      { "name": "ESCOM (école d'ingénieurs en chimie)", "sector": "Enseignement supérieur" },
+      { "name": "Agglomération de la Région de Compiègne", "sector": "Collectivité territoriale" }
+    ],
+    "fabric": "Ville moyenne de l'Oise, Compiègne combine une économie résidentielle et touristique liée au château et à la forêt avec un tissu d'industries chimiques, agro-industrielles et mécaniques implantées dans l'agglomération et le long de l'Oise. La présence de l'UTC attire des activités de R&D et des bureaux d'études qui recherchent des profils d'ingénieurs formés sur place.",
+    "talentPool": "L'UTC diplôme chaque année plusieurs centaines d'ingénieurs, dont une filière en génie informatique ; l'ESCOM forme des chimistes. Les stages et alternances issus de ces deux écoles alimentent directement les PME et laboratoires industriels de l'agglomération.",
+    "industries": [
+      {
+        "industry": "education-formation",
+        "strength": "moyenne",
+        "hook": "Avec l'UTC et l'ESCOM, Compiègne vit au rythme de deux écoles d'ingénieurs : gestion des stages, conventions avec les industriels et suivi de contrats de recherche appellent des outils qui relient scolarité, partenariats et facturation de prestations de laboratoire.",
+        "entities": ["Université de technologie de Compiègne (UTC)", "ESCOM"]
+      }
+    ],
+    "costFactor": 0.92,
+    "collaboration": "Pour une entreprise compiégnoise, Trinity Studio travaille à distance au quotidien et vient sur site pour les ateliers de conception ; la ligne Paris-Nord–Compiègne permet de réunir les équipes en demi-journée sans nuitée.",
+    "verified": false
+  },
+  {
+    "slug": "cambrai",
+    "digitalEcosystem": "Cambrai ne possède pas d'écosystème numérique structuré à l'échelle d'une métropole : pas de campus de startups identifié ni de grande école d'informatique dans la ville. Les entreprises du Cambrésis travaillent avec des prestataires locaux de maintenance informatique et se tournent vers Valenciennes, siège de l'Université polytechnique Hauts-de-France, ou vers Lille pour des compétences de développement plus pointues. Le numérique y reste donc surtout un sujet d'équipement des PME existantes.",
+    "employers": [
+      { "name": "Centre hospitalier de Cambrai", "sector": "Santé" },
+      { "name": "Sous-préfecture de Cambrai", "sector": "Administration de l'État" },
+      { "name": "Afchain (confiserie, bêtises de Cambrai)", "sector": "Agroalimentaire" }
+    ],
+    "fabric": "Sous-préfecture du Nord au cœur d'un arrondissement rural, Cambrai sert de centre de services pour le Cambrésis : santé, commerce, administration et enseignement secondaire. L'agriculture céréalière et betteravière environnante nourrit des activités agroalimentaires, et la confiserie des bêtises de Cambrai reste l'emblème d'un savoir-faire local porté par des entreprises familiales.",
+    "talentPool": "La ville forme surtout au niveau lycée et BTS ; les diplômés en informatique viennent principalement de l'Université polytechnique Hauts-de-France à Valenciennes et des établissements lillois, ce qui pousse les PME cambrésiennes à externaliser leurs développements.",
+    "industries": [
+      {
+        "industry": "agroalimentaire",
+        "strength": "moyenne",
+        "hook": "Les confiseurs de bêtises de Cambrai produisent en séries saisonnières avec des pics avant les fêtes : traçabilité des lots, gestion des DLUO et commandes de la grande distribution comme des boutiques touristiques pèsent sur des structures familiales souvent peu outillées.",
+        "entities": ["Afchain", "Despinoy"]
+      }
+    ],
+    "costFactor": 0.89,
+    "collaboration": "Le Cambrésis se prête à un suivi majoritairement distant : démonstrations partagées en visio toutes les deux semaines et un déplacement de Trinity Studio pour l'atelier de lancement puis pour la mise en production.",
+    "verified": false
+  },
+  {
+    "slug": "lens",
+    "digitalEcosystem": "L'image numérique de Lens s'est construite autour de la reconversion du bassin minier, inscrit au patrimoine mondial de l'UNESCO en 2012, et de l'ouverture du Louvre-Lens la même année. La faculté des sciences Jean Perrin de l'Université d'Artois y héberge des formations et un laboratoire d'informatique. L'offre de services numériques reste toutefois dispersée dans l'agglomération Lens-Liévin, et les projets exigeants mobilisent souvent des équipes lilloises situées à une quarantaine de kilomètres.",
+    "employers": [
+      { "name": "Centre hospitalier de Lens", "sector": "Santé" },
+      { "name": "Louvre-Lens", "sector": "Culture et tourisme" },
+      { "name": "Racing Club de Lens", "sector": "Sport professionnel" },
+      { "name": "Université d'Artois (faculté des sciences Jean Perrin)", "sector": "Enseignement supérieur et recherche" }
+    ],
+    "fabric": "Ancienne capitale charbonnière, Lens a perdu ses houillères et vit aujourd'hui d'une économie de services : hôpital, commerce, collectivités et équipements culturels ou sportifs. La reconversion s'appuie sur la réhabilitation des cités minières et sur le tourisme de mémoire. Le tissu privé reste dominé par des TPE et PME, avec peu de sièges sociaux de taille intermédiaire.",
+    "talentPool": "La faculté des sciences Jean Perrin forme sur place des licenciés et masters en informatique et en mathématiques. Pour des profils plus expérimentés, les employeurs lensois recrutent dans la métropole lilloise, reliée par autoroute et TER.",
+    "industries": [
+      {
+        "industry": "hotellerie-tourisme",
+        "strength": "moyenne",
+        "hook": "Le Louvre-Lens et le stade Bollaert-Delelis attirent des visiteurs sur des pics très marqués, jours de match ou vernissages. Billetterie, réservation de groupes et gestion des flux doivent absorber ces variations, un besoin que partagent hôteliers et restaurateurs de l'agglomération.",
+        "entities": ["Louvre-Lens", "Stade Bollaert-Delelis", "Racing Club de Lens"]
+      }
+    ],
+    "costFactor": 0.9,
+    "collaboration": "Trinity Studio pilote les projets lensois à distance, avec un tableau de bord partagé et des revues courtes ; les ateliers de modélisation métier ont lieu sur place, Lens étant directement desservie depuis Paris par TGV.",
+    "verified": false
+  },
+  {
+    "slug": "bethune",
+    "digitalEcosystem": "Béthune n'est pas identifiée comme un pôle numérique, mais l'Université d'Artois y implante son IUT et sa faculté des sciences appliquées, deux composantes tournées vers le génie industriel, l'électricité et l'informatique. Les entreprises du Béthunois trouvent ainsi des stagiaires et alternants techniques à proximité immédiate, tandis que l'accompagnement des startups et les compétences de développement web avancé se concentrent plutôt à Lille, accessible en moins d'une heure.",
+    "employers": [
+      { "name": "Centre hospitalier de Béthune-Beuvry", "sector": "Santé" },
+      { "name": "Université d'Artois (IUT de Béthune)", "sector": "Enseignement supérieur et recherche" },
+      { "name": "Communauté d'agglomération Béthune-Bruay, Artois Lys Romane", "sector": "Collectivité territoriale" }
+    ],
+    "fabric": "Sous-préfecture du Pas-de-Calais, Béthune se situe à la jonction du bassin minier et des terres agricoles de la Lys. Son histoire industrielle récente a été marquée par la fermeture de l'usine de pneumatiques Bridgestone en 2021. Le territoire mise depuis sur la reconversion industrielle, dans un secteur où s'est aussi implantée la gigafactory de batteries ACC, entre Douvrin et Billy-Berclau.",
+    "talentPool": "L'IUT de Béthune et la faculté des sciences appliquées de l'Université d'Artois forment techniciens et ingénieurs en génie électrique, génie civil et informatique, un vivier précieux pour les sous-traitants industriels qui cherchent des profils capables de dialoguer avec l'atelier.",
+    "industries": [],
+    "costFactor": 0.89,
+    "collaboration": "Les échanges avec une PME béthunoise se font surtout en ligne ; Trinity Studio organise un ou deux déplacements pour observer le terrain, par exemple en atelier de production, avant de figer les spécifications.",
+    "verified": false
+  },
+  {
+    "slug": "paris",
+    "digitalEcosystem": "Paris concentre le premier écosystème numérique français. Station F, ouvert en 2017 dans l'ancienne halle Freyssinet du 13e arrondissement, rassemble des centaines de startups et de programmes d'incubation. La Mission French Tech, les fonds de capital-risque et le salon VivaTech, organisé chaque année à Paris Expo Porte de Versailles, y ont leur centre de gravité. L'École 42, les grandes écoles et les universités parisiennes fournissent un flux continu d'ingénieurs et de chercheurs en informatique.",
+    "employers": [
+      { "name": "Assistance Publique – Hôpitaux de Paris (AP-HP)", "sector": "Santé" },
+      { "name": "Ville de Paris", "sector": "Collectivité territoriale" },
+      { "name": "BNP Paribas (siège)", "sector": "Banque" },
+      { "name": "AXA (siège)", "sector": "Assurance" },
+      { "name": "LVMH (siège)", "sector": "Luxe" },
+      { "name": "Sorbonne Université", "sector": "Enseignement supérieur et recherche" }
+    ],
+    "fabric": "Capitale administrative, financière et culturelle, Paris accueille les sièges de nombreux groupes du CAC 40, les ministères, les grandes institutions judiciaires et une densité exceptionnelle de cabinets de conseil, d'avocats et d'agences. Les PME parisiennes sont majoritairement tertiaires : services aux entreprises, commerce, édition, tourisme et santé. Le coût de l'immobilier pousse les activités de production et de logistique vers la périphérie.",
+    "talentPool": "Sorbonne Université, Université Paris Cité, l'université PSL, Arts et Métiers, l'École 42 et de nombreuses écoles d'ingénieurs et de commerce forment à Paris même. Le vivier est profond, mais la concurrence salariale des grands groupes et des startups financées est forte.",
+    "industries": [
+      {
+        "industry": "finance-assurance",
+        "strength": "forte",
+        "hook": "Sièges bancaires, assureurs et place boursière font de Paris le centre financier du pays. Les outils internes des services financiers y sont soumis au contrôle de l'ACPR et à la lutte anti-blanchiment, avec des exigences de traçabilité et d'habilitations fines dès la conception.",
+        "entities": ["BNP Paribas", "AXA", "Banque de France", "Euronext Paris"]
+      },
+      {
+        "industry": "sante-cliniques",
+        "strength": "forte",
+        "hook": "L'AP-HP, premier CHU d'Europe, et des instituts de recherche comme Pasteur ou Curie concentrent soins et essais cliniques. Tout outil manipulant des données de patients doit passer par un hébergement certifié HDS et s'intégrer aux systèmes d'information hospitaliers existants.",
+        "entities": ["AP-HP", "Institut Pasteur", "Institut Curie", "Hôpital de la Pitié-Salpêtrière"]
+      },
+      {
+        "industry": "hotellerie-tourisme",
+        "strength": "forte",
+        "hook": "Musées, monuments et parcs d'exposition parisiens reçoivent des millions de visiteurs et des salons professionnels toute l'année. Réservations de groupes, créneaux horodatés et gestion d'exposants exigent des outils qui tiennent la charge et gèrent plusieurs langues.",
+        "entities": ["Musée du Louvre", "Tour Eiffel", "Paris Expo Porte de Versailles"]
+      },
+      {
+        "industry": "media-edition",
+        "strength": "moyenne",
+        "hook": "L'audiovisuel public, la presse nationale et les grandes maisons d'édition sont installés à Paris. Leurs besoins applicatifs portent sur la gestion des droits, le suivi des contrats d'auteurs et la circulation des contenus entre rédaction, fabrication et diffusion numérique.",
+        "entities": ["France Télévisions", "Radio France", "Le Monde", "Gallimard"]
+      },
+      {
+        "industry": "juridique",
+        "strength": "moyenne",
+        "hook": "Avec le tribunal judiciaire des Batignolles, la Cour de cassation et le premier barreau de France, Paris concentre cabinets d'avocats et directions juridiques. Leurs outils doivent gérer dossiers, échéances procédurales et secret professionnel, avec une journalisation rigoureuse des accès.",
+        "entities": ["Tribunal judiciaire de Paris", "Cour de cassation", "Conseil d'État", "Barreau de Paris"]
+      },
+      {
+        "industry": "secteur-public",
+        "strength": "moyenne",
+        "hook": "Ministères, assemblées parlementaires et administration municipale font de Paris le premier employeur public du pays. Les applications commandées passent par la commande publique, doivent respecter le RGAA et s'appuient souvent sur les briques d'identité et d'échange de données de l'État.",
+        "entities": ["Ville de Paris", "Assemblée nationale", "Sénat"]
+      },
+      {
+        "industry": "retail-commerce",
+        "strength": "moyenne",
+        "hook": "Les grands magasins parisiens combinent flux touristiques, marques concessionnaires et vente en ligne. Réconcilier stocks, commissions des corners et détaxe pour la clientèle étrangère est un casse-tête que les outils de caisse standard couvrent mal.",
+        "entities": ["Galeries Lafayette Haussmann", "Printemps Haussmann", "Le Bon Marché"]
+      }
+    ],
+    "costFactor": 1.17,
+    "collaboration": "Basé à Paris, Trinity Studio rencontre ses clients parisiens dans leurs locaux aussi souvent que nécessaire : ateliers d'expression de besoin, tests avec les utilisateurs finaux et démonstrations de sprint se tiennent en présentiel sans surcoût de déplacement.",
+    "verified": false
+  },
+  {
+    "slug": "boulogne-billancourt",
+    "digitalEcosystem": "Boulogne-Billancourt appartient à l'établissement public territorial Grand Paris Seine Ouest, qui regroupe aussi Issy-les-Moulineaux, commune voisine où sont installés de nombreux groupes de télécoms et de médias. La ville profite donc directement de l'écosystème numérique de l'ouest parisien et de celui de Paris, limitrophe. Elle abrite surtout des sièges et des sociétés de services plutôt qu'un campus de startups dédié, le réaménagement des anciens terrains Renault ayant laissé place à des bureaux et à des équipements culturels.",
+    "employers": [
+      { "name": "Renault Group (siège)", "sector": "Automobile" },
+      { "name": "Groupe TF1 (siège)", "sector": "Médias audiovisuels" },
+      { "name": "Hôpital Ambroise-Paré (AP-HP)", "sector": "Santé" },
+      { "name": "La Seine Musicale", "sector": "Culture et spectacle" }
+    ],
+    "fabric": "Commune la plus peuplée des Hauts-de-Seine, Boulogne-Billancourt est passée de l'industrie automobile, avec les usines Renault fermées en 1992, à une économie de bureaux. Les sièges de Renault Group et du groupe TF1 y côtoient des PME de conseil, de communication et de production audiovisuelle. Le trapèze et l'île Seguin, sur les anciens terrains industriels, concentrent logements, bureaux et équipements culturels.",
+    "talentPool": "La ville ne compte pas de grande université, mais recrute sans difficulté dans le vivier francilien : écoles d'ingénieurs et universités parisiennes sont accessibles par la ligne 9 et la ligne 10 du métro, et le bassin d'emploi de l'ouest parisien est dense en profils tech.",
+    "industries": [
+      {
+        "industry": "media-edition",
+        "strength": "moyenne",
+        "hook": "Le siège du groupe TF1 et de ses chaînes, dont LCI, a entraîné l'installation de sociétés de production et de postproduction. Planification des tournages, gestion des droits de diffusion et suivi des cessions de programmes appellent des outils rarement couverts par un ERP générique.",
+        "entities": ["Groupe TF1", "LCI"]
+      },
+      {
+        "industry": "automobile-mobilite",
+        "strength": "moyenne",
+        "hook": "Renault Group garde son siège à Boulogne-Billancourt, sur les lieux de son ancienne usine de l'île Seguin. Fournisseurs, cabinets d'ingénierie et prestataires qui travaillent avec la direction du groupe ont besoin d'outils de suivi de projets et d'échanges documentaires au format des constructeurs.",
+        "entities": ["Renault Group (siège)", "Île Seguin"]
+      }
+    ],
+    "costFactor": 1.12,
+    "collaboration": "Boulogne-Billancourt est à quelques stations de métro de Paris : Trinity Studio y anime sans difficulté des ateliers dans les locaux du client, alterne présentiel et visio selon les phases et assiste aux recettes avec les utilisateurs.",
+    "verified": false
+  },
+  {
+    "slug": "saint-denis",
+    "digitalEcosystem": "Saint-Denis fait partie de Plaine Commune, établissement public territorial du nord de la Seine-Saint-Denis qui porte le développement économique de la Plaine Saint-Denis. Le quartier, transformé depuis la construction du Stade de France en 1998, accueille des sièges de grandes entreprises, des studios de tournage et des bureaux de services. Les startups y restent moins nombreuses qu'à Paris, dont la ville est limitrophe ; l'écosystème numérique dionysien est en pratique celui de l'Île-de-France, relié par le RER B, le RER D et la ligne 13.",
+    "employers": [
+      { "name": "SNCF (siège)", "sector": "Transport ferroviaire" },
+      { "name": "Université Paris 8 Vincennes-Saint-Denis", "sector": "Enseignement supérieur et recherche" },
+      { "name": "Centre hospitalier de Saint-Denis (hôpital Delafontaine)", "sector": "Santé" },
+      { "name": "Stade de France", "sector": "Sport et événementiel" },
+      { "name": "Plaine Commune", "sector": "Collectivité territoriale" }
+    ],
+    "fabric": "Ancienne ville ouvrière, Saint-Denis a vu ses friches industrielles de la Plaine se transformer en quartier de bureaux où la SNCF a installé son siège. Les Jeux olympiques et paralympiques de 2024 ont accéléré les aménagements, avec le centre aquatique olympique et le village des athlètes. À côté des grands employeurs subsiste un tissu dense de TPE, de commerces et d'entreprises du BTP.",
+    "talentPool": "L'Université Paris 8 forme à Saint-Denis en informatique, en arts numériques et en sciences humaines. Les entreprises dionysiennes profitent en outre de la proximité immédiate des écoles parisiennes et du Campus Condorcet, situé à Aubervilliers dans le même territoire.",
+    "industries": [
+      {
+        "industry": "hotellerie-tourisme",
+        "strength": "moyenne",
+        "hook": "Stade de France, centre aquatique olympique et basilique attirent un public événementiel plus que touristique. Accueil de dizaines de milliers de spectateurs, accréditations et coordination des prestataires exigent des outils capables de gérer des pics d'une soirée plutôt qu'une saison.",
+        "entities": ["Stade de France", "Centre aquatique olympique", "Basilique de Saint-Denis"]
+      }
+    ],
+    "costFactor": 1.1,
+    "collaboration": "Saint-Denis est à un quart d'heure de Paris en RER : Trinity Studio peut réunir sur place utilisateurs et direction pour chaque atelier important, et compléter par des revues à distance entre deux étapes du projet.",
+    "verified": false
+  },
+  {
+    "slug": "montreuil",
+    "digitalEcosystem": "Montreuil appartient à l'établissement public territorial Est Ensemble et bénéficie de sa continuité urbaine avec l'est parisien, que desservent les lignes 9 et 1 du métro. La ville est connue pour ses ateliers d'artistes, ses studios et ses petites structures créatives plutôt que pour un pôle de startups labellisé. Son écosystème numérique se confond largement avec celui de Paris, et les entreprises montreuilloises y puisent leurs prestataires comme leurs recrues.",
+    "employers": [
+      { "name": "CGT (siège confédéral)", "sector": "Organisation syndicale" },
+      { "name": "Centre hospitalier intercommunal André-Grégoire", "sector": "Santé" },
+      { "name": "Ville de Montreuil", "sector": "Collectivité territoriale" },
+      { "name": "Est Ensemble", "sector": "Collectivité territoriale" }
+    ],
+    "fabric": "Commune de plus de cent mille habitants aux portes de Paris, Montreuil mêle quartiers résidentiels, anciennes zones artisanales reconverties et bureaux près de la porte de Montreuil. Le tissu économique compte beaucoup de TPE, d'associations et d'entreprises culturelles ; le Salon du livre et de la presse jeunesse, organisé chaque année, rappelle le poids local de l'édition et de l'illustration.",
+    "talentPool": "L'IUT de Montreuil, rattaché à l'Université Paris 8, forme en informatique et en gestion. Au-delà, les recrutements se font dans le vivier parisien, rendu accessible par le métro sans changement pour une grande partie de l'est de Paris.",
+    "industries": [],
+    "costFactor": 1.09,
+    "collaboration": "Entre l'est parisien et Montreuil, un atelier en présentiel se cale dans la demi-journée : Trinity Studio privilégie les réunions sur site pour la conception, puis bascule en suivi à distance pendant le développement.",
+    "verified": false
+  },
+  {
+    "slug": "argenteuil",
+    "digitalEcosystem": "Argenteuil, dans le Val-d'Oise, ne dispose pas d'un pôle numérique propre. Sa gare, reliée à Paris-Saint-Lazare en une quinzaine de minutes par Transilien, en fait une commune rattachée de fait à l'écosystème parisien. À l'échelle départementale, l'agglomération de Cergy-Pontoise concentre l'université et les écoles d'ingénieurs. Les entreprises argenteuillaises combinent donc prestataires locaux pour l'infrastructure et équipes parisiennes pour le développement applicatif.",
+    "employers": [
+      { "name": "Dassault Aviation (site d'Argenteuil)", "sector": "Aéronautique" },
+      { "name": "Centre hospitalier Victor-Dupouy", "sector": "Santé" },
+      { "name": "Ville d'Argenteuil", "sector": "Collectivité territoriale" }
+    ],
+    "fabric": "Plus grande commune du Val-d'Oise, Argenteuil conserve une tradition industrielle incarnée par le site de Dassault Aviation, où sont assemblés des éléments de fuselage. Le reste de l'économie repose sur des PME de sous-traitance, du commerce, des services à la personne et des zones d'activités en bord de Seine. La ville est d'abord résidentielle, avec de nombreux actifs travaillant à Paris ou à La Défense.",
+    "talentPool": "Sans établissement universitaire majeur sur place, Argenteuil recrute auprès de CY Cergy Paris Université et des écoles de Cergy-Pontoise, ainsi que dans le vivier parisien accessible par le Transilien depuis Saint-Lazare.",
+    "industries": [],
+    "costFactor": 1.06,
+    "collaboration": "Argenteuil étant à un quart d'heure de Saint-Lazare, Trinity Studio organise facilement des ateliers dans les locaux du client ; le quotidien du projet passe par des échanges à distance et une démonstration régulière des avancées.",
+    "verified": false
+  }
+]

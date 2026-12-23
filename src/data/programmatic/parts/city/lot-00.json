@@ -1,0 +1,286 @@
+[
+  {
+    "slug": "lyon",
+    "digitalEcosystem": "Lyon porte, avec Saint-Étienne, le label de capitale French Tech sous la bannière French Tech One Lyon St-Étienne. La métropole concentre plusieurs pôles de compétitivité à rayonnement national, dont Lyonbiopôle pour la santé et Axelera pour la chimie et l'environnement. Le quartier d'affaires de la Part-Dieu et celui de Confluence accueillent sièges régionaux, cabinets et éditeurs, tandis que Cegid, éditeur d’applications de gestion, y a son siège historique. Les campus de Gerland et de la Doua complètent le maillage entre recherche et entreprises.",
+    "employers": [
+      { "name": "Hospices Civils de Lyon", "sector": "Santé (CHU)" },
+      { "name": "Centre international de recherche sur le cancer (CIRC)", "sector": "Recherche en santé" },
+      { "name": "Interpol (secrétariat général)", "sector": "Organisation internationale" },
+      { "name": "Cegid", "sector": "Édition d’outils" },
+      { "name": "Centre Léon Bérard", "sector": "Santé (centre de lutte contre le cancer)" },
+      { "name": "Métropole de Lyon", "sector": "Collectivité" }
+    ],
+    "fabric": "Premier pôle économique français hors Île-de-France, Lyon combine un tertiaire dense (banque, assurance, conseil, sièges régionaux) et une base industrielle qui reste visible au sud, dans la vallée de la chimie. Les sciences du vivant y pèsent plus qu'ailleurs, de la recherche publique aux industriels du diagnostic et du vaccin installés dans l'agglomération. Le négoce et la logistique profitent du carrefour rhodanien, entre axe Paris-Marseille et liaisons vers l'Italie et la Suisse.",
+    "talentPool": "Le vivier lyonnais s'appuie sur trois universités (Lyon 1, Lyon 2, Lyon 3), l'École normale supérieure de Lyon, emlyon business school, et à proximité immédiate l'INSA Lyon à Villeurbanne et l'École centrale de Lyon à Écully, qui forment chaque année de nombreux ingénieurs en informatique.",
+    "industries": [
+      {
+        "industry": "pharma-biotech",
+        "strength": "forte",
+        "hook": "L'agglomération lyonnaise réunit Sanofi, bioMérieux à Marcy-l'Étoile, le CIRC et le pôle Lyonbiopôle. Les outils métier y touchent des processus validés : traçabilité des lots, gestion des écarts qualité, données d'essais, avec des exigences d'audit qui pèsent sur l'architecture dès la conception.",
+        "entities": ["Sanofi", "bioMérieux", "Lyonbiopôle", "Centre international de recherche sur le cancer"]
+      },
+      {
+        "industry": "sante-cliniques",
+        "strength": "forte",
+        "hook": "Avec les Hospices Civils de Lyon, deuxième CHU de France, et le Centre Léon Bérard, Lyon structure une offre de soins régionale. Les projets numériques y portent sur les parcours patients entre établissements, les plannings de blocs et l'échange de données de santé sous hébergement certifié HDS.",
+        "entities": ["Hospices Civils de Lyon", "Centre Léon Bérard"]
+      },
+      {
+        "industry": "energie-environnement",
+        "strength": "moyenne",
+        "hook": "Au sud de Lyon, la vallée de la chimie, IFP Energies nouvelles à Solaize et le pôle Axelera forment un ensemble tourné vers la chimie et la transition énergétique. Les applications internes y gèrent permis de travail, suivi des rejets et maintenance d'installations classées.",
+        "entities": ["Vallée de la chimie", "IFP Energies nouvelles", "Axelera"]
+      },
+      {
+        "industry": "logistique-transport",
+        "strength": "moyenne",
+        "hook": "Le port Édouard-Herriot, l'aéroport Lyon-Saint-Exupéry et la gare de la Part-Dieu font de Lyon un nœud multimodal. Pour les chargeurs et prestataires locaux, l'enjeu applicatif est la coordination fleuve-rail-route : rendez-vous de quai, suivi de conteneurs, facturation par segment de trajet.",
+        "entities": ["Port Édouard-Herriot", "Aéroport Lyon-Saint-Exupéry", "Gare de Lyon Part-Dieu"]
+      },
+      {
+        "industry": "finance-assurance",
+        "strength": "moyenne",
+        "hook": "Lyon abrite le siège du courtier grossiste April et celui de la Lyonnaise de Banque (groupe CIC). Ces acteurs, et les cabinets de courtage qui gravitent autour, ont besoin d'outils de souscription, de gestion de sinistres et d'extranets partenaires reliés à leurs systèmes cœur.",
+        "entities": ["April", "Lyonnaise de Banque"]
+      }
+    ],
+    "costFactor": 1.05,
+    "collaboration": "Lyon est à deux heures de Paris en TGV : Trinity Studio pilote le projet à distance et vient animer sur place le cadrage, les revues de maquettes et la recette, souvent dans la journée.",
+    "verified": false
+  },
+  {
+    "slug": "saint-etienne",
+    "digitalEcosystem": "Saint-Étienne partage avec Lyon le label de capitale French Tech One Lyon St-Étienne. Classée ville créative design par l'UNESCO, elle s'appuie sur la Cité du design, installée sur le site de l'ancienne Manufacture d'armes, qui accueille la Biennale internationale design. Ce quartier Manufacture regroupe aussi des écoles, des bureaux et des entreprises du numérique. Mines Saint-Étienne et l'Université Jean Monnet alimentent la recherche appliquée, notamment en génie industriel et en ingénierie pour la santé.",
+    "employers": [
+      { "name": "CHU de Saint-Étienne", "sector": "Santé (CHU)" },
+      { "name": "Groupe Casino (siège)", "sector": "Distribution" },
+      { "name": "Université Jean Monnet", "sector": "Enseignement supérieur" },
+      { "name": "Mines Saint-Étienne", "sector": "École d'ingénieurs" },
+      { "name": "Saint-Étienne Métropole", "sector": "Collectivité" }
+    ],
+    "fabric": "Ancienne capitale de l'armurerie, du cycle et de la passementerie, Saint-Étienne a conservé un tissu de PME industrielles en mécanique, métallurgie et textile technique, souvent familiales et sous-traitantes. Le siège du groupe Casino rappelle le poids historique de la distribution. La reconversion passe par le design, le médical et les services, avec des entreprises qui doivent moderniser des outils de gestion anciens sans alourdir leurs coûts de structure.",
+    "talentPool": "Mines Saint-Étienne, l'Université Jean Monnet et Télécom Saint-Étienne forment des ingénieurs et informaticiens localement, auxquels s'ajoute l'ENISE, rattachée à Centrale Lyon ; la proximité de Lyon élargit encore le bassin de recrutement.",
+    "industries": [
+      {
+        "industry": "sante-cliniques",
+        "strength": "moyenne",
+        "hook": "Le CHU de Saint-Étienne, avec l'hôpital Nord et l'hôpital Bellevue, et la faculté de médecine de l'Université Jean Monnet structurent la santé stéphanoise. Les besoins applicatifs portent sur la coordination ville-hôpital, les plannings de consultation et le suivi de cohortes de recherche clinique.",
+        "entities": ["CHU de Saint-Étienne", "Hôpital Nord", "Université Jean Monnet"]
+      }
+    ],
+    "costFactor": 0.94,
+    "collaboration": "Pour une entreprise de la Loire, Trinity Studio conduit les sprints en visioconférence et se rend à Saint-Étienne pour les ateliers qui demandent de voir l'atelier ou le poste de travail réel, notamment au lancement.",
+    "verified": false
+  },
+  {
+    "slug": "grenoble",
+    "digitalEcosystem": "Grenoble fait partie du réseau French Tech in the Alps. Sa force tient à la presqu'île scientifique, où se côtoient le CEA, l'Institut Laue-Langevin et l'ESRF, et à la technopole Inovallée à Meylan et Montbonnot. Le pôle de compétitivité Minalogic y fédère micro-électronique, photonique et outil embarqué. Ce voisinage entre laboratoires publics et industriels du semi-conducteur crée une demande d'outils numériques très techniques, souvent au croisement du matériel et de l’outil.",
+    "employers": [
+      { "name": "CEA Grenoble", "sector": "Recherche technologique" },
+      { "name": "CHU Grenoble Alpes", "sector": "Santé (CHU)" },
+      { "name": "Université Grenoble Alpes", "sector": "Enseignement supérieur" },
+      { "name": "Schneider Electric", "sector": "Équipements électriques" },
+      { "name": "STMicroelectronics (Grenoble et Crolles)", "sector": "Semi-conducteurs" }
+    ],
+    "fabric": "L'économie grenobloise est portée par la recherche et l'industrie de haute technologie : semi-conducteurs dans la vallée du Grésivaudan, équipements électriques, hydroélectricité héritée de la houille blanche. Autour de ces grands comptes gravitent des PME de sous-traitance, d'instrumentation et d'ingénierie qui travaillent au rythme des programmes de R&D. Le poids de l'emploi scientifique rend le marché exigeant sur la rigueur technique des prestataires.",
+    "talentPool": "L'Université Grenoble Alpes, Grenoble INP avec ses écoles Ensimag et Ense3, et Grenoble École de Management forment un vivier dense en informatique, mathématiques appliquées et énergie, renforcé par les doctorants des laboratoires du CEA.",
+    "industries": [
+      {
+        "industry": "industrie-manufacturing",
+        "strength": "forte",
+        "hook": "STMicroelectronics à Crolles, Soitec à Bernin et le CEA-Leti font de l'agglomération un pôle du semi-conducteur. Leurs sous-traitants gèrent salles blanches, qualification de procédés et traçabilité au lot : autant de données que les outils génériques de production couvrent mal.",
+        "entities": ["STMicroelectronics", "Soitec", "CEA-Leti", "Minalogic"]
+      },
+      {
+        "industry": "energie-environnement",
+        "strength": "forte",
+        "hook": "Schneider Electric, le CEA-Liten et l'école Ense3 ancrent à Grenoble une filière de l'énergie qui va de la distribution électrique aux batteries. Les projets d’application web y relient mesures de terrain, bancs d'essai et reporting énergétique, avec des volumes de données capteurs importants.",
+        "entities": ["Schneider Electric", "CEA-Liten", "Grenoble INP-Ense3"]
+      },
+      {
+        "industry": "sante-cliniques",
+        "strength": "moyenne",
+        "hook": "Le CHU Grenoble Alpes et Clinatec, centre de recherche biomédicale du CEA, rapprochent soin et dispositifs médicaux innovants. Les outils numériques doivent y concilier recherche clinique, données issues d'appareils et cadre réglementaire des données de santé.",
+        "entities": ["CHU Grenoble Alpes", "Clinatec"]
+      }
+    ],
+    "costFactor": 1.0,
+    "collaboration": "Trinity Studio suit les projets grenoblois depuis Paris en mode distant, avec des points hebdomadaires, et se déplace pour les ateliers de spécification technique où la présence des ingénieurs du client est décisive.",
+    "verified": false
+  },
+  {
+    "slug": "villeurbanne",
+    "digitalEcosystem": "Commune limitrophe de Lyon et membre de la Métropole de Lyon, Villeurbanne appartient pleinement à l'écosystème French Tech One Lyon St-Étienne. Son atout propre est le campus LyonTech-la Doua, qui réunit l'INSA Lyon, l'Université Claude Bernard Lyon 1 et CPE Lyon, avec leurs laboratoires d'informatique et d'électronique. Le secteur du Carré de Soie, partagé avec Vaulx-en-Velin, accueille des immeubles tertiaires reliés au centre lyonnais par le métro et le tramway.",
+    "employers": [
+      { "name": "INSA Lyon", "sector": "École d'ingénieurs" },
+      { "name": "Université Lyon 1 (La Doua)", "sector": "Enseignement supérieur" },
+      { "name": "CPE Lyon", "sector": "École d'ingénieurs" },
+      { "name": "Ville de Villeurbanne", "sector": "Collectivité" },
+      { "name": "Théâtre national populaire", "sector": "Culture" }
+    ],
+    "fabric": "Villeurbanne est davantage une ville de services, d'enseignement supérieur et d'habitat qu'un pôle industriel. Autour des Gratte-Ciel et du Carré de Soie s'installent des bureaux de sociétés de services, d'ingénierie et de conseil qui cherchent des loyers moins élevés qu'à la Part-Dieu tout en restant dans le réseau TCL. Les entreprises locales raisonnent à l'échelle du marché lyonnais plutôt que communal.",
+    "talentPool": "La Doua est l'un des plus grands campus scientifiques de France : l'INSA Lyon, notamment son département informatique, Lyon 1 et CPE Lyon y forment ingénieurs et développeurs, souvent recrutés en stage puis en alternance par les entreprises de l'agglomération.",
+    "industries": [
+      {
+        "industry": "education-formation",
+        "strength": "forte",
+        "hook": "L'INSA Lyon, l'Université Lyon 1 et CPE Lyon partagent le campus de la Doua. Les établissements et les organismes de formation continue du secteur recherchent des outils de gestion des stages, de l'alternance, des conventions et des financements de projets de recherche.",
+        "entities": ["INSA Lyon", "Université Claude Bernard Lyon 1", "CPE Lyon"]
+      }
+    ],
+    "costFactor": 1.03,
+    "collaboration": "Villeurbanne étant desservie comme Lyon par le TGV via la Part-Dieu, Trinity Studio y organise ses ateliers clés en présentiel et assure le reste du développement à distance, avec démonstrations en visio à chaque fin d'itération.",
+    "verified": false
+  },
+  {
+    "slug": "clermont-ferrand",
+    "digitalEcosystem": "L'écosystème numérique de Clermont-Ferrand gravite autour de l'Université Clermont Auvergne, de ses laboratoires d'informatique comme le LIMOS, et de l'école d'ingénieurs ISIMA, spécialisée en informatique et modélisation. La présence du siège mondial de Michelin entraîne une demande en data, simulation et informatique industrielle, relayée par des sociétés de services implantées localement. La capitale auvergnate offre un marché plus resserré que Lyon, où les décideurs se connaissent et où la recommandation compte beaucoup.",
+    "employers": [
+      { "name": "Michelin (siège mondial)", "sector": "Pneumatiques" },
+      { "name": "CHU de Clermont-Ferrand", "sector": "Santé (CHU)" },
+      { "name": "Université Clermont Auvergne", "sector": "Enseignement supérieur" },
+      { "name": "Centre Jean Perrin", "sector": "Santé (centre de lutte contre le cancer)" },
+      { "name": "Préfecture du Puy-de-Dôme", "sector": "Administration" }
+    ],
+    "fabric": "Clermont-Ferrand est d'abord la ville de Michelin, dont le siège des Carmes et le centre de technologies de Ladoux structurent une chaîne de sous-traitants, bureaux d'études et fournisseurs de services. Préfecture de région historique de l'Auvergne, la ville concentre aussi l'administration, la santé et l'enseignement supérieur. L'agriculture et l'agroalimentaire de la Limagne complètent un tissu de PME attentives aux coûts.",
+    "talentPool": "L'Université Clermont Auvergne, l'ISIMA et Polytech Clermont forment des informaticiens et ingénieurs ; beaucoup restent sur place grâce aux débouchés offerts par Michelin et ses partenaires, ce qui entretient un marché de compétences techniques solide pour une ville de cette taille.",
+    "industries": [
+      {
+        "industry": "automobile-mobilite",
+        "strength": "forte",
+        "hook": "Michelin conçoit ses pneumatiques depuis son siège des Carmes et son centre de technologies de Ladoux. Les fournisseurs et bureaux d'études locaux doivent s'aligner sur ses exigences : gestion des spécifications, traçabilité des essais, échanges de données qualité avec un donneur d'ordre très structuré.",
+        "entities": ["Michelin", "Centre de technologies Michelin de Ladoux"]
+      },
+      {
+        "industry": "sante-cliniques",
+        "strength": "moyenne",
+        "hook": "Le CHU de Clermont-Ferrand, avec l'hôpital Gabriel-Montpied et l'hôpital Estaing, et le Centre Jean Perrin couvrent un vaste territoire à dominante rurale. Téléconsultation, coordination avec les établissements périphériques et suivi des transports sanitaires y sont des sujets applicatifs concrets.",
+        "entities": ["CHU de Clermont-Ferrand", "Hôpital Gabriel-Montpied", "Centre Jean Perrin"]
+      }
+    ],
+    "costFactor": 0.96,
+    "collaboration": "Clermont-Ferrand est à environ trois heures et demie de Paris en train : Trinity Studio regroupe donc ses venues sur des journées d'atelier denses et mène le développement en distanciel avec un rituel de démonstration fixe.",
+    "verified": false
+  },
+  {
+    "slug": "annecy",
+    "digitalEcosystem": "Annecy s'inscrit dans le réseau French Tech in the Alps et se distingue par la filière de l'image animée, portée par le Festival international du film d'animation et son marché professionnel, le Mifa. Le campus d'Annecy-le-Vieux de l'Université Savoie Mont Blanc accueille Polytech Annecy-Chambéry et un IUT. La proximité de Genève attire des profils techniques transfrontaliers, ce qui tend le marché de l'emploi informatique local et pousse les entreprises à externaliser une partie de leurs développements.",
+    "employers": [
+      { "name": "Centre hospitalier Annecy Genevois", "sector": "Santé" },
+      { "name": "NTN-SNR Roulements", "sector": "Industrie mécanique" },
+      { "name": "Préfecture de la Haute-Savoie", "sector": "Administration" },
+      { "name": "Université Savoie Mont Blanc (campus d'Annecy)", "sector": "Enseignement supérieur" }
+    ],
+    "fabric": "Préfecture de la Haute-Savoie, Annecy combine industrie mécanique, équipementiers de sports de montagne et une économie touristique liée au lac. À l'est, la vallée de l'Arve concentre le décolletage, fournisseur de pièces de précision pour l'automobile et le médical. Beaucoup de PME exportent et subissent la concurrence salariale de la Suisse, ce qui rend l'automatisation de leurs tâches administratives particulièrement recherchée.",
+    "talentPool": "Polytech Annecy-Chambéry et l'IUT d'Annecy forment des ingénieurs et techniciens en informatique et mécatronique ; les écoles d'animation locales ajoutent des profils graphiques, mais la fuite des talents vers Genève reste une contrainte de recrutement réelle.",
+    "industries": [
+      {
+        "industry": "industrie-manufacturing",
+        "strength": "forte",
+        "hook": "NTN-SNR fabrique des roulements à Annecy, tandis que le décolletage de la vallée de l'Arve voisine fournit l'automobile et le médical en pièces de précision. Ces entreprises ont besoin de suivi d'ordres de fabrication, de gestion des gammes et de contrôle qualité dimensionnel.",
+        "entities": ["NTN-SNR Roulements", "Décolletage de la vallée de l'Arve"]
+      },
+      {
+        "industry": "hotellerie-tourisme",
+        "strength": "moyenne",
+        "hook": "Le lac d'Annecy et le Festival international du film d'animation attirent chaque année une forte fréquentation saisonnière. Hébergeurs, loueurs et organisateurs d'événements doivent gérer des pics de réservation, des accréditations et des plannings de personnel saisonnier que les outils standards couvrent imparfaitement.",
+        "entities": ["Lac d'Annecy", "Festival international du film d'animation d'Annecy", "Mifa"]
+      }
+    ],
+    "costFactor": 0.96,
+    "collaboration": "Les entreprises annéciennes travaillent avec Trinity Studio surtout à distance ; l'équipe fait le déplacement depuis Paris pour le kick-off et les ateliers d'observation en production, puis s'appuie sur des démonstrations en visio toutes les deux semaines.",
+    "verified": false
+  },
+  {
+    "slug": "venissieux",
+    "digitalEcosystem": "Vénissieux ne dispose pas d'un écosystème numérique propre : commune de la Métropole de Lyon, reliée au centre par la ligne D du métro, elle se rattache à la dynamique French Tech One Lyon St-Étienne et aux campus lyonnais. Ses entreprises recrutent et achètent leurs prestations numériques sur le marché de l'agglomération. L'enjeu local tient plutôt à la transformation numérique d'un tissu industriel et logistique, où les outils de production et de flux priment sur les services web grand public.",
+    "employers": [
+      { "name": "Renault Trucks (site de Vénissieux)", "sector": "Véhicules industriels" },
+      { "name": "Ville de Vénissieux", "sector": "Collectivité" },
+      { "name": "Carrefour (hypermarché de Vénissieux)", "sector": "Grande distribution" }
+    ],
+    "fabric": "Commune ouvrière de l'est lyonnais, Vénissieux s'est construite autour de la construction de véhicules industriels, dont le site Renault Trucks reste l'emblème. Ses zones d'activités accueillent mécanique, maintenance, transport et commerce de gros, à proximité du boulevard périphérique et des grands axes vers le sud. Les PME y ont des besoins très opérationnels : suivi d'interventions, gestion de stocks de pièces, planification d'ateliers.",
+    "talentPool": "Vénissieux puise dans le vivier de la métropole lyonnaise : INSA Lyon et Université Lyon 1 à Villeurbanne, écoles d'ingénieurs et IUT de l'agglomération, ainsi que les formations techniques des lycées professionnels locaux orientés maintenance et mécanique.",
+    "industries": [
+      {
+        "industry": "automobile-mobilite",
+        "strength": "moyenne",
+        "hook": "Renault Trucks, marque du groupe Volvo, exploite à Vénissieux un site historique de production de véhicules industriels. Les fournisseurs et prestataires voisins doivent suivre des flux synchrones, des numéros de série et des campagnes de rappel, avec une traçabilité exigée par le constructeur.",
+        "entities": ["Renault Trucks", "Groupe Volvo"]
+      }
+    ],
+    "costFactor": 1.01,
+    "collaboration": "Trinity Studio n'a pas de bureau dans le Rhône : les échanges avec une entreprise vénissiane se font à distance, et les ateliers de cadrage ont lieu sur site, à quelques stations de métro de la gare Part-Dieu.",
+    "verified": false
+  },
+  {
+    "slug": "valence",
+    "digitalEcosystem": "Valence, préfecture de la Drôme, s'appuie sur Grenoble INP-Esisar, école d'ingénieurs spécialisée en systèmes embarqués, réseaux et cybersécurité, et sur le campus valentinois de l'Université Grenoble Alpes. L'agglomération Valence Romans Agglo porte des lieux d'accueil pour jeunes entreprises. L'écosystème est modeste en taille mais orienté vers l'électronique et la sécurité des systèmes, un héritage des industriels installés dans la vallée du Rhône.",
+    "employers": [
+      { "name": "Centre hospitalier de Valence", "sector": "Santé" },
+      { "name": "Préfecture de la Drôme", "sector": "Administration" },
+      { "name": "Crouzet", "sector": "Composants électromécaniques" },
+      { "name": "Grenoble INP-Esisar", "sector": "École d'ingénieurs" },
+      { "name": "Conseil départemental de la Drôme", "sector": "Collectivité" }
+    ],
+    "fabric": "Ville moyenne de la vallée du Rhône, Valence associe fonctions administratives, commerce, composants industriels et une agriculture drômoise tournée vers l'arboriculture et les semences. Le bassin compte de nombreuses PME familiales et sous-traitants qui travaillent pour des donneurs d'ordre lyonnais, grenoblois ou méridionaux. La situation sur l'A7 et la gare TGV Valence favorisent la logistique et la distribution régionale.",
+    "talentPool": "Grenoble INP-Esisar forme sur place des ingénieurs en électronique, informatique et cybersécurité, complétés par l'IUT et les formations universitaires du campus de Valence ; les profils plus seniors se recrutent souvent à Lyon ou Grenoble.",
+    "industries": [
+      {
+        "industry": "secteur-public",
+        "strength": "moyenne",
+        "hook": "Chef-lieu de la Drôme, Valence concentre la préfecture, le conseil départemental et le centre hospitalier. Ces administrations et leurs satellites, régies et syndicats mixtes, cherchent des outils de gestion de demandes usagers et d'instruction de dossiers compatibles avec les marchés publics.",
+        "entities": ["Préfecture de la Drôme", "Conseil départemental de la Drôme", "Centre hospitalier de Valence"]
+      }
+    ],
+    "costFactor": 0.93,
+    "collaboration": "Depuis Paris, Valence se rejoint en un peu plus de deux heures de TGV : Trinity Studio y tient les ateliers de lancement et de recette, et travaille à distance entre ces jalons avec un interlocuteur désigné côté client.",
+    "verified": false
+  },
+  {
+    "slug": "chambery",
+    "digitalEcosystem": "Chambéry, préfecture de la Savoie, accueille le siège de l'Université Savoie Mont Blanc. Son ancrage technologique le plus visible se trouve à Savoie Technolac, au Bourget-du-Lac, technopole qui héberge l'Institut national de l'énergie solaire (INES), avec des équipes du CEA, ainsi que des laboratoires universitaires et des entreprises. Le numérique local est donc fortement tourné vers l'énergie, le bâtiment et les services aux collectivités de montagne.",
+    "employers": [
+      { "name": "Centre hospitalier Métropole Savoie", "sector": "Santé" },
+      { "name": "Université Savoie Mont Blanc", "sector": "Enseignement supérieur" },
+      { "name": "Préfecture de la Savoie", "sector": "Administration" },
+      { "name": "Institut national de l'énergie solaire (INES)", "sector": "Recherche énergétique" }
+    ],
+    "fabric": "Ville administrative et universitaire, Chambéry vit aussi de sa position de porte des stations de ski de Tarentaise et de Maurienne. Les services aux stations, le BTP de montagne et l'énergie solaire forment des niches locales, aux côtés d'un tissu de PME tertiaires. La forte saisonnalité de l'activité touristique savoyarde se répercute sur la gestion des effectifs et des approvisionnements.",
+    "talentPool": "L'Université Savoie Mont Blanc, avec son campus de Jacob-Bellecombette et celui du Bourget-du-Lac, et Polytech Annecy-Chambéry forment des profils en informatique, énergétique et génie civil, mobilisables par les entreprises du bassin chambérien.",
+    "industries": [
+      {
+        "industry": "energie-environnement",
+        "strength": "forte",
+        "hook": "L'INES et le CEA travaillent à Savoie Technolac sur le photovoltaïque et le stockage. Installateurs et bureaux d'études savoyards en tirent un besoin d'outils de dimensionnement, de suivi de production des centrales et de maintenance planifiée, avec des données de monitoring à exploiter.",
+        "entities": ["Institut national de l'énergie solaire (INES)", "CEA", "Savoie Technolac"]
+      }
+    ],
+    "costFactor": 0.93,
+    "collaboration": "Chambéry est accessible en train depuis Paris en un peu moins de trois heures : Trinity Studio travaille surtout à distance avec les équipes savoyardes et programme ses venues hors saison touristique quand le client le préfère.",
+    "verified": false
+  },
+  {
+    "slug": "vaulx-en-velin",
+    "digitalEcosystem": "Vaulx-en-Velin, commune de la Métropole de Lyon, se rattache à l'écosystème French Tech One Lyon St-Étienne plutôt qu'à un réseau propre. Elle accueille toutefois deux grandes écoles publiques, l'ENTPE et l'École nationale supérieure d'architecture de Lyon, ainsi qu'un planétarium à vocation scientifique. Le secteur du Carré de Soie, en lisière de Villeurbanne, réunit bureaux et commerces desservis par le métro A et le tramway, ce qui facilite l'accès au reste de l'agglomération.",
+    "employers": [
+      { "name": "ENTPE", "sector": "École d'ingénieurs" },
+      { "name": "École nationale supérieure d'architecture de Lyon", "sector": "Enseignement supérieur" },
+      { "name": "Ville de Vaulx-en-Velin", "sector": "Collectivité" },
+      { "name": "Planétarium de Vaulx-en-Velin", "sector": "Culture scientifique" }
+    ],
+    "fabric": "Longtemps industrielle, notamment avec l'ancienne usine textile de soie artificielle qui a donné son nom au Carré de Soie, Vaulx-en-Velin est aujourd'hui une commune en renouvellement urbain. Ses zones d'activités accueillent artisans, entreprises du bâtiment, commerce et services. La ville est jeune, et les structures d'insertion et d'emploi y occupent une place notable dans le tissu local.",
+    "talentPool": "L'ENTPE forme sur place des ingénieurs en aménagement, transport et génie civil, et l'ENSA Lyon des architectes ; les profils de développement d’applications web se trouvent à la Doua voisine, à l'INSA Lyon et à l'Université Lyon 1.",
+    "industries": [
+      {
+        "industry": "btp-construction",
+        "strength": "moyenne",
+        "hook": "Avec l'ENTPE et l'ENSA Lyon, Vaulx-en-Velin forme ingénieurs du génie civil et architectes, tandis que ses chantiers de renouvellement urbain mobilisent entreprises et bailleurs. Les acteurs locaux du bâtiment ont besoin de suivi de chantier, de gestion des sous-traitants et d'échanges de plans.",
+        "entities": ["ENTPE", "École nationale supérieure d'architecture de Lyon"]
+      }
+    ],
+    "costFactor": 1.01,
+    "collaboration": "Trinity Studio accompagne les structures vaudaises à distance, sans antenne lyonnaise, et se déplace au Carré de Soie ou dans les locaux du client pour les ateliers de conception avec les futurs utilisateurs.",
+    "verified": false
+  }
+]
